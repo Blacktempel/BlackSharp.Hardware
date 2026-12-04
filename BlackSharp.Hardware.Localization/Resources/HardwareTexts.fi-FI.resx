@@ -1,0 +1,471 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Battery" xml:space="preserve">
+    <value>Akku</value>
+  </data>
+  <data name="BatteryTag" xml:space="preserve">
+    <value>Akun merkki</value>
+  </data>
+  <data name="BooleanFalse" xml:space="preserve">
+    <value>Ei</value>
+  </data>
+  <data name="BooleanTrue" xml:space="preserve">
+    <value>Kyllä</value>
+  </data>
+  <data name="Capabilities" xml:space="preserve">
+    <value>Ominaisuudet</value>
+  </data>
+  <data name="Chemistry" xml:space="preserve">
+    <value>Kemia</value>
+  </data>
+  <data name="ChemistryAlkalineManganese" xml:space="preserve">
+    <value>Ladattava alkali-mangaani</value>
+  </data>
+  <data name="ChemistryLeadAcid" xml:space="preserve">
+    <value>Lyijyhappo</value>
+  </data>
+  <data name="ChemistryLithiumIon" xml:space="preserve">
+    <value>Litium-ioni</value>
+  </data>
+  <data name="ChemistryNickelCadmium" xml:space="preserve">
+    <value>Nikkeli-kadmium</value>
+  </data>
+  <data name="ChemistryNickelMetalHydride" xml:space="preserve">
+    <value>Nikkeli-metallihydridi</value>
+  </data>
+  <data name="ChemistryNickelZinc" xml:space="preserve">
+    <value>Nikkeli-sinkki</value>
+  </data>
+  <data name="CycleCount" xml:space="preserve">
+    <value>Cycle Count</value>
+  </data>
+  <data name="IsRechargeable" xml:space="preserve">
+    <value>On Ladattava</value>
+  </data>
+  <data name="None" xml:space="preserve">
+    <value>Ei mitään</value>
+  </data>
+  <data name="RelativeCapacity" xml:space="preserve">
+    <value>Suhteellinen kapasiteetti</value>
+  </data>
+  <data name="ShortTerm" xml:space="preserve">
+    <value>Lyhytaikainen</value>
+  </data>
+  <data name="SystemBattery" xml:space="preserve">
+    <value>Järjestelmän akku</value>
+  </data>
+  <data name="UniqueID" xml:space="preserve">
+    <value>Ainutlaatuinen tunnus</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Tuntematon</value>
+  </data>
+  <data name="BaseCRC" xml:space="preserve">
+    <value>Perus CRC</value>
+  </data>
+  <data name="Capacity" xml:space="preserve">
+    <value>Kapasiteetti</value>
+  </data>
+  <data name="CASLatenciesSupported" xml:space="preserve">
+    <value>Tuetut CAS-viiveet</value>
+  </data>
+  <data name="DRAMManufacturer" xml:space="preserve">
+    <value>DRAM-valmistaja</value>
+  </data>
+  <data name="DRAMStepping" xml:space="preserve">
+    <value>DRAM Stepping</value>
+  </data>
+  <data name="FineGranularityRefreshRecoveryTime3DSDifferentLogicalRank" xml:space="preserve">
+    <value>Hienotarkkuuden päivityksen palautusaika (3DS, erilainen looginen arvo)</value>
+  </data>
+  <data name="FineTimeBase" xml:space="preserve">
+    <value>Hieno aikapohja</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>Kenraali</value>
+  </data>
+  <data name="HasThermalSensor" xml:space="preserve">
+    <value>On lämpöanturi</value>
+  </data>
+  <data name="Manufacturing" xml:space="preserve">
+    <value>Valmistus</value>
+  </data>
+  <data name="MaximumCycleTime" xml:space="preserve">
+    <value>Jakson enimmäisaika</value>
+  </data>
+  <data name="MediumTimeBase" xml:space="preserve">
+    <value>Keskipitkän ajan tukikohta</value>
+  </data>
+  <data name="MemoryType" xml:space="preserve">
+    <value>Muistin tyyppi</value>
+  </data>
+  <data name="MinimumActivateToActivateDelayDifferentBankGroup" xml:space="preserve">
+    <value>Minimi aktivoinnin ja aktivoinnin viive (eri pankkiryhmät)</value>
+  </data>
+  <data name="MinimumActivateToActivateDelaySameBankGroup" xml:space="preserve">
+    <value>Minimi aktivoinnin ja aktivoinnin viive (sama pankkiryhmä)</value>
+  </data>
+  <data name="MinimumActivateToActivateDelayTime" xml:space="preserve">
+    <value>Minimi aktivoinnin ja aktivoinnin välinen viiveaika</value>
+  </data>
+  <data name="MinimumActiveToActiveRefreshDelayTime" xml:space="preserve">
+    <value>Vähimmäisviive aktiivisesta aktiiviseen</value>
+  </data>
+  <data name="MinimumActiveToPrechargeDelayTime" xml:space="preserve">
+    <value>Pienin aktiivinen esilatausviive</value>
+  </data>
+  <data name="MinimumCASLatencyTime" xml:space="preserve">
+    <value>Minimi CAS-latenssiaika</value>
+  </data>
+  <data name="MinimumCASToCASDelaySameBankGroup" xml:space="preserve">
+    <value>Minimi CAS-to-CAS-viive (sama pankkiryhmä)</value>
+  </data>
+  <data name="MinimumCycleTime" xml:space="preserve">
+    <value>Jakson vähimmäisaika</value>
+  </data>
+  <data name="MinimumFourActivateWindowTime" xml:space="preserve">
+    <value>Vähintään neljän ikkunan aktivointiaika</value>
+  </data>
+  <data name="MinimumRASToCASDelayTime" xml:space="preserve">
+    <value>Vähimmäisviive RAS:sta CAS:iin</value>
+  </data>
+  <data name="MinimumReadToPrechargeTime" xml:space="preserve">
+    <value>Vähimmäislukemisaika esilataukseen</value>
+  </data>
+  <data name="MinimumRefreshRecoveryDelayTime" xml:space="preserve">
+    <value>Vähimmäispäivityksen palautusviive</value>
+  </data>
+  <data name="MinimumRefreshRecoveryDelayTime1" xml:space="preserve">
+    <value>Päivityksen palautuksen vähimmäisviiveaika 1</value>
+  </data>
+  <data name="MinimumRefreshRecoveryDelayTime2" xml:space="preserve">
+    <value>Vähimmäispäivityksen palautusviive 2</value>
+  </data>
+  <data name="MinimumRefreshRecoveryDelayTime4" xml:space="preserve">
+    <value>Päivityksen palautuksen vähimmäisviiveaika 4</value>
+  </data>
+  <data name="MinimumRowPrechargeDelayTime" xml:space="preserve">
+    <value>Rivin esilatauksen vähimmäisviiveaika</value>
+  </data>
+  <data name="MinimumWriteRecoveryTime" xml:space="preserve">
+    <value>Vähimmäiskirjoituksen palautumisaika</value>
+  </data>
+  <data name="MinimumWriteToReadTime" xml:space="preserve">
+    <value>Minimi kirjoitus- ja lukuaika</value>
+  </data>
+  <data name="MinimumWriteToReadTimeDifferentBankGroup" xml:space="preserve">
+    <value>Minimi kirjoitus- ja lukuaika (eri pankkiryhmät)</value>
+  </data>
+  <data name="MinimumWriteToReadTimeSameBankGroup" xml:space="preserve">
+    <value>Kirjoittamisen ja lukemisen vähimmäisaika (sama pankkiryhmä)</value>
+  </data>
+  <data name="Module" xml:space="preserve">
+    <value>Moduuli</value>
+  </data>
+  <data name="ModuleManufacturer" xml:space="preserve">
+    <value>Moduulin valmistaja</value>
+  </data>
+  <data name="ModuleManufacturingDate" xml:space="preserve">
+    <value>Moduulin valmistuspäivämäärä</value>
+  </data>
+  <data name="ModuleManufacturingLocation" xml:space="preserve">
+    <value>Moduulin valmistuspaikka</value>
+  </data>
+  <data name="ModuleMemoryBusWidth" xml:space="preserve">
+    <value>Moduulin muistiväylän leveys</value>
+  </data>
+  <data name="ModuleOrganization" xml:space="preserve">
+    <value>Moduulin organisaatio</value>
+  </data>
+  <data name="ModulePartNumber" xml:space="preserve">
+    <value>Moduulin osanumero</value>
+  </data>
+  <data name="ModuleRevisionCode" xml:space="preserve">
+    <value>Moduulin versiokoodi</value>
+  </data>
+  <data name="ModuleSerialNumber" xml:space="preserve">
+    <value>Moduulin sarjanumero</value>
+  </data>
+  <data name="ModuleType" xml:space="preserve">
+    <value>Moduulin tyyppi</value>
+  </data>
+  <data name="NominalVoltage" xml:space="preserve">
+    <value>Nimellisjännite</value>
+  </data>
+  <data name="NormalRefreshRecoveryTime3DSDifferentLogicalRank" xml:space="preserve">
+    <value>Normaali päivityksen palautumisaika (3DS, erilainen looginen arvo)</value>
+  </data>
+  <data name="Profile" xml:space="preserve">
+    <value>Profiili</value>
+  </data>
+  <data name="Profiles" xml:space="preserve">
+    <value>Profiilit</value>
+  </data>
+  <data name="ProfileVoltages" xml:space="preserve">
+    <value>Profiilin jännitteet</value>
+  </data>
+  <data name="SameBankRefreshRecoveryTime" xml:space="preserve">
+    <value>Saman pankin päivityksen palautusaika</value>
+  </data>
+  <data name="SameBankRefreshRecoveryTime3DSDifferentLogicalRank" xml:space="preserve">
+    <value>Saman pankin päivityksen palautusaika (3DS, eri looginen sijoitus)</value>
+  </data>
+  <data name="SPD" xml:space="preserve">
+    <value>SPD</value>
+  </data>
+  <data name="SPDLength" xml:space="preserve">
+    <value>SPD pituus</value>
+  </data>
+  <data name="SPDMemoryType" xml:space="preserve">
+    <value>SPD-muistityyppi</value>
+  </data>
+  <data name="SPDRevision" xml:space="preserve">
+    <value>SPD-versio</value>
+  </data>
+  <data name="Timings" xml:space="preserve">
+    <value>Ajoitukset</value>
+  </data>
+  <data name="Voltage" xml:space="preserve">
+    <value>Jännite</value>
+  </data>
+  <data name="Voltages" xml:space="preserve">
+    <value>Jännitteet</value>
+  </data>
+  <data name="Endurant" xml:space="preserve">
+    <value>Kestävä</value>
+  </data>
+  <data name="MemoryController" xml:space="preserve">
+    <value>Muistin ohjain</value>
+  </data>
+  <data name="Nominal" xml:space="preserve">
+    <value>Nimellinen</value>
+  </data>
+  <data name="Operable" xml:space="preserve">
+    <value>Toimiva</value>
+  </data>
+  <data name="PMICCount" xml:space="preserve">
+    <value>PMIC:ien määrä</value>
+  </data>
+  <data name="PMICVoltageStepSize" xml:space="preserve">
+    <value>PMIC-jänniteaskelkoko</value>
+  </data>
+  <data name="Present" xml:space="preserve">
+    <value>läsnä</value>
+  </data>
+  <data name="ProfileFlags" xml:space="preserve">
+    <value>Profiilin liput</value>
+  </data>
+  <data name="SPDByte" xml:space="preserve">
+    <value>SPD-tavu</value>
+  </data>
+  <data name="TimingFlags" xml:space="preserve">
+    <value>Ajoitusliput</value>
+  </data>
+  <data name="VoltageRegulator" xml:space="preserve">
+    <value>Jännitteensäädin</value>
+  </data>
+  <data name="ASCIISignature" xml:space="preserve">
+    <value>ASCII-allekirjoitus</value>
+  </data>
+  <data name="CriticalTemperature" xml:space="preserve">
+    <value>Kriittinen lämpötila</value>
+  </data>
+  <data name="FirmwareVersion" xml:space="preserve">
+    <value>Laiteohjelmiston versio</value>
+  </data>
+  <data name="Interface" xml:space="preserve">
+    <value>Käyttöliittymä</value>
+  </data>
+  <data name="SerialNumber" xml:space="preserve">
+    <value>Sarjanumero</value>
+  </data>
+  <data name="WarningTemperature" xml:space="preserve">
+    <value>Varoitus Lämpötila</value>
+  </data>
+  <data name="BaseboardCount" xml:space="preserve">
+    <value>Pohjalevyjen määrä</value>
+  </data>
+  <data name="DMIRevision" xml:space="preserve">
+    <value>DMI-versio</value>
+  </data>
+  <data name="Fields" xml:space="preserve">
+    <value>Kentät</value>
+  </data>
+  <data name="Handle" xml:space="preserve">
+    <value>Kahva</value>
+  </data>
+  <data name="Length" xml:space="preserve">
+    <value>Pituus</value>
+  </data>
+  <data name="SMBIOS" xml:space="preserve">
+    <value>SMBIOS</value>
+  </data>
+  <data name="Structure" xml:space="preserve">
+    <value>Rakenne</value>
+  </data>
+  <data name="StructureCount" xml:space="preserve">
+    <value>Rakennemäärä</value>
+  </data>
+  <data name="StructureType" xml:space="preserve">
+    <value>Rakennetyyppi</value>
+  </data>
+  <data name="TableLength" xml:space="preserve">
+    <value>Pöydän pituus</value>
+  </data>
+  <data name="Type" xml:space="preserve">
+    <value>Kirjoita</value>
+  </data>
+  <data name="Used20CallingMethod" xml:space="preserve">
+    <value>Käytetty 2.0-soittomenetelmä</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Versio</value>
+  </data>
+  <data name="Strings" xml:space="preserve">
+    <value>jouset</value>
+  </data>
+  <data name="GenericSuperIO" xml:space="preserve">
+    <value>Yleinen SuperIO</value>
+  </data>
+  <data name="Bad" xml:space="preserve">
+    <value>Huono</value>
+  </data>
+  <data name="Caution" xml:space="preserve">
+    <value>Huomio</value>
+  </data>
+  <data name="DriveLetter" xml:space="preserve">
+    <value>Drive Letter</value>
+  </data>
+  <data name="FreeSpace" xml:space="preserve">
+    <value>Vapaa tila</value>
+  </data>
+  <data name="Good" xml:space="preserve">
+    <value>Hyvä</value>
+  </data>
+  <data name="HealthDetails" xml:space="preserve">
+    <value>Terveystiedot</value>
+  </data>
+  <data name="HealthStatus" xml:space="preserve">
+    <value>Terveystila</value>
+  </data>
+  <data name="Partition" xml:space="preserve">
+    <value>Osio</value>
+  </data>
+  <data name="Partitions" xml:space="preserve">
+    <value>Väliseinät</value>
+  </data>
+  <data name="PowerOnTime" xml:space="preserve">
+    <value>Käynnistysaika</value>
+  </data>
+  <data name="SmartAttributes" xml:space="preserve">
+    <value>SMART-attribuutit</value>
+  </data>
+  <data name="Warning" xml:space="preserve">
+    <value>Varoitus</value>
+  </data>
+  <data name="PacketUnit" xml:space="preserve">
+    <value>pakettia</value>
+  </data>
+  <data name="LaneUnit" xml:space="preserve">
+    <value>kaistaa</value>
+  </data>
+  <data name="RatioUnit" xml:space="preserve">
+    <value>suhde</value>
+  </data>
+  <data name="BooleanUnit" xml:space="preserve">
+    <value>Kyllä/Ei</value>
+  </data>
+  <data name="FanControlWritesUnavailable" xml:space="preserve">
+    <value>Tämän laitteen tuuletinohjauksen tuki on kokeellinen. Kirjoitustoiminnot eivät siksi ole käytettävissä.</value>
+  </data>
+  <data name="FanControlWritesLimited" xml:space="preserve">
+    <value>Tämän laitteen tuuletinohjauksen tuki on kokeellinen. Vain tässä näkyvät tuetut toiminnot ovat käytettävissä.</value>
+  </data>
+  <data name="DellGlobalFanControlSafetyNote" xml:space="preserve">
+    <value>Manuaalinen tila poistaa BIOSin ohjauksen käytöstä kaikilta tuulettimilta. Muut havaitut tuulettimet asetetaan aluksi enimmäisnopeudelle. Automaattinen tila palauttaa BIOSin ohjauksen kaikille tuulettimille.</value>
+  </data>
+  <data name="SharedFanControlCommand" xml:space="preserve">
+    <value>Tämä kanava jakaa laiteohjelmistokomennon toisen tuuletinkanavan kanssa.</value>
+  </data>
+  <data name="FanControlWritesDisabledByOptions" xml:space="preserve">
+    <value>Tuulettimen ohjauksen kirjoitustoiminnot on poistettu käytöstä asetuksissa.</value>
+  </data>
+  <data name="FanCurveWritesDisabledByOptions" xml:space="preserve">
+    <value>Tuuletinkäyrien kirjoitustoiminnot on poistettu käytöstä asetuksissa.</value>
+  </data>
+  <data name="FanControlConfigurationWritesDisabledByOptions" xml:space="preserve">
+    <value>Tuulettimen ohjausmäärityksen kirjoitustoiminnot on poistettu käytöstä asetuksissa.</value>
+  </data>
+  <data name="UsageValidation" xml:space="preserve">
+    <value>Aseman käytön tarkistus</value>
+  </data>
+  <data name="UsageValidationBaseline" xml:space="preserve">
+    <value>Vertailukäyttötunnit</value>
+  </data>
+  <data name="UsageValidationDiscrepancy" xml:space="preserve">
+    <value>Aseman lokit ilmoittavat enemmän käyttötunteja kuin vakiolaskuri.</value>
+  </data>
+  <data name="UsageValidationNoDiscrepancy" xml:space="preserve">
+    <value>Poikkeamaa ei havaittu</value>
+  </data>
+  <data name="UsageValidationFarm" xml:space="preserve">
+    <value>Seagate FARM -käyttötunnit</value>
+  </data>
+  <data name="UsageValidationStatistics" xml:space="preserve">
+    <value>ATA Device Statistics -käyttötunnit</value>
+  </data>
+  <data name="UsageValidationUnavailable" xml:space="preserve">
+    <value>Vertailuun ei ole riittävästi tietoja</value>
+  </data>
+  <data name="AuthenticityControllerVendor" xml:space="preserve">
+    <value>PCI-ohjaimen valmistajatunnus</value>
+  </data>
+  <data name="AuthenticityExpectedControllerVendor" xml:space="preserve">
+    <value>Odotettu PCI-valmistajatunnus</value>
+  </data>
+  <data name="AuthenticityFarmFirmware" xml:space="preserve">
+    <value>FARM-laiteohjelmisto</value>
+  </data>
+  <data name="AuthenticityFarmSerial" xml:space="preserve">
+    <value>FARM-sarjanumero</value>
+  </data>
+  <data name="AuthenticityReportedFirmware" xml:space="preserve">
+    <value>Ilmoitettu laiteohjelmisto</value>
+  </data>
+  <data name="AuthenticityReportedSerial" xml:space="preserve">
+    <value>Ilmoitettu sarjanumero</value>
+  </data>
+  <data name="AuthenticityValidation" xml:space="preserve">
+    <value>Aseman aitous</value>
+  </data>
+  <data name="AuthenticityValidationControllerMismatch" xml:space="preserve">
+    <value>PCI-ohjaimen valmistaja ei vastaa tätä kuluttaja-SSD-mallia.</value>
+  </data>
+  <data name="AuthenticityValidationIdentityMismatch" xml:space="preserve">
+    <value>Ilmoitettu tunniste poikkeaa FARM-lokista.</value>
+  </data>
+  <data name="AuthenticityValidationKnownFirmware" xml:space="preserve">
+    <value>Tämä mallin ja laiteohjelmiston yhdistelmä on havaittu väärennetyissä asemissa.</value>
+  </data>
+  <data name="AuthenticityValidationNoDiscrepancy" xml:space="preserve">
+    <value>Tunnistetietojen ristiriitaa ei havaittu</value>
+  </data>
+  <data name="AuthenticityValidationUnavailable" xml:space="preserve">
+    <value>Aitouden tarkistamiseen ei ole riittävästi tietoja</value>
+  </data>
+  <data name="LegionFanControlSafetyNote" xml:space="preserve">
+    <value>Kokeellinen tuulettimien ohjaus. Pyydetty prosentti suhteutetaan alkuperäisen käyrän enimmäiskierrosnopeuteen, ei PWM-pulssisuhteeseen. Alkuperäinen korkeiden lämpötilojen käyräpiste pysyy käytössä.</value>
+  </data>
+</root>

@@ -1,0 +1,471 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Battery" xml:space="preserve">
+    <value>Batteri</value>
+  </data>
+  <data name="BatteryTag" xml:space="preserve">
+    <value>Batterimerke</value>
+  </data>
+  <data name="BooleanFalse" xml:space="preserve">
+    <value>Nei</value>
+  </data>
+  <data name="BooleanTrue" xml:space="preserve">
+    <value>Ja</value>
+  </data>
+  <data name="Capabilities" xml:space="preserve">
+    <value>Evner</value>
+  </data>
+  <data name="Chemistry" xml:space="preserve">
+    <value>Kjemi</value>
+  </data>
+  <data name="ChemistryAlkalineManganese" xml:space="preserve">
+    <value>Oppladbar alkalisk-mangan</value>
+  </data>
+  <data name="ChemistryLeadAcid" xml:space="preserve">
+    <value>Blysyre</value>
+  </data>
+  <data name="ChemistryLithiumIon" xml:space="preserve">
+    <value>Litiumion</value>
+  </data>
+  <data name="ChemistryNickelCadmium" xml:space="preserve">
+    <value>Nikkel-kadmium</value>
+  </data>
+  <data name="ChemistryNickelMetalHydride" xml:space="preserve">
+    <value>Nikkel-metallhydrid</value>
+  </data>
+  <data name="ChemistryNickelZinc" xml:space="preserve">
+    <value>Nikkel-sink</value>
+  </data>
+  <data name="CycleCount" xml:space="preserve">
+    <value>Antall sykluser</value>
+  </data>
+  <data name="IsRechargeable" xml:space="preserve">
+    <value>Er oppladbar</value>
+  </data>
+  <data name="None" xml:space="preserve">
+    <value>Ingen</value>
+  </data>
+  <data name="RelativeCapacity" xml:space="preserve">
+    <value>Relativ kapasitet</value>
+  </data>
+  <data name="ShortTerm" xml:space="preserve">
+    <value>Kort sikt</value>
+  </data>
+  <data name="SystemBattery" xml:space="preserve">
+    <value>Systembatteri</value>
+  </data>
+  <data name="UniqueID" xml:space="preserve">
+    <value>Unik ID</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Ukjent</value>
+  </data>
+  <data name="BaseCRC" xml:space="preserve">
+    <value>Base CRC</value>
+  </data>
+  <data name="Capacity" xml:space="preserve">
+    <value>Kapasitet</value>
+  </data>
+  <data name="CASLatenciesSupported" xml:space="preserve">
+    <value>Støttede CAS-forsinkelser</value>
+  </data>
+  <data name="DRAMManufacturer" xml:space="preserve">
+    <value>DRAM-produsent</value>
+  </data>
+  <data name="DRAMStepping" xml:space="preserve">
+    <value>DRAM Stepping</value>
+  </data>
+  <data name="FineGranularityRefreshRecoveryTime3DSDifferentLogicalRank" xml:space="preserve">
+    <value>Fingranularity Refresh Recovery Time (3DS, forskjellig logisk rangering)</value>
+  </data>
+  <data name="FineTimeBase" xml:space="preserve">
+    <value>Fin tidsbase</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>Generelt</value>
+  </data>
+  <data name="HasThermalSensor" xml:space="preserve">
+    <value>Har termisk sensor</value>
+  </data>
+  <data name="Manufacturing" xml:space="preserve">
+    <value>Produksjon</value>
+  </data>
+  <data name="MaximumCycleTime" xml:space="preserve">
+    <value>Maksimal syklustid</value>
+  </data>
+  <data name="MediumTimeBase" xml:space="preserve">
+    <value>Middels tidsbase</value>
+  </data>
+  <data name="MemoryType" xml:space="preserve">
+    <value>Minnetype</value>
+  </data>
+  <data name="MinimumActivateToActivateDelayDifferentBankGroup" xml:space="preserve">
+    <value>Minimum aktivering-til-aktiveringsforsinkelse (forskjellig bankgruppe)</value>
+  </data>
+  <data name="MinimumActivateToActivateDelaySameBankGroup" xml:space="preserve">
+    <value>Minimum aktivering-til-aktiveringsforsinkelse (samme bankgruppe)</value>
+  </data>
+  <data name="MinimumActivateToActivateDelayTime" xml:space="preserve">
+    <value>Minimum aktivering-til-aktiveringsforsinkelse</value>
+  </data>
+  <data name="MinimumActiveToActiveRefreshDelayTime" xml:space="preserve">
+    <value>Minimum aktiv-til-aktiv oppdateringsforsinkelse</value>
+  </data>
+  <data name="MinimumActiveToPrechargeDelayTime" xml:space="preserve">
+    <value>Minimum aktiv-til-forladingsforsinkelse</value>
+  </data>
+  <data name="MinimumCASLatencyTime" xml:space="preserve">
+    <value>Minimum CAS-forsinkelsestid</value>
+  </data>
+  <data name="MinimumCASToCASDelaySameBankGroup" xml:space="preserve">
+    <value>Minimum CAS-til-CAS-forsinkelse (samme bankgruppe)</value>
+  </data>
+  <data name="MinimumCycleTime" xml:space="preserve">
+    <value>Minimum syklustid</value>
+  </data>
+  <data name="MinimumFourActivateWindowTime" xml:space="preserve">
+    <value>Minimum fire-aktiver vindustid</value>
+  </data>
+  <data name="MinimumRASToCASDelayTime" xml:space="preserve">
+    <value>Minimum RAS-til-CAS forsinkelsestid</value>
+  </data>
+  <data name="MinimumReadToPrechargeTime" xml:space="preserve">
+    <value>Minimum lesing til forhåndsladingstid</value>
+  </data>
+  <data name="MinimumRefreshRecoveryDelayTime" xml:space="preserve">
+    <value>Minimum forsinkelsestid for oppdateringsgjenoppretting</value>
+  </data>
+  <data name="MinimumRefreshRecoveryDelayTime1" xml:space="preserve">
+    <value>Minimum forsinkelsestid for oppdateringsgjenoppretting 1</value>
+  </data>
+  <data name="MinimumRefreshRecoveryDelayTime2" xml:space="preserve">
+    <value>Minimum forsinkelsestid for oppdateringsgjenoppretting 2</value>
+  </data>
+  <data name="MinimumRefreshRecoveryDelayTime4" xml:space="preserve">
+    <value>Minimum forsinkelsestid for oppdateringsgjenoppretting 4</value>
+  </data>
+  <data name="MinimumRowPrechargeDelayTime" xml:space="preserve">
+    <value>Minimum radforskuddsforsinkelse</value>
+  </data>
+  <data name="MinimumWriteRecoveryTime" xml:space="preserve">
+    <value>Minimum skrivegjenopprettingstid</value>
+  </data>
+  <data name="MinimumWriteToReadTime" xml:space="preserve">
+    <value>Minimum skrive-til-lesetid</value>
+  </data>
+  <data name="MinimumWriteToReadTimeDifferentBankGroup" xml:space="preserve">
+    <value>Minimum skrivetid for å lese (forskjellig bankgruppe)</value>
+  </data>
+  <data name="MinimumWriteToReadTimeSameBankGroup" xml:space="preserve">
+    <value>Minimum skrive-til-lesetid (samme bankgruppe)</value>
+  </data>
+  <data name="Module" xml:space="preserve">
+    <value>Modul</value>
+  </data>
+  <data name="ModuleManufacturer" xml:space="preserve">
+    <value>Modulprodusent</value>
+  </data>
+  <data name="ModuleManufacturingDate" xml:space="preserve">
+    <value>Modulens produksjonsdato</value>
+  </data>
+  <data name="ModuleManufacturingLocation" xml:space="preserve">
+    <value>Modulens produksjonssted</value>
+  </data>
+  <data name="ModuleMemoryBusWidth" xml:space="preserve">
+    <value>Modulminnebussbredde</value>
+  </data>
+  <data name="ModuleOrganization" xml:space="preserve">
+    <value>Modulorganisasjon</value>
+  </data>
+  <data name="ModulePartNumber" xml:space="preserve">
+    <value>Modulens delenummer</value>
+  </data>
+  <data name="ModuleRevisionCode" xml:space="preserve">
+    <value>Modulrevisjonskode</value>
+  </data>
+  <data name="ModuleSerialNumber" xml:space="preserve">
+    <value>Modulens serienummer</value>
+  </data>
+  <data name="ModuleType" xml:space="preserve">
+    <value>Modultype</value>
+  </data>
+  <data name="NominalVoltage" xml:space="preserve">
+    <value>Nominell spenning</value>
+  </data>
+  <data name="NormalRefreshRecoveryTime3DSDifferentLogicalRank" xml:space="preserve">
+    <value>Normal oppdateringsgjenopprettingstid (3DS, forskjellig logisk rangering)</value>
+  </data>
+  <data name="Profile" xml:space="preserve">
+    <value>Profil</value>
+  </data>
+  <data name="Profiles" xml:space="preserve">
+    <value>Profiler</value>
+  </data>
+  <data name="ProfileVoltages" xml:space="preserve">
+    <value>Profilspenninger</value>
+  </data>
+  <data name="SameBankRefreshRecoveryTime" xml:space="preserve">
+    <value>Gjenopprettingstid for oppdatering fra samme bank</value>
+  </data>
+  <data name="SameBankRefreshRecoveryTime3DSDifferentLogicalRank" xml:space="preserve">
+    <value>Gjenopprettingstid for samme bank (3DS, forskjellig logisk rangering)</value>
+  </data>
+  <data name="SPD" xml:space="preserve">
+    <value>SPD</value>
+  </data>
+  <data name="SPDLength" xml:space="preserve">
+    <value>SPD-lengde</value>
+  </data>
+  <data name="SPDMemoryType" xml:space="preserve">
+    <value>SPD-minnetype</value>
+  </data>
+  <data name="SPDRevision" xml:space="preserve">
+    <value>SPD revisjon</value>
+  </data>
+  <data name="Timings" xml:space="preserve">
+    <value>Tidspunkter</value>
+  </data>
+  <data name="Voltage" xml:space="preserve">
+    <value>Spenning</value>
+  </data>
+  <data name="Voltages" xml:space="preserve">
+    <value>Spenninger</value>
+  </data>
+  <data name="Endurant" xml:space="preserve">
+    <value>Utholdende</value>
+  </data>
+  <data name="MemoryController" xml:space="preserve">
+    <value>Minnekontroller</value>
+  </data>
+  <data name="Nominal" xml:space="preserve">
+    <value>Nominell</value>
+  </data>
+  <data name="Operable" xml:space="preserve">
+    <value>Brukbar</value>
+  </data>
+  <data name="PMICCount" xml:space="preserve">
+    <value>Antall PMIC-er</value>
+  </data>
+  <data name="PMICVoltageStepSize" xml:space="preserve">
+    <value>PMIC Spenning Trinnstørrelse</value>
+  </data>
+  <data name="Present" xml:space="preserve">
+    <value>Tilstede</value>
+  </data>
+  <data name="ProfileFlags" xml:space="preserve">
+    <value>Profilflagg</value>
+  </data>
+  <data name="SPDByte" xml:space="preserve">
+    <value>SPD-byte</value>
+  </data>
+  <data name="TimingFlags" xml:space="preserve">
+    <value>Tidsflagg</value>
+  </data>
+  <data name="VoltageRegulator" xml:space="preserve">
+    <value>Spenningsregulator</value>
+  </data>
+  <data name="ASCIISignature" xml:space="preserve">
+    <value>ASCII-signatur</value>
+  </data>
+  <data name="CriticalTemperature" xml:space="preserve">
+    <value>Kritisk temperatur</value>
+  </data>
+  <data name="FirmwareVersion" xml:space="preserve">
+    <value>Fastvareversjon</value>
+  </data>
+  <data name="Interface" xml:space="preserve">
+    <value>Grensesnitt</value>
+  </data>
+  <data name="SerialNumber" xml:space="preserve">
+    <value>Serienummer</value>
+  </data>
+  <data name="WarningTemperature" xml:space="preserve">
+    <value>Advarsel Temperatur</value>
+  </data>
+  <data name="BaseboardCount" xml:space="preserve">
+    <value>Antall baseboard</value>
+  </data>
+  <data name="DMIRevision" xml:space="preserve">
+    <value>DMI revisjon</value>
+  </data>
+  <data name="Fields" xml:space="preserve">
+    <value>Felter</value>
+  </data>
+  <data name="Handle" xml:space="preserve">
+    <value>Håndtak</value>
+  </data>
+  <data name="Length" xml:space="preserve">
+    <value>Lengde</value>
+  </data>
+  <data name="SMBIOS" xml:space="preserve">
+    <value>SMBIOS</value>
+  </data>
+  <data name="Structure" xml:space="preserve">
+    <value>Struktur</value>
+  </data>
+  <data name="StructureCount" xml:space="preserve">
+    <value>Strukturtelling</value>
+  </data>
+  <data name="StructureType" xml:space="preserve">
+    <value>Strukturtype</value>
+  </data>
+  <data name="TableLength" xml:space="preserve">
+    <value>Bordlengde</value>
+  </data>
+  <data name="Type" xml:space="preserve">
+    <value>Type</value>
+  </data>
+  <data name="Used20CallingMethod" xml:space="preserve">
+    <value>Brukte 2.0 ringemetode</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Versjon</value>
+  </data>
+  <data name="Strings" xml:space="preserve">
+    <value>Strenger</value>
+  </data>
+  <data name="GenericSuperIO" xml:space="preserve">
+    <value>Generisk SuperIO</value>
+  </data>
+  <data name="Bad" xml:space="preserve">
+    <value>Dårlig</value>
+  </data>
+  <data name="Caution" xml:space="preserve">
+    <value>Forsiktig</value>
+  </data>
+  <data name="DriveLetter" xml:space="preserve">
+    <value>Drive Letter</value>
+  </data>
+  <data name="FreeSpace" xml:space="preserve">
+    <value>Ledig plass</value>
+  </data>
+  <data name="Good" xml:space="preserve">
+    <value>Bra</value>
+  </data>
+  <data name="HealthDetails" xml:space="preserve">
+    <value>Helsedetaljer</value>
+  </data>
+  <data name="HealthStatus" xml:space="preserve">
+    <value>Helsestatus</value>
+  </data>
+  <data name="Partition" xml:space="preserve">
+    <value>Partisjon</value>
+  </data>
+  <data name="Partitions" xml:space="preserve">
+    <value>Skillevegger</value>
+  </data>
+  <data name="PowerOnTime" xml:space="preserve">
+    <value>Oppstartstid</value>
+  </data>
+  <data name="SmartAttributes" xml:space="preserve">
+    <value>SMART-attributter</value>
+  </data>
+  <data name="Warning" xml:space="preserve">
+    <value>Advarsel</value>
+  </data>
+  <data name="PacketUnit" xml:space="preserve">
+    <value>pakker</value>
+  </data>
+  <data name="LaneUnit" xml:space="preserve">
+    <value>baner</value>
+  </data>
+  <data name="RatioUnit" xml:space="preserve">
+    <value>forhold</value>
+  </data>
+  <data name="BooleanUnit" xml:space="preserve">
+    <value>Ja/Nei</value>
+  </data>
+  <data name="FanControlWritesUnavailable" xml:space="preserve">
+    <value>Støtte for viftekontroll på denne enheten er eksperimentell. Skriving er derfor ikke tilgjengelig.</value>
+  </data>
+  <data name="FanControlWritesLimited" xml:space="preserve">
+    <value>Støtte for viftekontroll på denne enheten er eksperimentell. Bare de støttede handlingene som vises her, er tilgjengelige.</value>
+  </data>
+  <data name="DellGlobalFanControlSafetyNote" xml:space="preserve">
+    <value>Manuell modus deaktiverer BIOS-reguleringen for alle vifter. Andre oppdagede vifter settes først til maksimal hastighet. Automatisk modus gjenoppretter BIOS-reguleringen for alle vifter.</value>
+  </data>
+  <data name="SharedFanControlCommand" xml:space="preserve">
+    <value>Denne kanalen deler fastvarekommando med en annen viftekanal.</value>
+  </data>
+  <data name="FanControlWritesDisabledByOptions" xml:space="preserve">
+    <value>Skriving av viftekontroll er deaktivert i innstillingene.</value>
+  </data>
+  <data name="FanCurveWritesDisabledByOptions" xml:space="preserve">
+    <value>Skriving av viftekurver er deaktivert i innstillingene.</value>
+  </data>
+  <data name="FanControlConfigurationWritesDisabledByOptions" xml:space="preserve">
+    <value>Skriving av viftekontrollkonfigurasjon er deaktivert i innstillingene.</value>
+  </data>
+  <data name="UsageValidation" xml:space="preserve">
+    <value>Kontroll av stasjonsbruk</value>
+  </data>
+  <data name="UsageValidationBaseline" xml:space="preserve">
+    <value>Referansedriftstimer</value>
+  </data>
+  <data name="UsageValidationDiscrepancy" xml:space="preserve">
+    <value>Stasjonens logger viser flere driftstimer enn standardtelleren.</value>
+  </data>
+  <data name="UsageValidationNoDiscrepancy" xml:space="preserve">
+    <value>Ingen avvik oppdaget</value>
+  </data>
+  <data name="UsageValidationFarm" xml:space="preserve">
+    <value>Driftstimer fra Seagate FARM</value>
+  </data>
+  <data name="UsageValidationStatistics" xml:space="preserve">
+    <value>Driftstimer fra ATA Device Statistics</value>
+  </data>
+  <data name="UsageValidationUnavailable" xml:space="preserve">
+    <value>Ikke nok data til å sammenligne</value>
+  </data>
+  <data name="AuthenticityControllerVendor" xml:space="preserve">
+    <value>PCI-kontrollerens produsent-ID</value>
+  </data>
+  <data name="AuthenticityExpectedControllerVendor" xml:space="preserve">
+    <value>Forventet PCI-produsent-ID</value>
+  </data>
+  <data name="AuthenticityFarmFirmware" xml:space="preserve">
+    <value>FARM-fastvare</value>
+  </data>
+  <data name="AuthenticityFarmSerial" xml:space="preserve">
+    <value>FARM-serienummer</value>
+  </data>
+  <data name="AuthenticityReportedFirmware" xml:space="preserve">
+    <value>Rapportert fastvare</value>
+  </data>
+  <data name="AuthenticityReportedSerial" xml:space="preserve">
+    <value>Rapportert serienummer</value>
+  </data>
+  <data name="AuthenticityValidation" xml:space="preserve">
+    <value>Stasjonens ekthet</value>
+  </data>
+  <data name="AuthenticityValidationControllerMismatch" xml:space="preserve">
+    <value>PCI-kontrollerens produsent samsvarer ikke med denne SSD-modellen.</value>
+  </data>
+  <data name="AuthenticityValidationIdentityMismatch" xml:space="preserve">
+    <value>Den rapporterte identiteten avviker fra FARM-loggen.</value>
+  </data>
+  <data name="AuthenticityValidationKnownFirmware" xml:space="preserve">
+    <value>Denne kombinasjonen av modell og fastvare er observert på forfalskede stasjoner.</value>
+  </data>
+  <data name="AuthenticityValidationNoDiscrepancy" xml:space="preserve">
+    <value>Ingen identitetskonflikt oppdaget</value>
+  </data>
+  <data name="AuthenticityValidationUnavailable" xml:space="preserve">
+    <value>Ikke nok data til å kontrollere ektheten</value>
+  </data>
+  <data name="LegionFanControlSafetyNote" xml:space="preserve">
+    <value>Eksperimentell viftestyring. Den ønskede prosenten angir andelen av den opprinnelige kurvens maksimale turtall, ikke PWM-forholdet. Det opprinnelige kurvepunktet for høye temperaturer forblir aktivt.</value>
+  </data>
+</root>

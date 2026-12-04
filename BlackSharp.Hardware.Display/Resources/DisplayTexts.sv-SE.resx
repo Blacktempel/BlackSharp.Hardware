@@ -1,0 +1,172 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="CategoryColorGamut" xml:space="preserve">
+    <value>Färgskala</value>
+  </data>
+  <data name="CategoryDisplay" xml:space="preserve">
+    <value>Display</value>
+  </data>
+  <data name="CategoryDisplayModes" xml:space="preserve">
+    <value>Visningslägen</value>
+  </data>
+  <data name="CategoryEDID" xml:space="preserve">
+    <value>EDID</value>
+  </data>
+  <data name="AdvertisedDisplayModes" xml:space="preserve">
+    <value>Annonserade visningslägen</value>
+  </data>
+  <data name="BluePrimary" xml:space="preserve">
+    <value>Blå Primär</value>
+  </data>
+  <data name="ColorBitDepth" xml:space="preserve">
+    <value>Färg Bitdjup</value>
+  </data>
+  <data name="ConnectionType" xml:space="preserve">
+    <value>Anslutningstyp</value>
+  </data>
+  <data name="Connector" xml:space="preserve">
+    <value>Anslutning</value>
+  </data>
+  <data name="Coverage" xml:space="preserve">
+    <value>Täckning</value>
+  </data>
+  <data name="CurrentDisplayMode" xml:space="preserve">
+    <value>Aktuellt visningsläge</value>
+  </data>
+  <data name="CurrentHorizontalFrequency" xml:space="preserve">
+    <value>Aktuell horisontell frekvens</value>
+  </data>
+  <data name="CurrentVerticalFrequency" xml:space="preserve">
+    <value>Aktuell vertikal frekvens</value>
+  </data>
+  <data name="DevicePath" xml:space="preserve">
+    <value>Enhetsväg</value>
+  </data>
+  <data name="DiagonalSize" xml:space="preserve">
+    <value>Diagonal storlek</value>
+  </data>
+  <data name="EDIDBlockChecksums" xml:space="preserve">
+    <value>EDID Block Checksummor</value>
+  </data>
+  <data name="EDIDComplete" xml:space="preserve">
+    <value>EDID komplett</value>
+  </data>
+  <data name="EDIDValid" xml:space="preserve">
+    <value>EDID Giltigt</value>
+  </data>
+  <data name="EDIDVersion" xml:space="preserve">
+    <value>EDID version</value>
+  </data>
+  <data name="Gamma" xml:space="preserve">
+    <value>Gamma</value>
+  </data>
+  <data name="GreenPrimary" xml:space="preserve">
+    <value>Green Primary</value>
+  </data>
+  <data name="HorizontalFrequency" xml:space="preserve">
+    <value>Horisontell frekvens</value>
+  </data>
+  <data name="InternalDisplay" xml:space="preserve">
+    <value>Intern display</value>
+  </data>
+  <data name="ManufactureDate" xml:space="preserve">
+    <value>Tillverkningsdatum</value>
+  </data>
+  <data name="ManufacturerID" xml:space="preserve">
+    <value>Tillverkarens ID</value>
+  </data>
+  <data name="ManufacturerName" xml:space="preserve">
+    <value>Tillverkarens namn</value>
+  </data>
+  <data name="MaximumHorizontalSize" xml:space="preserve">
+    <value>Max. Horisontell storlek</value>
+  </data>
+  <data name="MaximumPixelClock" xml:space="preserve">
+    <value>Max. Pixel klocka</value>
+  </data>
+  <data name="MaximumVerticalSize" xml:space="preserve">
+    <value>Max. Vertikal storlek</value>
+  </data>
+  <data name="ModeSingular" xml:space="preserve">
+    <value>läge</value>
+  </data>
+  <data name="ModePlural" xml:space="preserve">
+    <value>lägen</value>
+  </data>
+  <data name="ModelYear" xml:space="preserve">
+    <value>Årsmodell</value>
+  </data>
+  <data name="MonitorName" xml:space="preserve">
+    <value>Monitornamn</value>
+  </data>
+  <data name="OperatingSystemDisplayModes" xml:space="preserve">
+    <value>Operativsystems visningslägen</value>
+  </data>
+  <data name="PanelType" xml:space="preserve">
+    <value>Paneltyp</value>
+  </data>
+  <data name="PrimaryDisplay" xml:space="preserve">
+    <value>Primär display</value>
+  </data>
+  <data name="ProductCode" xml:space="preserve">
+    <value>Produktkod</value>
+  </data>
+  <data name="RawEDID" xml:space="preserve">
+    <value>Rå EDID</value>
+  </data>
+  <data name="RedPrimary" xml:space="preserve">
+    <value>Röd Primär</value>
+  </data>
+  <data name="SerialNumber" xml:space="preserve">
+    <value>Serienummer</value>
+  </data>
+  <data name="VerticalFrequency" xml:space="preserve">
+    <value>Vertikal frekvens</value>
+  </data>
+  <data name="Week" xml:space="preserve">
+    <value>Vecka</value>
+  </data>
+  <data name="WhitePoint" xml:space="preserve">
+    <value>Vit punkt</value>
+  </data>
+  <data name="ComponentVideo" xml:space="preserve">
+    <value>Komponentvideo</value>
+  </data>
+  <data name="CompositeVideo" xml:space="preserve">
+    <value>Kompositvideo</value>
+  </data>
+  <data name="CurrentConfiguration" xml:space="preserve">
+    <value>Aktuell konfiguration</value>
+  </data>
+  <data name="EmbeddedDisplayPort" xml:space="preserve">
+    <value>Inbyggd DisplayPort</value>
+  </data>
+  <data name="Internal" xml:space="preserve">
+    <value>Internt</value>
+  </data>
+  <data name="Interlaced" xml:space="preserve">
+    <value>sammanflätade</value>
+  </data>
+  <data name="OperatingSystem" xml:space="preserve">
+    <value>Operativsystem</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Okänd</value>
+  </data>
+  <data name="Virtual" xml:space="preserve">
+    <value>Virtuella</value>
+  </data>
+  <data name="Wireless" xml:space="preserve">
+    <value>Trådlös</value>
+  </data>
+  <data name="VCPBrightness" xml:space="preserve">
+    <value>VCP-ljusstyrka</value>
+  </data>
+  <data name="VCPPowerMode" xml:space="preserve">
+    <value>VCP-strömläge</value>
+  </data>
+</root>

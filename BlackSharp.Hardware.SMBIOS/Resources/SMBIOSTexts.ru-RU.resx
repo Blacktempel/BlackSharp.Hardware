@@ -1,0 +1,1020 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="FieldAccessMethod" xml:space="preserve">
+    <value>Метод доступа</value>
+  </data>
+  <data name="FieldAccessMethodAddress" xml:space="preserve">
+    <value>Адрес метода доступа</value>
+  </data>
+  <data name="FieldAccuracy" xml:space="preserve">
+    <value>Точность</value>
+  </data>
+  <data name="FieldAddress" xml:space="preserve">
+    <value>Адрес</value>
+  </data>
+  <data name="FieldAddressType" xml:space="preserve">
+    <value>Тип адреса</value>
+  </data>
+  <data name="FieldAssetTag" xml:space="preserve">
+    <value>Тег актива</value>
+  </data>
+  <data name="FieldAssetTagNumber" xml:space="preserve">
+    <value>Номер тега актива</value>
+  </data>
+  <data name="FieldAssociatedMemorySlots" xml:space="preserve">
+    <value>Соответствующие слоты памяти</value>
+  </data>
+  <data name="FieldAssociativity" xml:space="preserve">
+    <value>Ассоциативность</value>
+  </data>
+  <data name="FieldAttributes" xml:space="preserve">
+    <value>Атрибуты</value>
+  </data>
+  <data name="FieldBankConnections" xml:space="preserve">
+    <value>Банковские связи</value>
+  </data>
+  <data name="FieldBankLocator" xml:space="preserve">
+    <value>Поиск банка</value>
+  </data>
+  <data name="FieldBaseAddress" xml:space="preserve">
+    <value>Базовый адрес</value>
+  </data>
+  <data name="FieldBaseAddressModifierInterruptInfo" xml:space="preserve">
+    <value>Модификатор базового адреса/информация о прерывании</value>
+  </data>
+  <data name="FieldBIOSStartingAddressSegment" xml:space="preserve">
+    <value>Сегмент начального адреса BIOS</value>
+  </data>
+  <data name="FieldBISEntryPointData" xml:space="preserve">
+    <value>Данные точки входа BIS</value>
+  </data>
+  <data name="FieldBoardType" xml:space="preserve">
+    <value>Тип платы</value>
+  </data>
+  <data name="FieldBootStatus" xml:space="preserve">
+    <value>Статус загрузки</value>
+  </data>
+  <data name="FieldBootupState" xml:space="preserve">
+    <value>Состояние загрузки</value>
+  </data>
+  <data name="FieldBusNumber" xml:space="preserve">
+    <value>Номер автобуса</value>
+  </data>
+  <data name="FieldButtons" xml:space="preserve">
+    <value>Кнопки</value>
+  </data>
+  <data name="FieldCacheConfiguration" xml:space="preserve">
+    <value>Конфигурация кэша</value>
+  </data>
+  <data name="FieldCacheSize" xml:space="preserve">
+    <value>Размер кэша</value>
+  </data>
+  <data name="FieldCacheSpeed" xml:space="preserve">
+    <value>Скорость кэша</value>
+  </data>
+  <data name="FieldCapabilities" xml:space="preserve">
+    <value>Возможности</value>
+  </data>
+  <data name="FieldChannelType" xml:space="preserve">
+    <value>Тип канала</value>
+  </data>
+  <data name="FieldCharacteristics" xml:space="preserve">
+    <value>Характеристики</value>
+  </data>
+  <data name="FieldChassisHandle" xml:space="preserve">
+    <value>Ручка шасси</value>
+  </data>
+  <data name="FieldComponentHandle" xml:space="preserve">
+    <value>Дескриптор компонента</value>
+  </data>
+  <data name="FieldConfiguredMemorySpeed" xml:space="preserve">
+    <value>Настроенная скорость памяти</value>
+  </data>
+  <data name="FieldConfiguredVoltage" xml:space="preserve">
+    <value>Настроенное напряжение</value>
+  </data>
+  <data name="FieldConnections" xml:space="preserve">
+    <value>Соединения</value>
+  </data>
+  <data name="FieldContainedElementCount" xml:space="preserve">
+    <value>Количество содержащихся элементов</value>
+  </data>
+  <data name="FieldContainedElementRecordLength" xml:space="preserve">
+    <value>Длина записи содержащегося элемента</value>
+  </data>
+  <data name="FieldCoolingDeviceHandle" xml:space="preserve">
+    <value>Ручка охлаждающего устройства</value>
+  </data>
+  <data name="FieldCoolingUnitGroup" xml:space="preserve">
+    <value>Группа охлаждающих устройств</value>
+  </data>
+  <data name="FieldCoreCount" xml:space="preserve">
+    <value>Количество ядер</value>
+  </data>
+  <data name="FieldCoreCount2" xml:space="preserve">
+    <value>Количество ядер 2</value>
+  </data>
+  <data name="FieldCoreEnabled" xml:space="preserve">
+    <value>Ядро включено</value>
+  </data>
+  <data name="FieldCoreEnabled2" xml:space="preserve">
+    <value>Ядро включено 2</value>
+  </data>
+  <data name="FieldCurrentInterleave" xml:space="preserve">
+    <value>Текущее чередование</value>
+  </data>
+  <data name="FieldCurrentLanguage" xml:space="preserve">
+    <value>Текущий язык</value>
+  </data>
+  <data name="FieldCurrentMemoryType" xml:space="preserve">
+    <value>Текущий тип памяти</value>
+  </data>
+  <data name="FieldCurrentSpeed" xml:space="preserve">
+    <value>Текущая скорость</value>
+  </data>
+  <data name="FieldCurrentSRAMType" xml:space="preserve">
+    <value>Текущий тип SRAM</value>
+  </data>
+  <data name="FieldCurrentUsage" xml:space="preserve">
+    <value>Текущее использование</value>
+  </data>
+  <data name="FieldDataBusWidth" xml:space="preserve">
+    <value>Ширина шины данных</value>
+  </data>
+  <data name="FieldDataWidth" xml:space="preserve">
+    <value>Ширина данных</value>
+  </data>
+  <data name="FieldDescription" xml:space="preserve">
+    <value>Описание</value>
+  </data>
+  <data name="FieldDesignCapacity" xml:space="preserve">
+    <value>Проектная мощность</value>
+  </data>
+  <data name="FieldDesignCapacityMultiplier" xml:space="preserve">
+    <value>Множитель проектной мощности</value>
+  </data>
+  <data name="FieldDesignVoltage" xml:space="preserve">
+    <value>Расчетное напряжение</value>
+  </data>
+  <data name="FieldDeviceChemistry" xml:space="preserve">
+    <value>Химия устройства</value>
+  </data>
+  <data name="FieldDeviceCount" xml:space="preserve">
+    <value>Количество устройств</value>
+  </data>
+  <data name="FieldDeviceErrorAddress" xml:space="preserve">
+    <value>Адрес ошибки устройства</value>
+  </data>
+  <data name="FieldDeviceLocator" xml:space="preserve">
+    <value>Поиск устройств</value>
+  </data>
+  <data name="FieldDeviceName" xml:space="preserve">
+    <value>Имя устройства</value>
+  </data>
+  <data name="FieldDeviceSet" xml:space="preserve">
+    <value>Набор устройств</value>
+  </data>
+  <data name="FieldDeviceType" xml:space="preserve">
+    <value>Тип устройства</value>
+  </data>
+  <data name="FieldDeviceTypeAndStatus" xml:space="preserve">
+    <value>Тип и статус устройства</value>
+  </data>
+  <data name="FieldDeviceTypeInstance" xml:space="preserve">
+    <value>Тип устройства Экземпляр</value>
+  </data>
+  <data name="FieldDeviceFunctionNumber" xml:space="preserve">
+    <value>Номер устройства/функции</value>
+  </data>
+  <data name="FieldEmbeddedControllerFirmwareMajorRelease" xml:space="preserve">
+    <value>Основная версия прошивки встроенного контроллера</value>
+  </data>
+  <data name="FieldEmbeddedControllerFirmwareMinorRelease" xml:space="preserve">
+    <value>Дополнительная версия прошивки встроенного контроллера</value>
+  </data>
+  <data name="FieldEnabledSize" xml:space="preserve">
+    <value>Включенный размер</value>
+  </data>
+  <data name="FieldEndingAddress" xml:space="preserve">
+    <value>Конечный адрес</value>
+  </data>
+  <data name="FieldErrorCorrectingCapability" xml:space="preserve">
+    <value>Возможность исправления ошибок</value>
+  </data>
+  <data name="FieldErrorCorrectionType" xml:space="preserve">
+    <value>Тип исправления ошибок</value>
+  </data>
+  <data name="FieldErrorDetectingMethod" xml:space="preserve">
+    <value>Метод обнаружения ошибок</value>
+  </data>
+  <data name="FieldErrorGranularity" xml:space="preserve">
+    <value>Детализация ошибок</value>
+  </data>
+  <data name="FieldErrorOperation" xml:space="preserve">
+    <value>Ошибка операции</value>
+  </data>
+  <data name="FieldErrorResolution" xml:space="preserve">
+    <value>Разрешение ошибок</value>
+  </data>
+  <data name="FieldErrorStatus" xml:space="preserve">
+    <value>Статус ошибки</value>
+  </data>
+  <data name="FieldErrorType" xml:space="preserve">
+    <value>Тип ошибки</value>
+  </data>
+  <data name="FieldExtendedConfiguredMemorySpeed" xml:space="preserve">
+    <value>Расширенная настроенная скорость памяти</value>
+  </data>
+  <data name="FieldExtendedEndingAddress" xml:space="preserve">
+    <value>Расширенный конечный адрес</value>
+  </data>
+  <data name="FieldExtendedFirmwareROMSize" xml:space="preserve">
+    <value>Расширенный размер ПЗУ прошивки</value>
+  </data>
+  <data name="FieldExtendedMaximumCapacity" xml:space="preserve">
+    <value>Расширенная максимальная емкость</value>
+  </data>
+  <data name="FieldExtendedSize" xml:space="preserve">
+    <value>Расширенный размер</value>
+  </data>
+  <data name="FieldExtendedSpeed" xml:space="preserve">
+    <value>Расширенная скорость</value>
+  </data>
+  <data name="FieldExtendedStartingAddress" xml:space="preserve">
+    <value>Расширенный начальный адрес</value>
+  </data>
+  <data name="FieldExternalClock" xml:space="preserve">
+    <value>Внешние часы</value>
+  </data>
+  <data name="FieldExternalConnectorType" xml:space="preserve">
+    <value>Тип внешнего разъема</value>
+  </data>
+  <data name="FieldExternalReferenceDesignator" xml:space="preserve">
+    <value>Внешний ссылочный указатель</value>
+  </data>
+  <data name="FieldFamily" xml:space="preserve">
+    <value>Семья</value>
+  </data>
+  <data name="FieldFeatureFlags" xml:space="preserve">
+    <value>Флаги функций</value>
+  </data>
+  <data name="FieldFirmwareCharacteristics" xml:space="preserve">
+    <value>Характеристики прошивки</value>
+  </data>
+  <data name="FieldFirmwareCharacteristicsExtensionByte1" xml:space="preserve">
+    <value>Расширение характеристик встроенного ПО, байт 1</value>
+  </data>
+  <data name="FieldFirmwareCharacteristicsExtensionByte2" xml:space="preserve">
+    <value>Байт расширения характеристик встроенного ПО 2</value>
+  </data>
+  <data name="FieldFirmwareComponentName" xml:space="preserve">
+    <value>Название компонента встроенного ПО</value>
+  </data>
+  <data name="FieldFirmwareID" xml:space="preserve">
+    <value>Идентификатор прошивки</value>
+  </data>
+  <data name="FieldFirmwareIDFormat" xml:space="preserve">
+    <value>Формат идентификатора прошивки</value>
+  </data>
+  <data name="FieldFirmwareReleaseDate" xml:space="preserve">
+    <value>Дата выпуска прошивки</value>
+  </data>
+  <data name="FieldFirmwareROMSize" xml:space="preserve">
+    <value>Размер ПЗУ прошивки</value>
+  </data>
+  <data name="FieldFirmwareVersion" xml:space="preserve">
+    <value>Версия прошивки</value>
+  </data>
+  <data name="FieldFirmwareVersion1" xml:space="preserve">
+    <value>Версия прошивки 1</value>
+  </data>
+  <data name="FieldFirmwareVersion2" xml:space="preserve">
+    <value>Версия прошивки 2</value>
+  </data>
+  <data name="FieldFlags" xml:space="preserve">
+    <value>Флаги</value>
+  </data>
+  <data name="FieldFormFactor" xml:space="preserve">
+    <value>Форм-фактор</value>
+  </data>
+  <data name="FieldGroupName" xml:space="preserve">
+    <value>Имя группы</value>
+  </data>
+  <data name="FieldHandle" xml:space="preserve">
+    <value>Ручка</value>
+  </data>
+  <data name="FieldHardwareSecuritySettings" xml:space="preserve">
+    <value>Настройки безопасности оборудования</value>
+  </data>
+  <data name="FieldHeight" xml:space="preserve">
+    <value>Высота</value>
+  </data>
+  <data name="FieldHostInterfaceDataLength" xml:space="preserve">
+    <value>Длина данных хост-интерфейса</value>
+  </data>
+  <data name="FieldHostInterfaceType" xml:space="preserve">
+    <value>Тип хост-интерфейса</value>
+  </data>
+  <data name="FieldI2CSlaveAddress" xml:space="preserve">
+    <value>Адрес подчиненного устройства I2C</value>
+  </data>
+  <data name="FieldImageSize" xml:space="preserve">
+    <value>Размер изображения</value>
+  </data>
+  <data name="FieldInputCurrentProbeHandle" xml:space="preserve">
+    <value>Ручка датчика входного тока</value>
+  </data>
+  <data name="FieldInputVoltageProbeHandle" xml:space="preserve">
+    <value>Ручка датчика входного напряжения</value>
+  </data>
+  <data name="FieldInstallableLanguages" xml:space="preserve">
+    <value>Устанавливаемые языки</value>
+  </data>
+  <data name="FieldInstalledCacheSize2" xml:space="preserve">
+    <value>Размер установленного кэша 2</value>
+  </data>
+  <data name="FieldInstalledSize" xml:space="preserve">
+    <value>Установленный размер</value>
+  </data>
+  <data name="FieldInterface" xml:space="preserve">
+    <value>Интерфейс</value>
+  </data>
+  <data name="FieldInterfaceType" xml:space="preserve">
+    <value>Тип интерфейса</value>
+  </data>
+  <data name="FieldInterleavePosition" xml:space="preserve">
+    <value>Позиция чередования</value>
+  </data>
+  <data name="FieldInterleavedDataDepth" xml:space="preserve">
+    <value>Глубина чередующихся данных</value>
+  </data>
+  <data name="FieldInternalConnectorType" xml:space="preserve">
+    <value>Тип внутреннего разъема</value>
+  </data>
+  <data name="FieldInternalReferenceDesignator" xml:space="preserve">
+    <value>Внутренний ссылочный указатель</value>
+  </data>
+  <data name="FieldInterruptNumber" xml:space="preserve">
+    <value>Номер прерывания</value>
+  </data>
+  <data name="FieldL1CacheHandle" xml:space="preserve">
+    <value>Дескриптор кэша L1</value>
+  </data>
+  <data name="FieldL2CacheHandle" xml:space="preserve">
+    <value>Дескриптор кэша L2</value>
+  </data>
+  <data name="FieldL3CacheHandle" xml:space="preserve">
+    <value>Дескриптор кэша L3</value>
+  </data>
+  <data name="FieldLength" xml:space="preserve">
+    <value>Длина</value>
+  </data>
+  <data name="FieldLengthOfEachLogTypeDescriptor" xml:space="preserve">
+    <value>Длина каждого дескриптора типа журнала</value>
+  </data>
+  <data name="FieldLocation" xml:space="preserve">
+    <value>Расположение</value>
+  </data>
+  <data name="FieldLocationAndStatus" xml:space="preserve">
+    <value>Местоположение и статус</value>
+  </data>
+  <data name="FieldLocationInChassis" xml:space="preserve">
+    <value>Расположение в шасси</value>
+  </data>
+  <data name="FieldLogAreaLength" xml:space="preserve">
+    <value>Длина зоны журнала</value>
+  </data>
+  <data name="FieldLogChangeToken" xml:space="preserve">
+    <value>Токен изменения журнала</value>
+  </data>
+  <data name="FieldLogDataStartOffset" xml:space="preserve">
+    <value>Смещение начала данных журнала</value>
+  </data>
+  <data name="FieldLogHeaderFormat" xml:space="preserve">
+    <value>Формат заголовка журнала</value>
+  </data>
+  <data name="FieldLogHeaderStartOffset" xml:space="preserve">
+    <value>Смещение начала заголовка журнала</value>
+  </data>
+  <data name="FieldLogStatus" xml:space="preserve">
+    <value>Статус журнала</value>
+  </data>
+  <data name="FieldLogicalSize" xml:space="preserve">
+    <value>Логический размер</value>
+  </data>
+  <data name="FieldLowerCriticalThreshold" xml:space="preserve">
+    <value>Нижний критический порог</value>
+  </data>
+  <data name="FieldLowerNoncriticalThreshold" xml:space="preserve">
+    <value>Нижний некритический порог</value>
+  </data>
+  <data name="FieldLowerNonrecoverableThreshold" xml:space="preserve">
+    <value>Нижний невосстанавливаемый порог</value>
+  </data>
+  <data name="FieldLowestSupportedFirmwareVersion" xml:space="preserve">
+    <value>Самая низкая поддерживаемая версия прошивки</value>
+  </data>
+  <data name="FieldMajorSpecificationVersion" xml:space="preserve">
+    <value>Версия основной спецификации</value>
+  </data>
+  <data name="FieldManagementDeviceHandle" xml:space="preserve">
+    <value>Ручка устройства управления</value>
+  </data>
+  <data name="FieldManufactureDate" xml:space="preserve">
+    <value>Дата изготовления</value>
+  </data>
+  <data name="FieldManufacturer" xml:space="preserve">
+    <value>Производитель</value>
+  </data>
+  <data name="FieldManufacturerName" xml:space="preserve">
+    <value>Название производителя</value>
+  </data>
+  <data name="FieldMaxSpeed" xml:space="preserve">
+    <value>Максимальная скорость</value>
+  </data>
+  <data name="FieldMaximumCacheSize" xml:space="preserve">
+    <value>Максимальный размер кэша</value>
+  </data>
+  <data name="FieldMaximumCacheSize2" xml:space="preserve">
+    <value>Максимальный размер кэша 2</value>
+  </data>
+  <data name="FieldMaximumCapacity" xml:space="preserve">
+    <value>Максимальная емкость</value>
+  </data>
+  <data name="FieldMaximumChannelLoad" xml:space="preserve">
+    <value>Максимальная нагрузка на канал</value>
+  </data>
+  <data name="FieldMaximumError" xml:space="preserve">
+    <value>Максимальная ошибка</value>
+  </data>
+  <data name="FieldMaximumMemoryModuleSize" xml:space="preserve">
+    <value>Максимальный размер модуля памяти</value>
+  </data>
+  <data name="FieldMaximumPowerCapacity" xml:space="preserve">
+    <value>Максимальная мощность</value>
+  </data>
+  <data name="FieldMaximumValue" xml:space="preserve">
+    <value>Максимальное значение</value>
+  </data>
+  <data name="FieldMaximumVoltage" xml:space="preserve">
+    <value>Максимальное напряжение</value>
+  </data>
+  <data name="FieldMemoryArrayErrorAddress" xml:space="preserve">
+    <value>Адрес ошибки массива памяти</value>
+  </data>
+  <data name="FieldMemoryArrayHandle" xml:space="preserve">
+    <value>Дескриптор массива памяти</value>
+  </data>
+  <data name="FieldMemoryArrayMappedAddressHandle" xml:space="preserve">
+    <value>Дескриптор сопоставленного адреса массива памяти</value>
+  </data>
+  <data name="FieldMemoryDeviceCount" xml:space="preserve">
+    <value>Количество устройств памяти</value>
+  </data>
+  <data name="FieldMemoryDeviceHandle" xml:space="preserve">
+    <value>Ручка устройства памяти</value>
+  </data>
+  <data name="FieldMemoryErrorCorrection" xml:space="preserve">
+    <value>Исправление ошибок памяти</value>
+  </data>
+  <data name="FieldMemoryErrorInformationHandle" xml:space="preserve">
+    <value>Обработчик информации об ошибке памяти</value>
+  </data>
+  <data name="FieldMemoryModuleVoltage" xml:space="preserve">
+    <value>Напряжение модуля памяти</value>
+  </data>
+  <data name="FieldMemoryOperatingModeCapability" xml:space="preserve">
+    <value>Возможность режима работы памяти</value>
+  </data>
+  <data name="FieldMemorySubsystemControllerManufacturerID" xml:space="preserve">
+    <value>Идентификатор производителя контроллера подсистемы памяти</value>
+  </data>
+  <data name="FieldMemorySubsystemControllerProductID" xml:space="preserve">
+    <value>Идентификатор продукта контроллера подсистемы памяти</value>
+  </data>
+  <data name="FieldMemoryTechnology" xml:space="preserve">
+    <value>Технология памяти</value>
+  </data>
+  <data name="FieldMemoryType" xml:space="preserve">
+    <value>Тип памяти</value>
+  </data>
+  <data name="FieldMinimumValue" xml:space="preserve">
+    <value>Минимальное значение</value>
+  </data>
+  <data name="FieldMinimumVoltage" xml:space="preserve">
+    <value>Минимальное напряжение</value>
+  </data>
+  <data name="FieldMinorSpecificationVersion" xml:space="preserve">
+    <value>Дополнительная версия спецификации</value>
+  </data>
+  <data name="FieldModelPartNumber" xml:space="preserve">
+    <value>Номер детали модели</value>
+  </data>
+  <data name="FieldModuleManufacturerID" xml:space="preserve">
+    <value>Идентификатор производителя модуля</value>
+  </data>
+  <data name="FieldModuleProductID" xml:space="preserve">
+    <value>Идентификатор продукта модуля</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnDayOfMonth" xml:space="preserve">
+    <value>Следующий запланированный день месяца включения питания</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnHour" xml:space="preserve">
+    <value>Следующий запланированный час включения</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnMinute" xml:space="preserve">
+    <value>Следующая запланированная минута включения</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnMonth" xml:space="preserve">
+    <value>Следующий запланированный месяц включения питания</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnSecond" xml:space="preserve">
+    <value>Следующая запланированная секунда включения питания</value>
+  </data>
+  <data name="FieldNominalSpeed" xml:space="preserve">
+    <value>Номинальная скорость</value>
+  </data>
+  <data name="FieldNominalValue" xml:space="preserve">
+    <value>Номинальная стоимость</value>
+  </data>
+  <data name="FieldNonvolatileSize" xml:space="preserve">
+    <value>Энергонезависимый размер</value>
+  </data>
+  <data name="FieldNumberOfAdditionalInformationEntries" xml:space="preserve">
+    <value>Количество записей дополнительной информации</value>
+  </data>
+  <data name="FieldNumberOfAssociatedComponents" xml:space="preserve">
+    <value>Количество связанных компонентов</value>
+  </data>
+  <data name="FieldNumberOfContainedObjectHandles" xml:space="preserve">
+    <value>Количество дескрипторов содержащихся объектов</value>
+  </data>
+  <data name="FieldNumberOfMemoryDevices" xml:space="preserve">
+    <value>Количество устройств памяти</value>
+  </data>
+  <data name="FieldNumberOfPowerCords" xml:space="preserve">
+    <value>Количество шнуров питания</value>
+  </data>
+  <data name="FieldNumberOfSupportedLogTypeDescriptors" xml:space="preserve">
+    <value>Количество поддерживаемых дескрипторов типов журналов</value>
+  </data>
+  <data name="FieldNVStorageDeviceAddress" xml:space="preserve">
+    <value>Адрес устройства хранения данных NV</value>
+  </data>
+  <data name="FieldOEMDefined" xml:space="preserve">
+    <value>OEM-определенный</value>
+  </data>
+  <data name="FieldOEMspecific" xml:space="preserve">
+    <value>OEM-специфичный</value>
+  </data>
+  <data name="FieldParentHandle" xml:space="preserve">
+    <value>Родительский дескриптор</value>
+  </data>
+  <data name="FieldPartNumber" xml:space="preserve">
+    <value>Номер детали</value>
+  </data>
+  <data name="FieldPartitionRowPosition" xml:space="preserve">
+    <value>Положение строки раздела</value>
+  </data>
+  <data name="FieldPartitionWidth" xml:space="preserve">
+    <value>Ширина раздела</value>
+  </data>
+  <data name="FieldPeerGroupingCount" xml:space="preserve">
+    <value>Количество группировок одноранговых узлов</value>
+  </data>
+  <data name="FieldPhysicalMemoryArrayHandle" xml:space="preserve">
+    <value>Дескриптор массива физической памяти</value>
+  </data>
+  <data name="FieldPlatformFirmwareMajorRelease" xml:space="preserve">
+    <value>Основной выпуск встроенного ПО платформы</value>
+  </data>
+  <data name="FieldPlatformFirmwareMinorRelease" xml:space="preserve">
+    <value>Дополнительная версия встроенного ПО платформы</value>
+  </data>
+  <data name="FieldPMIC0ManufacturerID" xml:space="preserve">
+    <value>PMIC0 Идентификатор производителя</value>
+  </data>
+  <data name="FieldPMIC0RevisionNumber" xml:space="preserve">
+    <value>Номер версии PMIC0</value>
+  </data>
+  <data name="FieldPortType" xml:space="preserve">
+    <value>Тип порта</value>
+  </data>
+  <data name="FieldPowerSupplyCharacteristics" xml:space="preserve">
+    <value>Характеристики источника питания</value>
+  </data>
+  <data name="FieldPowerSupplyState" xml:space="preserve">
+    <value>Состояние источника питания</value>
+  </data>
+  <data name="FieldPowerUnitGroup" xml:space="preserve">
+    <value>Группа энергоблоков</value>
+  </data>
+  <data name="FieldProcessorCharacteristics" xml:space="preserve">
+    <value>Характеристики процессора</value>
+  </data>
+  <data name="FieldProcessorFamily" xml:space="preserve">
+    <value>Семейство процессоров</value>
+  </data>
+  <data name="FieldProcessorFamily2" xml:space="preserve">
+    <value>Семейство процессоров 2</value>
+  </data>
+  <data name="FieldProcessorID" xml:space="preserve">
+    <value>Идентификатор процессора</value>
+  </data>
+  <data name="FieldProcessorManufacturer" xml:space="preserve">
+    <value>Производитель процессора</value>
+  </data>
+  <data name="FieldProcessorSpecificBlockLength" xml:space="preserve">
+    <value>Длина блока, специфичная для процессора</value>
+  </data>
+  <data name="FieldProcessorSpecificBlockType" xml:space="preserve">
+    <value>Тип блока, специфичный для процессора</value>
+  </data>
+  <data name="FieldProcessorType" xml:space="preserve">
+    <value>Тип процессора</value>
+  </data>
+  <data name="FieldProcessorUpgrade" xml:space="preserve">
+    <value>Обновление процессора</value>
+  </data>
+  <data name="FieldProcessorVersion" xml:space="preserve">
+    <value>Версия процессора</value>
+  </data>
+  <data name="FieldProduct" xml:space="preserve">
+    <value>Продукт</value>
+  </data>
+  <data name="FieldProductName" xml:space="preserve">
+    <value>Название продукта</value>
+  </data>
+  <data name="FieldRCDManufacturerID" xml:space="preserve">
+    <value>Идентификатор производителя УЗО</value>
+  </data>
+  <data name="FieldRCDRevisionNumber" xml:space="preserve">
+    <value>Номер версии УЗО</value>
+  </data>
+  <data name="FieldReferenceDesignation" xml:space="preserve">
+    <value>Справочное обозначение</value>
+  </data>
+  <data name="FieldReferencedHandle" xml:space="preserve">
+    <value>Ссылочный дескриптор</value>
+  </data>
+  <data name="FieldReleaseDate" xml:space="preserve">
+    <value>Дата выпуска</value>
+  </data>
+  <data name="FieldReserved" xml:space="preserve">
+    <value>Зарезервировано</value>
+  </data>
+  <data name="FieldResetCount" xml:space="preserve">
+    <value>Сбросить счетчик</value>
+  </data>
+  <data name="FieldResetLimit" xml:space="preserve">
+    <value>Сбросить лимит</value>
+  </data>
+  <data name="FieldResolution" xml:space="preserve">
+    <value>Разрешение</value>
+  </data>
+  <data name="FieldRevisionLevel" xml:space="preserve">
+    <value>Уровень редакции</value>
+  </data>
+  <data name="FieldSBDSDeviceChemistry" xml:space="preserve">
+    <value>Химия устройства SBDS</value>
+  </data>
+  <data name="FieldSBDSManufactureDate" xml:space="preserve">
+    <value>Дата изготовления СБДС</value>
+  </data>
+  <data name="FieldSBDSSerialNumber" xml:space="preserve">
+    <value>Серийный номер SBDS</value>
+  </data>
+  <data name="FieldSBDSVersionNumber" xml:space="preserve">
+    <value>Номер версии SBDS</value>
+  </data>
+  <data name="FieldSecurityStatus" xml:space="preserve">
+    <value>Статус безопасности</value>
+  </data>
+  <data name="FieldSegmentGroupNumber" xml:space="preserve">
+    <value>Номер группы сегментов</value>
+  </data>
+  <data name="FieldSerialNumber" xml:space="preserve">
+    <value>Серийный номер</value>
+  </data>
+  <data name="FieldSize" xml:space="preserve">
+    <value>Размер</value>
+  </data>
+  <data name="FieldSKUNumber" xml:space="preserve">
+    <value>Артикул</value>
+  </data>
+  <data name="FieldSlotCharacteristics1" xml:space="preserve">
+    <value>Характеристики слота 1</value>
+  </data>
+  <data name="FieldSlotCharacteristics2" xml:space="preserve">
+    <value>Характеристики слота 2</value>
+  </data>
+  <data name="FieldSlotDataBusWidth" xml:space="preserve">
+    <value>Ширина шины данных слота</value>
+  </data>
+  <data name="FieldSlotDesignation" xml:space="preserve">
+    <value>Обозначение слота</value>
+  </data>
+  <data name="FieldSlotID" xml:space="preserve">
+    <value>Идентификатор слота</value>
+  </data>
+  <data name="FieldSlotLength" xml:space="preserve">
+    <value>Длина слота</value>
+  </data>
+  <data name="FieldSlotType" xml:space="preserve">
+    <value>Тип слота</value>
+  </data>
+  <data name="FieldSocketDesignation" xml:space="preserve">
+    <value>Обозначение разъема</value>
+  </data>
+  <data name="FieldSpecificationRevision" xml:space="preserve">
+    <value>Версия спецификации</value>
+  </data>
+  <data name="FieldSpeed" xml:space="preserve">
+    <value>Скорость</value>
+  </data>
+  <data name="FieldStartingAddress" xml:space="preserve">
+    <value>Начальный адрес</value>
+  </data>
+  <data name="FieldState" xml:space="preserve">
+    <value>Государство</value>
+  </data>
+  <data name="FieldStatus" xml:space="preserve">
+    <value>Статус</value>
+  </data>
+  <data name="FieldStringCount" xml:space="preserve">
+    <value>Количество строк</value>
+  </data>
+  <data name="FieldStringPropertyID" xml:space="preserve">
+    <value>Идентификатор свойства строки</value>
+  </data>
+  <data name="FieldStringPropertyValue" xml:space="preserve">
+    <value>Значение свойства строки</value>
+  </data>
+  <data name="FieldSupportedInterleave" xml:space="preserve">
+    <value>Поддерживаемое чередование</value>
+  </data>
+  <data name="FieldSupportedMemoryTypes" xml:space="preserve">
+    <value>Поддерживаемые типы памяти</value>
+  </data>
+  <data name="FieldSupportedSpeeds" xml:space="preserve">
+    <value>Поддерживаемые скорости</value>
+  </data>
+  <data name="FieldSupportedSRAMType" xml:space="preserve">
+    <value>Поддерживаемый тип SRAM</value>
+  </data>
+  <data name="FieldSystemCacheType" xml:space="preserve">
+    <value>Тип системного кэша</value>
+  </data>
+  <data name="FieldTemperatureProbeHandle" xml:space="preserve">
+    <value>Ручка датчика температуры</value>
+  </data>
+  <data name="FieldThermalState" xml:space="preserve">
+    <value>Тепловое состояние</value>
+  </data>
+  <data name="FieldThreadCount" xml:space="preserve">
+    <value>Количество потоков</value>
+  </data>
+  <data name="FieldThreadCount2" xml:space="preserve">
+    <value>Число потоков 2</value>
+  </data>
+  <data name="FieldThreadEnabled" xml:space="preserve">
+    <value>Поток включен</value>
+  </data>
+  <data name="FieldThresholdHandle" xml:space="preserve">
+    <value>Ручка порога</value>
+  </data>
+  <data name="FieldTimeout" xml:space="preserve">
+    <value>Тайм-аут</value>
+  </data>
+  <data name="FieldTimerInterval" xml:space="preserve">
+    <value>Интервал таймера</value>
+  </data>
+  <data name="FieldTolerance" xml:space="preserve">
+    <value>Толерантность</value>
+  </data>
+  <data name="FieldTotalWidth" xml:space="preserve">
+    <value>Общая ширина</value>
+  </data>
+  <data name="FieldType" xml:space="preserve">
+    <value>Тип</value>
+  </data>
+  <data name="FieldTypeDetail" xml:space="preserve">
+    <value>Тип Деталь</value>
+  </data>
+  <data name="FieldUpperCriticalThreshold" xml:space="preserve">
+    <value>Верхний критический порог</value>
+  </data>
+  <data name="FieldUpperNoncriticalThreshold" xml:space="preserve">
+    <value>Верхний некритический порог</value>
+  </data>
+  <data name="FieldUpperNonrecoverableThreshold" xml:space="preserve">
+    <value>Верхний невосстанавливаемый порог</value>
+  </data>
+  <data name="FieldUse" xml:space="preserve">
+    <value>Использование</value>
+  </data>
+  <data name="FieldUUID" xml:space="preserve">
+    <value>UUID</value>
+  </data>
+  <data name="FieldVendor" xml:space="preserve">
+    <value>Продавец</value>
+  </data>
+  <data name="FieldVendorID" xml:space="preserve">
+    <value>Идентификатор поставщика</value>
+  </data>
+  <data name="FieldVendorSyndrome" xml:space="preserve">
+    <value>Синдром продавца</value>
+  </data>
+  <data name="FieldVersion" xml:space="preserve">
+    <value>Версия</value>
+  </data>
+  <data name="FieldVersionFormat" xml:space="preserve">
+    <value>Формат версии</value>
+  </data>
+  <data name="FieldVolatileSize" xml:space="preserve">
+    <value>Неустойчивый размер</value>
+  </data>
+  <data name="FieldVoltage" xml:space="preserve">
+    <value>Напряжение</value>
+  </data>
+  <data name="FieldWakeupType" xml:space="preserve">
+    <value>Тип пробуждения</value>
+  </data>
+  <data name="FieldStringIndex" xml:space="preserve">
+    <value>Строка[{0}]</value>
+  </data>
+  <data name="FieldFormattedDataOffset" xml:space="preserve">
+    <value>Форматированные данные[{0}]</value>
+  </data>
+  <data name="FieldDeviceTypeAndStatusIndex" xml:space="preserve">
+    <value>Устройство[{0}].TypeAndStatus</value>
+  </data>
+  <data name="FieldDeviceDescriptionIndex" xml:space="preserve">
+    <value>Устройство[{0}].Описание</value>
+  </data>
+  <data name="StructureTypePlatformFirmwareInformation" xml:space="preserve">
+    <value>Информация о прошивке платформы</value>
+  </data>
+  <data name="StructureTypeSystemInformation" xml:space="preserve">
+    <value>Информация о системе</value>
+  </data>
+  <data name="StructureTypeBaseboardOrModuleInformation" xml:space="preserve">
+    <value>Информация о основной плате или модуле</value>
+  </data>
+  <data name="StructureTypeSystemEnclosureOrChassis" xml:space="preserve">
+    <value>Системный корпус или шасси</value>
+  </data>
+  <data name="StructureTypeProcessorInformation" xml:space="preserve">
+    <value>Информация о процессоре</value>
+  </data>
+  <data name="StructureTypeMemoryControllerInformation" xml:space="preserve">
+    <value>Информация о контроллере памяти</value>
+  </data>
+  <data name="StructureTypeMemoryModuleInformation" xml:space="preserve">
+    <value>Информация о модуле памяти</value>
+  </data>
+  <data name="StructureTypeCacheInformation" xml:space="preserve">
+    <value>Информация о кэше</value>
+  </data>
+  <data name="StructureTypePortConnectorInformation" xml:space="preserve">
+    <value>Информация о разъеме порта</value>
+  </data>
+  <data name="StructureTypeSystemSlots" xml:space="preserve">
+    <value>Системные слоты</value>
+  </data>
+  <data name="StructureTypeOnboardDevicesInformation" xml:space="preserve">
+    <value>Информация о бортовых устройствах</value>
+  </data>
+  <data name="StructureTypeOEMStrings" xml:space="preserve">
+    <value>OEM струны</value>
+  </data>
+  <data name="StructureTypeSystemConfigurationOptions" xml:space="preserve">
+    <value>Параметры конфигурации системы</value>
+  </data>
+  <data name="StructureTypeFirmwareLanguageInformation" xml:space="preserve">
+    <value>Информация о языке прошивки</value>
+  </data>
+  <data name="StructureTypeGroupAssociations" xml:space="preserve">
+    <value>Групповые ассоциации</value>
+  </data>
+  <data name="StructureTypeSystemEventLog" xml:space="preserve">
+    <value>Журнал системных событий</value>
+  </data>
+  <data name="StructureTypePhysicalMemoryArray" xml:space="preserve">
+    <value>Массив физической памяти</value>
+  </data>
+  <data name="StructureTypeMemoryDevice" xml:space="preserve">
+    <value>Устройство памяти</value>
+  </data>
+  <data name="StructureTypeMemoryErrorInformation32Bit" xml:space="preserve">
+    <value>Информация об ошибках 32-битной памяти</value>
+  </data>
+  <data name="StructureTypeMemoryArrayMappedAddress" xml:space="preserve">
+    <value>Сопоставленный адрес массива памяти</value>
+  </data>
+  <data name="StructureTypeMemoryDeviceMappedAddress" xml:space="preserve">
+    <value>Сопоставленный адрес устройства памяти</value>
+  </data>
+  <data name="StructureTypeBuiltInPointingDevice" xml:space="preserve">
+    <value>Встроенное указательное устройство</value>
+  </data>
+  <data name="StructureTypePortableBattery" xml:space="preserve">
+    <value>Портативная батарея</value>
+  </data>
+  <data name="StructureTypeSystemReset" xml:space="preserve">
+    <value>Сброс системы</value>
+  </data>
+  <data name="StructureTypeHardwareSecurity" xml:space="preserve">
+    <value>Аппаратная безопасность</value>
+  </data>
+  <data name="StructureTypeSystemPowerControls" xml:space="preserve">
+    <value>Элементы управления питанием системы</value>
+  </data>
+  <data name="StructureTypeVoltageProbe" xml:space="preserve">
+    <value>Датчик напряжения</value>
+  </data>
+  <data name="StructureTypeCoolingDevice" xml:space="preserve">
+    <value>Охлаждающее устройство</value>
+  </data>
+  <data name="StructureTypeTemperatureProbe" xml:space="preserve">
+    <value>Датчик температуры</value>
+  </data>
+  <data name="StructureTypeElectricalCurrentProbe" xml:space="preserve">
+    <value>Датчик электрического тока</value>
+  </data>
+  <data name="StructureTypeOutOfBandRemoteAccess" xml:space="preserve">
+    <value>Внеполосный удаленный доступ</value>
+  </data>
+  <data name="StructureTypeBootIntegrityServicesEntryPoint" xml:space="preserve">
+    <value>Точка входа в службы целостности загрузки</value>
+  </data>
+  <data name="StructureTypeSystemBootInformation" xml:space="preserve">
+    <value>Информация о загрузке системы</value>
+  </data>
+  <data name="StructureTypeMemoryErrorInformation64Bit" xml:space="preserve">
+    <value>Информация об ошибках 64-битной памяти</value>
+  </data>
+  <data name="StructureTypeManagementDevice" xml:space="preserve">
+    <value>Устройство управления</value>
+  </data>
+  <data name="StructureTypeManagementDeviceComponent" xml:space="preserve">
+    <value>Компонент устройства управления</value>
+  </data>
+  <data name="StructureTypeManagementDeviceThresholdData" xml:space="preserve">
+    <value>Пороговые данные устройства управления</value>
+  </data>
+  <data name="StructureTypeMemoryChannel" xml:space="preserve">
+    <value>Канал памяти</value>
+  </data>
+  <data name="StructureTypeIPMIDeviceInformation" xml:space="preserve">
+    <value>Информация об устройстве IPMI</value>
+  </data>
+  <data name="StructureTypeSystemPowerSupply" xml:space="preserve">
+    <value>Источник питания системы</value>
+  </data>
+  <data name="StructureTypeAdditionalInformation" xml:space="preserve">
+    <value>Дополнительная информация</value>
+  </data>
+  <data name="StructureTypeOnboardDevicesExtendedInformation" xml:space="preserve">
+    <value>Расширенная информация о бортовых устройствах</value>
+  </data>
+  <data name="StructureTypeManagementControllerHostInterface" xml:space="preserve">
+    <value>Хост-интерфейс контроллера управления</value>
+  </data>
+  <data name="StructureTypeTPMDevice" xml:space="preserve">
+    <value>Устройство доверенного платформенного модуля</value>
+  </data>
+  <data name="StructureTypeProcessorAdditionalInformation" xml:space="preserve">
+    <value>Дополнительная информация о процессоре</value>
+  </data>
+  <data name="StructureTypeFirmwareInventoryInformation" xml:space="preserve">
+    <value>Информация об инвентаризации прошивки</value>
+  </data>
+  <data name="StructureTypeStringProperty" xml:space="preserve">
+    <value>Строковое свойство</value>
+  </data>
+  <data name="StructureTypeInactive" xml:space="preserve">
+    <value>Неактивный</value>
+  </data>
+  <data name="StructureTypeEndOfTable" xml:space="preserve">
+    <value>Конец таблицы</value>
+  </data>
+  <data name="StructureTypeOEMSpecificStart" xml:space="preserve">
+    <value>OEM-зависимый старт</value>
+  </data>
+  <data name="StructureTypeOEMSpecificEnd" xml:space="preserve">
+    <value>OEM-конец</value>
+  </data>
+</root>

@@ -1,0 +1,1422 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActiveProfile" xml:space="preserve">
+    <value>활성 프로필</value>
+  </data>
+  <data name="AirVolume" xml:space="preserve">
+    <value>풍량</value>
+  </data>
+  <data name="AlarmBuffer1" xml:space="preserve">
+    <value>알람 버퍼 1</value>
+  </data>
+  <data name="AlarmBuffer2" xml:space="preserve">
+    <value>알람 버퍼 2</value>
+  </data>
+  <data name="AlarmLevel" xml:space="preserve">
+    <value>경보 수준</value>
+  </data>
+  <data name="AlarmState1" xml:space="preserve">
+    <value>경보 상태 1</value>
+  </data>
+  <data name="AlarmState2" xml:space="preserve">
+    <value>알람 상태 2</value>
+  </data>
+  <data name="AlarmTimer" xml:space="preserve">
+    <value>알람 타이머</value>
+  </data>
+  <data name="AmbientTemperature" xml:space="preserve">
+    <value>주변 온도</value>
+  </data>
+  <data name="AtxPowerTotal" xml:space="preserve">
+    <value>ATX 전력 합계</value>
+  </data>
+  <data name="AverageActiveCores" xml:space="preserve">
+    <value>평균 활성 코어</value>
+  </data>
+  <data name="AverageEffectiveClock" xml:space="preserve">
+    <value>평균 유효 클럭</value>
+  </data>
+  <data name="AverageInputVoltage" xml:space="preserve">
+    <value>평균 입력 전압</value>
+  </data>
+  <data name="AveragePinVoltage" xml:space="preserve">
+    <value>평균 핀 전압</value>
+  </data>
+  <data name="BalanceCurrentLimit" xml:space="preserve">
+    <value>잔액 현재 한도</value>
+  </data>
+  <data name="BalancePowerLimit" xml:space="preserve">
+    <value>밸런스 파워 리미트</value>
+  </data>
+  <data name="BatteryTemperature" xml:space="preserve">
+    <value>배터리 온도</value>
+  </data>
+  <data name="BusClock" xml:space="preserve">
+    <value>버스 시계</value>
+  </data>
+  <data name="Channel" xml:space="preserve">
+    <value>채널</value>
+  </data>
+  <data name="ChargeCurrent" xml:space="preserve">
+    <value>충전 전류</value>
+  </data>
+  <data name="ChargeDischargeCurrent" xml:space="preserve">
+    <value>충전/방전 전류</value>
+  </data>
+  <data name="ChargeDischargeRate" xml:space="preserve">
+    <value>충전/방전율</value>
+  </data>
+  <data name="ChargeLevel" xml:space="preserve">
+    <value>충전 수준</value>
+  </data>
+  <data name="ChargeLevelEstimated" xml:space="preserve">
+    <value>충전 수준 (추정)</value>
+  </data>
+  <data name="ChargeRate" xml:space="preserve">
+    <value>청구율</value>
+  </data>
+  <data name="DischargeCurrent" xml:space="preserve">
+    <value>방전 전류</value>
+  </data>
+  <data name="DischargeRate" xml:space="preserve">
+    <value>방전율</value>
+  </data>
+  <data name="ChipTemperature" xml:space="preserve">
+    <value>칩 온도</value>
+  </data>
+  <data name="Clock" xml:space="preserve">
+    <value>시계</value>
+  </data>
+  <data name="Conductivity" xml:space="preserve">
+    <value>전도도</value>
+  </data>
+  <data name="ConfigurationVersion" xml:space="preserve">
+    <value>구성 버전</value>
+  </data>
+  <data name="ConnectorInputTemperature" xml:space="preserve">
+    <value>커넥터 입력 온도</value>
+  </data>
+  <data name="ConnectorOutputTemperature" xml:space="preserve">
+    <value>커넥터 출력 온도</value>
+  </data>
+  <data name="ControlMode" xml:space="preserve">
+    <value>제어 모드</value>
+  </data>
+  <data name="Core" xml:space="preserve">
+    <value>코어</value>
+  </data>
+  <data name="CoreC3ResidencyNumber" xml:space="preserve">
+    <value>코어 {0} C3 레지던시</value>
+  </data>
+  <data name="CoreC6ResidencyNumber" xml:space="preserve">
+    <value>코어 {0} C6 레지던시</value>
+  </data>
+  <data name="CoreC7ResidencyNumber" xml:space="preserve">
+    <value>코어 {0} C7 레지던시</value>
+  </data>
+  <data name="CoreClockNumber" xml:space="preserve">
+    <value>코어 {0} 시계</value>
+  </data>
+  <data name="CoreCriticalTemperatureNumber" xml:space="preserve">
+    <value>코어 {0} 임계 온도</value>
+  </data>
+  <data name="CoreDistanceToTjMaxNumber" xml:space="preserve">
+    <value>코어 {0} TjMAX까지의 거리</value>
+  </data>
+  <data name="CoreEffectiveClockNumber" xml:space="preserve">
+    <value>코어 {0} 유효 클럭</value>
+  </data>
+  <data name="CoreEnergyNumber" xml:space="preserve">
+    <value>코어 {0} 에너지</value>
+  </data>
+  <data name="CoreMax" xml:space="preserve">
+    <value>코어맥스</value>
+  </data>
+  <data name="CoreNumber" xml:space="preserve">
+    <value>코어 {0}</value>
+  </data>
+  <data name="CorePowerLimitExceededNumber" xml:space="preserve">
+    <value>코어 {0} 전력 제한이 초과되었습니다.</value>
+  </data>
+  <data name="CorePowerNumber" xml:space="preserve">
+    <value>코어 {0} 전력</value>
+  </data>
+  <data name="CoreRatioNumber" xml:space="preserve">
+    <value>코어 {0} 비율</value>
+  </data>
+  <data name="CoreThermalThrottlingNumber" xml:space="preserve">
+    <value>코어 {0} 열 조절</value>
+  </data>
+  <data name="CoreUsageNumber" xml:space="preserve">
+    <value>코어 {0} 사용법</value>
+  </data>
+  <data name="CoreVoltageNumber" xml:space="preserve">
+    <value>코어 {0} 전압</value>
+  </data>
+  <data name="Counter" xml:space="preserve">
+    <value>카운터</value>
+  </data>
+  <data name="CpuCcd" xml:space="preserve">
+    <value>CPU CCD</value>
+  </data>
+  <data name="CpuCcdTdieNumber" xml:space="preserve">
+    <value>CPU CCD{0} (Tdie)</value>
+  </data>
+  <data name="CpuCoresEnergy" xml:space="preserve">
+    <value>CPU 코어 에너지</value>
+  </data>
+  <data name="CpuCoresPower" xml:space="preserve">
+    <value>CPU 코어 전력</value>
+  </data>
+  <data name="CpuDpcUsage" xml:space="preserve">
+    <value>CPU DPC 사용량</value>
+  </data>
+  <data name="CpuGraphicsEnergy" xml:space="preserve">
+    <value>CPU 그래픽 에너지</value>
+  </data>
+  <data name="CpuInterruptUsage" xml:space="preserve">
+    <value>CPU 인터럽트 사용량</value>
+  </data>
+  <data name="CpuKernelUsage" xml:space="preserve">
+    <value>CPU 커널 사용량</value>
+  </data>
+  <data name="CpuPackage" xml:space="preserve">
+    <value>CPU 패키지</value>
+  </data>
+  <data name="CpuPackageDistanceToTemperatureTarget" xml:space="preserve">
+    <value>온도 목표까지의 CPU 패키지 거리</value>
+  </data>
+  <data name="CpuPackageEnergy" xml:space="preserve">
+    <value>CPU 패키지 에너지</value>
+  </data>
+  <data name="CpuPackagePower" xml:space="preserve">
+    <value>CPU 패키지 전원</value>
+  </data>
+  <data name="CpuPackagePowerLimit1" xml:space="preserve">
+    <value>CPU 패키지 전력 제한 1</value>
+  </data>
+  <data name="CpuPackagePowerLimit2" xml:space="preserve">
+    <value>CPU 패키지 전력 제한 2</value>
+  </data>
+  <data name="CpuPower" xml:space="preserve">
+    <value>CPU 성능</value>
+  </data>
+  <data name="CpuTctl" xml:space="preserve">
+    <value>CPU(Tctl)</value>
+  </data>
+  <data name="CpuTctlTdie" xml:space="preserve">
+    <value>CPU(Tctl/Tdie)</value>
+  </data>
+  <data name="CpuTdie" xml:space="preserve">
+    <value>CPU(T다이)</value>
+  </data>
+  <data name="CpuUserUsage" xml:space="preserve">
+    <value>CPU 사용자 사용량</value>
+  </data>
+  <data name="CriticalTemperature" xml:space="preserve">
+    <value>임계온도</value>
+  </data>
+  <data name="Current" xml:space="preserve">
+    <value>현재</value>
+  </data>
+  <data name="CurrentDeviation" xml:space="preserve">
+    <value>현재 편차</value>
+  </data>
+  <data name="DataDownloaded" xml:space="preserve">
+    <value>다운로드된 데이터</value>
+  </data>
+  <data name="DataUploaded" xml:space="preserve">
+    <value>업로드된 데이터</value>
+  </data>
+  <data name="DedicatedMemoryUsed" xml:space="preserve">
+    <value>사용된 전용 메모리</value>
+  </data>
+  <data name="DegradationLevel" xml:space="preserve">
+    <value>저하 수준</value>
+  </data>
+  <data name="DesignedCapacity" xml:space="preserve">
+    <value>설계 용량</value>
+  </data>
+  <data name="Dimm" xml:space="preserve">
+    <value>DIMM</value>
+  </data>
+  <data name="DimmNumber" xml:space="preserve">
+    <value>DIMM #{0}</value>
+  </data>
+  <data name="DownloadSpeed" xml:space="preserve">
+    <value>다운로드 속도</value>
+  </data>
+  <data name="DownloadUtilization" xml:space="preserve">
+    <value>활용도 다운로드</value>
+  </data>
+  <data name="Efficiency" xml:space="preserve">
+    <value>효율성</value>
+  </data>
+  <data name="Energy" xml:space="preserve">
+    <value>에너지</value>
+  </data>
+  <data name="EpsPowerTotal" xml:space="preserve">
+    <value>EPS 전력 합계</value>
+  </data>
+  <data name="EstimatedInputPower" xml:space="preserve">
+    <value>예상 입력 전력</value>
+  </data>
+  <data name="Ext1" xml:space="preserve">
+    <value>내선 1</value>
+  </data>
+  <data name="Ext2" xml:space="preserve">
+    <value>Ext2</value>
+  </data>
+  <data name="ExternalTemperature" xml:space="preserve">
+    <value>외부 온도</value>
+  </data>
+  <data name="ExternalTemperatureAlarm" xml:space="preserve">
+    <value>외부 온도 경보</value>
+  </data>
+  <data name="Fan" xml:space="preserve">
+    <value>팬</value>
+  </data>
+  <data name="FanDuty" xml:space="preserve">
+    <value>팬 듀티</value>
+  </data>
+  <data name="Fans" xml:space="preserve">
+    <value>팬</value>
+  </data>
+  <data name="FlowAlarm" xml:space="preserve">
+    <value>흐름 알람</value>
+  </data>
+  <data name="FreeSpace" xml:space="preserve">
+    <value>여유 공간</value>
+  </data>
+  <data name="FullyChargedCapacity" xml:space="preserve">
+    <value>완전히 충전된 용량</value>
+  </data>
+  <data name="GearMode" xml:space="preserve">
+    <value>기어 모드</value>
+  </data>
+  <data name="Gpu12VHPWRConnectorTotalPower" xml:space="preserve">
+    <value>GPU 12VHPWR 커넥터 총 전력</value>
+  </data>
+  <data name="Gpu12VHPWRPinCurrentNumber" xml:space="preserve">
+    <value>GPU 12VHPWR 핀 {0} 전류</value>
+  </data>
+  <data name="Gpu12VHPWRPinPowerNumber" xml:space="preserve">
+    <value>GPU 12VHPWR 핀 {0} 전원</value>
+  </data>
+  <data name="Gpu12VHPWRPinVoltageNumber" xml:space="preserve">
+    <value>GPU 12VHPWR 핀 {0} 전압</value>
+  </data>
+  <data name="Gpu3DLoad" xml:space="preserve">
+    <value>GPU 3D 로드</value>
+  </data>
+  <data name="GpuBoard" xml:space="preserve">
+    <value>GPU 보드</value>
+  </data>
+  <data name="GpuBoardInputCurrent" xml:space="preserve">
+    <value>GPU 보드 입력 전류</value>
+  </data>
+  <data name="GpuBoardPowerNumber" xml:space="preserve">
+    <value>GPU 보드 전력 {0}</value>
+  </data>
+  <data name="GpuComputeLoad" xml:space="preserve">
+    <value>GPU 컴퓨팅 로드</value>
+  </data>
+  <data name="GpuCoolerCoolant" xml:space="preserve">
+    <value>GPU 쿨러 냉각수</value>
+  </data>
+  <data name="GpuCopyLoad" xml:space="preserve">
+    <value>GPU 복사 로드</value>
+  </data>
+  <data name="GpuCore" xml:space="preserve">
+    <value>GPU 코어</value>
+  </data>
+  <data name="GpuCoreLoad" xml:space="preserve">
+    <value>GPU 코어 로드</value>
+  </data>
+  <data name="GpuCoreVID" xml:space="preserve">
+    <value>GPU 코어 VID</value>
+  </data>
+  <data name="GpuDispIOTemperature" xml:space="preserve">
+    <value>GPU TS0 (DispIO)</value>
+  </data>
+  <data name="GpuFan" xml:space="preserve">
+    <value>GPU 팬</value>
+  </data>
+  <data name="GpuFanDuty" xml:space="preserve">
+    <value>GPU 팬 듀티</value>
+  </data>
+  <data name="GpuFanDutyNumber" xml:space="preserve">
+    <value>GPU 팬 {0} 의무</value>
+  </data>
+  <data name="GpuFanNumber" xml:space="preserve">
+    <value>GPU 팬 {0}</value>
+  </data>
+  <data name="GpuGTUsage" xml:space="preserve">
+    <value>GPU GT 사용률</value>
+  </data>
+  <data name="GpuHotSpot" xml:space="preserve">
+    <value>GPU 핫스팟</value>
+  </data>
+  <data name="GpuHotSpotSensorNumber" xml:space="preserve">
+    <value>GPU 핫스팟 센서 {0}</value>
+  </data>
+  <data name="GpuLiquid" xml:space="preserve">
+    <value>GPU 액체</value>
+  </data>
+  <data name="GpuMediaEngineLoad" xml:space="preserve">
+    <value>GPU 미디어 엔진</value>
+  </data>
+  <data name="GpuMemory" xml:space="preserve">
+    <value>GPU 메모리</value>
+  </data>
+  <data name="GpuMemoryJunction" xml:space="preserve">
+    <value>GPU 메모리 접합부 온도</value>
+  </data>
+  <data name="GpuMemoryBandwidth" xml:space="preserve">
+    <value>GPU 메모리 대역폭</value>
+  </data>
+  <data name="GpuMemoryLoad" xml:space="preserve">
+    <value>GPU 메모리 로드</value>
+  </data>
+  <data name="GpuMemoryRead" xml:space="preserve">
+    <value>GPU 메모리 읽기</value>
+  </data>
+  <data name="GpuMemoryWrite" xml:space="preserve">
+    <value>GPU 메모리 쓰기</value>
+  </data>
+  <data name="GpuMemoryChipBackTemperature" xml:space="preserve">
+    <value>GPU 메모리 {0} 온도(후면)</value>
+  </data>
+  <data name="GpuMemoryChipTemperature" xml:space="preserve">
+    <value>GPU 메모리 {0} 온도</value>
+  </data>
+  <data name="GpuMemoryTemperatureNumber" xml:space="preserve">
+    <value>GPU 메모리 온도 {0}</value>
+  </data>
+  <data name="GpuMeasuredCoreClock" xml:space="preserve">
+    <value>GPU 클럭(측정값)</value>
+  </data>
+  <data name="GpuMeasuredCrossbarClock" xml:space="preserve">
+    <value>GPU 크로스바 클럭(측정값)</value>
+  </data>
+  <data name="GpuMeasuredMemoryClock" xml:space="preserve">
+    <value>GPU 메모리 클럭(측정값)</value>
+  </data>
+  <data name="GpuMsvddCurrent" xml:space="preserve">
+    <value>GPU MSVDD 전류</value>
+  </data>
+  <data name="GpuNvvddCurrent" xml:space="preserve">
+    <value>GPU NVVDD 전류</value>
+  </data>
+  <data name="GpuPackage" xml:space="preserve">
+    <value>GPU 패키지</value>
+  </data>
+  <data name="GpuPlx" xml:space="preserve">
+    <value>GPU PLX</value>
+  </data>
+  <data name="GpuPowerLimit" xml:space="preserve">
+    <value>GPU 전력 제한 (활성)</value>
+  </data>
+  <data name="GpuPowerLimitDefault" xml:space="preserve">
+    <value>GPU 전력 제한 (기본값)</value>
+  </data>
+  <data name="GpuPowerLimitMaximum" xml:space="preserve">
+    <value>GPU 전력 제한 (설정 가능한 최댓값)</value>
+  </data>
+  <data name="GpuPowerPolicyNumber" xml:space="preserve">
+    <value>GPU 전력 정책 {0}</value>
+  </data>
+  <data name="GpuPowerRailBoard" xml:space="preserve">
+    <value>보드 {0}</value>
+  </data>
+  <data name="GpuPowerRailChannel" xml:space="preserve">
+    <value>{0}(채널 {1})</value>
+  </data>
+  <data name="GpuPowerRailConnector" xml:space="preserve">
+    <value>{0}핀 커넥터 #{1}</value>
+  </data>
+  <data name="GpuPowerRailCore" xml:space="preserve">
+    <value>코어({0})</value>
+  </data>
+  <data name="GpuPowerRailEstimated" xml:space="preserve">
+    <value>{0}(추정치)</value>
+  </data>
+  <data name="GpuPowerRailHighVoltage" xml:space="preserve">
+    <value>고전압 {0}</value>
+  </data>
+  <data name="GpuPowerRailInput" xml:space="preserve">
+    <value>GPU {0} 입력 {1}</value>
+  </data>
+  <data name="GpuPowerRailMemory" xml:space="preserve">
+    <value>메모리({0})</value>
+  </data>
+  <data name="GpuPowerRailMiscellaneous" xml:space="preserve">
+    <value>기타 {0}</value>
+  </data>
+  <data name="GpuPowerRailOutput" xml:space="preserve">
+    <value>GPU {0} 출력 {1}</value>
+  </data>
+  <data name="GpuPowerRailQuantity" xml:space="preserve">
+    <value>GPU {0} {1}</value>
+  </data>
+  <data name="GpuPowerRailSum" xml:space="preserve">
+    <value>{0}(합계)</value>
+  </data>
+  <data name="GpuPowerRailTotal" xml:space="preserve">
+    <value>전체</value>
+  </data>
+  <data name="GpuPowerRailUnknown" xml:space="preserve">
+    <value>GPU 전원 레일 {0} 채널 {1} {2}</value>
+  </data>
+  <data name="GpuPowerTotal" xml:space="preserve">
+    <value>총 GPU 전력</value>
+  </data>
+  <data name="GpuPsu" xml:space="preserve">
+    <value>GPU PSU</value>
+  </data>
+  <data name="GpuPsuFanFault" xml:space="preserve">
+    <value>GPU PSU 팬 결함</value>
+  </data>
+  <data name="GpuPsuVoltageStatus" xml:space="preserve">
+    <value>GPU PSU 전압 상태</value>
+  </data>
+  <data name="GpuRepairStatus" xml:space="preserve">
+    <value>GPU 수리 상태</value>
+  </data>
+  <data name="GpuResetReasons" xml:space="preserve">
+    <value>GPU 재설정 이유</value>
+  </data>
+  <data name="GpuShader" xml:space="preserve">
+    <value>GPU 셰이더</value>
+  </data>
+  <data name="GpuSoc" xml:space="preserve">
+    <value>GPU SoC</value>
+  </data>
+  <data name="GpuSocVrm" xml:space="preserve">
+    <value>GPU SoC VRM</value>
+  </data>
+  <data name="GpuThermalDiode" xml:space="preserve">
+    <value>GPU 열 다이오드</value>
+  </data>
+  <data name="GpuThermalLimit" xml:space="preserve">
+    <value>GPU 온도 한계</value>
+  </data>
+  <data name="GpuVideo" xml:space="preserve">
+    <value>GPU 비디오</value>
+  </data>
+  <data name="GpuVramVrm" xml:space="preserve">
+    <value>GPU VRAM VRM</value>
+  </data>
+  <data name="GpuVrm" xml:space="preserve">
+    <value>GPU VRM</value>
+  </data>
+  <data name="GridNoise" xml:space="preserve">
+    <value>그리드 노이즈</value>
+  </data>
+  <data name="GtCoresPower" xml:space="preserve">
+    <value>GT 코어 파워</value>
+  </data>
+  <data name="HotspotTemperature" xml:space="preserve">
+    <value>핫스팟 온도</value>
+  </data>
+  <data name="InfinityFabricClock" xml:space="preserve">
+    <value>인피니티 패브릭 시계(FCLK)</value>
+  </data>
+  <data name="IaCoresPower" xml:space="preserve">
+    <value>IA 코어 전력</value>
+  </data>
+  <data name="InletTemperature" xml:space="preserve">
+    <value>입구 온도</value>
+  </data>
+  <data name="InputCurrent" xml:space="preserve">
+    <value>입력 전류</value>
+  </data>
+  <data name="InputPower" xml:space="preserve">
+    <value>입력 전원</value>
+  </data>
+  <data name="InputVoltage" xml:space="preserve">
+    <value>입력 전압</value>
+  </data>
+  <data name="InternalSupplyVoltage" xml:space="preserve">
+    <value>내부 공급 전압</value>
+  </data>
+  <data name="L3Cache" xml:space="preserve">
+    <value>L3 캐시</value>
+  </data>
+  <data name="L3CachePowerNumber" xml:space="preserve">
+    <value>L3 캐시 {0} 전원</value>
+  </data>
+  <data name="LeakageIndicator" xml:space="preserve">
+    <value>누출 표시기</value>
+  </data>
+  <data name="Liquid" xml:space="preserve">
+    <value>액체</value>
+  </data>
+  <data name="LiquidTemperature" xml:space="preserve">
+    <value>액체 온도</value>
+  </data>
+  <data name="Load" xml:space="preserve">
+    <value>로드</value>
+  </data>
+  <data name="MaximumHotspotTemperature" xml:space="preserve">
+    <value>최대 핫스팟 온도</value>
+  </data>
+  <data name="MaximumLinkSpeed" xml:space="preserve">
+    <value>최대 링크 속도</value>
+  </data>
+  <data name="MaximumTotalCurrent" xml:space="preserve">
+    <value>최대 총 전류</value>
+  </data>
+  <data name="MaximumTotalPower" xml:space="preserve">
+    <value>최대 총 전력</value>
+  </data>
+  <data name="MemoryClock" xml:space="preserve">
+    <value>현재 시스템 메모리 클럭(MCLK)</value>
+  </data>
+  <data name="MemoryController" xml:space="preserve">
+    <value>메모리 컨트롤러</value>
+  </data>
+  <data name="MemoryControllerClock" xml:space="preserve">
+    <value>메모리 컨트롤러 클록(UCLK)</value>
+  </data>
+  <data name="MemoryControllerRatio" xml:space="preserve">
+    <value>UCLK 비율</value>
+  </data>
+  <data name="MemoryControllerReferenceClock" xml:space="preserve">
+    <value>메모리 컨트롤러 참조 클럭</value>
+  </data>
+  <data name="MemoryEffectiveClock" xml:space="preserve">
+    <value>현재 시스템 메모리 유효 클럭</value>
+  </data>
+  <data name="MemoryEnergy" xml:space="preserve">
+    <value>메모리 에너지</value>
+  </data>
+  <data name="MemoryRatio" xml:space="preserve">
+    <value>MCLK 비율</value>
+  </data>
+  <data name="MemoryReferenceClock" xml:space="preserve">
+    <value>현재 시스템 메모리 참조 클럭</value>
+  </data>
+  <data name="NetworkUtilization" xml:space="preserve">
+    <value>네트워크 활용도</value>
+  </data>
+  <data name="NominalClock" xml:space="preserve">
+    <value>공칭 시계</value>
+  </data>
+  <data name="OutputPower" xml:space="preserve">
+    <value>출력 전력</value>
+  </data>
+  <data name="OutputQueueLength" xml:space="preserve">
+    <value>출력 대기열 길이</value>
+  </data>
+  <data name="PackageRingCriticalTemperature" xml:space="preserve">
+    <value>패키지/링 임계 온도</value>
+  </data>
+  <data name="PackageRingPowerLimitExceeded" xml:space="preserve">
+    <value>패키지/링 전력 제한이 초과되었습니다.</value>
+  </data>
+  <data name="PackageRingThermalThrottling" xml:space="preserve">
+    <value>패키지/링 열 조절</value>
+  </data>
+  <data name="PacketsReceived" xml:space="preserve">
+    <value>수신된 패킷</value>
+  </data>
+  <data name="PacketsSent" xml:space="preserve">
+    <value>보낸 패킷</value>
+  </data>
+  <data name="Pcb1Temperature" xml:space="preserve">
+    <value>PCB 1 온도</value>
+  </data>
+  <data name="Pcb2Temperature" xml:space="preserve">
+    <value>PCB 2 온도</value>
+  </data>
+  <data name="PcbHotspotTemperature" xml:space="preserve">
+    <value>PCB 핫스팟 온도</value>
+  </data>
+  <data name="PcieConnectorPowerTotal" xml:space="preserve">
+    <value>PCIe 커넥터 전력 총계</value>
+  </data>
+  <data name="PcieLinkBandwidth" xml:space="preserve">
+    <value>PCIe 링크 대역폭</value>
+  </data>
+  <data name="PcieLinkStatus" xml:space="preserve">
+    <value>PCIe 링크 상태</value>
+  </data>
+  <data name="PcieLinkWidth" xml:space="preserve">
+    <value>PCIe 링크 폭</value>
+  </data>
+  <data name="PcieRx" xml:space="preserve">
+    <value>PCIe RX</value>
+  </data>
+  <data name="PcieSlotPowerTotal" xml:space="preserve">
+    <value>PCIe 슬롯 총 전력</value>
+  </data>
+  <data name="PcieTx" xml:space="preserve">
+    <value>PCIe TX</value>
+  </data>
+  <data name="PhysicalFree" xml:space="preserve">
+    <value>물리적 메모리 없음</value>
+  </data>
+  <data name="PhysicalLoad" xml:space="preserve">
+    <value>물리적 메모리 로드</value>
+  </data>
+  <data name="PhysicalTotal" xml:space="preserve">
+    <value>물리적 메모리 합계</value>
+  </data>
+  <data name="PhysicalUsed" xml:space="preserve">
+    <value>사용된 물리적 메모리</value>
+  </data>
+  <data name="Pin" xml:space="preserve">
+    <value>핀</value>
+  </data>
+  <data name="PlatformEnergy" xml:space="preserve">
+    <value>플랫폼 에너지</value>
+  </data>
+  <data name="PositiveVoltage12" xml:space="preserve">
+    <value>+12V</value>
+  </data>
+  <data name="PositiveVoltage3Point3" xml:space="preserve">
+    <value>+3.3V</value>
+  </data>
+  <data name="PositiveVoltage5" xml:space="preserve">
+    <value>+5V</value>
+  </data>
+  <data name="Power" xml:space="preserve">
+    <value>힘</value>
+  </data>
+  <data name="PowerCapability" xml:space="preserve">
+    <value>전력 성능</value>
+  </data>
+  <data name="PowerLimitExceeded" xml:space="preserve">
+    <value>전력 제한이 초과되었습니다</value>
+  </data>
+  <data name="Pressure" xml:space="preserve">
+    <value>압력</value>
+  </data>
+  <data name="PressureLeakRate1" xml:space="preserve">
+    <value>압력 누출률 1</value>
+  </data>
+  <data name="PressureLeakRate2" xml:space="preserve">
+    <value>압력 누출률 2</value>
+  </data>
+  <data name="Pump" xml:space="preserve">
+    <value>펌프</value>
+  </data>
+  <data name="PumpFrequency" xml:space="preserve">
+    <value>펌프 주파수</value>
+  </data>
+  <data name="PumpMaxFrequency" xml:space="preserve">
+    <value>펌프 최대 주파수</value>
+  </data>
+  <data name="PumpPressure" xml:space="preserve">
+    <value>펌프 압력</value>
+  </data>
+  <data name="ReceiveDiscards" xml:space="preserve">
+    <value>폐기 항목 수신</value>
+  </data>
+  <data name="ReceiveErrors" xml:space="preserve">
+    <value>오류 수신</value>
+  </data>
+  <data name="ReceiveLinkSpeed" xml:space="preserve">
+    <value>링크 속도 수신</value>
+  </data>
+  <data name="RemainingCapacity" xml:space="preserve">
+    <value>남은 용량</value>
+  </data>
+  <data name="RemainingLife" xml:space="preserve">
+    <value>남은 수명</value>
+  </data>
+  <data name="RemainingTimeEstimated" xml:space="preserve">
+    <value>남은 시간(예상)</value>
+  </data>
+  <data name="Runtime" xml:space="preserve">
+    <value>런타임</value>
+  </data>
+  <data name="SensorMode" xml:space="preserve">
+    <value>센서 모드</value>
+  </data>
+  <data name="SettingsChanged" xml:space="preserve">
+    <value>설정이 변경됨</value>
+  </data>
+  <data name="SharedMemoryUsed" xml:space="preserve">
+    <value>사용된 공유 메모리</value>
+  </data>
+  <data name="SupplyVoltage" xml:space="preserve">
+    <value>공급 전압</value>
+  </data>
+  <data name="StorageDevice" xml:space="preserve">
+    <value>저장 장치</value>
+  </data>
+  <data name="SystemPowerTotal" xml:space="preserve">
+    <value>시스템 전력 합계</value>
+  </data>
+  <data name="Temperature" xml:space="preserve">
+    <value>온도</value>
+  </data>
+  <data name="TemperatureIn" xml:space="preserve">
+    <value>입력 온도</value>
+  </data>
+  <data name="TemperatureOut" xml:space="preserve">
+    <value>온도 초과</value>
+  </data>
+  <data name="TemperatureSensor1" xml:space="preserve">
+    <value>온도 센서 1</value>
+  </data>
+  <data name="TemperatureSensor2" xml:space="preserve">
+    <value>온도 센서 2</value>
+  </data>
+  <data name="ThermalThrottling" xml:space="preserve">
+    <value>열 조절</value>
+  </data>
+  <data name="ThreadDpcUsageNumber" xml:space="preserve">
+    <value>스레드 {0} DPC 사용법</value>
+  </data>
+  <data name="ThreadInterruptUsageNumber" xml:space="preserve">
+    <value>스레드 {0} 인터럽트 사용법</value>
+  </data>
+  <data name="ThreadKernelUsageNumber" xml:space="preserve">
+    <value>스레드 {0} 커널 사용법</value>
+  </data>
+  <data name="ThreadUsageNumber" xml:space="preserve">
+    <value>스레드 {0} 사용법</value>
+  </data>
+  <data name="ThreadUserUsageNumber" xml:space="preserve">
+    <value>스레드 {0} 사용자 사용법</value>
+  </data>
+  <data name="TotalCpuUsage" xml:space="preserve">
+    <value>총 CPU 사용량</value>
+  </data>
+  <data name="TotalCurrent" xml:space="preserve">
+    <value>총 전류</value>
+  </data>
+  <data name="TotalDramPower" xml:space="preserve">
+    <value>총 DRAM 전력</value>
+  </data>
+  <data name="TotalHostReads" xml:space="preserve">
+    <value>총 호스트 읽기</value>
+  </data>
+  <data name="TotalHostWrites" xml:space="preserve">
+    <value>총 호스트 쓰기</value>
+  </data>
+  <data name="TotalPower" xml:space="preserve">
+    <value>총 전력</value>
+  </data>
+  <data name="TotalPowerLoss" xml:space="preserve">
+    <value>총 전력 손실</value>
+  </data>
+  <data name="TotalSystemPower" xml:space="preserve">
+    <value>총 시스템 전력</value>
+  </data>
+  <data name="TotalVolume" xml:space="preserve">
+    <value>총량</value>
+  </data>
+  <data name="TransmitDiscards" xml:space="preserve">
+    <value>폐기 전송</value>
+  </data>
+  <data name="TransmitErrors" xml:space="preserve">
+    <value>전송 오류</value>
+  </data>
+  <data name="TransmitLinkSpeed" xml:space="preserve">
+    <value>전송 링크 속도</value>
+  </data>
+  <data name="UncoreClock" xml:space="preserve">
+    <value>언코어 클락</value>
+  </data>
+  <data name="UnknownProtocolPackets" xml:space="preserve">
+    <value>알 수 없는 프로토콜 패킷</value>
+  </data>
+  <data name="UploadSpeed" xml:space="preserve">
+    <value>업로드 속도</value>
+  </data>
+  <data name="UploadUtilization" xml:space="preserve">
+    <value>업로드 활용률</value>
+  </data>
+  <data name="VideoDecodeLoad" xml:space="preserve">
+    <value>비디오 디코드 로드</value>
+  </data>
+  <data name="VideoEncodeLoad" xml:space="preserve">
+    <value>비디오 인코딩 로드</value>
+  </data>
+  <data name="VirtualFree" xml:space="preserve">
+    <value>가상 메모리 무료</value>
+  </data>
+  <data name="VirtualLoad" xml:space="preserve">
+    <value>가상 메모리 로드</value>
+  </data>
+  <data name="VirtualTotal" xml:space="preserve">
+    <value>가상 메모리 합계</value>
+  </data>
+  <data name="VirtualUsed" xml:space="preserve">
+    <value>사용된 가상 메모리</value>
+  </data>
+  <data name="Voltage" xml:space="preserve">
+    <value>전압</value>
+  </data>
+  <data name="Voltage12Current" xml:space="preserve">
+    <value>12V 전류</value>
+  </data>
+  <data name="Voltage12Power" xml:space="preserve">
+    <value>12V 전원</value>
+  </data>
+  <data name="Voltage3Point3Current" xml:space="preserve">
+    <value>3.3V 전류</value>
+  </data>
+  <data name="Voltage3Point3Power" xml:space="preserve">
+    <value>3.3V 전원</value>
+  </data>
+  <data name="Voltage5Current" xml:space="preserve">
+    <value>5V 전류</value>
+  </data>
+  <data name="Voltage5Power" xml:space="preserve">
+    <value>5V 전원</value>
+  </data>
+  <data name="VolumeChange" xml:space="preserve">
+    <value>볼륨 변화</value>
+  </data>
+  <data name="WaterFlow" xml:space="preserve">
+    <value>물의 흐름</value>
+  </data>
+  <data name="WaterQuality" xml:space="preserve">
+    <value>수질</value>
+  </data>
+  <data name="WaterQualityAlarm" xml:space="preserve">
+    <value>수질 경보</value>
+  </data>
+  <data name="WaterTemperatureAlarm" xml:space="preserve">
+    <value>수온 알람</value>
+  </data>
+  <data name="WaterVolume" xml:space="preserve">
+    <value>물의 양</value>
+  </data>
+  <data name="WiFiSignalQuality" xml:space="preserve">
+    <value>Wi-Fi 신호 품질</value>
+  </data>
+  <data name="Auxiliary" xml:space="preserve">
+    <value>보조</value>
+  </data>
+  <data name="AuxiliaryController" xml:space="preserve">
+    <value>보조 컨트롤러</value>
+  </data>
+  <data name="AuxiliaryFan" xml:space="preserve">
+    <value>보조 팬</value>
+  </data>
+  <data name="ChassisFan" xml:space="preserve">
+    <value>섀시 팬</value>
+  </data>
+  <data name="Cpu" xml:space="preserve">
+    <value>CPU</value>
+  </data>
+  <data name="CpuFan" xml:space="preserve">
+    <value>CPU 팬</value>
+  </data>
+  <data name="CpuPeci" xml:space="preserve">
+    <value>CPU PECI</value>
+  </data>
+  <data name="Motherboard" xml:space="preserve">
+    <value>마더보드</value>
+  </data>
+  <data name="Pch" xml:space="preserve">
+    <value>PCH</value>
+  </data>
+  <data name="PcieX16" xml:space="preserve">
+    <value>PCIe x16</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>시스템</value>
+  </data>
+  <data name="SystemMemory" xml:space="preserve">
+    <value>시스템 메모리</value>
+  </data>
+  <data name="SystemFan" xml:space="preserve">
+    <value>시스템 팬</value>
+  </data>
+  <data name="Temp" xml:space="preserve">
+    <value>온도</value>
+  </data>
+  <data name="Vrm" xml:space="preserve">
+    <value>VRM</value>
+  </data>
+  <data name="CpuPackageNumber" xml:space="preserve">
+    <value>CPU 패키지 {0}</value>
+  </data>
+  <data name="GridFanNumber" xml:space="preserve">
+    <value>그리드 팬 #{0}</value>
+  </data>
+  <data name="GridFanControlNumber" xml:space="preserve">
+    <value>GRID 팬 #{0} 제어</value>
+  </data>
+  <data name="Cta861AmdVendorSpecificDataBlock" xml:space="preserve">
+    <value>CTA-861 AMD 공급업체별 데이터 블록</value>
+  </data>
+  <data name="DdcCiMonitorConfigurationApi" xml:space="preserve">
+    <value>DDC/CI 모니터 구성 API</value>
+  </data>
+  <data name="DisplayIDDisplayDeviceDataBlock" xml:space="preserve">
+    <value>DisplayID 디스플레이 장치 데이터 블록</value>
+  </data>
+  <data name="DisplayIDDisplayParametersDataBlock" xml:space="preserve">
+    <value>DisplayID 디스플레이 매개변수 데이터 블록</value>
+  </data>
+  <data name="EdidDisplayModel" xml:space="preserve">
+    <value>EDID 디스플레이 모델</value>
+  </data>
+  <data name="ChannelCurrentNumber" xml:space="preserve">
+    <value>채널 {0} 현재</value>
+  </data>
+  <data name="ChannelVoltageNumber" xml:space="preserve">
+    <value>채널 {0} 전압</value>
+  </data>
+  <data name="ChannelInputVoltageNumber" xml:space="preserve">
+    <value>채널 {0} 입력 전압</value>
+  </data>
+  <data name="ChannelMosfetResistanceNumber" xml:space="preserve">
+    <value>채널 {0} MOSFET 저항</value>
+  </data>
+  <data name="ChannelOutputVoltageNumber" xml:space="preserve">
+    <value>채널 {0} 출력 전압</value>
+  </data>
+  <data name="ChannelPowerLossNumber" xml:space="preserve">
+    <value>채널 {0} 전력 손실</value>
+  </data>
+  <data name="ChannelPowerNumber" xml:space="preserve">
+    <value>채널 {0} 전원</value>
+  </data>
+  <data name="CombinedName" xml:space="preserve">
+    <value>{0} {1}</value>
+  </data>
+  <data name="LimitFormat" xml:space="preserve">
+    <value>{0} 제한값</value>
+  </data>
+  <data name="ControlName" xml:space="preserve">
+    <value>{0} 제어</value>
+  </data>
+  <data name="ControllerChannelName" xml:space="preserve">
+    <value>컨트롤러 {0} {1}</value>
+  </data>
+  <data name="Coolant" xml:space="preserve">
+    <value>냉각수</value>
+  </data>
+  <data name="CoolantTemperature" xml:space="preserve">
+    <value>냉각수 온도</value>
+  </data>
+  <data name="CounterNumber" xml:space="preserve">
+    <value>카운터 {0}</value>
+  </data>
+  <data name="CpuCoolerCoolant" xml:space="preserve">
+    <value>CPU 쿨러 냉각수</value>
+  </data>
+  <data name="DissipatedPower" xml:space="preserve">
+    <value>소모된 전력</value>
+  </data>
+  <data name="External" xml:space="preserve">
+    <value>외부</value>
+  </data>
+  <data name="ExternalFan" xml:space="preserve">
+    <value>외부 팬</value>
+  </data>
+  <data name="ExternalFanControl" xml:space="preserve">
+    <value>외부 팬 제어</value>
+  </data>
+  <data name="ExternalFanVrm" xml:space="preserve">
+    <value>외부 팬 VRM</value>
+  </data>
+  <data name="ExternalSensor" xml:space="preserve">
+    <value>외부 센서</value>
+  </data>
+  <data name="FanControl" xml:space="preserve">
+    <value>팬 제어</value>
+  </data>
+  <data name="FanControlNumber" xml:space="preserve">
+    <value>팬 #{0} 제어</value>
+  </data>
+  <data name="FanNumber" xml:space="preserve">
+    <value>팬 #{0}</value>
+  </data>
+  <data name="FanPower" xml:space="preserve">
+    <value>팬 전원</value>
+  </data>
+  <data name="FansControl" xml:space="preserve">
+    <value>팬 제어</value>
+  </data>
+  <data name="FaultsLogName" xml:space="preserve">
+    <value>오류(로그) - {0}</value>
+  </data>
+  <data name="FaultsStatusName" xml:space="preserve">
+    <value>오류(상태) - {0}</value>
+  </data>
+  <data name="FillLevel" xml:space="preserve">
+    <value>채우기 수준</value>
+  </data>
+  <data name="Flow" xml:space="preserve">
+    <value>흐름</value>
+  </data>
+  <data name="Input" xml:space="preserve">
+    <value>입력</value>
+  </data>
+  <data name="InternalWater" xml:space="preserve">
+    <value>내부수</value>
+  </data>
+  <data name="PinCurrentNumber" xml:space="preserve">
+    <value>핀 {0} 전류</value>
+  </data>
+  <data name="PinPowerNumber" xml:space="preserve">
+    <value>핀 {0} 전원</value>
+  </data>
+  <data name="PinVoltageNumber" xml:space="preserve">
+    <value>핀 {0} 전압</value>
+  </data>
+  <data name="PositiveVoltage12Voltage" xml:space="preserve">
+    <value>+12V 전압</value>
+  </data>
+  <data name="PositiveVoltage5Voltage" xml:space="preserve">
+    <value>+5V 전압</value>
+  </data>
+  <data name="PumpControl" xml:space="preserve">
+    <value>펌프 제어</value>
+  </data>
+  <data name="PumpPower" xml:space="preserve">
+    <value>펌프 파워</value>
+  </data>
+  <data name="PumpVoltage" xml:space="preserve">
+    <value>펌프 전압</value>
+  </data>
+  <data name="RailCurrent" xml:space="preserve">
+    <value>{0} 현재</value>
+  </data>
+  <data name="RailPower" xml:space="preserve">
+    <value>{0} 전원</value>
+  </data>
+  <data name="RailVoltage" xml:space="preserve">
+    <value>{0} 전압</value>
+  </data>
+  <data name="TemperatureNumber" xml:space="preserve">
+    <value>온도 #{0}</value>
+  </data>
+  <data name="Vcc" xml:space="preserve">
+    <value>VCC</value>
+  </data>
+  <data name="VccUsb" xml:space="preserve">
+    <value>VCC USB</value>
+  </data>
+  <data name="VirtualFlow" xml:space="preserve">
+    <value>가상 흐름</value>
+  </data>
+  <data name="WaterTemperature" xml:space="preserve">
+    <value>수온</value>
+  </data>
+  <data name="FanVoltage" xml:space="preserve">
+    <value>팬 전압</value>
+  </data>
+  <data name="CpuPump" xml:space="preserve">
+    <value>CPU 펌프</value>
+  </data>
+  <data name="FanSpaceNumber" xml:space="preserve">
+    <value>팬 {0}</value>
+  </data>
+  <data name="FaultsLog" xml:space="preserve">
+    <value>오류(로그)</value>
+  </data>
+  <data name="FaultsStatus" xml:space="preserve">
+    <value>결함(상태)</value>
+  </data>
+  <data name="GpuPump" xml:space="preserve">
+    <value>GPU 펌프</value>
+  </data>
+  <data name="PumpFan" xml:space="preserve">
+    <value>펌프 팬</value>
+  </data>
+  <data name="PumpNumber" xml:space="preserve">
+    <value>펌프{0}</value>
+  </data>
+  <data name="RadiatorFan" xml:space="preserve">
+    <value>라디에이터 팬</value>
+  </data>
+  <data name="TemperatureLimitExceededSensor" xml:space="preserve">
+    <value>온도 한계 초과(센서)</value>
+  </data>
+  <data name="TemperatureSensor" xml:space="preserve">
+    <value>온도 센서</value>
+  </data>
+  <data name="TemperatureLimitExceeded" xml:space="preserve">
+    <value>온도 제한이 초과되었습니다.</value>
+  </data>
+  <data name="FanNominalSpeedFormat" xml:space="preserve">
+    <value>정격 회전 속도: {0}</value>
+  </data>
+  <data name="FanSpeedToleranceRawFormat" xml:space="preserve">
+    <value>회전 속도 허용 오차(원시 값): {0}</value>
+  </data>
+  <data name="FanNotConnected" xml:space="preserve">
+    <value>팬이 연결되지 않음</value>
+  </data>
+  <data name="PumpNotConnected" xml:space="preserve">
+    <value>펌프가 연결되지 않음</value>
+  </data>
+  <data name="Fan1NotConnected" xml:space="preserve">
+    <value>팬1이 연결되지 않음</value>
+  </data>
+  <data name="Fan2NotConnected" xml:space="preserve">
+    <value>Fan2가 연결되지 않음</value>
+  </data>
+  <data name="Fan3NotConnected" xml:space="preserve">
+    <value>팬3이 연결되지 않음</value>
+  </data>
+  <data name="Fan4NotConnected" xml:space="preserve">
+    <value>Fan4가 연결되지 않음</value>
+  </data>
+  <data name="Pump1NotConnected" xml:space="preserve">
+    <value>펌프1이 연결되지 않음</value>
+  </data>
+  <data name="Pump2NotConnected" xml:space="preserve">
+    <value>Pump2가 연결되지 않음</value>
+  </data>
+  <data name="Fan1Stalled" xml:space="preserve">
+    <value>팬1 정지</value>
+  </data>
+  <data name="Fan2Stalled" xml:space="preserve">
+    <value>팬2 정지</value>
+  </data>
+  <data name="Fan3Stalled" xml:space="preserve">
+    <value>팬3 정지</value>
+  </data>
+  <data name="Fan4Stalled" xml:space="preserve">
+    <value>팬4 정지</value>
+  </data>
+  <data name="Pump1Stalled" xml:space="preserve">
+    <value>펌프 1 정지</value>
+  </data>
+  <data name="Pump2Stalled" xml:space="preserve">
+    <value>펌프 2 정지</value>
+  </data>
+  <data name="Display" xml:space="preserve">
+    <value>디스플레이</value>
+  </data>
+  <data name="NetworkInterface" xml:space="preserve">
+    <value>네트워크 인터페이스</value>
+  </data>
+  <data name="SensorNumber" xml:space="preserve">
+    <value>센서 {0}</value>
+  </data>
+  <data name="TemperatureLimitExceededChip" xml:space="preserve">
+    <value>온도 한계 초과(칩)</value>
+  </data>
+  <data name="OvercurrentLimitExceededTotal" xml:space="preserve">
+    <value>과전류 한계 초과(전체)</value>
+  </data>
+  <data name="OvercurrentLimitExceededWire" xml:space="preserve">
+    <value>과전류 한계 초과(와이어)</value>
+  </data>
+  <data name="CurrentImbalance" xml:space="preserve">
+    <value>전류 불균형</value>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>기타</value>
+  </data>
+  <data name="Ambient" xml:space="preserve">
+    <value>주변</value>
+  </data>
+  <data name="CpuInternal" xml:space="preserve">
+    <value>CPU 내부</value>
+  </data>
+  <data name="Chipset" xml:space="preserve">
+    <value>칩셋</value>
+  </data>
+  <data name="Charger" xml:space="preserve">
+    <value>충전기</value>
+  </data>
+  <data name="Backlight" xml:space="preserve">
+    <value>백라이트</value>
+  </data>
+  <data name="Memory" xml:space="preserve">
+    <value>메모리</value>
+  </data>
+  <data name="TopFan" xml:space="preserve">
+    <value>상단 팬</value>
+  </data>
+  <data name="FrontFan" xml:space="preserve">
+    <value>전면 팬</value>
+  </data>
+  <data name="DockingFormat" xml:space="preserve">
+    <value>{0}(도킹)</value>
+  </data>
+  <data name="DiscreteGpuFan" xml:space="preserve">
+    <value>dGPU 팬</value>
+  </data>
+  <data name="LiquidCoolerPump" xml:space="preserve">
+    <value>수랭 펌프</value>
+  </data>
+  <data name="ThermalSolutionFan" xml:space="preserve">
+    <value>냉각 솔루션 팬</value>
+  </data>
+  <data name="InternalAmbient" xml:space="preserve">
+    <value>내부 주변</value>
+  </data>
+  <data name="CpuVrm" xml:space="preserve">
+    <value>CPU VRM</value>
+  </data>
+  <data name="DiscreteGpuVrm" xml:space="preserve">
+    <value>dGPU VRM</value>
+  </data>
+  <data name="MotherboardAmbientM2" xml:space="preserve">
+    <value>메인보드 주변(M.2)</value>
+  </data>
+  <data name="MotherboardAmbientM2SlotFormat" xml:space="preserve">
+    <value>메인보드 주변(M.2 슬롯 {0})</value>
+  </data>
+  <data name="MotherboardAmbientMemory" xml:space="preserve">
+    <value>메인보드 주변(메모리)</value>
+  </data>
+  <data name="MotherboardAmbientFanAirVent" xml:space="preserve">
+    <value>메인보드 주변(팬 통풍구)</value>
+  </data>
+  <data name="BaseboardAmbient" xml:space="preserve">
+    <value>베이스보드 주변</value>
+  </data>
+  <data name="CpuCoreVoltage" xml:space="preserve">
+    <value>CPU 코어 전압</value>
+  </data>
+  <data name="CpuFanNumber" xml:space="preserve">
+    <value>CPU 팬 {0}</value>
+  </data>
+  <data name="CpuIo" xml:space="preserve">
+    <value>CPU I/O</value>
+  </data>
+  <data name="CpuVccin" xml:space="preserve">
+    <value>CPU VCCIN</value>
+  </data>
+  <data name="DirectCurrentInput" xml:space="preserve">
+    <value>DC 입력</value>
+  </data>
+  <data name="GpuSystemAgent" xml:space="preserve">
+    <value>GPU 시스템 에이전트</value>
+  </data>
+  <data name="GpuSystemAgentController" xml:space="preserve">
+    <value>GPU 시스템 에이전트 컨트롤러</value>
+  </data>
+  <data name="IntegratedGpu" xml:space="preserve">
+    <value>iGPU</value>
+  </data>
+  <data name="PositiveVoltage3Point3Standby" xml:space="preserve">
+    <value>+3.3V VSB</value>
+  </data>
+  <data name="PositiveVoltage5Standby" xml:space="preserve">
+    <value>+5V VSB</value>
+  </data>
+  <data name="SystemFanNumber" xml:space="preserve">
+    <value>시스템 팬 {0}</value>
+  </data>
+  <data name="WaterLeak" xml:space="preserve">
+    <value>누수</value>
+  </data>
+  <data name="TemperatureSensorResolution" xml:space="preserve">
+    <value>온도 센서 해상도</value>
+  </data>
+  <data name="ThermalSensorCriticalHighLimit" xml:space="preserve">
+    <value>온도 센서 임계 상한</value>
+  </data>
+  <data name="ThermalSensorCriticalLimit" xml:space="preserve">
+    <value>온도 센서 임계 한계</value>
+  </data>
+  <data name="ThermalSensorCriticalLowLimit" xml:space="preserve">
+    <value>온도 센서 임계 하한</value>
+  </data>
+  <data name="ThermalSensorHighLimit" xml:space="preserve">
+    <value>온도 센서 상한</value>
+  </data>
+  <data name="ThermalSensorLowLimit" xml:space="preserve">
+    <value>온도 센서 하한</value>
+  </data>
+  <data name="LastLevelCacheMisses" xml:space="preserve">
+    <value>최종 수준 캐시 미스</value>
+  </data>
+  <data name="OnBattery" xml:space="preserve">
+    <value>배터리 사용 중</value>
+  </data>
+  <data name="OutputVoltage" xml:space="preserve">
+    <value>출력 전압</value>
+  </data>
+  <data name="CpuCurrent" xml:space="preserve">
+    <value>CPU 전류</value>
+  </data>
+  <data name="ChipsetFan" xml:space="preserve">
+    <value>칩셋 팬</value>
+  </data>
+  <data name="CpuOptionalFan" xml:space="preserve">
+    <value>보조 CPU 팬</value>
+  </data>
+  <data name="VrmHeatSinkFan" xml:space="preserve">
+    <value>VRM 방열판 팬</value>
+  </data>
+  <data name="WaterBlockInlet" xml:space="preserve">
+    <value>워터 블록 입구</value>
+  </data>
+  <data name="WaterInlet" xml:space="preserve">
+    <value>냉각수 입구</value>
+  </data>
+  <data name="WaterOutlet" xml:space="preserve">
+    <value>냉각수 출구</value>
+  </data>
+  <data name="WaterPump" xml:space="preserve">
+    <value>워터 펌프</value>
+  </data>
+  <data name="CpuLiquidCoolingPumpNumber" xml:space="preserve">
+    <value>CPU {0} 수랭 펌프</value>
+  </data>
+  <data name="CpuTemperatureNumber" xml:space="preserve">
+    <value>CPU {0} 온도</value>
+  </data>
+  <data name="FrontChassisFanNumber" xml:space="preserve">
+    <value>케이스 전면 팬 {0}</value>
+  </data>
+  <data name="MemoryFanNumber" xml:space="preserve">
+    <value>메모리 팬 {0}</value>
+  </data>
+  <data name="RearChassisFanNumber" xml:space="preserve">
+    <value>케이스 후면 팬 {0}</value>
+  </data>
+  <data name="SystemAmbientTemperature" xml:space="preserve">
+    <value>시스템 주변 온도</value>
+  </data>
+  <data name="SessionRuntime" xml:space="preserve">
+    <value>전원을 켠 이후 작동 시간</value>
+  </data>
+  <data name="FanActualDuty" xml:space="preserve">
+    <value>실제 팬 듀티비</value>
+  </data>
+  <data name="FanCalculatedDuty" xml:space="preserve">
+    <value>계산된 팬 듀티비</value>
+  </data>
+  <data name="FanRequestedDuty" xml:space="preserve">
+    <value>요청된 팬 듀티비</value>
+  </data>
+  <data name="ZeroFanMode" xml:space="preserve">
+    <value>팬 정지 모드</value>
+  </data>
+  <data name="FanModeCode" xml:space="preserve">
+    <value>팬 모드 코드</value>
+  </data>
+  <data name="SafeguardConnectorStatusCode" xml:space="preserve">
+    <value>커넥터 {0}의 GPU Safeguard+ 상태 코드</value>
+  </data>
+  <data name="OvercurrentFaultName" xml:space="preserve">
+    <value>과전류 오류({0})</value>
+  </data>
+  <data name="FanFailure" xml:space="preserve">
+    <value>팬 고장</value>
+  </data>
+  <data name="ConnectorPinOvercurrent" xml:space="preserve">
+    <value>+12V-2x6 커넥터 {0}의 핀 {1} 과전류</value>
+  </data>
+</root>

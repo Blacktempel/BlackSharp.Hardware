@@ -1,0 +1,258 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CategoryAdapter" xml:space="preserve">
+    <value>アダプター</value>
+  </data>
+  <data name="CategoryAddressing" xml:space="preserve">
+    <value>アドレス指定</value>
+  </data>
+  <data name="CategoryConnection" xml:space="preserve">
+    <value>接続</value>
+  </data>
+  <data name="CategoryWireless" xml:space="preserve">
+    <value>ワイヤレス</value>
+  </data>
+  <data name="AddressSingular" xml:space="preserve">
+    <value>住所</value>
+  </data>
+  <data name="AddressPlural" xml:space="preserve">
+    <value>住所</value>
+  </data>
+  <data name="BusAddress" xml:space="preserve">
+    <value>バスアドレス</value>
+  </data>
+  <data name="CurrentReceiveLinkSpeed" xml:space="preserve">
+    <value>現在の受信リンク速度</value>
+  </data>
+  <data name="CurrentTransmitLinkSpeed" xml:space="preserve">
+    <value>現在の送信リンク速度</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>説明</value>
+  </data>
+  <data name="DescriptorSingular" xml:space="preserve">
+    <value>記述子</value>
+  </data>
+  <data name="DescriptorPlural" xml:space="preserve">
+    <value>記述子</value>
+  </data>
+  <data name="DeviceID" xml:space="preserve">
+    <value>デバイスID</value>
+  </data>
+  <data name="DHCPEnabled" xml:space="preserve">
+    <value>DHCP を有効にする</value>
+  </data>
+  <data name="DHCPServerAddresses" xml:space="preserve">
+    <value>DHCPサーバーアドレス</value>
+  </data>
+  <data name="DNSAddresses" xml:space="preserve">
+    <value>DNSアドレス</value>
+  </data>
+  <data name="DNSEnabled" xml:space="preserve">
+    <value>DNSが有効になっています</value>
+  </data>
+  <data name="DNSSuffix" xml:space="preserve">
+    <value>DNSサフィックス</value>
+  </data>
+  <data name="Driver" xml:space="preserve">
+    <value>ドライバー</value>
+  </data>
+  <data name="DriverDate" xml:space="preserve">
+    <value>ドライバーの日付</value>
+  </data>
+  <data name="DriverVersion" xml:space="preserve">
+    <value>ドライバーのバージョン</value>
+  </data>
+  <data name="DynamicDNSEnabled" xml:space="preserve">
+    <value>ダイナミックDNSの有効化</value>
+  </data>
+  <data name="GatewayAddresses" xml:space="preserve">
+    <value>ゲートウェイアドレス</value>
+  </data>
+  <data name="HiddenOrFilterInterface" xml:space="preserve">
+    <value>非表示またはフィルターインターフェイス</value>
+  </data>
+  <data name="InterfaceID" xml:space="preserve">
+    <value>インターフェースID</value>
+  </data>
+  <data name="InterfaceType" xml:space="preserve">
+    <value>インターフェースの種類</value>
+  </data>
+  <data name="IPAddresses" xml:space="preserve">
+    <value>IPアドレス</value>
+  </data>
+  <data name="IPv4Supported" xml:space="preserve">
+    <value>IPv4対応</value>
+  </data>
+  <data name="IPv6Supported" xml:space="preserve">
+    <value>IPv6対応</value>
+  </data>
+  <data name="MACAddresses" xml:space="preserve">
+    <value>MACアドレス</value>
+  </data>
+  <data name="MaximumLinkSpeed" xml:space="preserve">
+    <value>最大リンク速度</value>
+  </data>
+  <data name="MTU" xml:space="preserve">
+    <value>MTU</value>
+  </data>
+  <data name="MulticastSupported" xml:space="preserve">
+    <value>マルチキャスト対応</value>
+  </data>
+  <data name="NetworkNameSSID" xml:space="preserve">
+    <value>ネットワーク名(SSID)</value>
+  </data>
+  <data name="OperationalStatus" xml:space="preserve">
+    <value>稼働状況</value>
+  </data>
+  <data name="PnPDeviceID" xml:space="preserve">
+    <value>PnP デバイス ID</value>
+  </data>
+  <data name="ReceiveBufferSize" xml:space="preserve">
+    <value>受信バッファサイズ</value>
+  </data>
+  <data name="ReceiveOnly" xml:space="preserve">
+    <value>受信のみ</value>
+  </data>
+  <data name="SignalQuality" xml:space="preserve">
+    <value>信号品質</value>
+  </data>
+  <data name="SubsystemDeviceID" xml:space="preserve">
+    <value>サブシステムデバイスID</value>
+  </data>
+  <data name="SubsystemVendorID" xml:space="preserve">
+    <value>サブシステムのベンダーID</value>
+  </data>
+  <data name="TransmitBufferSize" xml:space="preserve">
+    <value>送信バッファサイズ</value>
+  </data>
+  <data name="Unavailable" xml:space="preserve">
+    <value>利用不可</value>
+  </data>
+  <data name="ValueSingular" xml:space="preserve">
+    <value>値</value>
+  </data>
+  <data name="ValuePlural" xml:space="preserve">
+    <value>価値観</value>
+  </data>
+  <data name="VendorID" xml:space="preserve">
+    <value>ベンダーID</value>
+  </data>
+  <data name="VirtualInterface" xml:space="preserve">
+    <value>仮想インターフェース</value>
+  </data>
+  <data name="InterfaceTypeAsymmetricDSL" xml:space="preserve">
+    <value>非対称 DSL</value>
+  </data>
+  <data name="InterfaceTypeATM" xml:space="preserve">
+    <value>ATM</value>
+  </data>
+  <data name="InterfaceTypeBasicISDN" xml:space="preserve">
+    <value>基本的な ISDN</value>
+  </data>
+  <data name="InterfaceTypeEthernet" xml:space="preserve">
+    <value>イーサネット</value>
+  </data>
+  <data name="InterfaceTypeEthernet3Megabit" xml:space="preserve">
+    <value>3Mビットイーサネット</value>
+  </data>
+  <data name="InterfaceTypeFastEthernetFX" xml:space="preserve">
+    <value>ファストイーサネットFX</value>
+  </data>
+  <data name="InterfaceTypeFastEthernetT" xml:space="preserve">
+    <value>ファストイーサネットT</value>
+  </data>
+  <data name="InterfaceTypeFDDI" xml:space="preserve">
+    <value>FDDI</value>
+  </data>
+  <data name="InterfaceTypeGenericModem" xml:space="preserve">
+    <value>汎用モデム</value>
+  </data>
+  <data name="InterfaceTypeGigabitEthernet" xml:space="preserve">
+    <value>ギガビットイーサネット</value>
+  </data>
+  <data name="InterfaceTypeHighPerformanceSerialBus" xml:space="preserve">
+    <value>高性能シリアルバス</value>
+  </data>
+  <data name="InterfaceTypeIPOverATM" xml:space="preserve">
+    <value>IP over ATM</value>
+  </data>
+  <data name="InterfaceTypeISDN" xml:space="preserve">
+    <value>ISDN</value>
+  </data>
+  <data name="InterfaceTypeLoopback" xml:space="preserve">
+    <value>ループバック</value>
+  </data>
+  <data name="InterfaceTypeMultiRateSymmetricDSL" xml:space="preserve">
+    <value>マルチレート対称 DSL</value>
+  </data>
+  <data name="InterfaceTypePPP" xml:space="preserve">
+    <value>PPP</value>
+  </data>
+  <data name="InterfaceTypePrimaryISDN" xml:space="preserve">
+    <value>プライマリ ISDN</value>
+  </data>
+  <data name="InterfaceTypeRateAdaptDSL" xml:space="preserve">
+    <value>レートアダプティブ DSL</value>
+  </data>
+  <data name="InterfaceTypeSLIP" xml:space="preserve">
+    <value>スリップ</value>
+  </data>
+  <data name="InterfaceTypeSymmetricDSL" xml:space="preserve">
+    <value>対称DSL</value>
+  </data>
+  <data name="InterfaceTypeTokenRing" xml:space="preserve">
+    <value>トークンリング</value>
+  </data>
+  <data name="InterfaceTypeTunnel" xml:space="preserve">
+    <value>トンネル</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>不明</value>
+  </data>
+  <data name="InterfaceTypeVeryHighSpeedDSL" xml:space="preserve">
+    <value>超高速DSL</value>
+  </data>
+  <data name="InterfaceTypeWireless80211" xml:space="preserve">
+    <value>ワイヤレス 802.11</value>
+  </data>
+  <data name="InterfaceTypeWMAN" xml:space="preserve">
+    <value>女性</value>
+  </data>
+  <data name="InterfaceTypeWWANPP" xml:space="preserve">
+    <value>WWANPP</value>
+  </data>
+  <data name="InterfaceTypeWWANPP2" xml:space="preserve">
+    <value>WWANPP2</value>
+  </data>
+  <data name="OperationalStatusDormant" xml:space="preserve">
+    <value>休眠中</value>
+  </data>
+  <data name="OperationalStatusDown" xml:space="preserve">
+    <value>ダウン</value>
+  </data>
+  <data name="OperationalStatusLowerLayerDown" xml:space="preserve">
+    <value>下層下</value>
+  </data>
+  <data name="OperationalStatusNotPresent" xml:space="preserve">
+    <value>存在しません</value>
+  </data>
+  <data name="OperationalStatusTesting" xml:space="preserve">
+    <value>テスト</value>
+  </data>
+  <data name="OperationalStatusUp" xml:space="preserve">
+    <value>上へ</value>
+  </data>
+</root>

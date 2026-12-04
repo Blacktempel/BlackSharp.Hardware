@@ -1,0 +1,1422 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActiveProfile" xml:space="preserve">
+    <value>Активный профиль</value>
+  </data>
+  <data name="AirVolume" xml:space="preserve">
+    <value>Объем воздуха</value>
+  </data>
+  <data name="AlarmBuffer1" xml:space="preserve">
+    <value>Буфер сигналов тревоги 1</value>
+  </data>
+  <data name="AlarmBuffer2" xml:space="preserve">
+    <value>Буфер сигналов тревоги 2</value>
+  </data>
+  <data name="AlarmLevel" xml:space="preserve">
+    <value>Уровень тревоги</value>
+  </data>
+  <data name="AlarmState1" xml:space="preserve">
+    <value>Состояние тревоги 1</value>
+  </data>
+  <data name="AlarmState2" xml:space="preserve">
+    <value>Состояние тревоги 2</value>
+  </data>
+  <data name="AlarmTimer" xml:space="preserve">
+    <value>Таймер будильника</value>
+  </data>
+  <data name="AmbientTemperature" xml:space="preserve">
+    <value>Температура окружающей среды</value>
+  </data>
+  <data name="AtxPowerTotal" xml:space="preserve">
+    <value>Общая мощность ATX</value>
+  </data>
+  <data name="AverageActiveCores" xml:space="preserve">
+    <value>Среднее количество активных ядер</value>
+  </data>
+  <data name="AverageEffectiveClock" xml:space="preserve">
+    <value>Средняя эффективная тактовая частота</value>
+  </data>
+  <data name="AverageInputVoltage" xml:space="preserve">
+    <value>Среднее входное напряжение</value>
+  </data>
+  <data name="AveragePinVoltage" xml:space="preserve">
+    <value>Среднее напряжение на выводе</value>
+  </data>
+  <data name="BalanceCurrentLimit" xml:space="preserve">
+    <value>Ограничение тока баланса</value>
+  </data>
+  <data name="BalancePowerLimit" xml:space="preserve">
+    <value>Предел балансовой мощности</value>
+  </data>
+  <data name="BatteryTemperature" xml:space="preserve">
+    <value>Температура батареи</value>
+  </data>
+  <data name="BusClock" xml:space="preserve">
+    <value>Автобусные часы</value>
+  </data>
+  <data name="Channel" xml:space="preserve">
+    <value>Канал</value>
+  </data>
+  <data name="ChargeCurrent" xml:space="preserve">
+    <value>Ток заряда</value>
+  </data>
+  <data name="ChargeDischargeCurrent" xml:space="preserve">
+    <value>Ток заряда/разряда</value>
+  </data>
+  <data name="ChargeDischargeRate" xml:space="preserve">
+    <value>Скорость зарядки/разрядки</value>
+  </data>
+  <data name="ChargeLevel" xml:space="preserve">
+    <value>Уровень заряда</value>
+  </data>
+  <data name="ChargeLevelEstimated" xml:space="preserve">
+    <value>Уровень заряда (оценка)</value>
+  </data>
+  <data name="ChargeRate" xml:space="preserve">
+    <value>Ставка заряда</value>
+  </data>
+  <data name="DischargeCurrent" xml:space="preserve">
+    <value>Ток разряда</value>
+  </data>
+  <data name="DischargeRate" xml:space="preserve">
+    <value>Скорость разряда</value>
+  </data>
+  <data name="ChipTemperature" xml:space="preserve">
+    <value>Температура чипа</value>
+  </data>
+  <data name="Clock" xml:space="preserve">
+    <value>Часы</value>
+  </data>
+  <data name="Conductivity" xml:space="preserve">
+    <value>Проводимость</value>
+  </data>
+  <data name="ConfigurationVersion" xml:space="preserve">
+    <value>Версия конфигурации</value>
+  </data>
+  <data name="ConnectorInputTemperature" xml:space="preserve">
+    <value>Входная температура разъема</value>
+  </data>
+  <data name="ConnectorOutputTemperature" xml:space="preserve">
+    <value>Выходная температура разъема</value>
+  </data>
+  <data name="ControlMode" xml:space="preserve">
+    <value>Режим управления</value>
+  </data>
+  <data name="Core" xml:space="preserve">
+    <value>Ядро</value>
+  </data>
+  <data name="CoreC3ResidencyNumber" xml:space="preserve">
+    <value>Базовая резиденция {0} C3</value>
+  </data>
+  <data name="CoreC6ResidencyNumber" xml:space="preserve">
+    <value>Базовая резиденция {0} C6</value>
+  </data>
+  <data name="CoreC7ResidencyNumber" xml:space="preserve">
+    <value>Базовая резиденция {0} C7</value>
+  </data>
+  <data name="CoreClockNumber" xml:space="preserve">
+    <value>Базовая частота {0}</value>
+  </data>
+  <data name="CoreCriticalTemperatureNumber" xml:space="preserve">
+    <value>Критическая температура ядра {0}</value>
+  </data>
+  <data name="CoreDistanceToTjMaxNumber" xml:space="preserve">
+    <value>Ядро {0} Расстояние до TjMAX</value>
+  </data>
+  <data name="CoreEffectiveClockNumber" xml:space="preserve">
+    <value>Эффективная тактовая частота ядра {0}</value>
+  </data>
+  <data name="CoreEnergyNumber" xml:space="preserve">
+    <value>Основная {0} Энергия</value>
+  </data>
+  <data name="CoreMax" xml:space="preserve">
+    <value>Ядро Макс</value>
+  </data>
+  <data name="CoreNumber" xml:space="preserve">
+    <value>Ядро {0}</value>
+  </data>
+  <data name="CorePowerLimitExceededNumber" xml:space="preserve">
+    <value>Превышен предел мощности ядра {0}</value>
+  </data>
+  <data name="CorePowerNumber" xml:space="preserve">
+    <value>Основная мощность {0}</value>
+  </data>
+  <data name="CoreRatioNumber" xml:space="preserve">
+    <value>Базовый коэффициент {0}</value>
+  </data>
+  <data name="CoreThermalThrottlingNumber" xml:space="preserve">
+    <value>Тепловое регулирование ядра {0}</value>
+  </data>
+  <data name="CoreUsageNumber" xml:space="preserve">
+    <value>Основное использование {0}</value>
+  </data>
+  <data name="CoreVoltageNumber" xml:space="preserve">
+    <value>Напряжение ядра {0}</value>
+  </data>
+  <data name="Counter" xml:space="preserve">
+    <value>Счетчик</value>
+  </data>
+  <data name="CpuCcd" xml:space="preserve">
+    <value>ПЗС-матрица процессора</value>
+  </data>
+  <data name="CpuCcdTdieNumber" xml:space="preserve">
+    <value>CCD ЦП{0} (Tdie)</value>
+  </data>
+  <data name="CpuCoresEnergy" xml:space="preserve">
+    <value>Энергия ядер процессора</value>
+  </data>
+  <data name="CpuCoresPower" xml:space="preserve">
+    <value>Мощность процессорных ядер</value>
+  </data>
+  <data name="CpuDpcUsage" xml:space="preserve">
+    <value>Использование ЦП ЦОД</value>
+  </data>
+  <data name="CpuGraphicsEnergy" xml:space="preserve">
+    <value>Энергия графического процессора</value>
+  </data>
+  <data name="CpuInterruptUsage" xml:space="preserve">
+    <value>Использование прерываний ЦП</value>
+  </data>
+  <data name="CpuKernelUsage" xml:space="preserve">
+    <value>Использование ядра ЦП</value>
+  </data>
+  <data name="CpuPackage" xml:space="preserve">
+    <value>Пакет ЦП</value>
+  </data>
+  <data name="CpuPackageDistanceToTemperatureTarget" xml:space="preserve">
+    <value>Расстояние корпуса ЦП до целевой температуры</value>
+  </data>
+  <data name="CpuPackageEnergy" xml:space="preserve">
+    <value>Энергия пакета процессора</value>
+  </data>
+  <data name="CpuPackagePower" xml:space="preserve">
+    <value>Мощность процессорного пакета</value>
+  </data>
+  <data name="CpuPackagePowerLimit1" xml:space="preserve">
+    <value>Ограничение мощности пакета ЦП 1</value>
+  </data>
+  <data name="CpuPackagePowerLimit2" xml:space="preserve">
+    <value>Ограничение мощности пакета ЦП 2</value>
+  </data>
+  <data name="CpuPower" xml:space="preserve">
+    <value>Мощность процессора</value>
+  </data>
+  <data name="CpuTctl" xml:space="preserve">
+    <value>ЦП (Tctl)</value>
+  </data>
+  <data name="CpuTctlTdie" xml:space="preserve">
+    <value>ЦП (Tctl/Tdie)</value>
+  </data>
+  <data name="CpuTdie" xml:space="preserve">
+    <value>ЦП (Tdie)</value>
+  </data>
+  <data name="CpuUserUsage" xml:space="preserve">
+    <value>Использование процессора пользователем</value>
+  </data>
+  <data name="CriticalTemperature" xml:space="preserve">
+    <value>Критическая температура</value>
+  </data>
+  <data name="Current" xml:space="preserve">
+    <value>Текущий</value>
+  </data>
+  <data name="CurrentDeviation" xml:space="preserve">
+    <value>Текущее отклонение</value>
+  </data>
+  <data name="DataDownloaded" xml:space="preserve">
+    <value>Данные скачаны</value>
+  </data>
+  <data name="DataUploaded" xml:space="preserve">
+    <value>Данные отправлены</value>
+  </data>
+  <data name="DedicatedMemoryUsed" xml:space="preserve">
+    <value>Используемая выделенная память</value>
+  </data>
+  <data name="DegradationLevel" xml:space="preserve">
+    <value>Уровень деградации</value>
+  </data>
+  <data name="DesignedCapacity" xml:space="preserve">
+    <value>Проектная мощность</value>
+  </data>
+  <data name="Dimm" xml:space="preserve">
+    <value>DIMM</value>
+  </data>
+  <data name="DimmNumber" xml:space="preserve">
+    <value>DIMM №{0}</value>
+  </data>
+  <data name="DownloadSpeed" xml:space="preserve">
+    <value>Скорость скачивания</value>
+  </data>
+  <data name="DownloadUtilization" xml:space="preserve">
+    <value>Скачать Использование</value>
+  </data>
+  <data name="Efficiency" xml:space="preserve">
+    <value>Эффективность</value>
+  </data>
+  <data name="Energy" xml:space="preserve">
+    <value>Энергия</value>
+  </data>
+  <data name="EpsPowerTotal" xml:space="preserve">
+    <value>Суммарная мощность ЭПС</value>
+  </data>
+  <data name="EstimatedInputPower" xml:space="preserve">
+    <value>Расчетная входная мощность</value>
+  </data>
+  <data name="Ext1" xml:space="preserve">
+    <value>Ext1</value>
+  </data>
+  <data name="Ext2" xml:space="preserve">
+    <value>Ext2</value>
+  </data>
+  <data name="ExternalTemperature" xml:space="preserve">
+    <value>Внешняя температура</value>
+  </data>
+  <data name="ExternalTemperatureAlarm" xml:space="preserve">
+    <value>Внешняя сигнализация температуры</value>
+  </data>
+  <data name="Fan" xml:space="preserve">
+    <value>Вентилятор</value>
+  </data>
+  <data name="FanDuty" xml:space="preserve">
+    <value>Обязанность фаната</value>
+  </data>
+  <data name="Fans" xml:space="preserve">
+    <value>Фанаты</value>
+  </data>
+  <data name="FlowAlarm" xml:space="preserve">
+    <value>Сигнализация потока</value>
+  </data>
+  <data name="FreeSpace" xml:space="preserve">
+    <value>Свободное пространство</value>
+  </data>
+  <data name="FullyChargedCapacity" xml:space="preserve">
+    <value>Полностью заряженная емкость</value>
+  </data>
+  <data name="GearMode" xml:space="preserve">
+    <value>Режим передач</value>
+  </data>
+  <data name="Gpu12VHPWRConnectorTotalPower" xml:space="preserve">
+    <value>Разъем графического процессора 12VHPWR, общая мощность</value>
+  </data>
+  <data name="Gpu12VHPWRPinCurrentNumber" xml:space="preserve">
+    <value>Вывод графического процессора 12VHPWR {0} Ток</value>
+  </data>
+  <data name="Gpu12VHPWRPinPowerNumber" xml:space="preserve">
+    <value>Вывод графического процессора 12VHPWR {0} Питание</value>
+  </data>
+  <data name="Gpu12VHPWRPinVoltageNumber" xml:space="preserve">
+    <value>Напряжение на выводе {0} графического процессора 12VHPWR</value>
+  </data>
+  <data name="Gpu3DLoad" xml:space="preserve">
+    <value>3D-загрузка графического процессора</value>
+  </data>
+  <data name="GpuBoard" xml:space="preserve">
+    <value>Плата графического процессора</value>
+  </data>
+  <data name="GpuBoardInputCurrent" xml:space="preserve">
+    <value>Входной ток платы GPU</value>
+  </data>
+  <data name="GpuBoardPowerNumber" xml:space="preserve">
+    <value>Мощность платы GPU {0}</value>
+  </data>
+  <data name="GpuComputeLoad" xml:space="preserve">
+    <value>Вычислительная нагрузка графического процессора</value>
+  </data>
+  <data name="GpuCoolerCoolant" xml:space="preserve">
+    <value>Охлаждающая жидкость для кулера графического процессора</value>
+  </data>
+  <data name="GpuCopyLoad" xml:space="preserve">
+    <value>Загрузка копирования графического процессора</value>
+  </data>
+  <data name="GpuCore" xml:space="preserve">
+    <value>Ядро графического процессора</value>
+  </data>
+  <data name="GpuCoreLoad" xml:space="preserve">
+    <value>Загрузка ядра графического процессора</value>
+  </data>
+  <data name="GpuCoreVID" xml:space="preserve">
+    <value>VID ядра графического процессора</value>
+  </data>
+  <data name="GpuDispIOTemperature" xml:space="preserve">
+    <value>GPU TS0 (DispIO)</value>
+  </data>
+  <data name="GpuFan" xml:space="preserve">
+    <value>Вентилятор графического процессора</value>
+  </data>
+  <data name="GpuFanDuty" xml:space="preserve">
+    <value>Обязанность вентилятора графического процессора</value>
+  </data>
+  <data name="GpuFanDutyNumber" xml:space="preserve">
+    <value>Вентилятор графического процессора {0} Обязанность</value>
+  </data>
+  <data name="GpuFanNumber" xml:space="preserve">
+    <value>Вентилятор графического процессора {0}</value>
+  </data>
+  <data name="GpuGTUsage" xml:space="preserve">
+    <value>Загрузка GT графического процессора</value>
+  </data>
+  <data name="GpuHotSpot" xml:space="preserve">
+    <value>Горячая точка графического процессора</value>
+  </data>
+  <data name="GpuHotSpotSensorNumber" xml:space="preserve">
+    <value>Датчик горячих точек графического процессора {0}</value>
+  </data>
+  <data name="GpuLiquid" xml:space="preserve">
+    <value>Жидкость для графического процессора</value>
+  </data>
+  <data name="GpuMediaEngineLoad" xml:space="preserve">
+    <value>Мультимедийный блок ГП</value>
+  </data>
+  <data name="GpuMemory" xml:space="preserve">
+    <value>Память графического процессора</value>
+  </data>
+  <data name="GpuMemoryJunction" xml:space="preserve">
+    <value>Температура перехода памяти GPU</value>
+  </data>
+  <data name="GpuMemoryBandwidth" xml:space="preserve">
+    <value>Пропускная способность памяти графического процессора</value>
+  </data>
+  <data name="GpuMemoryLoad" xml:space="preserve">
+    <value>Загрузка памяти графического процессора</value>
+  </data>
+  <data name="GpuMemoryRead" xml:space="preserve">
+    <value>Чтение памяти графического процессора</value>
+  </data>
+  <data name="GpuMemoryWrite" xml:space="preserve">
+    <value>Запись в память графического процессора</value>
+  </data>
+  <data name="GpuMemoryChipBackTemperature" xml:space="preserve">
+    <value>Температура памяти GPU {0} (обратная сторона)</value>
+  </data>
+  <data name="GpuMemoryChipTemperature" xml:space="preserve">
+    <value>Температура памяти GPU {0}</value>
+  </data>
+  <data name="GpuMemoryTemperatureNumber" xml:space="preserve">
+    <value>Температура памяти GPU № {0}</value>
+  </data>
+  <data name="GpuMeasuredCoreClock" xml:space="preserve">
+    <value>Частота GPU (измеренная)</value>
+  </data>
+  <data name="GpuMeasuredCrossbarClock" xml:space="preserve">
+    <value>Частота Crossbar GPU (измеренная)</value>
+  </data>
+  <data name="GpuMeasuredMemoryClock" xml:space="preserve">
+    <value>Частота памяти GPU (измеренная)</value>
+  </data>
+  <data name="GpuMsvddCurrent" xml:space="preserve">
+    <value>Ток MSVDD GPU</value>
+  </data>
+  <data name="GpuNvvddCurrent" xml:space="preserve">
+    <value>Ток NVVDD GPU</value>
+  </data>
+  <data name="GpuPackage" xml:space="preserve">
+    <value>Пакет графического процессора</value>
+  </data>
+  <data name="GpuPlx" xml:space="preserve">
+    <value>графический процессор PLX</value>
+  </data>
+  <data name="GpuPowerLimit" xml:space="preserve">
+    <value>Лимит мощности GPU (действующий)</value>
+  </data>
+  <data name="GpuPowerLimitDefault" xml:space="preserve">
+    <value>Лимит мощности GPU (по умолчанию)</value>
+  </data>
+  <data name="GpuPowerLimitMaximum" xml:space="preserve">
+    <value>Лимит мощности GPU (максимальный настраиваемый)</value>
+  </data>
+  <data name="GpuPowerPolicyNumber" xml:space="preserve">
+    <value>Политика питания GPU {0}</value>
+  </data>
+  <data name="GpuPowerRailBoard" xml:space="preserve">
+    <value>Плата {0}</value>
+  </data>
+  <data name="GpuPowerRailChannel" xml:space="preserve">
+    <value>{0} (канал {1})</value>
+  </data>
+  <data name="GpuPowerRailConnector" xml:space="preserve">
+    <value>{0}-контактный разъём № {1}</value>
+  </data>
+  <data name="GpuPowerRailCore" xml:space="preserve">
+    <value>Ядро ({0})</value>
+  </data>
+  <data name="GpuPowerRailEstimated" xml:space="preserve">
+    <value>{0} (оценка)</value>
+  </data>
+  <data name="GpuPowerRailHighVoltage" xml:space="preserve">
+    <value>Высокое напряжение {0}</value>
+  </data>
+  <data name="GpuPowerRailInput" xml:space="preserve">
+    <value>ГП {0} — вход: {1}</value>
+  </data>
+  <data name="GpuPowerRailMemory" xml:space="preserve">
+    <value>Память ({0})</value>
+  </data>
+  <data name="GpuPowerRailMiscellaneous" xml:space="preserve">
+    <value>Прочее {0}</value>
+  </data>
+  <data name="GpuPowerRailOutput" xml:space="preserve">
+    <value>ГП {0} — выход: {1}</value>
+  </data>
+  <data name="GpuPowerRailQuantity" xml:space="preserve">
+    <value>ГП {0}: {1}</value>
+  </data>
+  <data name="GpuPowerRailSum" xml:space="preserve">
+    <value>{0} (сумма)</value>
+  </data>
+  <data name="GpuPowerRailTotal" xml:space="preserve">
+    <value>Всего</value>
+  </data>
+  <data name="GpuPowerRailUnknown" xml:space="preserve">
+    <value>Линия питания ГП {0}, канал {1}: {2}</value>
+  </data>
+  <data name="GpuPowerTotal" xml:space="preserve">
+    <value>Общая мощность графического процессора</value>
+  </data>
+  <data name="GpuPsu" xml:space="preserve">
+    <value>Блок питания графического процессора</value>
+  </data>
+  <data name="GpuPsuFanFault" xml:space="preserve">
+    <value>Неисправность вентилятора блока питания графического процессора</value>
+  </data>
+  <data name="GpuPsuVoltageStatus" xml:space="preserve">
+    <value>Состояние напряжения блока питания графического процессора</value>
+  </data>
+  <data name="GpuRepairStatus" xml:space="preserve">
+    <value>Статус ремонта графического процессора</value>
+  </data>
+  <data name="GpuResetReasons" xml:space="preserve">
+    <value>Причины сброса графического процессора</value>
+  </data>
+  <data name="GpuShader" xml:space="preserve">
+    <value>Графический шейдер</value>
+  </data>
+  <data name="GpuSoc" xml:space="preserve">
+    <value>SoC графического процессора</value>
+  </data>
+  <data name="GpuSocVrm" xml:space="preserve">
+    <value>GPU SoC VRM</value>
+  </data>
+  <data name="GpuThermalDiode" xml:space="preserve">
+    <value>Термодиод GPU</value>
+  </data>
+  <data name="GpuThermalLimit" xml:space="preserve">
+    <value>Предел температуры ГП</value>
+  </data>
+  <data name="GpuVideo" xml:space="preserve">
+    <value>Видео графического процессора</value>
+  </data>
+  <data name="GpuVramVrm" xml:space="preserve">
+    <value>Видеопамять графического процессора, ВРМ</value>
+  </data>
+  <data name="GpuVrm" xml:space="preserve">
+    <value>VRM графического процессора</value>
+  </data>
+  <data name="GridNoise" xml:space="preserve">
+    <value>СЕТОЧНЫЙ ШУМ</value>
+  </data>
+  <data name="GtCoresPower" xml:space="preserve">
+    <value>Мощность ядер GT</value>
+  </data>
+  <data name="HotspotTemperature" xml:space="preserve">
+    <value>Температура горячей точки</value>
+  </data>
+  <data name="InfinityFabricClock" xml:space="preserve">
+    <value>Тканевые часы бесконечности (FCLK)</value>
+  </data>
+  <data name="IaCoresPower" xml:space="preserve">
+    <value>Мощность ядер IA</value>
+  </data>
+  <data name="InletTemperature" xml:space="preserve">
+    <value>Температура на входе</value>
+  </data>
+  <data name="InputCurrent" xml:space="preserve">
+    <value>Входной ток</value>
+  </data>
+  <data name="InputPower" xml:space="preserve">
+    <value>Входная мощность</value>
+  </data>
+  <data name="InputVoltage" xml:space="preserve">
+    <value>Входное напряжение</value>
+  </data>
+  <data name="InternalSupplyVoltage" xml:space="preserve">
+    <value>Внутреннее напряжение питания</value>
+  </data>
+  <data name="L3Cache" xml:space="preserve">
+    <value>Кэш L3</value>
+  </data>
+  <data name="L3CachePowerNumber" xml:space="preserve">
+    <value>Кэш L3 {0} Мощность</value>
+  </data>
+  <data name="LeakageIndicator" xml:space="preserve">
+    <value>Индикатор утечки</value>
+  </data>
+  <data name="Liquid" xml:space="preserve">
+    <value>Жидкость</value>
+  </data>
+  <data name="LiquidTemperature" xml:space="preserve">
+    <value>Температура жидкости</value>
+  </data>
+  <data name="Load" xml:space="preserve">
+    <value>Загрузить</value>
+  </data>
+  <data name="MaximumHotspotTemperature" xml:space="preserve">
+    <value>Максимальная температура горячей точки</value>
+  </data>
+  <data name="MaximumLinkSpeed" xml:space="preserve">
+    <value>Максимальная скорость соединения</value>
+  </data>
+  <data name="MaximumTotalCurrent" xml:space="preserve">
+    <value>Максимальный общий ток</value>
+  </data>
+  <data name="MaximumTotalPower" xml:space="preserve">
+    <value>Максимальная общая мощность</value>
+  </data>
+  <data name="MemoryClock" xml:space="preserve">
+    <value>Текущая частота системной памяти (MCLK)</value>
+  </data>
+  <data name="MemoryController" xml:space="preserve">
+    <value>Контроллер памяти</value>
+  </data>
+  <data name="MemoryControllerClock" xml:space="preserve">
+    <value>Часы контроллера памяти (UCLK)</value>
+  </data>
+  <data name="MemoryControllerRatio" xml:space="preserve">
+    <value>Коэффициент UCLK</value>
+  </data>
+  <data name="MemoryControllerReferenceClock" xml:space="preserve">
+    <value>Опорная частота контроллера памяти</value>
+  </data>
+  <data name="MemoryEffectiveClock" xml:space="preserve">
+    <value>Текущая эффективная частота системной памяти</value>
+  </data>
+  <data name="MemoryEnergy" xml:space="preserve">
+    <value>Энергия памяти</value>
+  </data>
+  <data name="MemoryRatio" xml:space="preserve">
+    <value>Коэффициент MCLK</value>
+  </data>
+  <data name="MemoryReferenceClock" xml:space="preserve">
+    <value>Текущая опорная частота системной памяти</value>
+  </data>
+  <data name="NetworkUtilization" xml:space="preserve">
+    <value>Использование сети</value>
+  </data>
+  <data name="NominalClock" xml:space="preserve">
+    <value>Номинальные часы</value>
+  </data>
+  <data name="OutputPower" xml:space="preserve">
+    <value>Выходная мощность</value>
+  </data>
+  <data name="OutputQueueLength" xml:space="preserve">
+    <value>Длина очереди вывода</value>
+  </data>
+  <data name="PackageRingCriticalTemperature" xml:space="preserve">
+    <value>Критическая температура корпуса/кольца</value>
+  </data>
+  <data name="PackageRingPowerLimitExceeded" xml:space="preserve">
+    <value>Превышен предел мощности пакета/кольца</value>
+  </data>
+  <data name="PackageRingThermalThrottling" xml:space="preserve">
+    <value>Тепловое дросселирование корпуса/кольца</value>
+  </data>
+  <data name="PacketsReceived" xml:space="preserve">
+    <value>Получено пакетов</value>
+  </data>
+  <data name="PacketsSent" xml:space="preserve">
+    <value>Пакеты отправлены</value>
+  </data>
+  <data name="Pcb1Temperature" xml:space="preserve">
+    <value>Температура печатной платы 1</value>
+  </data>
+  <data name="Pcb2Temperature" xml:space="preserve">
+    <value>Температура печатной платы 2</value>
+  </data>
+  <data name="PcbHotspotTemperature" xml:space="preserve">
+    <value>Температура горячей точки печатной платы</value>
+  </data>
+  <data name="PcieConnectorPowerTotal" xml:space="preserve">
+    <value>Общая мощность разъема PCIe</value>
+  </data>
+  <data name="PcieLinkBandwidth" xml:space="preserve">
+    <value>Пропускная способность канала PCIe</value>
+  </data>
+  <data name="PcieLinkStatus" xml:space="preserve">
+    <value>Статус канала PCIe</value>
+  </data>
+  <data name="PcieLinkWidth" xml:space="preserve">
+    <value>Ширина канала PCIe</value>
+  </data>
+  <data name="PcieRx" xml:space="preserve">
+    <value>PCIe прием</value>
+  </data>
+  <data name="PcieSlotPowerTotal" xml:space="preserve">
+    <value>Общая мощность слота PCIe</value>
+  </data>
+  <data name="PcieTx" xml:space="preserve">
+    <value>PCIe-TX</value>
+  </data>
+  <data name="PhysicalFree" xml:space="preserve">
+    <value>Физическая память свободна</value>
+  </data>
+  <data name="PhysicalLoad" xml:space="preserve">
+    <value>Загрузка физической памяти</value>
+  </data>
+  <data name="PhysicalTotal" xml:space="preserve">
+    <value>Общая физическая память</value>
+  </data>
+  <data name="PhysicalUsed" xml:space="preserve">
+    <value>Используемая физическая память</value>
+  </data>
+  <data name="Pin" xml:space="preserve">
+    <value>Пин-код</value>
+  </data>
+  <data name="PlatformEnergy" xml:space="preserve">
+    <value>Платформа Энергия</value>
+  </data>
+  <data name="PositiveVoltage12" xml:space="preserve">
+    <value>+12В</value>
+  </data>
+  <data name="PositiveVoltage3Point3" xml:space="preserve">
+    <value>+3,3 В</value>
+  </data>
+  <data name="PositiveVoltage5" xml:space="preserve">
+    <value>+5В</value>
+  </data>
+  <data name="Power" xml:space="preserve">
+    <value>Мощность</value>
+  </data>
+  <data name="PowerCapability" xml:space="preserve">
+    <value>Мощностные возможности</value>
+  </data>
+  <data name="PowerLimitExceeded" xml:space="preserve">
+    <value>Превышен лимит мощности</value>
+  </data>
+  <data name="Pressure" xml:space="preserve">
+    <value>Давление</value>
+  </data>
+  <data name="PressureLeakRate1" xml:space="preserve">
+    <value>Скорость утечки давления 1</value>
+  </data>
+  <data name="PressureLeakRate2" xml:space="preserve">
+    <value>Скорость утечки давления 2</value>
+  </data>
+  <data name="Pump" xml:space="preserve">
+    <value>Насос</value>
+  </data>
+  <data name="PumpFrequency" xml:space="preserve">
+    <value>Частота насоса</value>
+  </data>
+  <data name="PumpMaxFrequency" xml:space="preserve">
+    <value>Максимальная частота насоса</value>
+  </data>
+  <data name="PumpPressure" xml:space="preserve">
+    <value>Давление насоса</value>
+  </data>
+  <data name="ReceiveDiscards" xml:space="preserve">
+    <value>Получить сброс</value>
+  </data>
+  <data name="ReceiveErrors" xml:space="preserve">
+    <value>Получение ошибок</value>
+  </data>
+  <data name="ReceiveLinkSpeed" xml:space="preserve">
+    <value>Скорость получения соединения</value>
+  </data>
+  <data name="RemainingCapacity" xml:space="preserve">
+    <value>Оставшаяся емкость</value>
+  </data>
+  <data name="RemainingLife" xml:space="preserve">
+    <value>Оставшаяся жизнь</value>
+  </data>
+  <data name="RemainingTimeEstimated" xml:space="preserve">
+    <value>Оставшееся время (расчетное)</value>
+  </data>
+  <data name="Runtime" xml:space="preserve">
+    <value>Время выполнения</value>
+  </data>
+  <data name="SensorMode" xml:space="preserve">
+    <value>Режим датчика</value>
+  </data>
+  <data name="SettingsChanged" xml:space="preserve">
+    <value>Настройки изменены</value>
+  </data>
+  <data name="SharedMemoryUsed" xml:space="preserve">
+    <value>Используемая общая память</value>
+  </data>
+  <data name="SupplyVoltage" xml:space="preserve">
+    <value>Напряжение питания</value>
+  </data>
+  <data name="StorageDevice" xml:space="preserve">
+    <value>Устройство хранения данных</value>
+  </data>
+  <data name="SystemPowerTotal" xml:space="preserve">
+    <value>Общая мощность системы</value>
+  </data>
+  <data name="Temperature" xml:space="preserve">
+    <value>Температура</value>
+  </data>
+  <data name="TemperatureIn" xml:space="preserve">
+    <value>Температура на входе</value>
+  </data>
+  <data name="TemperatureOut" xml:space="preserve">
+    <value>Температура на выходе</value>
+  </data>
+  <data name="TemperatureSensor1" xml:space="preserve">
+    <value>Датчик температуры 1</value>
+  </data>
+  <data name="TemperatureSensor2" xml:space="preserve">
+    <value>Датчик температуры 2</value>
+  </data>
+  <data name="ThermalThrottling" xml:space="preserve">
+    <value>Термическое регулирование</value>
+  </data>
+  <data name="ThreadDpcUsageNumber" xml:space="preserve">
+    <value>Тема {0} Использование DPC</value>
+  </data>
+  <data name="ThreadInterruptUsageNumber" xml:space="preserve">
+    <value>Использование прерываний потока {0}</value>
+  </data>
+  <data name="ThreadKernelUsageNumber" xml:space="preserve">
+    <value>Тема {0} Использование ядра</value>
+  </data>
+  <data name="ThreadUsageNumber" xml:space="preserve">
+    <value>Использование темы {0}</value>
+  </data>
+  <data name="ThreadUserUsageNumber" xml:space="preserve">
+    <value>Использование потоком {0} в пользовательском режиме</value>
+  </data>
+  <data name="TotalCpuUsage" xml:space="preserve">
+    <value>Общая загрузка ЦП</value>
+  </data>
+  <data name="TotalCurrent" xml:space="preserve">
+    <value>Общий ток</value>
+  </data>
+  <data name="TotalDramPower" xml:space="preserve">
+    <value>Общая мощность DRAM</value>
+  </data>
+  <data name="TotalHostReads" xml:space="preserve">
+    <value>Всего операций чтения с хоста</value>
+  </data>
+  <data name="TotalHostWrites" xml:space="preserve">
+    <value>Всего записей хоста</value>
+  </data>
+  <data name="TotalPower" xml:space="preserve">
+    <value>Общая мощность</value>
+  </data>
+  <data name="TotalPowerLoss" xml:space="preserve">
+    <value>Общая потеря мощности</value>
+  </data>
+  <data name="TotalSystemPower" xml:space="preserve">
+    <value>Общая мощность системы</value>
+  </data>
+  <data name="TotalVolume" xml:space="preserve">
+    <value>Общий объем</value>
+  </data>
+  <data name="TransmitDiscards" xml:space="preserve">
+    <value>Передача сброса</value>
+  </data>
+  <data name="TransmitErrors" xml:space="preserve">
+    <value>Ошибки передачи</value>
+  </data>
+  <data name="TransmitLinkSpeed" xml:space="preserve">
+    <value>Скорость передачи данных</value>
+  </data>
+  <data name="UncoreClock" xml:space="preserve">
+    <value>Uncore Часы</value>
+  </data>
+  <data name="UnknownProtocolPackets" xml:space="preserve">
+    <value>Пакеты неизвестного протокола</value>
+  </data>
+  <data name="UploadSpeed" xml:space="preserve">
+    <value>Скорость отправки</value>
+  </data>
+  <data name="UploadUtilization" xml:space="preserve">
+    <value>Загрузить использование</value>
+  </data>
+  <data name="VideoDecodeLoad" xml:space="preserve">
+    <value>Загрузка декодирования видео</value>
+  </data>
+  <data name="VideoEncodeLoad" xml:space="preserve">
+    <value>Загрузка кодирования видео</value>
+  </data>
+  <data name="VirtualFree" xml:space="preserve">
+    <value>Виртуальная память бесплатно</value>
+  </data>
+  <data name="VirtualLoad" xml:space="preserve">
+    <value>Загрузка виртуальной памяти</value>
+  </data>
+  <data name="VirtualTotal" xml:space="preserve">
+    <value>Всего виртуальной памяти</value>
+  </data>
+  <data name="VirtualUsed" xml:space="preserve">
+    <value>Используемая виртуальная память</value>
+  </data>
+  <data name="Voltage" xml:space="preserve">
+    <value>Напряжение</value>
+  </data>
+  <data name="Voltage12Current" xml:space="preserve">
+    <value>Ток 12 В</value>
+  </data>
+  <data name="Voltage12Power" xml:space="preserve">
+    <value>Мощность 12 В</value>
+  </data>
+  <data name="Voltage3Point3Current" xml:space="preserve">
+    <value>Ток 3,3 В</value>
+  </data>
+  <data name="Voltage3Point3Power" xml:space="preserve">
+    <value>Мощность 3,3 В</value>
+  </data>
+  <data name="Voltage5Current" xml:space="preserve">
+    <value>Ток 5 В</value>
+  </data>
+  <data name="Voltage5Power" xml:space="preserve">
+    <value>Мощность 5 В</value>
+  </data>
+  <data name="VolumeChange" xml:space="preserve">
+    <value>Изменение громкости</value>
+  </data>
+  <data name="WaterFlow" xml:space="preserve">
+    <value>Поток воды</value>
+  </data>
+  <data name="WaterQuality" xml:space="preserve">
+    <value>Качество воды</value>
+  </data>
+  <data name="WaterQualityAlarm" xml:space="preserve">
+    <value>Сигнализация качества воды</value>
+  </data>
+  <data name="WaterTemperatureAlarm" xml:space="preserve">
+    <value>Сигнализация температуры воды</value>
+  </data>
+  <data name="WaterVolume" xml:space="preserve">
+    <value>Объем воды</value>
+  </data>
+  <data name="WiFiSignalQuality" xml:space="preserve">
+    <value>Качество сигнала Wi-Fi</value>
+  </data>
+  <data name="Auxiliary" xml:space="preserve">
+    <value>Вспомогательный</value>
+  </data>
+  <data name="AuxiliaryController" xml:space="preserve">
+    <value>Вспомогательный контроллер</value>
+  </data>
+  <data name="AuxiliaryFan" xml:space="preserve">
+    <value>Вспомогательный вентилятор</value>
+  </data>
+  <data name="ChassisFan" xml:space="preserve">
+    <value>Вентилятор шасси</value>
+  </data>
+  <data name="Cpu" xml:space="preserve">
+    <value>ЦП</value>
+  </data>
+  <data name="CpuFan" xml:space="preserve">
+    <value>Вентилятор процессора</value>
+  </data>
+  <data name="CpuPeci" xml:space="preserve">
+    <value>Процессор PECI</value>
+  </data>
+  <data name="Motherboard" xml:space="preserve">
+    <value>Материнская плата</value>
+  </data>
+  <data name="Pch" xml:space="preserve">
+    <value>ПЧ</value>
+  </data>
+  <data name="PcieX16" xml:space="preserve">
+    <value>PCIe x16</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>Система</value>
+  </data>
+  <data name="SystemMemory" xml:space="preserve">
+    <value>Системная память</value>
+  </data>
+  <data name="SystemFan" xml:space="preserve">
+    <value>Системный вентилятор</value>
+  </data>
+  <data name="Temp" xml:space="preserve">
+    <value>Температура</value>
+  </data>
+  <data name="Vrm" xml:space="preserve">
+    <value>ВРМ</value>
+  </data>
+  <data name="CpuPackageNumber" xml:space="preserve">
+    <value>Пакет ЦП {0}</value>
+  </data>
+  <data name="GridFanNumber" xml:space="preserve">
+    <value>СЕТОЧНЫЙ вентилятор #{0}</value>
+  </data>
+  <data name="GridFanControlNumber" xml:space="preserve">
+    <value>GRID Fan #{0} Управление</value>
+  </data>
+  <data name="Cta861AmdVendorSpecificDataBlock" xml:space="preserve">
+    <value>CTA-861 Блок данных AMD для конкретного поставщика</value>
+  </data>
+  <data name="DdcCiMonitorConfigurationApi" xml:space="preserve">
+    <value>API конфигурации монитора DDC/CI</value>
+  </data>
+  <data name="DisplayIDDisplayDeviceDataBlock" xml:space="preserve">
+    <value>Блок данных устройства отображения DisplayID</value>
+  </data>
+  <data name="DisplayIDDisplayParametersDataBlock" xml:space="preserve">
+    <value>Блок данных параметров дисплея DisplayID</value>
+  </data>
+  <data name="EdidDisplayModel" xml:space="preserve">
+    <value>Модель дисплея EDID</value>
+  </data>
+  <data name="ChannelCurrentNumber" xml:space="preserve">
+    <value>Канал {0} Текущий</value>
+  </data>
+  <data name="ChannelVoltageNumber" xml:space="preserve">
+    <value>Канал {0} Напряжение</value>
+  </data>
+  <data name="ChannelInputVoltageNumber" xml:space="preserve">
+    <value>Входное напряжение канала {0}</value>
+  </data>
+  <data name="ChannelMosfetResistanceNumber" xml:space="preserve">
+    <value>Канал {0} Сопротивление МОП-транзистора</value>
+  </data>
+  <data name="ChannelOutputVoltageNumber" xml:space="preserve">
+    <value>Выходное напряжение канала {0}</value>
+  </data>
+  <data name="ChannelPowerLossNumber" xml:space="preserve">
+    <value>Потеря мощности на канале {0}</value>
+  </data>
+  <data name="ChannelPowerNumber" xml:space="preserve">
+    <value>Питание канала {0}</value>
+  </data>
+  <data name="CombinedName" xml:space="preserve">
+    <value>{0} {1}</value>
+  </data>
+  <data name="LimitFormat" xml:space="preserve">
+    <value>Предел: {0}</value>
+  </data>
+  <data name="ControlName" xml:space="preserve">
+    <value>Управление {0}</value>
+  </data>
+  <data name="ControllerChannelName" xml:space="preserve">
+    <value>Контроллер {0} {1}</value>
+  </data>
+  <data name="Coolant" xml:space="preserve">
+    <value>охлаждающая жидкость</value>
+  </data>
+  <data name="CoolantTemperature" xml:space="preserve">
+    <value>Температура охлаждающей жидкости</value>
+  </data>
+  <data name="CounterNumber" xml:space="preserve">
+    <value>Счетчик {0}</value>
+  </data>
+  <data name="CpuCoolerCoolant" xml:space="preserve">
+    <value>Охлаждающая жидкость для процессорного кулера</value>
+  </data>
+  <data name="DissipatedPower" xml:space="preserve">
+    <value>Рассеиваемая мощность</value>
+  </data>
+  <data name="External" xml:space="preserve">
+    <value>Внешний</value>
+  </data>
+  <data name="ExternalFan" xml:space="preserve">
+    <value>Внешний вентилятор</value>
+  </data>
+  <data name="ExternalFanControl" xml:space="preserve">
+    <value>Внешнее управление вентилятором</value>
+  </data>
+  <data name="ExternalFanVrm" xml:space="preserve">
+    <value>Внешний вентилятор VRM</value>
+  </data>
+  <data name="ExternalSensor" xml:space="preserve">
+    <value>Внешний датчик</value>
+  </data>
+  <data name="FanControl" xml:space="preserve">
+    <value>Управление вентилятором</value>
+  </data>
+  <data name="FanControlNumber" xml:space="preserve">
+    <value>Управление вентилятором №{0}</value>
+  </data>
+  <data name="FanNumber" xml:space="preserve">
+    <value>Вентилятор №{0}</value>
+  </data>
+  <data name="FanPower" xml:space="preserve">
+    <value>Мощность вентилятора</value>
+  </data>
+  <data name="FansControl" xml:space="preserve">
+    <value>Управление вентиляторами</value>
+  </data>
+  <data name="FaultsLogName" xml:space="preserve">
+    <value>Неисправности (Журнал) - {0}</value>
+  </data>
+  <data name="FaultsStatusName" xml:space="preserve">
+    <value>Неисправности (статус) - {0}</value>
+  </data>
+  <data name="FillLevel" xml:space="preserve">
+    <value>Уровень заполнения</value>
+  </data>
+  <data name="Flow" xml:space="preserve">
+    <value>Поток</value>
+  </data>
+  <data name="Input" xml:space="preserve">
+    <value>Ввод</value>
+  </data>
+  <data name="InternalWater" xml:space="preserve">
+    <value>Внутренняя вода</value>
+  </data>
+  <data name="PinCurrentNumber" xml:space="preserve">
+    <value>Вывод {0} Текущий</value>
+  </data>
+  <data name="PinPowerNumber" xml:space="preserve">
+    <value>Вывод {0} Питание</value>
+  </data>
+  <data name="PinVoltageNumber" xml:space="preserve">
+    <value>Вывод {0} Напряжение</value>
+  </data>
+  <data name="PositiveVoltage12Voltage" xml:space="preserve">
+    <value>+12 В Напряжение</value>
+  </data>
+  <data name="PositiveVoltage5Voltage" xml:space="preserve">
+    <value>+5 В Напряжение</value>
+  </data>
+  <data name="PumpControl" xml:space="preserve">
+    <value>Управление насосом</value>
+  </data>
+  <data name="PumpPower" xml:space="preserve">
+    <value>Мощность насоса</value>
+  </data>
+  <data name="PumpVoltage" xml:space="preserve">
+    <value>Напряжение насоса</value>
+  </data>
+  <data name="RailCurrent" xml:space="preserve">
+    <value>{0} Текущий</value>
+  </data>
+  <data name="RailPower" xml:space="preserve">
+    <value>{0} Мощность</value>
+  </data>
+  <data name="RailVoltage" xml:space="preserve">
+    <value>{0} Напряжение</value>
+  </data>
+  <data name="TemperatureNumber" xml:space="preserve">
+    <value>Температура #{0}</value>
+  </data>
+  <data name="Vcc" xml:space="preserve">
+    <value>ВКК</value>
+  </data>
+  <data name="VccUsb" xml:space="preserve">
+    <value>ВКК USB</value>
+  </data>
+  <data name="VirtualFlow" xml:space="preserve">
+    <value>Виртуальный поток</value>
+  </data>
+  <data name="WaterTemperature" xml:space="preserve">
+    <value>Температура воды</value>
+  </data>
+  <data name="FanVoltage" xml:space="preserve">
+    <value>Напряжение вентилятора</value>
+  </data>
+  <data name="CpuPump" xml:space="preserve">
+    <value>Процессорный насос</value>
+  </data>
+  <data name="FanSpaceNumber" xml:space="preserve">
+    <value>Вентилятор {0}</value>
+  </data>
+  <data name="FaultsLog" xml:space="preserve">
+    <value>Неисправности (Журнал)</value>
+  </data>
+  <data name="FaultsStatus" xml:space="preserve">
+    <value>Неисправности (Состояние)</value>
+  </data>
+  <data name="GpuPump" xml:space="preserve">
+    <value>Насос графического процессора</value>
+  </data>
+  <data name="PumpFan" xml:space="preserve">
+    <value>Насос Вентилятор</value>
+  </data>
+  <data name="PumpNumber" xml:space="preserve">
+    <value>Насос{0}</value>
+  </data>
+  <data name="RadiatorFan" xml:space="preserve">
+    <value>Вентилятор радиатора</value>
+  </data>
+  <data name="TemperatureLimitExceededSensor" xml:space="preserve">
+    <value>Превышен предел температуры (датчик)</value>
+  </data>
+  <data name="TemperatureSensor" xml:space="preserve">
+    <value>Датчик температуры</value>
+  </data>
+  <data name="TemperatureLimitExceeded" xml:space="preserve">
+    <value>Превышен предел температуры</value>
+  </data>
+  <data name="FanNominalSpeedFormat" xml:space="preserve">
+    <value>Номинальная скорость вращения: {0}</value>
+  </data>
+  <data name="FanSpeedToleranceRawFormat" xml:space="preserve">
+    <value>Допуск скорости вращения (необработанное значение): {0}</value>
+  </data>
+  <data name="FanNotConnected" xml:space="preserve">
+    <value>Вентилятор не подключен</value>
+  </data>
+  <data name="PumpNotConnected" xml:space="preserve">
+    <value>Насос не подключен</value>
+  </data>
+  <data name="Fan1NotConnected" xml:space="preserve">
+    <value>Вентилятор 1 не подключен</value>
+  </data>
+  <data name="Fan2NotConnected" xml:space="preserve">
+    <value>Вентилятор 2 не подключен</value>
+  </data>
+  <data name="Fan3NotConnected" xml:space="preserve">
+    <value>Вентилятор 3 не подключен</value>
+  </data>
+  <data name="Fan4NotConnected" xml:space="preserve">
+    <value>Вентилятор 4 не подключен</value>
+  </data>
+  <data name="Pump1NotConnected" xml:space="preserve">
+    <value>Насос 1 не подключен</value>
+  </data>
+  <data name="Pump2NotConnected" xml:space="preserve">
+    <value>Насос 2 не подключен</value>
+  </data>
+  <data name="Fan1Stalled" xml:space="preserve">
+    <value>Вентилятор 1 остановлен</value>
+  </data>
+  <data name="Fan2Stalled" xml:space="preserve">
+    <value>Вентилятор 2 остановлен</value>
+  </data>
+  <data name="Fan3Stalled" xml:space="preserve">
+    <value>Вентилятор 3 остановлен</value>
+  </data>
+  <data name="Fan4Stalled" xml:space="preserve">
+    <value>Вентилятор 4 остановлен</value>
+  </data>
+  <data name="Pump1Stalled" xml:space="preserve">
+    <value>Насос 1 остановлен</value>
+  </data>
+  <data name="Pump2Stalled" xml:space="preserve">
+    <value>Насос 2 заглох</value>
+  </data>
+  <data name="Display" xml:space="preserve">
+    <value>Дисплей</value>
+  </data>
+  <data name="NetworkInterface" xml:space="preserve">
+    <value>Сетевой интерфейс</value>
+  </data>
+  <data name="SensorNumber" xml:space="preserve">
+    <value>Датчик {0}</value>
+  </data>
+  <data name="TemperatureLimitExceededChip" xml:space="preserve">
+    <value>Превышен предел температуры (чип)</value>
+  </data>
+  <data name="OvercurrentLimitExceededTotal" xml:space="preserve">
+    <value>Превышен предел сверхтока (общий)</value>
+  </data>
+  <data name="OvercurrentLimitExceededWire" xml:space="preserve">
+    <value>Превышен предел сверхтока (провод)</value>
+  </data>
+  <data name="CurrentImbalance" xml:space="preserve">
+    <value>Дисбаланс тока</value>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>Другое</value>
+  </data>
+  <data name="Ambient" xml:space="preserve">
+    <value>Окружение</value>
+  </data>
+  <data name="CpuInternal" xml:space="preserve">
+    <value>Внутренний CPU</value>
+  </data>
+  <data name="Chipset" xml:space="preserve">
+    <value>Чипсет</value>
+  </data>
+  <data name="Charger" xml:space="preserve">
+    <value>Зарядное устройство</value>
+  </data>
+  <data name="Backlight" xml:space="preserve">
+    <value>Подсветка</value>
+  </data>
+  <data name="Memory" xml:space="preserve">
+    <value>Память</value>
+  </data>
+  <data name="TopFan" xml:space="preserve">
+    <value>Верхний вентилятор</value>
+  </data>
+  <data name="FrontFan" xml:space="preserve">
+    <value>Передний вентилятор</value>
+  </data>
+  <data name="DockingFormat" xml:space="preserve">
+    <value>{0} (док-станция)</value>
+  </data>
+  <data name="DiscreteGpuFan" xml:space="preserve">
+    <value>Вентилятор dGPU</value>
+  </data>
+  <data name="LiquidCoolerPump" xml:space="preserve">
+    <value>Насос жидкостного охлаждения</value>
+  </data>
+  <data name="ThermalSolutionFan" xml:space="preserve">
+    <value>Вентилятор системы охлаждения</value>
+  </data>
+  <data name="InternalAmbient" xml:space="preserve">
+    <value>Внутреннее окружение</value>
+  </data>
+  <data name="CpuVrm" xml:space="preserve">
+    <value>VRM CPU</value>
+  </data>
+  <data name="DiscreteGpuVrm" xml:space="preserve">
+    <value>VRM dGPU</value>
+  </data>
+  <data name="MotherboardAmbientM2" xml:space="preserve">
+    <value>Окружение системной платы (M.2)</value>
+  </data>
+  <data name="MotherboardAmbientM2SlotFormat" xml:space="preserve">
+    <value>Окружение системной платы (разъём M.2 {0})</value>
+  </data>
+  <data name="MotherboardAmbientMemory" xml:space="preserve">
+    <value>Окружение системной платы (память)</value>
+  </data>
+  <data name="MotherboardAmbientFanAirVent" xml:space="preserve">
+    <value>Окружение системной платы (вентиляционное отверстие)</value>
+  </data>
+  <data name="BaseboardAmbient" xml:space="preserve">
+    <value>Окружение базовой платы</value>
+  </data>
+  <data name="CpuCoreVoltage" xml:space="preserve">
+    <value>Напряжение ядра ЦП</value>
+  </data>
+  <data name="CpuFanNumber" xml:space="preserve">
+    <value>Вентилятор ЦП №{0}</value>
+  </data>
+  <data name="CpuIo" xml:space="preserve">
+    <value>Ввод-вывод ЦП</value>
+  </data>
+  <data name="CpuVccin" xml:space="preserve">
+    <value>CPU VCCIN</value>
+  </data>
+  <data name="DirectCurrentInput" xml:space="preserve">
+    <value>Вход постоянного тока</value>
+  </data>
+  <data name="GpuSystemAgent" xml:space="preserve">
+    <value>Системный агент ГП</value>
+  </data>
+  <data name="GpuSystemAgentController" xml:space="preserve">
+    <value>Контроллер системного агента ГП</value>
+  </data>
+  <data name="IntegratedGpu" xml:space="preserve">
+    <value>iGPU</value>
+  </data>
+  <data name="PositiveVoltage3Point3Standby" xml:space="preserve">
+    <value>+3.3V VSB</value>
+  </data>
+  <data name="PositiveVoltage5Standby" xml:space="preserve">
+    <value>+5V VSB</value>
+  </data>
+  <data name="SystemFanNumber" xml:space="preserve">
+    <value>Системный вентилятор №{0}</value>
+  </data>
+  <data name="WaterLeak" xml:space="preserve">
+    <value>Утечка воды</value>
+  </data>
+  <data name="TemperatureSensorResolution" xml:space="preserve">
+    <value>Разрешение датчика температуры</value>
+  </data>
+  <data name="ThermalSensorCriticalHighLimit" xml:space="preserve">
+    <value>Критический верхний предел датчика температуры</value>
+  </data>
+  <data name="ThermalSensorCriticalLimit" xml:space="preserve">
+    <value>Критический предел датчика температуры</value>
+  </data>
+  <data name="ThermalSensorCriticalLowLimit" xml:space="preserve">
+    <value>Критический нижний предел датчика температуры</value>
+  </data>
+  <data name="ThermalSensorHighLimit" xml:space="preserve">
+    <value>Верхний предел датчика температуры</value>
+  </data>
+  <data name="ThermalSensorLowLimit" xml:space="preserve">
+    <value>Нижний предел датчика температуры</value>
+  </data>
+  <data name="LastLevelCacheMisses" xml:space="preserve">
+    <value>Промахи кэша последнего уровня</value>
+  </data>
+  <data name="OnBattery" xml:space="preserve">
+    <value>Работа от батареи</value>
+  </data>
+  <data name="OutputVoltage" xml:space="preserve">
+    <value>Выходное напряжение</value>
+  </data>
+  <data name="CpuCurrent" xml:space="preserve">
+    <value>Ток процессора</value>
+  </data>
+  <data name="ChipsetFan" xml:space="preserve">
+    <value>Вентилятор чипсета</value>
+  </data>
+  <data name="CpuOptionalFan" xml:space="preserve">
+    <value>Дополнительный вентилятор ЦП</value>
+  </data>
+  <data name="VrmHeatSinkFan" xml:space="preserve">
+    <value>Вентилятор радиатора VRM</value>
+  </data>
+  <data name="WaterBlockInlet" xml:space="preserve">
+    <value>Вход водоблока</value>
+  </data>
+  <data name="WaterInlet" xml:space="preserve">
+    <value>Вход охлаждающей жидкости</value>
+  </data>
+  <data name="WaterOutlet" xml:space="preserve">
+    <value>Выход охлаждающей жидкости</value>
+  </data>
+  <data name="WaterPump" xml:space="preserve">
+    <value>Водяная помпа</value>
+  </data>
+  <data name="CpuLiquidCoolingPumpNumber" xml:space="preserve">
+    <value>Помпа жидкостного охлаждения CPU {0}</value>
+  </data>
+  <data name="CpuTemperatureNumber" xml:space="preserve">
+    <value>Температура CPU {0}</value>
+  </data>
+  <data name="FrontChassisFanNumber" xml:space="preserve">
+    <value>Передний вентилятор корпуса {0}</value>
+  </data>
+  <data name="MemoryFanNumber" xml:space="preserve">
+    <value>Вентилятор памяти {0}</value>
+  </data>
+  <data name="RearChassisFanNumber" xml:space="preserve">
+    <value>Задний вентилятор корпуса {0}</value>
+  </data>
+  <data name="SystemAmbientTemperature" xml:space="preserve">
+    <value>Температура воздуха вокруг системы</value>
+  </data>
+  <data name="SessionRuntime" xml:space="preserve">
+    <value>Время работы с момента включения</value>
+  </data>
+  <data name="FanActualDuty" xml:space="preserve">
+    <value>Фактический коэффициент заполнения ШИМ вентилятора</value>
+  </data>
+  <data name="FanCalculatedDuty" xml:space="preserve">
+    <value>Расчётный коэффициент заполнения ШИМ вентилятора</value>
+  </data>
+  <data name="FanRequestedDuty" xml:space="preserve">
+    <value>Запрошенный коэффициент заполнения ШИМ вентилятора</value>
+  </data>
+  <data name="ZeroFanMode" xml:space="preserve">
+    <value>Режим остановки вентилятора</value>
+  </data>
+  <data name="FanModeCode" xml:space="preserve">
+    <value>Код режима вентилятора</value>
+  </data>
+  <data name="SafeguardConnectorStatusCode" xml:space="preserve">
+    <value>Код состояния GPU Safeguard+ для разъёма {0}</value>
+  </data>
+  <data name="OvercurrentFaultName" xml:space="preserve">
+    <value>Ошибка сверхтока ({0})</value>
+  </data>
+  <data name="FanFailure" xml:space="preserve">
+    <value>Неисправность вентилятора</value>
+  </data>
+  <data name="ConnectorPinOvercurrent" xml:space="preserve">
+    <value>Сверхток на контакте {1} разъёма +12V-2x6 № {0}</value>
+  </data>
+</root>

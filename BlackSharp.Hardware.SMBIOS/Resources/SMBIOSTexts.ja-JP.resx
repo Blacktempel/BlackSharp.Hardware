@@ -1,0 +1,1020 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="FieldAccessMethod" xml:space="preserve">
+    <value>アクセス方法</value>
+  </data>
+  <data name="FieldAccessMethodAddress" xml:space="preserve">
+    <value>アクセス方法アドレス</value>
+  </data>
+  <data name="FieldAccuracy" xml:space="preserve">
+    <value>精度</value>
+  </data>
+  <data name="FieldAddress" xml:space="preserve">
+    <value>住所</value>
+  </data>
+  <data name="FieldAddressType" xml:space="preserve">
+    <value>アドレスの種類</value>
+  </data>
+  <data name="FieldAssetTag" xml:space="preserve">
+    <value>資産タグ</value>
+  </data>
+  <data name="FieldAssetTagNumber" xml:space="preserve">
+    <value>資産タグ番号</value>
+  </data>
+  <data name="FieldAssociatedMemorySlots" xml:space="preserve">
+    <value>関連するメモリスロット</value>
+  </data>
+  <data name="FieldAssociativity" xml:space="preserve">
+    <value>結合性</value>
+  </data>
+  <data name="FieldAttributes" xml:space="preserve">
+    <value>属性</value>
+  </data>
+  <data name="FieldBankConnections" xml:space="preserve">
+    <value>銀行接続</value>
+  </data>
+  <data name="FieldBankLocator" xml:space="preserve">
+    <value>銀行検索</value>
+  </data>
+  <data name="FieldBaseAddress" xml:space="preserve">
+    <value>ベースアドレス</value>
+  </data>
+  <data name="FieldBaseAddressModifierInterruptInfo" xml:space="preserve">
+    <value>ベースアドレス修飾子/割り込み情報</value>
+  </data>
+  <data name="FieldBIOSStartingAddressSegment" xml:space="preserve">
+    <value>BIOS 開始アドレスセグメント</value>
+  </data>
+  <data name="FieldBISEntryPointData" xml:space="preserve">
+    <value>BIS エントリーポイントデータ</value>
+  </data>
+  <data name="FieldBoardType" xml:space="preserve">
+    <value>ボードの種類</value>
+  </data>
+  <data name="FieldBootStatus" xml:space="preserve">
+    <value>ブートステータス</value>
+  </data>
+  <data name="FieldBootupState" xml:space="preserve">
+    <value>起動状態</value>
+  </data>
+  <data name="FieldBusNumber" xml:space="preserve">
+    <value>バス番号</value>
+  </data>
+  <data name="FieldButtons" xml:space="preserve">
+    <value>ボタン</value>
+  </data>
+  <data name="FieldCacheConfiguration" xml:space="preserve">
+    <value>キャッシュ構成</value>
+  </data>
+  <data name="FieldCacheSize" xml:space="preserve">
+    <value>キャッシュサイズ</value>
+  </data>
+  <data name="FieldCacheSpeed" xml:space="preserve">
+    <value>キャッシュ速度</value>
+  </data>
+  <data name="FieldCapabilities" xml:space="preserve">
+    <value>能力</value>
+  </data>
+  <data name="FieldChannelType" xml:space="preserve">
+    <value>チャンネルタイプ</value>
+  </data>
+  <data name="FieldCharacteristics" xml:space="preserve">
+    <value>特徴</value>
+  </data>
+  <data name="FieldChassisHandle" xml:space="preserve">
+    <value>シャーシハンドル</value>
+  </data>
+  <data name="FieldComponentHandle" xml:space="preserve">
+    <value>コンポーネントハンドル</value>
+  </data>
+  <data name="FieldConfiguredMemorySpeed" xml:space="preserve">
+    <value>設定されたメモリ速度</value>
+  </data>
+  <data name="FieldConfiguredVoltage" xml:space="preserve">
+    <value>設定された電圧</value>
+  </data>
+  <data name="FieldConnections" xml:space="preserve">
+    <value>接続</value>
+  </data>
+  <data name="FieldContainedElementCount" xml:space="preserve">
+    <value>含まれる要素数</value>
+  </data>
+  <data name="FieldContainedElementRecordLength" xml:space="preserve">
+    <value>含まれる要素のレコード長</value>
+  </data>
+  <data name="FieldCoolingDeviceHandle" xml:space="preserve">
+    <value>冷却装置ハンドル</value>
+  </data>
+  <data name="FieldCoolingUnitGroup" xml:space="preserve">
+    <value>冷却ユニットグループ</value>
+  </data>
+  <data name="FieldCoreCount" xml:space="preserve">
+    <value>コア数</value>
+  </data>
+  <data name="FieldCoreCount2" xml:space="preserve">
+    <value>コア数 2</value>
+  </data>
+  <data name="FieldCoreEnabled" xml:space="preserve">
+    <value>コアが有効</value>
+  </data>
+  <data name="FieldCoreEnabled2" xml:space="preserve">
+    <value>コア有効 2</value>
+  </data>
+  <data name="FieldCurrentInterleave" xml:space="preserve">
+    <value>現在のインターリーブ</value>
+  </data>
+  <data name="FieldCurrentLanguage" xml:space="preserve">
+    <value>現在の言語</value>
+  </data>
+  <data name="FieldCurrentMemoryType" xml:space="preserve">
+    <value>現在のメモリの種類</value>
+  </data>
+  <data name="FieldCurrentSpeed" xml:space="preserve">
+    <value>現在の速度</value>
+  </data>
+  <data name="FieldCurrentSRAMType" xml:space="preserve">
+    <value>現在の SRAM タイプ</value>
+  </data>
+  <data name="FieldCurrentUsage" xml:space="preserve">
+    <value>現在の使用状況</value>
+  </data>
+  <data name="FieldDataBusWidth" xml:space="preserve">
+    <value>データバス幅</value>
+  </data>
+  <data name="FieldDataWidth" xml:space="preserve">
+    <value>データ幅</value>
+  </data>
+  <data name="FieldDescription" xml:space="preserve">
+    <value>説明</value>
+  </data>
+  <data name="FieldDesignCapacity" xml:space="preserve">
+    <value>設計能力</value>
+  </data>
+  <data name="FieldDesignCapacityMultiplier" xml:space="preserve">
+    <value>設計容量乗数</value>
+  </data>
+  <data name="FieldDesignVoltage" xml:space="preserve">
+    <value>設計電圧</value>
+  </data>
+  <data name="FieldDeviceChemistry" xml:space="preserve">
+    <value>デバイスの化学的性質</value>
+  </data>
+  <data name="FieldDeviceCount" xml:space="preserve">
+    <value>デバイス数</value>
+  </data>
+  <data name="FieldDeviceErrorAddress" xml:space="preserve">
+    <value>デバイスエラーアドレス</value>
+  </data>
+  <data name="FieldDeviceLocator" xml:space="preserve">
+    <value>デバイスロケーター</value>
+  </data>
+  <data name="FieldDeviceName" xml:space="preserve">
+    <value>デバイス名</value>
+  </data>
+  <data name="FieldDeviceSet" xml:space="preserve">
+    <value>デバイスセット</value>
+  </data>
+  <data name="FieldDeviceType" xml:space="preserve">
+    <value>デバイスの種類</value>
+  </data>
+  <data name="FieldDeviceTypeAndStatus" xml:space="preserve">
+    <value>デバイスのタイプとステータス</value>
+  </data>
+  <data name="FieldDeviceTypeInstance" xml:space="preserve">
+    <value>デバイスタイプ インスタンス</value>
+  </data>
+  <data name="FieldDeviceFunctionNumber" xml:space="preserve">
+    <value>デバイス/機能番号</value>
+  </data>
+  <data name="FieldEmbeddedControllerFirmwareMajorRelease" xml:space="preserve">
+    <value>エンベデッド コントローラー ファームウェアのメジャー リリース</value>
+  </data>
+  <data name="FieldEmbeddedControllerFirmwareMinorRelease" xml:space="preserve">
+    <value>エンベデッド コントローラー ファームウェアのマイナー リリース</value>
+  </data>
+  <data name="FieldEnabledSize" xml:space="preserve">
+    <value>有効なサイズ</value>
+  </data>
+  <data name="FieldEndingAddress" xml:space="preserve">
+    <value>終了アドレス</value>
+  </data>
+  <data name="FieldErrorCorrectingCapability" xml:space="preserve">
+    <value>エラー訂正機能</value>
+  </data>
+  <data name="FieldErrorCorrectionType" xml:space="preserve">
+    <value>誤り訂正の種類</value>
+  </data>
+  <data name="FieldErrorDetectingMethod" xml:space="preserve">
+    <value>エラー検出方法</value>
+  </data>
+  <data name="FieldErrorGranularity" xml:space="preserve">
+    <value>エラーの粒度</value>
+  </data>
+  <data name="FieldErrorOperation" xml:space="preserve">
+    <value>エラー操作</value>
+  </data>
+  <data name="FieldErrorResolution" xml:space="preserve">
+    <value>エラーの解決</value>
+  </data>
+  <data name="FieldErrorStatus" xml:space="preserve">
+    <value>エラーステータス</value>
+  </data>
+  <data name="FieldErrorType" xml:space="preserve">
+    <value>エラーの種類</value>
+  </data>
+  <data name="FieldExtendedConfiguredMemorySpeed" xml:space="preserve">
+    <value>拡張構成メモリ速度</value>
+  </data>
+  <data name="FieldExtendedEndingAddress" xml:space="preserve">
+    <value>拡張終了アドレス</value>
+  </data>
+  <data name="FieldExtendedFirmwareROMSize" xml:space="preserve">
+    <value>拡張ファームウェアROMサイズ</value>
+  </data>
+  <data name="FieldExtendedMaximumCapacity" xml:space="preserve">
+    <value>最大容量の拡張</value>
+  </data>
+  <data name="FieldExtendedSize" xml:space="preserve">
+    <value>拡張サイズ</value>
+  </data>
+  <data name="FieldExtendedSpeed" xml:space="preserve">
+    <value>拡張された速度</value>
+  </data>
+  <data name="FieldExtendedStartingAddress" xml:space="preserve">
+    <value>拡張開始アドレス</value>
+  </data>
+  <data name="FieldExternalClock" xml:space="preserve">
+    <value>外部クロック</value>
+  </data>
+  <data name="FieldExternalConnectorType" xml:space="preserve">
+    <value>外部コネクタの種類</value>
+  </data>
+  <data name="FieldExternalReferenceDesignator" xml:space="preserve">
+    <value>外部参照指定子</value>
+  </data>
+  <data name="FieldFamily" xml:space="preserve">
+    <value>家族</value>
+  </data>
+  <data name="FieldFeatureFlags" xml:space="preserve">
+    <value>機能フラグ</value>
+  </data>
+  <data name="FieldFirmwareCharacteristics" xml:space="preserve">
+    <value>ファームウェアの特性</value>
+  </data>
+  <data name="FieldFirmwareCharacteristicsExtensionByte1" xml:space="preserve">
+    <value>ファームウェア特性拡張バイト 1</value>
+  </data>
+  <data name="FieldFirmwareCharacteristicsExtensionByte2" xml:space="preserve">
+    <value>ファームウェア特性拡張バイト 2</value>
+  </data>
+  <data name="FieldFirmwareComponentName" xml:space="preserve">
+    <value>ファームウェアコンポーネント名</value>
+  </data>
+  <data name="FieldFirmwareID" xml:space="preserve">
+    <value>ファームウェアID</value>
+  </data>
+  <data name="FieldFirmwareIDFormat" xml:space="preserve">
+    <value>ファームウェアIDの形式</value>
+  </data>
+  <data name="FieldFirmwareReleaseDate" xml:space="preserve">
+    <value>ファームウェアのリリース日</value>
+  </data>
+  <data name="FieldFirmwareROMSize" xml:space="preserve">
+    <value>ファームウェアROMサイズ</value>
+  </data>
+  <data name="FieldFirmwareVersion" xml:space="preserve">
+    <value>ファームウェアのバージョン</value>
+  </data>
+  <data name="FieldFirmwareVersion1" xml:space="preserve">
+    <value>ファームウェアバージョン1</value>
+  </data>
+  <data name="FieldFirmwareVersion2" xml:space="preserve">
+    <value>ファームウェアバージョン2</value>
+  </data>
+  <data name="FieldFlags" xml:space="preserve">
+    <value>フラグ</value>
+  </data>
+  <data name="FieldFormFactor" xml:space="preserve">
+    <value>フォームファクター</value>
+  </data>
+  <data name="FieldGroupName" xml:space="preserve">
+    <value>グループ名</value>
+  </data>
+  <data name="FieldHandle" xml:space="preserve">
+    <value>ハンドル</value>
+  </data>
+  <data name="FieldHardwareSecuritySettings" xml:space="preserve">
+    <value>ハードウェアセキュリティ設定</value>
+  </data>
+  <data name="FieldHeight" xml:space="preserve">
+    <value>高さ</value>
+  </data>
+  <data name="FieldHostInterfaceDataLength" xml:space="preserve">
+    <value>ホストインターフェースのデータ長</value>
+  </data>
+  <data name="FieldHostInterfaceType" xml:space="preserve">
+    <value>ホストインターフェースのタイプ</value>
+  </data>
+  <data name="FieldI2CSlaveAddress" xml:space="preserve">
+    <value>I2C スレーブアドレス</value>
+  </data>
+  <data name="FieldImageSize" xml:space="preserve">
+    <value>画像サイズ</value>
+  </data>
+  <data name="FieldInputCurrentProbeHandle" xml:space="preserve">
+    <value>入力電流プローブハンドル</value>
+  </data>
+  <data name="FieldInputVoltageProbeHandle" xml:space="preserve">
+    <value>入力電圧プローブハンドル</value>
+  </data>
+  <data name="FieldInstallableLanguages" xml:space="preserve">
+    <value>インストール可能な言語</value>
+  </data>
+  <data name="FieldInstalledCacheSize2" xml:space="preserve">
+    <value>インストールされているキャッシュ サイズ 2</value>
+  </data>
+  <data name="FieldInstalledSize" xml:space="preserve">
+    <value>設置サイズ</value>
+  </data>
+  <data name="FieldInterface" xml:space="preserve">
+    <value>インターフェース</value>
+  </data>
+  <data name="FieldInterfaceType" xml:space="preserve">
+    <value>インターフェースの種類</value>
+  </data>
+  <data name="FieldInterleavePosition" xml:space="preserve">
+    <value>インターリーブ位置</value>
+  </data>
+  <data name="FieldInterleavedDataDepth" xml:space="preserve">
+    <value>インターリーブされたデータの深さ</value>
+  </data>
+  <data name="FieldInternalConnectorType" xml:space="preserve">
+    <value>内部コネクタタイプ</value>
+  </data>
+  <data name="FieldInternalReferenceDesignator" xml:space="preserve">
+    <value>内部参照指定子</value>
+  </data>
+  <data name="FieldInterruptNumber" xml:space="preserve">
+    <value>割り込み番号</value>
+  </data>
+  <data name="FieldL1CacheHandle" xml:space="preserve">
+    <value>L1キャッシュハンドル</value>
+  </data>
+  <data name="FieldL2CacheHandle" xml:space="preserve">
+    <value>L2キャッシュハンドル</value>
+  </data>
+  <data name="FieldL3CacheHandle" xml:space="preserve">
+    <value>L3キャッシュハンドル</value>
+  </data>
+  <data name="FieldLength" xml:space="preserve">
+    <value>長さ</value>
+  </data>
+  <data name="FieldLengthOfEachLogTypeDescriptor" xml:space="preserve">
+    <value>各ログタイプ記述子の長さ</value>
+  </data>
+  <data name="FieldLocation" xml:space="preserve">
+    <value>場所</value>
+  </data>
+  <data name="FieldLocationAndStatus" xml:space="preserve">
+    <value>場所と状況</value>
+  </data>
+  <data name="FieldLocationInChassis" xml:space="preserve">
+    <value>シャーシ内の位置</value>
+  </data>
+  <data name="FieldLogAreaLength" xml:space="preserve">
+    <value>ログ領域の長さ</value>
+  </data>
+  <data name="FieldLogChangeToken" xml:space="preserve">
+    <value>ログ変更トークン</value>
+  </data>
+  <data name="FieldLogDataStartOffset" xml:space="preserve">
+    <value>ログデータ開始オフセット</value>
+  </data>
+  <data name="FieldLogHeaderFormat" xml:space="preserve">
+    <value>ログヘッダーの形式</value>
+  </data>
+  <data name="FieldLogHeaderStartOffset" xml:space="preserve">
+    <value>ログヘッダーの開始オフセット</value>
+  </data>
+  <data name="FieldLogStatus" xml:space="preserve">
+    <value>ログステータス</value>
+  </data>
+  <data name="FieldLogicalSize" xml:space="preserve">
+    <value>論理サイズ</value>
+  </data>
+  <data name="FieldLowerCriticalThreshold" xml:space="preserve">
+    <value>クリティカル下限しきい値</value>
+  </data>
+  <data name="FieldLowerNoncriticalThreshold" xml:space="preserve">
+    <value>非クリティカルしきい値の下限</value>
+  </data>
+  <data name="FieldLowerNonrecoverableThreshold" xml:space="preserve">
+    <value>回復不可能な下限しきい値</value>
+  </data>
+  <data name="FieldLowestSupportedFirmwareVersion" xml:space="preserve">
+    <value>サポートされている最小ファームウェア バージョン</value>
+  </data>
+  <data name="FieldMajorSpecificationVersion" xml:space="preserve">
+    <value>主な仕様バージョン</value>
+  </data>
+  <data name="FieldManagementDeviceHandle" xml:space="preserve">
+    <value>管理デバイスハンドル</value>
+  </data>
+  <data name="FieldManufactureDate" xml:space="preserve">
+    <value>製造日</value>
+  </data>
+  <data name="FieldManufacturer" xml:space="preserve">
+    <value>メーカー</value>
+  </data>
+  <data name="FieldManufacturerName" xml:space="preserve">
+    <value>メーカー名</value>
+  </data>
+  <data name="FieldMaxSpeed" xml:space="preserve">
+    <value>最高速度</value>
+  </data>
+  <data name="FieldMaximumCacheSize" xml:space="preserve">
+    <value>最大キャッシュサイズ</value>
+  </data>
+  <data name="FieldMaximumCacheSize2" xml:space="preserve">
+    <value>最大キャッシュ サイズ 2</value>
+  </data>
+  <data name="FieldMaximumCapacity" xml:space="preserve">
+    <value>最大容量</value>
+  </data>
+  <data name="FieldMaximumChannelLoad" xml:space="preserve">
+    <value>最大チャネル負荷</value>
+  </data>
+  <data name="FieldMaximumError" xml:space="preserve">
+    <value>最大誤差</value>
+  </data>
+  <data name="FieldMaximumMemoryModuleSize" xml:space="preserve">
+    <value>最大メモリモジュールサイズ</value>
+  </data>
+  <data name="FieldMaximumPowerCapacity" xml:space="preserve">
+    <value>最大電力容量</value>
+  </data>
+  <data name="FieldMaximumValue" xml:space="preserve">
+    <value>最大値</value>
+  </data>
+  <data name="FieldMaximumVoltage" xml:space="preserve">
+    <value>最大電圧</value>
+  </data>
+  <data name="FieldMemoryArrayErrorAddress" xml:space="preserve">
+    <value>メモリアレイエラーアドレス</value>
+  </data>
+  <data name="FieldMemoryArrayHandle" xml:space="preserve">
+    <value>メモリアレイハンドル</value>
+  </data>
+  <data name="FieldMemoryArrayMappedAddressHandle" xml:space="preserve">
+    <value>メモリアレイのマップされたアドレスハンドル</value>
+  </data>
+  <data name="FieldMemoryDeviceCount" xml:space="preserve">
+    <value>メモリデバイス数</value>
+  </data>
+  <data name="FieldMemoryDeviceHandle" xml:space="preserve">
+    <value>メモリデバイスハンドル</value>
+  </data>
+  <data name="FieldMemoryErrorCorrection" xml:space="preserve">
+    <value>メモリエラー訂正</value>
+  </data>
+  <data name="FieldMemoryErrorInformationHandle" xml:space="preserve">
+    <value>メモリエラー情報ハンドル</value>
+  </data>
+  <data name="FieldMemoryModuleVoltage" xml:space="preserve">
+    <value>メモリモジュールの電圧</value>
+  </data>
+  <data name="FieldMemoryOperatingModeCapability" xml:space="preserve">
+    <value>メモリ動作モード機能</value>
+  </data>
+  <data name="FieldMemorySubsystemControllerManufacturerID" xml:space="preserve">
+    <value>メモリ サブシステム コントローラーのメーカー ID</value>
+  </data>
+  <data name="FieldMemorySubsystemControllerProductID" xml:space="preserve">
+    <value>メモリ サブシステム コントローラーの製品 ID</value>
+  </data>
+  <data name="FieldMemoryTechnology" xml:space="preserve">
+    <value>メモリテクノロジー</value>
+  </data>
+  <data name="FieldMemoryType" xml:space="preserve">
+    <value>メモリの種類</value>
+  </data>
+  <data name="FieldMinimumValue" xml:space="preserve">
+    <value>最小値</value>
+  </data>
+  <data name="FieldMinimumVoltage" xml:space="preserve">
+    <value>最低電圧</value>
+  </data>
+  <data name="FieldMinorSpecificationVersion" xml:space="preserve">
+    <value>マイナー仕様バージョン</value>
+  </data>
+  <data name="FieldModelPartNumber" xml:space="preserve">
+    <value>モデル部品番号</value>
+  </data>
+  <data name="FieldModuleManufacturerID" xml:space="preserve">
+    <value>モジュールメーカーID</value>
+  </data>
+  <data name="FieldModuleProductID" xml:space="preserve">
+    <value>モジュールの製品ID</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnDayOfMonth" xml:space="preserve">
+    <value>次回の電源投入予定日</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnHour" xml:space="preserve">
+    <value>次に予定されている電源投入時間</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnMinute" xml:space="preserve">
+    <value>次にスケジュールされた電源投入時間（分）</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnMonth" xml:space="preserve">
+    <value>次回の電源投入予定月</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnSecond" xml:space="preserve">
+    <value>次にスケジュールされた電源オンの秒数</value>
+  </data>
+  <data name="FieldNominalSpeed" xml:space="preserve">
+    <value>公称速度</value>
+  </data>
+  <data name="FieldNominalValue" xml:space="preserve">
+    <value>公称値</value>
+  </data>
+  <data name="FieldNonvolatileSize" xml:space="preserve">
+    <value>不揮発性サイズ</value>
+  </data>
+  <data name="FieldNumberOfAdditionalInformationEntries" xml:space="preserve">
+    <value>追加情報エントリの数</value>
+  </data>
+  <data name="FieldNumberOfAssociatedComponents" xml:space="preserve">
+    <value>関連するコンポーネントの数</value>
+  </data>
+  <data name="FieldNumberOfContainedObjectHandles" xml:space="preserve">
+    <value>含まれるオブジェクト ハンドルの数</value>
+  </data>
+  <data name="FieldNumberOfMemoryDevices" xml:space="preserve">
+    <value>メモリデバイスの数</value>
+  </data>
+  <data name="FieldNumberOfPowerCords" xml:space="preserve">
+    <value>電源コードの数</value>
+  </data>
+  <data name="FieldNumberOfSupportedLogTypeDescriptors" xml:space="preserve">
+    <value>サポートされるログ タイプ記述子の数</value>
+  </data>
+  <data name="FieldNVStorageDeviceAddress" xml:space="preserve">
+    <value>NVストレージデバイスアドレス</value>
+  </data>
+  <data name="FieldOEMDefined" xml:space="preserve">
+    <value>OEM 定義</value>
+  </data>
+  <data name="FieldOEMspecific" xml:space="preserve">
+    <value>OEM 固有の</value>
+  </data>
+  <data name="FieldParentHandle" xml:space="preserve">
+    <value>親ハンドル</value>
+  </data>
+  <data name="FieldPartNumber" xml:space="preserve">
+    <value>部品番号</value>
+  </data>
+  <data name="FieldPartitionRowPosition" xml:space="preserve">
+    <value>パーティション行の位置</value>
+  </data>
+  <data name="FieldPartitionWidth" xml:space="preserve">
+    <value>パーティションの幅</value>
+  </data>
+  <data name="FieldPeerGroupingCount" xml:space="preserve">
+    <value>ピアグループ化数</value>
+  </data>
+  <data name="FieldPhysicalMemoryArrayHandle" xml:space="preserve">
+    <value>物理メモリ配列ハンドル</value>
+  </data>
+  <data name="FieldPlatformFirmwareMajorRelease" xml:space="preserve">
+    <value>プラットフォームファームウェアのメジャーリリース</value>
+  </data>
+  <data name="FieldPlatformFirmwareMinorRelease" xml:space="preserve">
+    <value>プラットフォームファームウェアのマイナーリリース</value>
+  </data>
+  <data name="FieldPMIC0ManufacturerID" xml:space="preserve">
+    <value>PMIC0 メーカーID</value>
+  </data>
+  <data name="FieldPMIC0RevisionNumber" xml:space="preserve">
+    <value>PMIC0 リビジョン番号</value>
+  </data>
+  <data name="FieldPortType" xml:space="preserve">
+    <value>ポートの種類</value>
+  </data>
+  <data name="FieldPowerSupplyCharacteristics" xml:space="preserve">
+    <value>電源特性</value>
+  </data>
+  <data name="FieldPowerSupplyState" xml:space="preserve">
+    <value>電源状態</value>
+  </data>
+  <data name="FieldPowerUnitGroup" xml:space="preserve">
+    <value>パワーユニットグループ</value>
+  </data>
+  <data name="FieldProcessorCharacteristics" xml:space="preserve">
+    <value>プロセッサーの特性</value>
+  </data>
+  <data name="FieldProcessorFamily" xml:space="preserve">
+    <value>プロセッサーファミリー</value>
+  </data>
+  <data name="FieldProcessorFamily2" xml:space="preserve">
+    <value>プロセッサファミリー 2</value>
+  </data>
+  <data name="FieldProcessorID" xml:space="preserve">
+    <value>プロセッサID</value>
+  </data>
+  <data name="FieldProcessorManufacturer" xml:space="preserve">
+    <value>プロセッサーのメーカー</value>
+  </data>
+  <data name="FieldProcessorSpecificBlockLength" xml:space="preserve">
+    <value>プロセッサ固有のブロック長</value>
+  </data>
+  <data name="FieldProcessorSpecificBlockType" xml:space="preserve">
+    <value>プロセッサ固有のブロック タイプ</value>
+  </data>
+  <data name="FieldProcessorType" xml:space="preserve">
+    <value>プロセッサの種類</value>
+  </data>
+  <data name="FieldProcessorUpgrade" xml:space="preserve">
+    <value>プロセッサーのアップグレード</value>
+  </data>
+  <data name="FieldProcessorVersion" xml:space="preserve">
+    <value>プロセッサのバージョン</value>
+  </data>
+  <data name="FieldProduct" xml:space="preserve">
+    <value>製品</value>
+  </data>
+  <data name="FieldProductName" xml:space="preserve">
+    <value>製品名</value>
+  </data>
+  <data name="FieldRCDManufacturerID" xml:space="preserve">
+    <value>RCD メーカー ID</value>
+  </data>
+  <data name="FieldRCDRevisionNumber" xml:space="preserve">
+    <value>RCD リビジョン番号</value>
+  </data>
+  <data name="FieldReferenceDesignation" xml:space="preserve">
+    <value>参照番号</value>
+  </data>
+  <data name="FieldReferencedHandle" xml:space="preserve">
+    <value>参照されるハンドル</value>
+  </data>
+  <data name="FieldReleaseDate" xml:space="preserve">
+    <value>発売日</value>
+  </data>
+  <data name="FieldReserved" xml:space="preserve">
+    <value>予約済み</value>
+  </data>
+  <data name="FieldResetCount" xml:space="preserve">
+    <value>リセット回数</value>
+  </data>
+  <data name="FieldResetLimit" xml:space="preserve">
+    <value>リミットのリセット</value>
+  </data>
+  <data name="FieldResolution" xml:space="preserve">
+    <value>解像度</value>
+  </data>
+  <data name="FieldRevisionLevel" xml:space="preserve">
+    <value>改訂レベル</value>
+  </data>
+  <data name="FieldSBDSDeviceChemistry" xml:space="preserve">
+    <value>SBDS デバイスの化学的性質</value>
+  </data>
+  <data name="FieldSBDSManufactureDate" xml:space="preserve">
+    <value>SBDS 製造日</value>
+  </data>
+  <data name="FieldSBDSSerialNumber" xml:space="preserve">
+    <value>SBDS シリアル番号</value>
+  </data>
+  <data name="FieldSBDSVersionNumber" xml:space="preserve">
+    <value>SBDS バージョン番号</value>
+  </data>
+  <data name="FieldSecurityStatus" xml:space="preserve">
+    <value>セキュリティステータス</value>
+  </data>
+  <data name="FieldSegmentGroupNumber" xml:space="preserve">
+    <value>セグメントグループ番号</value>
+  </data>
+  <data name="FieldSerialNumber" xml:space="preserve">
+    <value>シリアル番号</value>
+  </data>
+  <data name="FieldSize" xml:space="preserve">
+    <value>サイズ</value>
+  </data>
+  <data name="FieldSKUNumber" xml:space="preserve">
+    <value>SKU番号</value>
+  </data>
+  <data name="FieldSlotCharacteristics1" xml:space="preserve">
+    <value>スロットの特徴1</value>
+  </data>
+  <data name="FieldSlotCharacteristics2" xml:space="preserve">
+    <value>スロットの特徴2</value>
+  </data>
+  <data name="FieldSlotDataBusWidth" xml:space="preserve">
+    <value>スロットデータバス幅</value>
+  </data>
+  <data name="FieldSlotDesignation" xml:space="preserve">
+    <value>スロットの指定</value>
+  </data>
+  <data name="FieldSlotID" xml:space="preserve">
+    <value>スロットID</value>
+  </data>
+  <data name="FieldSlotLength" xml:space="preserve">
+    <value>スロットの長さ</value>
+  </data>
+  <data name="FieldSlotType" xml:space="preserve">
+    <value>スロットの種類</value>
+  </data>
+  <data name="FieldSocketDesignation" xml:space="preserve">
+    <value>ソケットの指定</value>
+  </data>
+  <data name="FieldSpecificationRevision" xml:space="preserve">
+    <value>仕様改定</value>
+  </data>
+  <data name="FieldSpeed" xml:space="preserve">
+    <value>速度</value>
+  </data>
+  <data name="FieldStartingAddress" xml:space="preserve">
+    <value>開始アドレス</value>
+  </data>
+  <data name="FieldState" xml:space="preserve">
+    <value>州</value>
+  </data>
+  <data name="FieldStatus" xml:space="preserve">
+    <value>ステータス</value>
+  </data>
+  <data name="FieldStringCount" xml:space="preserve">
+    <value>文字列数</value>
+  </data>
+  <data name="FieldStringPropertyID" xml:space="preserve">
+    <value>文字列プロパティID</value>
+  </data>
+  <data name="FieldStringPropertyValue" xml:space="preserve">
+    <value>文字列プロパティ値</value>
+  </data>
+  <data name="FieldSupportedInterleave" xml:space="preserve">
+    <value>サポートされているインターリーブ</value>
+  </data>
+  <data name="FieldSupportedMemoryTypes" xml:space="preserve">
+    <value>サポートされているメモリの種類</value>
+  </data>
+  <data name="FieldSupportedSpeeds" xml:space="preserve">
+    <value>サポートされている速度</value>
+  </data>
+  <data name="FieldSupportedSRAMType" xml:space="preserve">
+    <value>サポートされている SRAM タイプ</value>
+  </data>
+  <data name="FieldSystemCacheType" xml:space="preserve">
+    <value>システムキャッシュタイプ</value>
+  </data>
+  <data name="FieldTemperatureProbeHandle" xml:space="preserve">
+    <value>温度プローブハンドル</value>
+  </data>
+  <data name="FieldThermalState" xml:space="preserve">
+    <value>熱状態</value>
+  </data>
+  <data name="FieldThreadCount" xml:space="preserve">
+    <value>スレッド数</value>
+  </data>
+  <data name="FieldThreadCount2" xml:space="preserve">
+    <value>スレッド数 2</value>
+  </data>
+  <data name="FieldThreadEnabled" xml:space="preserve">
+    <value>スレッドが有効になりました</value>
+  </data>
+  <data name="FieldThresholdHandle" xml:space="preserve">
+    <value>しきい値ハンドル</value>
+  </data>
+  <data name="FieldTimeout" xml:space="preserve">
+    <value>タイムアウト</value>
+  </data>
+  <data name="FieldTimerInterval" xml:space="preserve">
+    <value>タイマー間隔</value>
+  </data>
+  <data name="FieldTolerance" xml:space="preserve">
+    <value>許容範囲</value>
+  </data>
+  <data name="FieldTotalWidth" xml:space="preserve">
+    <value>全幅</value>
+  </data>
+  <data name="FieldType" xml:space="preserve">
+    <value>タイプ</value>
+  </data>
+  <data name="FieldTypeDetail" xml:space="preserve">
+    <value>タイプ詳細</value>
+  </data>
+  <data name="FieldUpperCriticalThreshold" xml:space="preserve">
+    <value>上限クリティカルしきい値</value>
+  </data>
+  <data name="FieldUpperNoncriticalThreshold" xml:space="preserve">
+    <value>非臨界しきい値の上限</value>
+  </data>
+  <data name="FieldUpperNonrecoverableThreshold" xml:space="preserve">
+    <value>回復不可能な上限しきい値</value>
+  </data>
+  <data name="FieldUse" xml:space="preserve">
+    <value>使用する</value>
+  </data>
+  <data name="FieldUUID" xml:space="preserve">
+    <value>UUID</value>
+  </data>
+  <data name="FieldVendor" xml:space="preserve">
+    <value>ベンダー</value>
+  </data>
+  <data name="FieldVendorID" xml:space="preserve">
+    <value>ベンダーID</value>
+  </data>
+  <data name="FieldVendorSyndrome" xml:space="preserve">
+    <value>ベンダー症候群</value>
+  </data>
+  <data name="FieldVersion" xml:space="preserve">
+    <value>バージョン</value>
+  </data>
+  <data name="FieldVersionFormat" xml:space="preserve">
+    <value>バージョン形式</value>
+  </data>
+  <data name="FieldVolatileSize" xml:space="preserve">
+    <value>揮発性サイズ</value>
+  </data>
+  <data name="FieldVoltage" xml:space="preserve">
+    <value>電圧</value>
+  </data>
+  <data name="FieldWakeupType" xml:space="preserve">
+    <value>ウェイクアップタイプ</value>
+  </data>
+  <data name="FieldStringIndex" xml:space="preserve">
+    <value>文字列[{0}]</value>
+  </data>
+  <data name="FieldFormattedDataOffset" xml:space="preserve">
+    <value>FormattedData[{0}]</value>
+  </data>
+  <data name="FieldDeviceTypeAndStatusIndex" xml:space="preserve">
+    <value>デバイス[{0}].TypeAndStatus</value>
+  </data>
+  <data name="FieldDeviceDescriptionIndex" xml:space="preserve">
+    <value>デバイス[{0}].説明</value>
+  </data>
+  <data name="StructureTypePlatformFirmwareInformation" xml:space="preserve">
+    <value>プラットフォームファームウェア情報</value>
+  </data>
+  <data name="StructureTypeSystemInformation" xml:space="preserve">
+    <value>システム情報</value>
+  </data>
+  <data name="StructureTypeBaseboardOrModuleInformation" xml:space="preserve">
+    <value>ベースボードまたはモジュールの情報</value>
+  </data>
+  <data name="StructureTypeSystemEnclosureOrChassis" xml:space="preserve">
+    <value>システムエンクロージャまたはシャーシ</value>
+  </data>
+  <data name="StructureTypeProcessorInformation" xml:space="preserve">
+    <value>プロセッサー情報</value>
+  </data>
+  <data name="StructureTypeMemoryControllerInformation" xml:space="preserve">
+    <value>メモリコントローラー情報</value>
+  </data>
+  <data name="StructureTypeMemoryModuleInformation" xml:space="preserve">
+    <value>メモリモジュール情報</value>
+  </data>
+  <data name="StructureTypeCacheInformation" xml:space="preserve">
+    <value>キャッシュ情報</value>
+  </data>
+  <data name="StructureTypePortConnectorInformation" xml:space="preserve">
+    <value>ポートコネクタ情報</value>
+  </data>
+  <data name="StructureTypeSystemSlots" xml:space="preserve">
+    <value>システムスロット</value>
+  </data>
+  <data name="StructureTypeOnboardDevicesInformation" xml:space="preserve">
+    <value>車載デバイス情報</value>
+  </data>
+  <data name="StructureTypeOEMStrings" xml:space="preserve">
+    <value>OEMストリング</value>
+  </data>
+  <data name="StructureTypeSystemConfigurationOptions" xml:space="preserve">
+    <value>システム構成オプション</value>
+  </data>
+  <data name="StructureTypeFirmwareLanguageInformation" xml:space="preserve">
+    <value>ファームウェアの言語情報</value>
+  </data>
+  <data name="StructureTypeGroupAssociations" xml:space="preserve">
+    <value>グループ協会</value>
+  </data>
+  <data name="StructureTypeSystemEventLog" xml:space="preserve">
+    <value>システムイベントログ</value>
+  </data>
+  <data name="StructureTypePhysicalMemoryArray" xml:space="preserve">
+    <value>物理メモリアレイ</value>
+  </data>
+  <data name="StructureTypeMemoryDevice" xml:space="preserve">
+    <value>メモリデバイス</value>
+  </data>
+  <data name="StructureTypeMemoryErrorInformation32Bit" xml:space="preserve">
+    <value>32ビットメモリエラー情報</value>
+  </data>
+  <data name="StructureTypeMemoryArrayMappedAddress" xml:space="preserve">
+    <value>メモリアレイのマップされたアドレス</value>
+  </data>
+  <data name="StructureTypeMemoryDeviceMappedAddress" xml:space="preserve">
+    <value>メモリデバイスのマップされたアドレス</value>
+  </data>
+  <data name="StructureTypeBuiltInPointingDevice" xml:space="preserve">
+    <value>内蔵ポインティングデバイス</value>
+  </data>
+  <data name="StructureTypePortableBattery" xml:space="preserve">
+    <value>ポータブルバッテリー</value>
+  </data>
+  <data name="StructureTypeSystemReset" xml:space="preserve">
+    <value>システムのリセット</value>
+  </data>
+  <data name="StructureTypeHardwareSecurity" xml:space="preserve">
+    <value>ハードウェアセキュリティ</value>
+  </data>
+  <data name="StructureTypeSystemPowerControls" xml:space="preserve">
+    <value>システム電源制御</value>
+  </data>
+  <data name="StructureTypeVoltageProbe" xml:space="preserve">
+    <value>電圧プローブ</value>
+  </data>
+  <data name="StructureTypeCoolingDevice" xml:space="preserve">
+    <value>冷却装置</value>
+  </data>
+  <data name="StructureTypeTemperatureProbe" xml:space="preserve">
+    <value>温度プローブ</value>
+  </data>
+  <data name="StructureTypeElectricalCurrentProbe" xml:space="preserve">
+    <value>電流プローブ</value>
+  </data>
+  <data name="StructureTypeOutOfBandRemoteAccess" xml:space="preserve">
+    <value>帯域外リモートアクセス</value>
+  </data>
+  <data name="StructureTypeBootIntegrityServicesEntryPoint" xml:space="preserve">
+    <value>ブート整合性サービス エントリ ポイント</value>
+  </data>
+  <data name="StructureTypeSystemBootInformation" xml:space="preserve">
+    <value>システムブート情報</value>
+  </data>
+  <data name="StructureTypeMemoryErrorInformation64Bit" xml:space="preserve">
+    <value>64ビットメモリエラー情報</value>
+  </data>
+  <data name="StructureTypeManagementDevice" xml:space="preserve">
+    <value>管理デバイス</value>
+  </data>
+  <data name="StructureTypeManagementDeviceComponent" xml:space="preserve">
+    <value>管理デバイスコンポーネント</value>
+  </data>
+  <data name="StructureTypeManagementDeviceThresholdData" xml:space="preserve">
+    <value>管理デバイスのしきい値データ</value>
+  </data>
+  <data name="StructureTypeMemoryChannel" xml:space="preserve">
+    <value>メモリーチャンネル</value>
+  </data>
+  <data name="StructureTypeIPMIDeviceInformation" xml:space="preserve">
+    <value>IPMIデバイス情報</value>
+  </data>
+  <data name="StructureTypeSystemPowerSupply" xml:space="preserve">
+    <value>システム電源</value>
+  </data>
+  <data name="StructureTypeAdditionalInformation" xml:space="preserve">
+    <value>追加情報</value>
+  </data>
+  <data name="StructureTypeOnboardDevicesExtendedInformation" xml:space="preserve">
+    <value>拡張オンボードデバイス情報</value>
+  </data>
+  <data name="StructureTypeManagementControllerHostInterface" xml:space="preserve">
+    <value>マネジメントコントローラーホストインターフェース</value>
+  </data>
+  <data name="StructureTypeTPMDevice" xml:space="preserve">
+    <value>TPMデバイス</value>
+  </data>
+  <data name="StructureTypeProcessorAdditionalInformation" xml:space="preserve">
+    <value>追加のプロセッサ情報</value>
+  </data>
+  <data name="StructureTypeFirmwareInventoryInformation" xml:space="preserve">
+    <value>ファームウェアインベントリ情報</value>
+  </data>
+  <data name="StructureTypeStringProperty" xml:space="preserve">
+    <value>文字列プロパティ</value>
+  </data>
+  <data name="StructureTypeInactive" xml:space="preserve">
+    <value>非アクティブ</value>
+  </data>
+  <data name="StructureTypeEndOfTable" xml:space="preserve">
+    <value>テーブルの終わり</value>
+  </data>
+  <data name="StructureTypeOEMSpecificStart" xml:space="preserve">
+    <value>OEM 固有の開始</value>
+  </data>
+  <data name="StructureTypeOEMSpecificEnd" xml:space="preserve">
+    <value>OEM 固有のエンド</value>
+  </data>
+</root>

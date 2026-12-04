@@ -1,0 +1,157 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Folder Name="/CI-CD/" />
+  <Folder Name="/CI-CD/Workflows/">
+    <File Path=".github/workflows/build.yml" />
+    <File Path=".github/workflows/release.yml" />
+    <File Path=".github/workflows/stale.yml" />
+  </Folder>
+  <Folder Name="/Documentation/">
+    <File Path="CONTRIBUTING.md" />
+    <File Path="LICENSE" />
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/Hardware/">
+    <Project Path="BlackSharp.Hardware/BlackSharp.Hardware.csproj">
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="BlackSharp.Hardware.Abstractions/BlackSharp.Hardware.Abstractions.csproj">
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="BlackSharp.Hardware.ACPI/BlackSharp.Hardware.ACPI.csproj">
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="BlackSharp.Hardware.AuxiliaryControllers/BlackSharp.Hardware.AuxiliaryControllers.csproj">
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="BlackSharp.Hardware.Battery/BlackSharp.Hardware.Battery.csproj">
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="BlackSharp.Hardware.Chipset/BlackSharp.Hardware.Chipset.csproj">
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="BlackSharp.Hardware.Cooler/BlackSharp.Hardware.Cooler.csproj">
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="BlackSharp.Hardware.CPU/BlackSharp.Hardware.CPU.csproj">
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="BlackSharp.Hardware.Display/BlackSharp.Hardware.Display.csproj">
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="BlackSharp.Hardware.EmbeddedController/BlackSharp.Hardware.EmbeddedController.csproj">
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="BlackSharp.Hardware.GPU/BlackSharp.Hardware.GPU.csproj">
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="BlackSharp.Hardware.Localization/BlackSharp.Hardware.Localization.csproj">
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="BlackSharp.Hardware.Memory/BlackSharp.Hardware.Memory.csproj">
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="BlackSharp.Hardware.Network/BlackSharp.Hardware.Network.csproj">
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="BlackSharp.Hardware.PowerMonitor/BlackSharp.Hardware.PowerMonitor.csproj">
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="BlackSharp.Hardware.PSU/BlackSharp.Hardware.PSU.csproj">
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="BlackSharp.Hardware.SMBIOS/BlackSharp.Hardware.SMBIOS.csproj">
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="BlackSharp.Hardware.Storage/BlackSharp.Hardware.Storage.csproj">
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="BlackSharp.Hardware.SuperIO/BlackSharp.Hardware.SuperIO.csproj">
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="BlackSharp.Hardware.UPS/BlackSharp.Hardware.UPS.csproj">
+      <Platform Project="x64" />
+    </Project>
+  </Folder>
+  <Folder Name="/Applications/">
+    <Project Path="ConsoleLogCollector/ConsoleLogCollector.csproj">
+      <Platform Project="x64" />
+    </Project>
+  </Folder>
+  <Folder Name="/Misc/">
+    <File Path=".editorconfig" />
+    <File Path=".gitattributes" />
+    <File Path=".gitignore" />
+    <File Path="Directory.Build.props" />
+  </Folder>
+  <Folder Name="/Tools/">
+    <Project Path="Tools/BlackSharp.Tools.JEDECManufacturerGenerator/BlackSharp.Tools.JEDECManufacturerGenerator.csproj">
+      <Platform Project="x64" />
+    </Project>
+  </Folder>
+  <Folder Name="/UnitTests/">
+    <File Path="UnitTests/CodeCoverage.runsettings" />
+    <Project Path="UnitTests/BlackSharp.Hardware.ACPI.Tests/BlackSharp.Hardware.ACPI.Tests.csproj">
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="UnitTests/BlackSharp.Hardware.AuxiliaryControllers.Tests/BlackSharp.Hardware.AuxiliaryControllers.Tests.csproj">
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="UnitTests/BlackSharp.Hardware.Battery.Tests/BlackSharp.Hardware.Battery.Tests.csproj">
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="UnitTests/BlackSharp.Hardware.Chipset.Tests/BlackSharp.Hardware.Chipset.Tests.csproj">
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="UnitTests/BlackSharp.Hardware.Cooler.Tests/BlackSharp.Hardware.Cooler.Tests.csproj">
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="UnitTests/BlackSharp.Hardware.CPU.Tests/BlackSharp.Hardware.CPU.Tests.csproj">
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="UnitTests/BlackSharp.Hardware.Display.Tests/BlackSharp.Hardware.Display.Tests.csproj">
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="UnitTests/BlackSharp.Hardware.EmbeddedController.Tests/BlackSharp.Hardware.EmbeddedController.Tests.csproj">
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="UnitTests/BlackSharp.Hardware.GPU.Tests/BlackSharp.Hardware.GPU.Tests.csproj">
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="UnitTests/BlackSharp.Hardware.Memory.Tests/BlackSharp.Hardware.Memory.Tests.csproj">
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="UnitTests/BlackSharp.Hardware.Network.Tests/BlackSharp.Hardware.Network.Tests.csproj">
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="UnitTests/BlackSharp.Hardware.PowerMonitor.Tests/BlackSharp.Hardware.PowerMonitor.Tests.csproj">
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="UnitTests/BlackSharp.Hardware.PSU.Tests/BlackSharp.Hardware.PSU.Tests.csproj">
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="UnitTests/BlackSharp.Hardware.SMBIOS.Tests/BlackSharp.Hardware.SMBIOS.Tests.csproj">
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="UnitTests/BlackSharp.Hardware.Storage.Tests/BlackSharp.Hardware.Storage.Tests.csproj">
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="UnitTests/BlackSharp.Hardware.SuperIO.Tests/BlackSharp.Hardware.SuperIO.Tests.csproj">
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="UnitTests/BlackSharp.Hardware.UPS.Tests/BlackSharp.Hardware.UPS.Tests.csproj">
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="UnitTests/BlackSharp.Hardware.Tests/BlackSharp.Hardware.Tests.csproj">
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="UnitTests/BlackSharp.Tools.JEDECManufacturerGenerator.Tests/BlackSharp.Tools.JEDECManufacturerGenerator.Tests.csproj">
+      <Platform Project="x64" />
+    </Project>
+    <Project Path="UnitTests/ConsoleLogCollector.Tests/ConsoleLogCollector.Tests.csproj">
+      <Platform Project="x64" />
+    </Project>
+  </Folder>
+</Solution>

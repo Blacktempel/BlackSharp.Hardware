@@ -1,0 +1,1422 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActiveProfile" xml:space="preserve">
+    <value>โปรไฟล์ที่ใช้งานอยู่</value>
+  </data>
+  <data name="AirVolume" xml:space="preserve">
+    <value>ปริมาณอากาศ</value>
+  </data>
+  <data name="AlarmBuffer1" xml:space="preserve">
+    <value>บัฟเฟอร์สัญญาณเตือน 1</value>
+  </data>
+  <data name="AlarmBuffer2" xml:space="preserve">
+    <value>บัฟเฟอร์สัญญาณเตือน 2</value>
+  </data>
+  <data name="AlarmLevel" xml:space="preserve">
+    <value>ระดับสัญญาณเตือน</value>
+  </data>
+  <data name="AlarmState1" xml:space="preserve">
+    <value>สถานะการเตือน 1</value>
+  </data>
+  <data name="AlarmState2" xml:space="preserve">
+    <value>สถานะการเตือน 2</value>
+  </data>
+  <data name="AlarmTimer" xml:space="preserve">
+    <value>นาฬิกาปลุกตั้งเวลา</value>
+  </data>
+  <data name="AmbientTemperature" xml:space="preserve">
+    <value>อุณหภูมิแวดล้อม</value>
+  </data>
+  <data name="AtxPowerTotal" xml:space="preserve">
+    <value>กำลังไฟ ATX ทั้งหมด</value>
+  </data>
+  <data name="AverageActiveCores" xml:space="preserve">
+    <value>แกนที่ใช้งานโดยเฉลี่ย</value>
+  </data>
+  <data name="AverageEffectiveClock" xml:space="preserve">
+    <value>นาฬิกาที่มีประสิทธิภาพโดยเฉลี่ย</value>
+  </data>
+  <data name="AverageInputVoltage" xml:space="preserve">
+    <value>แรงดันไฟฟ้าขาเข้าเฉลี่ย</value>
+  </data>
+  <data name="AveragePinVoltage" xml:space="preserve">
+    <value>แรงดันพินเฉลี่ย</value>
+  </data>
+  <data name="BalanceCurrentLimit" xml:space="preserve">
+    <value>วงเงินปัจจุบันคงเหลือ</value>
+  </data>
+  <data name="BalancePowerLimit" xml:space="preserve">
+    <value>ขีดจำกัดพลังงานสมดุล</value>
+  </data>
+  <data name="BatteryTemperature" xml:space="preserve">
+    <value>อุณหภูมิแบตเตอรี่</value>
+  </data>
+  <data name="BusClock" xml:space="preserve">
+    <value>นาฬิการถบัส</value>
+  </data>
+  <data name="Channel" xml:space="preserve">
+    <value>ช่อง</value>
+  </data>
+  <data name="ChargeCurrent" xml:space="preserve">
+    <value>ชาร์จปัจจุบัน</value>
+  </data>
+  <data name="ChargeDischargeCurrent" xml:space="preserve">
+    <value>การชาร์จ/การคายประจุปัจจุบัน</value>
+  </data>
+  <data name="ChargeDischargeRate" xml:space="preserve">
+    <value>อัตราการชาร์จ/การคายประจุ</value>
+  </data>
+  <data name="ChargeLevel" xml:space="preserve">
+    <value>ระดับการชาร์จ</value>
+  </data>
+  <data name="ChargeLevelEstimated" xml:space="preserve">
+    <value>ระดับประจุ (โดยประมาณ)</value>
+  </data>
+  <data name="ChargeRate" xml:space="preserve">
+    <value>อัตราค่าบริการ</value>
+  </data>
+  <data name="DischargeCurrent" xml:space="preserve">
+    <value>ปล่อยปัจจุบัน</value>
+  </data>
+  <data name="DischargeRate" xml:space="preserve">
+    <value>อัตราการคายประจุ</value>
+  </data>
+  <data name="ChipTemperature" xml:space="preserve">
+    <value>อุณหภูมิชิป</value>
+  </data>
+  <data name="Clock" xml:space="preserve">
+    <value>นาฬิกา</value>
+  </data>
+  <data name="Conductivity" xml:space="preserve">
+    <value>การนำไฟฟ้า</value>
+  </data>
+  <data name="ConfigurationVersion" xml:space="preserve">
+    <value>เวอร์ชันการกำหนดค่า</value>
+  </data>
+  <data name="ConnectorInputTemperature" xml:space="preserve">
+    <value>อุณหภูมิขาเข้าของตัวเชื่อมต่อ</value>
+  </data>
+  <data name="ConnectorOutputTemperature" xml:space="preserve">
+    <value>อุณหภูมิขาออกของขั้วต่อ</value>
+  </data>
+  <data name="ControlMode" xml:space="preserve">
+    <value>โหมดควบคุม</value>
+  </data>
+  <data name="Core" xml:space="preserve">
+    <value>แกนกลาง</value>
+  </data>
+  <data name="CoreC3ResidencyNumber" xml:space="preserve">
+    <value>แกนหลัก {0} C3 ที่อยู่อาศัย</value>
+  </data>
+  <data name="CoreC6ResidencyNumber" xml:space="preserve">
+    <value>แกน {0} C6 ที่อยู่อาศัย</value>
+  </data>
+  <data name="CoreC7ResidencyNumber" xml:space="preserve">
+    <value>แกน {0} C7 เรสซิเดนซี</value>
+  </data>
+  <data name="CoreClockNumber" xml:space="preserve">
+    <value>แกนนาฬิกา {0}</value>
+  </data>
+  <data name="CoreCriticalTemperatureNumber" xml:space="preserve">
+    <value>แกน {0} อุณหภูมิวิกฤต</value>
+  </data>
+  <data name="CoreDistanceToTjMaxNumber" xml:space="preserve">
+    <value>แกนหลัก {0} ระยะทางถึง TjMAX</value>
+  </data>
+  <data name="CoreEffectiveClockNumber" xml:space="preserve">
+    <value>แกนหลัก {0} นาฬิกาที่มีประสิทธิภาพ</value>
+  </data>
+  <data name="CoreEnergyNumber" xml:space="preserve">
+    <value>แกนหลัก {0} พลังงาน</value>
+  </data>
+  <data name="CoreMax" xml:space="preserve">
+    <value>แกนสูงสุด</value>
+  </data>
+  <data name="CoreNumber" xml:space="preserve">
+    <value>แกนหลัก {0}</value>
+  </data>
+  <data name="CorePowerLimitExceededNumber" xml:space="preserve">
+    <value>แกนหลัก {0} เกินขีดจำกัดพลังงาน</value>
+  </data>
+  <data name="CorePowerNumber" xml:space="preserve">
+    <value>แกนหลัก {0} กำลัง</value>
+  </data>
+  <data name="CoreRatioNumber" xml:space="preserve">
+    <value>อัตราส่วนคอร์ {0}</value>
+  </data>
+  <data name="CoreThermalThrottlingNumber" xml:space="preserve">
+    <value>แกนหลัก {0} การควบคุมปริมาณความร้อน</value>
+  </data>
+  <data name="CoreUsageNumber" xml:space="preserve">
+    <value>การใช้งานหลัก {0}</value>
+  </data>
+  <data name="CoreVoltageNumber" xml:space="preserve">
+    <value>แกนหลัก {0} แรงดันไฟฟ้า</value>
+  </data>
+  <data name="Counter" xml:space="preserve">
+    <value>เคาน์เตอร์</value>
+  </data>
+  <data name="CpuCcd" xml:space="preserve">
+    <value>ซีพียู CCD</value>
+  </data>
+  <data name="CpuCcdTdieNumber" xml:space="preserve">
+    <value>CCD ซีพียู{0} (Tdie)</value>
+  </data>
+  <data name="CpuCoresEnergy" xml:space="preserve">
+    <value>พลังงานคอร์ซีพียู</value>
+  </data>
+  <data name="CpuCoresPower" xml:space="preserve">
+    <value>พลังงานแกน CPU</value>
+  </data>
+  <data name="CpuDpcUsage" xml:space="preserve">
+    <value>การใช้งาน CPU DPC</value>
+  </data>
+  <data name="CpuGraphicsEnergy" xml:space="preserve">
+    <value>พลังงานกราฟิกของ CPU</value>
+  </data>
+  <data name="CpuInterruptUsage" xml:space="preserve">
+    <value>การใช้งาน CPU ขัดจังหวะ</value>
+  </data>
+  <data name="CpuKernelUsage" xml:space="preserve">
+    <value>การใช้งานเคอร์เนล CPU</value>
+  </data>
+  <data name="CpuPackage" xml:space="preserve">
+    <value>แพ็คเกจซีพียู</value>
+  </data>
+  <data name="CpuPackageDistanceToTemperatureTarget" xml:space="preserve">
+    <value>ระยะทางแพ็คเกจ CPU ถึงเป้าหมายอุณหภูมิ</value>
+  </data>
+  <data name="CpuPackageEnergy" xml:space="preserve">
+    <value>พลังงานแพ็คเกจ CPU</value>
+  </data>
+  <data name="CpuPackagePower" xml:space="preserve">
+    <value>พลังแพ็คเกจ CPU</value>
+  </data>
+  <data name="CpuPackagePowerLimit1" xml:space="preserve">
+    <value>ขีดจำกัดพลังงานแพ็คเกจ CPU 1</value>
+  </data>
+  <data name="CpuPackagePowerLimit2" xml:space="preserve">
+    <value>ขีดจำกัดพลังงานแพ็คเกจ CPU 2</value>
+  </data>
+  <data name="CpuPower" xml:space="preserve">
+    <value>พลังซีพียู</value>
+  </data>
+  <data name="CpuTctl" xml:space="preserve">
+    <value>ซีพียู (Tctl)</value>
+  </data>
+  <data name="CpuTctlTdie" xml:space="preserve">
+    <value>ซีพียู (Tctl/Tdie)</value>
+  </data>
+  <data name="CpuTdie" xml:space="preserve">
+    <value>ซีพียู (ที)</value>
+  </data>
+  <data name="CpuUserUsage" xml:space="preserve">
+    <value>การใช้งานของผู้ใช้ CPU</value>
+  </data>
+  <data name="CriticalTemperature" xml:space="preserve">
+    <value>อุณหภูมิวิกฤต</value>
+  </data>
+  <data name="Current" xml:space="preserve">
+    <value>ปัจจุบัน</value>
+  </data>
+  <data name="CurrentDeviation" xml:space="preserve">
+    <value>ส่วนเบี่ยงเบนปัจจุบัน</value>
+  </data>
+  <data name="DataDownloaded" xml:space="preserve">
+    <value>ดาวน์โหลดข้อมูลแล้ว</value>
+  </data>
+  <data name="DataUploaded" xml:space="preserve">
+    <value>อัพโหลดข้อมูลแล้ว</value>
+  </data>
+  <data name="DedicatedMemoryUsed" xml:space="preserve">
+    <value>หน่วยความจำเฉพาะที่ใช้</value>
+  </data>
+  <data name="DegradationLevel" xml:space="preserve">
+    <value>ระดับการสลายตัว</value>
+  </data>
+  <data name="DesignedCapacity" xml:space="preserve">
+    <value>ความจุที่ออกแบบมา</value>
+  </data>
+  <data name="Dimm" xml:space="preserve">
+    <value>DIMM</value>
+  </data>
+  <data name="DimmNumber" xml:space="preserve">
+    <value>DIMM #{0}</value>
+  </data>
+  <data name="DownloadSpeed" xml:space="preserve">
+    <value>ความเร็วในการดาวน์โหลด</value>
+  </data>
+  <data name="DownloadUtilization" xml:space="preserve">
+    <value>ดาวน์โหลดการใช้งาน</value>
+  </data>
+  <data name="Efficiency" xml:space="preserve">
+    <value>ประสิทธิภาพ</value>
+  </data>
+  <data name="Energy" xml:space="preserve">
+    <value>พลังงาน</value>
+  </data>
+  <data name="EpsPowerTotal" xml:space="preserve">
+    <value>กำไรต่อหุ้นรวมพลังงาน</value>
+  </data>
+  <data name="EstimatedInputPower" xml:space="preserve">
+    <value>กำลังไฟฟ้าเข้าโดยประมาณ</value>
+  </data>
+  <data name="Ext1" xml:space="preserve">
+    <value>ต่อ 1</value>
+  </data>
+  <data name="Ext2" xml:space="preserve">
+    <value>ต่อ 2</value>
+  </data>
+  <data name="ExternalTemperature" xml:space="preserve">
+    <value>อุณหภูมิภายนอก</value>
+  </data>
+  <data name="ExternalTemperatureAlarm" xml:space="preserve">
+    <value>สัญญาณเตือนอุณหภูมิภายนอก</value>
+  </data>
+  <data name="Fan" xml:space="preserve">
+    <value>พัดลม</value>
+  </data>
+  <data name="FanDuty" xml:space="preserve">
+    <value>หน้าที่ของแฟน</value>
+  </data>
+  <data name="Fans" xml:space="preserve">
+    <value>แฟนๆ</value>
+  </data>
+  <data name="FlowAlarm" xml:space="preserve">
+    <value>สัญญาณเตือนการไหล</value>
+  </data>
+  <data name="FreeSpace" xml:space="preserve">
+    <value>พื้นที่ว่าง</value>
+  </data>
+  <data name="FullyChargedCapacity" xml:space="preserve">
+    <value>ความจุที่ชาร์จเต็มแล้ว</value>
+  </data>
+  <data name="GearMode" xml:space="preserve">
+    <value>โหมดเกียร์</value>
+  </data>
+  <data name="Gpu12VHPWRConnectorTotalPower" xml:space="preserve">
+    <value>GPU 12VHPWR ตัวเชื่อมต่อ กำลังไฟทั้งหมด</value>
+  </data>
+  <data name="Gpu12VHPWRPinCurrentNumber" xml:space="preserve">
+    <value>GPU 12VHPWR พิน {0} ปัจจุบัน</value>
+  </data>
+  <data name="Gpu12VHPWRPinPowerNumber" xml:space="preserve">
+    <value>GPU 12VHPWR พิน {0} กำลังไฟ</value>
+  </data>
+  <data name="Gpu12VHPWRPinVoltageNumber" xml:space="preserve">
+    <value>GPU 12VHPWR พิน {0} แรงดันไฟฟ้า</value>
+  </data>
+  <data name="Gpu3DLoad" xml:space="preserve">
+    <value>โหลด GPU 3D</value>
+  </data>
+  <data name="GpuBoard" xml:space="preserve">
+    <value>บอร์ดจีพียู</value>
+  </data>
+  <data name="GpuBoardInputCurrent" xml:space="preserve">
+    <value>กระแสไฟเข้าบอร์ด GPU</value>
+  </data>
+  <data name="GpuBoardPowerNumber" xml:space="preserve">
+    <value>กำลังไฟบอร์ด GPU {0}</value>
+  </data>
+  <data name="GpuComputeLoad" xml:space="preserve">
+    <value>โหลดการประมวลผล GPU</value>
+  </data>
+  <data name="GpuCoolerCoolant" xml:space="preserve">
+    <value>GPU คูลเลอร์ น้ำยาหล่อเย็น</value>
+  </data>
+  <data name="GpuCopyLoad" xml:space="preserve">
+    <value>โหลดการคัดลอก GPU</value>
+  </data>
+  <data name="GpuCore" xml:space="preserve">
+    <value>แกน GPU</value>
+  </data>
+  <data name="GpuCoreLoad" xml:space="preserve">
+    <value>โหลดคอร์ GPU</value>
+  </data>
+  <data name="GpuCoreVID" xml:space="preserve">
+    <value>VID ของแกน GPU</value>
+  </data>
+  <data name="GpuDispIOTemperature" xml:space="preserve">
+    <value>GPU TS0 (DispIO)</value>
+  </data>
+  <data name="GpuFan" xml:space="preserve">
+    <value>พัดลมจีพียู</value>
+  </data>
+  <data name="GpuFanDuty" xml:space="preserve">
+    <value>หน้าที่ของพัดลม GPU</value>
+  </data>
+  <data name="GpuFanDutyNumber" xml:space="preserve">
+    <value>รอบการทำงานของพัดลม GPU {0}</value>
+  </data>
+  <data name="GpuFanNumber" xml:space="preserve">
+    <value>พัดลม GPU {0}</value>
+  </data>
+  <data name="GpuGTUsage" xml:space="preserve">
+    <value>การใช้งาน GT ของ GPU</value>
+  </data>
+  <data name="GpuHotSpot" xml:space="preserve">
+    <value>GPU ฮอตสปอต</value>
+  </data>
+  <data name="GpuHotSpotSensorNumber" xml:space="preserve">
+    <value>เซ็นเซอร์ฮอตสปอต GPU {0}</value>
+  </data>
+  <data name="GpuLiquid" xml:space="preserve">
+    <value>ของเหลว GPU</value>
+  </data>
+  <data name="GpuMediaEngineLoad" xml:space="preserve">
+    <value>หน่วยประมวลผลสื่อของ GPU</value>
+  </data>
+  <data name="GpuMemory" xml:space="preserve">
+    <value>หน่วยความจำจีพียู</value>
+  </data>
+  <data name="GpuMemoryJunction" xml:space="preserve">
+    <value>อุณหภูมิจังก์ชันของหน่วยความจำ GPU</value>
+  </data>
+  <data name="GpuMemoryBandwidth" xml:space="preserve">
+    <value>แบนด์วิธหน่วยความจำ GPU</value>
+  </data>
+  <data name="GpuMemoryLoad" xml:space="preserve">
+    <value>โหลดหน่วยความจำ GPU</value>
+  </data>
+  <data name="GpuMemoryRead" xml:space="preserve">
+    <value>อ่านหน่วยความจำ GPU</value>
+  </data>
+  <data name="GpuMemoryWrite" xml:space="preserve">
+    <value>หน่วยความจำ GPU เขียน</value>
+  </data>
+  <data name="GpuMemoryChipBackTemperature" xml:space="preserve">
+    <value>อุณหภูมิหน่วยความจำ GPU {0} (ด้านหลัง)</value>
+  </data>
+  <data name="GpuMemoryChipTemperature" xml:space="preserve">
+    <value>อุณหภูมิหน่วยความจำ GPU {0}</value>
+  </data>
+  <data name="GpuMemoryTemperatureNumber" xml:space="preserve">
+    <value>อุณหภูมิหน่วยความจำ GPU หมายเลข {0}</value>
+  </data>
+  <data name="GpuMeasuredCoreClock" xml:space="preserve">
+    <value>นาฬิกา GPU (วัดได้)</value>
+  </data>
+  <data name="GpuMeasuredCrossbarClock" xml:space="preserve">
+    <value>นาฬิกา Crossbar GPU (วัดได้)</value>
+  </data>
+  <data name="GpuMeasuredMemoryClock" xml:space="preserve">
+    <value>นาฬิกาหน่วยความจำ GPU (วัดได้)</value>
+  </data>
+  <data name="GpuMsvddCurrent" xml:space="preserve">
+    <value>กระแส MSVDD ของ GPU</value>
+  </data>
+  <data name="GpuNvvddCurrent" xml:space="preserve">
+    <value>กระแส NVVDD ของ GPU</value>
+  </data>
+  <data name="GpuPackage" xml:space="preserve">
+    <value>แพ็คเกจ GPU</value>
+  </data>
+  <data name="GpuPlx" xml:space="preserve">
+    <value>GPUPLX</value>
+  </data>
+  <data name="GpuPowerLimit" xml:space="preserve">
+    <value>ขีดจำกัดกำลังไฟ GPU (ที่ใช้งาน)</value>
+  </data>
+  <data name="GpuPowerLimitDefault" xml:space="preserve">
+    <value>ขีดจำกัดกำลังไฟ GPU (ค่าเริ่มต้น)</value>
+  </data>
+  <data name="GpuPowerLimitMaximum" xml:space="preserve">
+    <value>ขีดจำกัดกำลังไฟ GPU (สูงสุดที่ตั้งได้)</value>
+  </data>
+  <data name="GpuPowerPolicyNumber" xml:space="preserve">
+    <value>นโยบายพลังงาน GPU {0}</value>
+  </data>
+  <data name="GpuPowerRailBoard" xml:space="preserve">
+    <value>บอร์ด {0}</value>
+  </data>
+  <data name="GpuPowerRailChannel" xml:space="preserve">
+    <value>{0} (ช่อง {1})</value>
+  </data>
+  <data name="GpuPowerRailConnector" xml:space="preserve">
+    <value>ขั้วต่อ {0} พิน หมายเลข {1}</value>
+  </data>
+  <data name="GpuPowerRailCore" xml:space="preserve">
+    <value>แกนประมวลผล ({0})</value>
+  </data>
+  <data name="GpuPowerRailEstimated" xml:space="preserve">
+    <value>{0} (ประมาณการ)</value>
+  </data>
+  <data name="GpuPowerRailHighVoltage" xml:space="preserve">
+    <value>แรงดันสูง {0}</value>
+  </data>
+  <data name="GpuPowerRailInput" xml:space="preserve">
+    <value>GPU {0} ขาเข้า: {1}</value>
+  </data>
+  <data name="GpuPowerRailMemory" xml:space="preserve">
+    <value>หน่วยความจำ ({0})</value>
+  </data>
+  <data name="GpuPowerRailMiscellaneous" xml:space="preserve">
+    <value>อื่น ๆ {0}</value>
+  </data>
+  <data name="GpuPowerRailOutput" xml:space="preserve">
+    <value>GPU {0} ขาออก: {1}</value>
+  </data>
+  <data name="GpuPowerRailQuantity" xml:space="preserve">
+    <value>GPU {0}: {1}</value>
+  </data>
+  <data name="GpuPowerRailSum" xml:space="preserve">
+    <value>{0} (ผลรวม)</value>
+  </data>
+  <data name="GpuPowerRailTotal" xml:space="preserve">
+    <value>ทั้งหมด</value>
+  </data>
+  <data name="GpuPowerRailUnknown" xml:space="preserve">
+    <value>รางจ่ายไฟ GPU {0} ช่อง {1}: {2}</value>
+  </data>
+  <data name="GpuPowerTotal" xml:space="preserve">
+    <value>พลังงาน GPU ทั้งหมด</value>
+  </data>
+  <data name="GpuPsu" xml:space="preserve">
+    <value>จีพียู พีเอสยู</value>
+  </data>
+  <data name="GpuPsuFanFault" xml:space="preserve">
+    <value>พัดลม GPU PSU ผิดปกติ</value>
+  </data>
+  <data name="GpuPsuVoltageStatus" xml:space="preserve">
+    <value>สถานะแรงดันไฟฟ้าของ GPU PSU</value>
+  </data>
+  <data name="GpuRepairStatus" xml:space="preserve">
+    <value>สถานะการซ่อมแซม GPU</value>
+  </data>
+  <data name="GpuResetReasons" xml:space="preserve">
+    <value>เหตุผลในการรีเซ็ต GPU</value>
+  </data>
+  <data name="GpuShader" xml:space="preserve">
+    <value>GPU Shader</value>
+  </data>
+  <data name="GpuSoc" xml:space="preserve">
+    <value>จีพียู SoC</value>
+  </data>
+  <data name="GpuSocVrm" xml:space="preserve">
+    <value>GPU SoC VRM</value>
+  </data>
+  <data name="GpuThermalDiode" xml:space="preserve">
+    <value>ไดโอดวัดอุณหภูมิ GPU</value>
+  </data>
+  <data name="GpuThermalLimit" xml:space="preserve">
+    <value>ขีดจำกัดอุณหภูมิ GPU</value>
+  </data>
+  <data name="GpuVideo" xml:space="preserve">
+    <value>วิดีโอจีพียู</value>
+  </data>
+  <data name="GpuVramVrm" xml:space="preserve">
+    <value>GPU วีแรม VRM</value>
+  </data>
+  <data name="GpuVrm" xml:space="preserve">
+    <value>GPU VRM</value>
+  </data>
+  <data name="GridNoise" xml:space="preserve">
+    <value>กริดเสียงรบกวน</value>
+  </data>
+  <data name="GtCoresPower" xml:space="preserve">
+    <value>พลังแกน GT</value>
+  </data>
+  <data name="HotspotTemperature" xml:space="preserve">
+    <value>อุณหภูมิฮอตสปอต</value>
+  </data>
+  <data name="InfinityFabricClock" xml:space="preserve">
+    <value>นาฬิกาผ้าอินฟินิตี้ (FCLK)</value>
+  </data>
+  <data name="IaCoresPower" xml:space="preserve">
+    <value>ไอเอ คอร์ พาวเวอร์</value>
+  </data>
+  <data name="InletTemperature" xml:space="preserve">
+    <value>อุณหภูมิขาเข้า</value>
+  </data>
+  <data name="InputCurrent" xml:space="preserve">
+    <value>อินพุตปัจจุบัน</value>
+  </data>
+  <data name="InputPower" xml:space="preserve">
+    <value>กำลังไฟฟ้าเข้า</value>
+  </data>
+  <data name="InputVoltage" xml:space="preserve">
+    <value>แรงดันไฟฟ้าขาเข้า</value>
+  </data>
+  <data name="InternalSupplyVoltage" xml:space="preserve">
+    <value>แรงดันไฟฟ้าภายใน</value>
+  </data>
+  <data name="L3Cache" xml:space="preserve">
+    <value>แคช L3</value>
+  </data>
+  <data name="L3CachePowerNumber" xml:space="preserve">
+    <value>แคช L3 {0} กำลัง</value>
+  </data>
+  <data name="LeakageIndicator" xml:space="preserve">
+    <value>ตัวบ่งชี้การรั่วไหล</value>
+  </data>
+  <data name="Liquid" xml:space="preserve">
+    <value>ของเหลว</value>
+  </data>
+  <data name="LiquidTemperature" xml:space="preserve">
+    <value>อุณหภูมิของเหลว</value>
+  </data>
+  <data name="Load" xml:space="preserve">
+    <value>โหลด</value>
+  </data>
+  <data name="MaximumHotspotTemperature" xml:space="preserve">
+    <value>อุณหภูมิฮอตสปอตสูงสุด</value>
+  </data>
+  <data name="MaximumLinkSpeed" xml:space="preserve">
+    <value>ความเร็วลิงค์สูงสุด</value>
+  </data>
+  <data name="MaximumTotalCurrent" xml:space="preserve">
+    <value>กระแสรวมสูงสุด</value>
+  </data>
+  <data name="MaximumTotalPower" xml:space="preserve">
+    <value>กำลังรวมสูงสุด</value>
+  </data>
+  <data name="MemoryClock" xml:space="preserve">
+    <value>นาฬิกาหน่วยความจำระบบปัจจุบัน (MCLK)</value>
+  </data>
+  <data name="MemoryController" xml:space="preserve">
+    <value>ตัวควบคุมหน่วยความจำ</value>
+  </data>
+  <data name="MemoryControllerClock" xml:space="preserve">
+    <value>นาฬิกาควบคุมหน่วยความจำ (UCLK)</value>
+  </data>
+  <data name="MemoryControllerRatio" xml:space="preserve">
+    <value>อัตราส่วน UCLK</value>
+  </data>
+  <data name="MemoryControllerReferenceClock" xml:space="preserve">
+    <value>นาฬิกาอ้างอิงตัวควบคุมหน่วยความจำ</value>
+  </data>
+  <data name="MemoryEffectiveClock" xml:space="preserve">
+    <value>นาฬิกาที่มีประสิทธิภาพของหน่วยความจำระบบปัจจุบัน</value>
+  </data>
+  <data name="MemoryEnergy" xml:space="preserve">
+    <value>พลังงานแห่งความทรงจำ</value>
+  </data>
+  <data name="MemoryRatio" xml:space="preserve">
+    <value>อัตราส่วน MCLK</value>
+  </data>
+  <data name="MemoryReferenceClock" xml:space="preserve">
+    <value>นาฬิกาอ้างอิงหน่วยความจำระบบปัจจุบัน</value>
+  </data>
+  <data name="NetworkUtilization" xml:space="preserve">
+    <value>การใช้เครือข่าย</value>
+  </data>
+  <data name="NominalClock" xml:space="preserve">
+    <value>นาฬิกาที่กำหนด</value>
+  </data>
+  <data name="OutputPower" xml:space="preserve">
+    <value>กำลังขับ</value>
+  </data>
+  <data name="OutputQueueLength" xml:space="preserve">
+    <value>ความยาวคิวเอาต์พุต</value>
+  </data>
+  <data name="PackageRingCriticalTemperature" xml:space="preserve">
+    <value>อุณหภูมิวิกฤตของบรรจุภัณฑ์/แหวน</value>
+  </data>
+  <data name="PackageRingPowerLimitExceeded" xml:space="preserve">
+    <value>เกินขีดจำกัดพลังงานของแพ็คเกจ/แหวน</value>
+  </data>
+  <data name="PackageRingThermalThrottling" xml:space="preserve">
+    <value>การควบคุมปริมาณความร้อนของแพ็คเกจ/แหวน</value>
+  </data>
+  <data name="PacketsReceived" xml:space="preserve">
+    <value>แพ็กเก็ตที่ได้รับ</value>
+  </data>
+  <data name="PacketsSent" xml:space="preserve">
+    <value>แพ็กเก็ตที่ส่งแล้ว</value>
+  </data>
+  <data name="Pcb1Temperature" xml:space="preserve">
+    <value>PCB 1 อุณหภูมิ</value>
+  </data>
+  <data name="Pcb2Temperature" xml:space="preserve">
+    <value>PCB2 อุณหภูมิ</value>
+  </data>
+  <data name="PcbHotspotTemperature" xml:space="preserve">
+    <value>อุณหภูมิฮอตสปอต PCB</value>
+  </data>
+  <data name="PcieConnectorPowerTotal" xml:space="preserve">
+    <value>พลังงานรวมของตัวเชื่อมต่อ PCIe</value>
+  </data>
+  <data name="PcieLinkBandwidth" xml:space="preserve">
+    <value>แบนด์วิธลิงค์ PCIe</value>
+  </data>
+  <data name="PcieLinkStatus" xml:space="preserve">
+    <value>สถานะลิงก์ PCIe</value>
+  </data>
+  <data name="PcieLinkWidth" xml:space="preserve">
+    <value>ความกว้างของลิงก์ PCIe</value>
+  </data>
+  <data name="PcieRx" xml:space="preserve">
+    <value>PCIe RX</value>
+  </data>
+  <data name="PcieSlotPowerTotal" xml:space="preserve">
+    <value>พลังงานสล็อต PCIe ทั้งหมด</value>
+  </data>
+  <data name="PcieTx" xml:space="preserve">
+    <value>PCIe เท็กซัส</value>
+  </data>
+  <data name="PhysicalFree" xml:space="preserve">
+    <value>หน่วยความจำกายภาพฟรี</value>
+  </data>
+  <data name="PhysicalLoad" xml:space="preserve">
+    <value>โหลดหน่วยความจำกายภาพ</value>
+  </data>
+  <data name="PhysicalTotal" xml:space="preserve">
+    <value>หน่วยความจำกายภาพทั้งหมด</value>
+  </data>
+  <data name="PhysicalUsed" xml:space="preserve">
+    <value>หน่วยความจำกายภาพที่ใช้</value>
+  </data>
+  <data name="Pin" xml:space="preserve">
+    <value>พิน</value>
+  </data>
+  <data name="PlatformEnergy" xml:space="preserve">
+    <value>พลังงานแพลตฟอร์ม</value>
+  </data>
+  <data name="PositiveVoltage12" xml:space="preserve">
+    <value>+12V</value>
+  </data>
+  <data name="PositiveVoltage3Point3" xml:space="preserve">
+    <value>+3.3V</value>
+  </data>
+  <data name="PositiveVoltage5" xml:space="preserve">
+    <value>+5V</value>
+  </data>
+  <data name="Power" xml:space="preserve">
+    <value>พลัง</value>
+  </data>
+  <data name="PowerCapability" xml:space="preserve">
+    <value>ความสามารถด้านพลังงาน</value>
+  </data>
+  <data name="PowerLimitExceeded" xml:space="preserve">
+    <value>เกินขีดจำกัดพลังงานแล้ว</value>
+  </data>
+  <data name="Pressure" xml:space="preserve">
+    <value>ความกดดัน</value>
+  </data>
+  <data name="PressureLeakRate1" xml:space="preserve">
+    <value>อัตราการรั่วไหลของแรงดัน 1</value>
+  </data>
+  <data name="PressureLeakRate2" xml:space="preserve">
+    <value>อัตราการรั่วไหลของแรงดัน 2</value>
+  </data>
+  <data name="Pump" xml:space="preserve">
+    <value>ปั๊ม</value>
+  </data>
+  <data name="PumpFrequency" xml:space="preserve">
+    <value>ความถี่ของปั๊ม</value>
+  </data>
+  <data name="PumpMaxFrequency" xml:space="preserve">
+    <value>ปั๊มความถี่สูงสุด</value>
+  </data>
+  <data name="PumpPressure" xml:space="preserve">
+    <value>แรงดันปั๊ม</value>
+  </data>
+  <data name="ReceiveDiscards" xml:space="preserve">
+    <value>รับทิ้ง</value>
+  </data>
+  <data name="ReceiveErrors" xml:space="preserve">
+    <value>รับข้อผิดพลาด</value>
+  </data>
+  <data name="ReceiveLinkSpeed" xml:space="preserve">
+    <value>รับความเร็วลิงค์</value>
+  </data>
+  <data name="RemainingCapacity" xml:space="preserve">
+    <value>ความจุที่เหลืออยู่</value>
+  </data>
+  <data name="RemainingLife" xml:space="preserve">
+    <value>ชีวิตที่เหลืออยู่</value>
+  </data>
+  <data name="RemainingTimeEstimated" xml:space="preserve">
+    <value>เวลาคงเหลือ (โดยประมาณ)</value>
+  </data>
+  <data name="Runtime" xml:space="preserve">
+    <value>รันไทม์</value>
+  </data>
+  <data name="SensorMode" xml:space="preserve">
+    <value>โหมดเซ็นเซอร์</value>
+  </data>
+  <data name="SettingsChanged" xml:space="preserve">
+    <value>เปลี่ยนการตั้งค่าแล้ว</value>
+  </data>
+  <data name="SharedMemoryUsed" xml:space="preserve">
+    <value>ใช้หน่วยความจำที่ใช้ร่วมกัน</value>
+  </data>
+  <data name="SupplyVoltage" xml:space="preserve">
+    <value>แรงดันไฟเลี้ยง</value>
+  </data>
+  <data name="StorageDevice" xml:space="preserve">
+    <value>อุปกรณ์จัดเก็บข้อมูล</value>
+  </data>
+  <data name="SystemPowerTotal" xml:space="preserve">
+    <value>พลังงานรวมของระบบ</value>
+  </data>
+  <data name="Temperature" xml:space="preserve">
+    <value>อุณหภูมิ</value>
+  </data>
+  <data name="TemperatureIn" xml:space="preserve">
+    <value>อุณหภูมิใน</value>
+  </data>
+  <data name="TemperatureOut" xml:space="preserve">
+    <value>อุณหภูมิออก</value>
+  </data>
+  <data name="TemperatureSensor1" xml:space="preserve">
+    <value>เซ็นเซอร์อุณหภูมิ 1</value>
+  </data>
+  <data name="TemperatureSensor2" xml:space="preserve">
+    <value>เซ็นเซอร์อุณหภูมิ 2</value>
+  </data>
+  <data name="ThermalThrottling" xml:space="preserve">
+    <value>การควบคุมปริมาณความร้อน</value>
+  </data>
+  <data name="ThreadDpcUsageNumber" xml:space="preserve">
+    <value>เธรด {0} การใช้งาน DPC</value>
+  </data>
+  <data name="ThreadInterruptUsageNumber" xml:space="preserve">
+    <value>เธรด {0} ขัดจังหวะการใช้งาน</value>
+  </data>
+  <data name="ThreadKernelUsageNumber" xml:space="preserve">
+    <value>เธรด {0} การใช้งานเคอร์เนล</value>
+  </data>
+  <data name="ThreadUsageNumber" xml:space="preserve">
+    <value>เธรด {0} การใช้งาน</value>
+  </data>
+  <data name="ThreadUserUsageNumber" xml:space="preserve">
+    <value>กระทู้ {0} การใช้งานของผู้ใช้</value>
+  </data>
+  <data name="TotalCpuUsage" xml:space="preserve">
+    <value>การใช้งาน CPU ทั้งหมด</value>
+  </data>
+  <data name="TotalCurrent" xml:space="preserve">
+    <value>รวมปัจจุบัน</value>
+  </data>
+  <data name="TotalDramPower" xml:space="preserve">
+    <value>พลัง DRAM ทั้งหมด</value>
+  </data>
+  <data name="TotalHostReads" xml:space="preserve">
+    <value>จำนวนการอ่านโฮสต์ทั้งหมด</value>
+  </data>
+  <data name="TotalHostWrites" xml:space="preserve">
+    <value>การเขียนโฮสต์ทั้งหมด</value>
+  </data>
+  <data name="TotalPower" xml:space="preserve">
+    <value>กำลังทั้งหมด</value>
+  </data>
+  <data name="TotalPowerLoss" xml:space="preserve">
+    <value>การสูญเสียพลังงานทั้งหมด</value>
+  </data>
+  <data name="TotalSystemPower" xml:space="preserve">
+    <value>กำลังของระบบทั้งหมด</value>
+  </data>
+  <data name="TotalVolume" xml:space="preserve">
+    <value>ปริมาณรวม</value>
+  </data>
+  <data name="TransmitDiscards" xml:space="preserve">
+    <value>ส่งทิ้ง</value>
+  </data>
+  <data name="TransmitErrors" xml:space="preserve">
+    <value>ส่งข้อผิดพลาด</value>
+  </data>
+  <data name="TransmitLinkSpeed" xml:space="preserve">
+    <value>ส่งความเร็วลิงค์</value>
+  </data>
+  <data name="UncoreClock" xml:space="preserve">
+    <value>นาฬิกา Uncore</value>
+  </data>
+  <data name="UnknownProtocolPackets" xml:space="preserve">
+    <value>แพ็กเก็ตโปรโตคอลที่ไม่รู้จัก</value>
+  </data>
+  <data name="UploadSpeed" xml:space="preserve">
+    <value>ความเร็วในการอัพโหลด</value>
+  </data>
+  <data name="UploadUtilization" xml:space="preserve">
+    <value>อัพโหลดการใช้งาน</value>
+  </data>
+  <data name="VideoDecodeLoad" xml:space="preserve">
+    <value>โหลดการถอดรหัสวิดีโอ</value>
+  </data>
+  <data name="VideoEncodeLoad" xml:space="preserve">
+    <value>โหลดการเข้ารหัสวิดีโอ</value>
+  </data>
+  <data name="VirtualFree" xml:space="preserve">
+    <value>หน่วยความจำเสมือนฟรี</value>
+  </data>
+  <data name="VirtualLoad" xml:space="preserve">
+    <value>โหลดหน่วยความจำเสมือน</value>
+  </data>
+  <data name="VirtualTotal" xml:space="preserve">
+    <value>หน่วยความจำเสมือนทั้งหมด</value>
+  </data>
+  <data name="VirtualUsed" xml:space="preserve">
+    <value>หน่วยความจำเสมือนที่ใช้</value>
+  </data>
+  <data name="Voltage" xml:space="preserve">
+    <value>แรงดันไฟฟ้า</value>
+  </data>
+  <data name="Voltage12Current" xml:space="preserve">
+    <value>กระแสไฟ 12V</value>
+  </data>
+  <data name="Voltage12Power" xml:space="preserve">
+    <value>ไฟ 12V</value>
+  </data>
+  <data name="Voltage3Point3Current" xml:space="preserve">
+    <value>กระแสไฟ 3.3V</value>
+  </data>
+  <data name="Voltage3Point3Power" xml:space="preserve">
+    <value>กำลังไฟ 3.3V</value>
+  </data>
+  <data name="Voltage5Current" xml:space="preserve">
+    <value>กระแสไฟ 5V</value>
+  </data>
+  <data name="Voltage5Power" xml:space="preserve">
+    <value>กำลังไฟ 5V</value>
+  </data>
+  <data name="VolumeChange" xml:space="preserve">
+    <value>การเปลี่ยนแปลงระดับเสียง</value>
+  </data>
+  <data name="WaterFlow" xml:space="preserve">
+    <value>การไหลของน้ำ</value>
+  </data>
+  <data name="WaterQuality" xml:space="preserve">
+    <value>คุณภาพน้ำ</value>
+  </data>
+  <data name="WaterQualityAlarm" xml:space="preserve">
+    <value>สัญญาณเตือนคุณภาพน้ำ</value>
+  </data>
+  <data name="WaterTemperatureAlarm" xml:space="preserve">
+    <value>ปลุกอุณหภูมิน้ำ</value>
+  </data>
+  <data name="WaterVolume" xml:space="preserve">
+    <value>ปริมาณน้ำ</value>
+  </data>
+  <data name="WiFiSignalQuality" xml:space="preserve">
+    <value>คุณภาพสัญญาณ Wi-Fi</value>
+  </data>
+  <data name="Auxiliary" xml:space="preserve">
+    <value>ตัวช่วย</value>
+  </data>
+  <data name="AuxiliaryController" xml:space="preserve">
+    <value>ตัวควบคุมเสริม</value>
+  </data>
+  <data name="AuxiliaryFan" xml:space="preserve">
+    <value>พัดลมเสริม</value>
+  </data>
+  <data name="ChassisFan" xml:space="preserve">
+    <value>พัดลมแชสซี</value>
+  </data>
+  <data name="Cpu" xml:space="preserve">
+    <value>ซีพียู</value>
+  </data>
+  <data name="CpuFan" xml:space="preserve">
+    <value>พัดลมซีพียู</value>
+  </data>
+  <data name="CpuPeci" xml:space="preserve">
+    <value>ซีพียู PECI</value>
+  </data>
+  <data name="Motherboard" xml:space="preserve">
+    <value>เมนบอร์ด</value>
+  </data>
+  <data name="Pch" xml:space="preserve">
+    <value>บช</value>
+  </data>
+  <data name="PcieX16" xml:space="preserve">
+    <value>PCIex16</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>ระบบ</value>
+  </data>
+  <data name="SystemMemory" xml:space="preserve">
+    <value>หน่วยความจำระบบ</value>
+  </data>
+  <data name="SystemFan" xml:space="preserve">
+    <value>พัดลมระบบ</value>
+  </data>
+  <data name="Temp" xml:space="preserve">
+    <value>อุณหภูมิ</value>
+  </data>
+  <data name="Vrm" xml:space="preserve">
+    <value>วีอาร์เอ็ม</value>
+  </data>
+  <data name="CpuPackageNumber" xml:space="preserve">
+    <value>แพ็คเกจซีพียู {0}</value>
+  </data>
+  <data name="GridFanNumber" xml:space="preserve">
+    <value>แฟนกริด #{0}</value>
+  </data>
+  <data name="GridFanControlNumber" xml:space="preserve">
+    <value>พัดลม GRID #{0} ควบคุม</value>
+  </data>
+  <data name="Cta861AmdVendorSpecificDataBlock" xml:space="preserve">
+    <value>บล็อกข้อมูลเฉพาะผู้จำหน่าย CTA-861 AMD</value>
+  </data>
+  <data name="DdcCiMonitorConfigurationApi" xml:space="preserve">
+    <value>API การกำหนดค่าการตรวจสอบ DDC/CI</value>
+  </data>
+  <data name="DisplayIDDisplayDeviceDataBlock" xml:space="preserve">
+    <value>DisplayID บล็อกข้อมูลอุปกรณ์แสดงผล</value>
+  </data>
+  <data name="DisplayIDDisplayParametersDataBlock" xml:space="preserve">
+    <value>DisplayID แสดงพารามิเตอร์บล็อกข้อมูล</value>
+  </data>
+  <data name="EdidDisplayModel" xml:space="preserve">
+    <value>รูปแบบการแสดงผล EDID</value>
+  </data>
+  <data name="ChannelCurrentNumber" xml:space="preserve">
+    <value>ช่อง {0} ปัจจุบัน</value>
+  </data>
+  <data name="ChannelVoltageNumber" xml:space="preserve">
+    <value>ช่อง {0} แรงดันไฟฟ้า</value>
+  </data>
+  <data name="ChannelInputVoltageNumber" xml:space="preserve">
+    <value>ช่อง {0} แรงดันไฟฟ้าขาเข้า</value>
+  </data>
+  <data name="ChannelMosfetResistanceNumber" xml:space="preserve">
+    <value>ช่อง {0} ความต้านทาน MOSFET</value>
+  </data>
+  <data name="ChannelOutputVoltageNumber" xml:space="preserve">
+    <value>ช่อง {0} แรงดันเอาต์พุต</value>
+  </data>
+  <data name="ChannelPowerLossNumber" xml:space="preserve">
+    <value>ช่อง {0} การสูญเสียพลังงาน</value>
+  </data>
+  <data name="ChannelPowerNumber" xml:space="preserve">
+    <value>ช่อง {0} กำลัง</value>
+  </data>
+  <data name="CombinedName" xml:space="preserve">
+    <value>{0} {1}</value>
+  </data>
+  <data name="LimitFormat" xml:space="preserve">
+    <value>ขีดจำกัด {0}</value>
+  </data>
+  <data name="ControlName" xml:space="preserve">
+    <value>{0} การควบคุม</value>
+  </data>
+  <data name="ControllerChannelName" xml:space="preserve">
+    <value>คอนโทรลเลอร์ {0} {1}</value>
+  </data>
+  <data name="Coolant" xml:space="preserve">
+    <value>น้ำยาหล่อเย็น</value>
+  </data>
+  <data name="CoolantTemperature" xml:space="preserve">
+    <value>อุณหภูมิน้ำหล่อเย็น</value>
+  </data>
+  <data name="CounterNumber" xml:space="preserve">
+    <value>ตัวนับ {0}</value>
+  </data>
+  <data name="CpuCoolerCoolant" xml:space="preserve">
+    <value>น้ำยาหล่อเย็นซีพียู</value>
+  </data>
+  <data name="DissipatedPower" xml:space="preserve">
+    <value>พลังที่กระจายไป</value>
+  </data>
+  <data name="External" xml:space="preserve">
+    <value>ภายนอก</value>
+  </data>
+  <data name="ExternalFan" xml:space="preserve">
+    <value>พัดลมภายนอก</value>
+  </data>
+  <data name="ExternalFanControl" xml:space="preserve">
+    <value>การควบคุมพัดลมภายนอก</value>
+  </data>
+  <data name="ExternalFanVrm" xml:space="preserve">
+    <value>พัดลมภายนอก VRM</value>
+  </data>
+  <data name="ExternalSensor" xml:space="preserve">
+    <value>เซ็นเซอร์ภายนอก</value>
+  </data>
+  <data name="FanControl" xml:space="preserve">
+    <value>การควบคุมพัดลม</value>
+  </data>
+  <data name="FanControlNumber" xml:space="preserve">
+    <value>การควบคุมพัดลม #{0}</value>
+  </data>
+  <data name="FanNumber" xml:space="preserve">
+    <value>พัดลม #{0}</value>
+  </data>
+  <data name="FanPower" xml:space="preserve">
+    <value>พลังพัดลม</value>
+  </data>
+  <data name="FansControl" xml:space="preserve">
+    <value>การควบคุมพัดลม</value>
+  </data>
+  <data name="FaultsLogName" xml:space="preserve">
+    <value>ข้อผิดพลาด (บันทึก) - {0}</value>
+  </data>
+  <data name="FaultsStatusName" xml:space="preserve">
+    <value>ข้อบกพร่อง (สถานะ) - {0}</value>
+  </data>
+  <data name="FillLevel" xml:space="preserve">
+    <value>เติมระดับ</value>
+  </data>
+  <data name="Flow" xml:space="preserve">
+    <value>ไหล</value>
+  </data>
+  <data name="Input" xml:space="preserve">
+    <value>อินพุต</value>
+  </data>
+  <data name="InternalWater" xml:space="preserve">
+    <value>น้ำภายใน</value>
+  </data>
+  <data name="PinCurrentNumber" xml:space="preserve">
+    <value>ปักหมุด {0} ปัจจุบัน</value>
+  </data>
+  <data name="PinPowerNumber" xml:space="preserve">
+    <value>ปักหมุด {0} เพาเวอร์</value>
+  </data>
+  <data name="PinVoltageNumber" xml:space="preserve">
+    <value>พิน {0} แรงดันไฟ</value>
+  </data>
+  <data name="PositiveVoltage12Voltage" xml:space="preserve">
+    <value>แรงดันไฟ +12V</value>
+  </data>
+  <data name="PositiveVoltage5Voltage" xml:space="preserve">
+    <value>แรงดันไฟ +5V</value>
+  </data>
+  <data name="PumpControl" xml:space="preserve">
+    <value>การควบคุมปั๊ม</value>
+  </data>
+  <data name="PumpPower" xml:space="preserve">
+    <value>กำลังปั๊ม</value>
+  </data>
+  <data name="PumpVoltage" xml:space="preserve">
+    <value>แรงดันไฟฟ้าของปั๊ม</value>
+  </data>
+  <data name="RailCurrent" xml:space="preserve">
+    <value>{0} ปัจจุบัน</value>
+  </data>
+  <data name="RailPower" xml:space="preserve">
+    <value>{0} กำลัง</value>
+  </data>
+  <data name="RailVoltage" xml:space="preserve">
+    <value>{0} แรงดันไฟฟ้า</value>
+  </data>
+  <data name="TemperatureNumber" xml:space="preserve">
+    <value>อุณหภูมิ #{0}</value>
+  </data>
+  <data name="Vcc" xml:space="preserve">
+    <value>วีซีซี</value>
+  </data>
+  <data name="VccUsb" xml:space="preserve">
+    <value>วีซีซี ยูเอสบี</value>
+  </data>
+  <data name="VirtualFlow" xml:space="preserve">
+    <value>การไหลเสมือน</value>
+  </data>
+  <data name="WaterTemperature" xml:space="preserve">
+    <value>อุณหภูมิของน้ำ</value>
+  </data>
+  <data name="FanVoltage" xml:space="preserve">
+    <value>แรงดันไฟฟ้าของพัดลม</value>
+  </data>
+  <data name="CpuPump" xml:space="preserve">
+    <value>ปั๊มซีพียู</value>
+  </data>
+  <data name="FanSpaceNumber" xml:space="preserve">
+    <value>พัดลม {0}</value>
+  </data>
+  <data name="FaultsLog" xml:space="preserve">
+    <value>ข้อผิดพลาด (บันทึก)</value>
+  </data>
+  <data name="FaultsStatus" xml:space="preserve">
+    <value>ข้อบกพร่อง (สถานะ)</value>
+  </data>
+  <data name="GpuPump" xml:space="preserve">
+    <value>ปั๊มจีพียู</value>
+  </data>
+  <data name="PumpFan" xml:space="preserve">
+    <value>พัดลมปั้ม</value>
+  </data>
+  <data name="PumpNumber" xml:space="preserve">
+    <value>ปั๊ม{0}</value>
+  </data>
+  <data name="RadiatorFan" xml:space="preserve">
+    <value>พัดลมหม้อน้ำ</value>
+  </data>
+  <data name="TemperatureLimitExceededSensor" xml:space="preserve">
+    <value>เกินขีดจำกัดอุณหภูมิ (เซ็นเซอร์)</value>
+  </data>
+  <data name="TemperatureSensor" xml:space="preserve">
+    <value>เซ็นเซอร์อุณหภูมิ</value>
+  </data>
+  <data name="TemperatureLimitExceeded" xml:space="preserve">
+    <value>เกินขีดจำกัดอุณหภูมิ</value>
+  </data>
+  <data name="FanNominalSpeedFormat" xml:space="preserve">
+    <value>ความเร็วรอบพิกัด: {0}</value>
+  </data>
+  <data name="FanSpeedToleranceRawFormat" xml:space="preserve">
+    <value>ค่าคลาดเคลื่อนของความเร็วรอบ (ค่าดิบ): {0}</value>
+  </data>
+  <data name="FanNotConnected" xml:space="preserve">
+    <value>ไม่ได้เชื่อมต่อพัดลม</value>
+  </data>
+  <data name="PumpNotConnected" xml:space="preserve">
+    <value>ไม่ได้เชื่อมต่อปั๊ม</value>
+  </data>
+  <data name="Fan1NotConnected" xml:space="preserve">
+    <value>Fan1 ไม่ได้เชื่อมต่อ</value>
+  </data>
+  <data name="Fan2NotConnected" xml:space="preserve">
+    <value>Fan2 ไม่ได้เชื่อมต่อ</value>
+  </data>
+  <data name="Fan3NotConnected" xml:space="preserve">
+    <value>Fan3 ไม่ได้เชื่อมต่อ</value>
+  </data>
+  <data name="Fan4NotConnected" xml:space="preserve">
+    <value>Fan4 ไม่ได้เชื่อมต่อ</value>
+  </data>
+  <data name="Pump1NotConnected" xml:space="preserve">
+    <value>Pump1 ไม่ได้เชื่อมต่อ</value>
+  </data>
+  <data name="Pump2NotConnected" xml:space="preserve">
+    <value>Pump2 ไม่ได้เชื่อมต่ออยู่</value>
+  </data>
+  <data name="Fan1Stalled" xml:space="preserve">
+    <value>แฟน1จนตรอก</value>
+  </data>
+  <data name="Fan2Stalled" xml:space="preserve">
+    <value>Fan2 จนตรอก</value>
+  </data>
+  <data name="Fan3Stalled" xml:space="preserve">
+    <value>Fan3 จนตรอก</value>
+  </data>
+  <data name="Fan4Stalled" xml:space="preserve">
+    <value>Fan4 จนตรอก</value>
+  </data>
+  <data name="Pump1Stalled" xml:space="preserve">
+    <value>ปั๊ม1จนตรอก</value>
+  </data>
+  <data name="Pump2Stalled" xml:space="preserve">
+    <value>ปั๊ม2จนตรอก</value>
+  </data>
+  <data name="Display" xml:space="preserve">
+    <value>จอแสดงผล</value>
+  </data>
+  <data name="NetworkInterface" xml:space="preserve">
+    <value>อินเทอร์เฟซเครือข่าย</value>
+  </data>
+  <data name="SensorNumber" xml:space="preserve">
+    <value>เซ็นเซอร์ {0}</value>
+  </data>
+  <data name="TemperatureLimitExceededChip" xml:space="preserve">
+    <value>เกินขีดจำกัดอุณหภูมิ (ชิป)</value>
+  </data>
+  <data name="OvercurrentLimitExceededTotal" xml:space="preserve">
+    <value>เกินขีดจำกัดกระแสเกิน (รวม)</value>
+  </data>
+  <data name="OvercurrentLimitExceededWire" xml:space="preserve">
+    <value>เกินขีดจำกัดกระแสเกิน (สาย)</value>
+  </data>
+  <data name="CurrentImbalance" xml:space="preserve">
+    <value>กระแสไม่สมดุล</value>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>อื่น ๆ</value>
+  </data>
+  <data name="Ambient" xml:space="preserve">
+    <value>สภาพแวดล้อม</value>
+  </data>
+  <data name="CpuInternal" xml:space="preserve">
+    <value>CPU ภายใน</value>
+  </data>
+  <data name="Chipset" xml:space="preserve">
+    <value>ชิปเซ็ต</value>
+  </data>
+  <data name="Charger" xml:space="preserve">
+    <value>เครื่องชาร์จ</value>
+  </data>
+  <data name="Backlight" xml:space="preserve">
+    <value>ไฟพื้นหลัง</value>
+  </data>
+  <data name="Memory" xml:space="preserve">
+    <value>หน่วยความจำ</value>
+  </data>
+  <data name="TopFan" xml:space="preserve">
+    <value>พัดลมด้านบน</value>
+  </data>
+  <data name="FrontFan" xml:space="preserve">
+    <value>พัดลมด้านหน้า</value>
+  </data>
+  <data name="DockingFormat" xml:space="preserve">
+    <value>{0} (แท่นเชื่อมต่อ)</value>
+  </data>
+  <data name="DiscreteGpuFan" xml:space="preserve">
+    <value>พัดลม dGPU</value>
+  </data>
+  <data name="LiquidCoolerPump" xml:space="preserve">
+    <value>ปั๊มระบายความร้อนด้วยของเหลว</value>
+  </data>
+  <data name="ThermalSolutionFan" xml:space="preserve">
+    <value>พัดลมระบบระบายความร้อน</value>
+  </data>
+  <data name="InternalAmbient" xml:space="preserve">
+    <value>สภาพแวดล้อมภายใน</value>
+  </data>
+  <data name="CpuVrm" xml:space="preserve">
+    <value>VRM ของ CPU</value>
+  </data>
+  <data name="DiscreteGpuVrm" xml:space="preserve">
+    <value>VRM ของ dGPU</value>
+  </data>
+  <data name="MotherboardAmbientM2" xml:space="preserve">
+    <value>สภาพแวดล้อมเมนบอร์ด (M.2)</value>
+  </data>
+  <data name="MotherboardAmbientM2SlotFormat" xml:space="preserve">
+    <value>สภาพแวดล้อมเมนบอร์ด (สล็อต M.2 {0})</value>
+  </data>
+  <data name="MotherboardAmbientMemory" xml:space="preserve">
+    <value>สภาพแวดล้อมเมนบอร์ด (หน่วยความจำ)</value>
+  </data>
+  <data name="MotherboardAmbientFanAirVent" xml:space="preserve">
+    <value>สภาพแวดล้อมเมนบอร์ด (ช่องระบายอากาศพัดลม)</value>
+  </data>
+  <data name="BaseboardAmbient" xml:space="preserve">
+    <value>สภาพแวดล้อมแผงวงจรหลัก</value>
+  </data>
+  <data name="CpuCoreVoltage" xml:space="preserve">
+    <value>แรงดันคอร์ CPU</value>
+  </data>
+  <data name="CpuFanNumber" xml:space="preserve">
+    <value>พัดลม CPU {0}</value>
+  </data>
+  <data name="CpuIo" xml:space="preserve">
+    <value>I/O ของ CPU</value>
+  </data>
+  <data name="CpuVccin" xml:space="preserve">
+    <value>CPU VCCIN</value>
+  </data>
+  <data name="DirectCurrentInput" xml:space="preserve">
+    <value>อินพุต DC</value>
+  </data>
+  <data name="GpuSystemAgent" xml:space="preserve">
+    <value>เอเจนต์ระบบ GPU</value>
+  </data>
+  <data name="GpuSystemAgentController" xml:space="preserve">
+    <value>ตัวควบคุมเอเจนต์ระบบ GPU</value>
+  </data>
+  <data name="IntegratedGpu" xml:space="preserve">
+    <value>iGPU</value>
+  </data>
+  <data name="PositiveVoltage3Point3Standby" xml:space="preserve">
+    <value>+3.3V VSB</value>
+  </data>
+  <data name="PositiveVoltage5Standby" xml:space="preserve">
+    <value>+5V VSB</value>
+  </data>
+  <data name="SystemFanNumber" xml:space="preserve">
+    <value>พัดลมระบบ {0}</value>
+  </data>
+  <data name="WaterLeak" xml:space="preserve">
+    <value>น้ำรั่ว</value>
+  </data>
+  <data name="TemperatureSensorResolution" xml:space="preserve">
+    <value>ความละเอียดของเซ็นเซอร์อุณหภูมิ</value>
+  </data>
+  <data name="ThermalSensorCriticalHighLimit" xml:space="preserve">
+    <value>ขีดจำกัดบนวิกฤตของเซ็นเซอร์อุณหภูมิ</value>
+  </data>
+  <data name="ThermalSensorCriticalLimit" xml:space="preserve">
+    <value>ขีดจำกัดวิกฤตของเซ็นเซอร์อุณหภูมิ</value>
+  </data>
+  <data name="ThermalSensorCriticalLowLimit" xml:space="preserve">
+    <value>ขีดจำกัดล่างวิกฤตของเซ็นเซอร์อุณหภูมิ</value>
+  </data>
+  <data name="ThermalSensorHighLimit" xml:space="preserve">
+    <value>ขีดจำกัดบนของเซ็นเซอร์อุณหภูมิ</value>
+  </data>
+  <data name="ThermalSensorLowLimit" xml:space="preserve">
+    <value>ขีดจำกัดล่างของเซ็นเซอร์อุณหภูมิ</value>
+  </data>
+  <data name="LastLevelCacheMisses" xml:space="preserve">
+    <value>การพลาดแคชระดับสุดท้าย</value>
+  </data>
+  <data name="OnBattery" xml:space="preserve">
+    <value>ใช้พลังงานจากแบตเตอรี่</value>
+  </data>
+  <data name="OutputVoltage" xml:space="preserve">
+    <value>แรงดันขาออก</value>
+  </data>
+  <data name="CpuCurrent" xml:space="preserve">
+    <value>กระแสไฟ CPU</value>
+  </data>
+  <data name="ChipsetFan" xml:space="preserve">
+    <value>พัดลมชิปเซ็ต</value>
+  </data>
+  <data name="CpuOptionalFan" xml:space="preserve">
+    <value>พัดลม CPU เสริม</value>
+  </data>
+  <data name="VrmHeatSinkFan" xml:space="preserve">
+    <value>พัดลมฮีตซิงก์ VRM</value>
+  </data>
+  <data name="WaterBlockInlet" xml:space="preserve">
+    <value>ทางเข้าน้ำของบล็อกน้ำ</value>
+  </data>
+  <data name="WaterInlet" xml:space="preserve">
+    <value>ทางเข้าน้ำ</value>
+  </data>
+  <data name="WaterOutlet" xml:space="preserve">
+    <value>ทางออกน้ำ</value>
+  </data>
+  <data name="WaterPump" xml:space="preserve">
+    <value>ปั๊มน้ำ</value>
+  </data>
+  <data name="CpuLiquidCoolingPumpNumber" xml:space="preserve">
+    <value>ปั๊มระบายความร้อนด้วยของเหลวของ CPU {0}</value>
+  </data>
+  <data name="CpuTemperatureNumber" xml:space="preserve">
+    <value>อุณหภูมิของ CPU {0}</value>
+  </data>
+  <data name="FrontChassisFanNumber" xml:space="preserve">
+    <value>พัดลมหน้าเคส {0}</value>
+  </data>
+  <data name="MemoryFanNumber" xml:space="preserve">
+    <value>พัดลมระบายความร้อนหน่วยความจำ {0}</value>
+  </data>
+  <data name="RearChassisFanNumber" xml:space="preserve">
+    <value>พัดลมหลังเคส {0}</value>
+  </data>
+  <data name="SystemAmbientTemperature" xml:space="preserve">
+    <value>อุณหภูมิแวดล้อมของระบบ</value>
+  </data>
+  <data name="SessionRuntime" xml:space="preserve">
+    <value>เวลาทำงานตั้งแต่เปิดเครื่อง</value>
+  </data>
+  <data name="FanActualDuty" xml:space="preserve">
+    <value>รอบหน้าที่จริงของพัดลม</value>
+  </data>
+  <data name="FanCalculatedDuty" xml:space="preserve">
+    <value>รอบหน้าที่ของพัดลมที่คำนวณได้</value>
+  </data>
+  <data name="FanRequestedDuty" xml:space="preserve">
+    <value>รอบหน้าที่ของพัดลมที่ร้องขอ</value>
+  </data>
+  <data name="ZeroFanMode" xml:space="preserve">
+    <value>โหมดหยุดพัดลม</value>
+  </data>
+  <data name="FanModeCode" xml:space="preserve">
+    <value>รหัสโหมดพัดลม</value>
+  </data>
+  <data name="SafeguardConnectorStatusCode" xml:space="preserve">
+    <value>รหัสสถานะ GPU Safeguard+ ของขั้วต่อ {0}</value>
+  </data>
+  <data name="OvercurrentFaultName" xml:space="preserve">
+    <value>ข้อผิดพลาดกระแสเกิน ({0})</value>
+  </data>
+  <data name="FanFailure" xml:space="preserve">
+    <value>พัดลมขัดข้อง</value>
+  </data>
+  <data name="ConnectorPinOvercurrent" xml:space="preserve">
+    <value>กระแสเกินที่ขา {1} ของขั้วต่อ +12V-2x6 {0}</value>
+  </data>
+</root>

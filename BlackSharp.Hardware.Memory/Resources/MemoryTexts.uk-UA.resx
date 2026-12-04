@@ -1,0 +1,186 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CategoryBase" xml:space="preserve">
+    <value>База</value>
+  </data>
+  <data name="CategoryConnector" xml:space="preserve">
+    <value>Роз'єм</value>
+  </data>
+  <data name="CategoryExtended" xml:space="preserve">
+    <value>Розширений</value>
+  </data>
+  <data name="BaseModuleTypeSection" xml:space="preserve">
+    <value>Розділ типу базового модуля</value>
+  </data>
+  <data name="CommonModuleParameters" xml:space="preserve">
+    <value>Загальні параметри модуля</value>
+  </data>
+  <data name="ConnectorToSDRAMBitMapping" xml:space="preserve">
+    <value>Роз'єм для відображення бітів SDRAM</value>
+  </data>
+  <data name="CRC" xml:space="preserve">
+    <value>CRC</value>
+  </data>
+  <data name="CRCForBaseConfigurationSection" xml:space="preserve">
+    <value>CRC для розділу базової конфігурації</value>
+  </data>
+  <data name="CRCForSPDBytes0To509" xml:space="preserve">
+    <value>CRC для байтів SPD 0~509</value>
+  </data>
+  <data name="DRAMDeviceType" xml:space="preserve">
+    <value>Тип пристрою DRAM</value>
+  </data>
+  <data name="DRAMManufacturerID" xml:space="preserve">
+    <value>Ідентифікатор виробника DRAM</value>
+  </data>
+  <data name="ExtendedFunctionParameterBlock" xml:space="preserve">
+    <value>Блок розширених функціональних параметрів</value>
+  </data>
+  <data name="ExtendedModuleType" xml:space="preserve">
+    <value>Тип розширеного модуля</value>
+  </data>
+  <data name="FineTimebaseDividendDivisor" xml:space="preserve">
+    <value>Точна часова база Дільник / Дільник</value>
+  </data>
+  <data name="FineTimingOffsets" xml:space="preserve">
+    <value>Точні часові зсуви</value>
+  </data>
+  <data name="FirstSDRAMAddressing" xml:space="preserve">
+    <value>Перша адресація SDRAM</value>
+  </data>
+  <data name="FirstSDRAMBankGroupsAndBanksPerBankGroup" xml:space="preserve">
+    <value>Перші банківські групи SDRAM і банки на групу банків</value>
+  </data>
+  <data name="FirstSDRAMDensityAndPackage" xml:space="preserve">
+    <value>Перша щільність і упаковка SDRAM</value>
+  </data>
+  <data name="FirstSDRAMIOWidth" xml:space="preserve">
+    <value>Перша ширина введення/виведення SDRAM</value>
+  </data>
+  <data name="KeyByteHostBusCommandProtocolType" xml:space="preserve">
+    <value>Ключовий байт/Тип протоколу команди шини хосту</value>
+  </data>
+  <data name="KeyByteModuleType" xml:space="preserve">
+    <value>Байт ключа/тип модуля</value>
+  </data>
+  <data name="MediumTimebaseDividend" xml:space="preserve">
+    <value>Середній часовий дивіденд</value>
+  </data>
+  <data name="MediumTimebaseDivisor" xml:space="preserve">
+    <value>Дільник середньої часової бази</value>
+  </data>
+  <data name="ModuleManufacturerID" xml:space="preserve">
+    <value>Ідентифікатор виробника модуля</value>
+  </data>
+  <data name="ModuleNominalVoltage" xml:space="preserve">
+    <value>Номінальна напруга модуля</value>
+  </data>
+  <data name="ModuleThermalSensor" xml:space="preserve">
+    <value>Модуль Термодатчик</value>
+  </data>
+  <data name="ModuleTypeSpecificSection" xml:space="preserve">
+    <value>Спеціальний розділ типу модуля</value>
+  </data>
+  <data name="NumberOfBytesInSPDDeviceAndBetaLevel" xml:space="preserve">
+    <value>Кількість байтів у пристрої SPD і рівень бета-версії</value>
+  </data>
+  <data name="NumberOfSPDBytesUsedAndSPDDeviceSize" xml:space="preserve">
+    <value>Кількість використаних байтів SPD / Розмір пристрою SPD</value>
+  </data>
+  <data name="NumberOfSPDBytesWrittenDeviceSizeAndCRCCoverage" xml:space="preserve">
+    <value>Кількість записаних байтів SPD / Розмір пристрою SPD / Покриття CRC</value>
+  </data>
+  <data name="OtherSDRAMOptionalFeatures" xml:space="preserve">
+    <value>Інші додаткові функції SDRAM</value>
+  </data>
+  <data name="RefreshManagementAndAdaptiveRefreshManagement" xml:space="preserve">
+    <value>Керування оновленнями та адаптивне керування оновленнями</value>
+  </data>
+  <data name="SDRAMActivationCountingFaultHandlingAndTemperatureSense" xml:space="preserve">
+    <value>Підрахунок активацій SDRAM, обробка помилок і вимірювання температури</value>
+  </data>
+  <data name="SDRAMAddressing" xml:space="preserve">
+    <value>Адресація SDRAM</value>
+  </data>
+  <data name="SDRAMBL32AndPostPackageRepair" xml:space="preserve">
+    <value>SDRAM BL32 і ремонт постпакету</value>
+  </data>
+  <data name="SDRAMDensityAndBanks" xml:space="preserve">
+    <value>Щільність і банки SDRAM</value>
+  </data>
+  <data name="SDRAMDeviceType" xml:space="preserve">
+    <value>Тип пристрою SDRAM</value>
+  </data>
+  <data name="SDRAMDutyCycleAdjusterAndPartialArraySelfRefresh" xml:space="preserve">
+    <value>Регулятор робочого циклу SDRAM і часткове самооновлення масиву</value>
+  </data>
+  <data name="SDRAMMaximumActivateCount" xml:space="preserve">
+    <value>Максимальне значення кількості активацій SDRAM (MAC).</value>
+  </data>
+  <data name="SDRAMNominalVoltageVDD" xml:space="preserve">
+    <value>SDRAM Nominal Voltage, VDD</value>
+  </data>
+  <data name="SDRAMNominalVoltageVDDQ" xml:space="preserve">
+    <value>SDRAM Nominal Voltage, VDDQ</value>
+  </data>
+  <data name="SDRAMNominalVoltageVPP" xml:space="preserve">
+    <value>SDRAM Nominal Voltage, VPP</value>
+  </data>
+  <data name="SDRAMOptionalFeatures" xml:space="preserve">
+    <value>Додаткові функції SDRAM</value>
+  </data>
+  <data name="SDRAMPackageType" xml:space="preserve">
+    <value>Тип упаковки SDRAM</value>
+  </data>
+  <data name="SDRAMThermalAndRefreshOptions" xml:space="preserve">
+    <value>SDRAM Thermal and Refresh Options</value>
+  </data>
+  <data name="SDRAMTiming" xml:space="preserve">
+    <value>Хронометраж SDRAM</value>
+  </data>
+  <data name="SecondSDRAMAddressing" xml:space="preserve">
+    <value>Друга адресація SDRAM</value>
+  </data>
+  <data name="SecondSDRAMBankGroupsAndBanksPerBankGroup" xml:space="preserve">
+    <value>Другі групи банків SDRAM і банки на групу банків</value>
+  </data>
+  <data name="SecondSDRAMDensityAndPackage" xml:space="preserve">
+    <value>Друга щільність і упаковка SDRAM</value>
+  </data>
+  <data name="SecondSDRAMIOWidth" xml:space="preserve">
+    <value>Друга ширина введення/виведення SDRAM</value>
+  </data>
+  <data name="SecondarySDRAMPackageType" xml:space="preserve">
+    <value>Тип упаковки вторинної SDRAM</value>
+  </data>
+  <data name="SecondaryTimingParameters" xml:space="preserve">
+    <value>Параметри вторинної синхронізації</value>
+  </data>
+  <data name="SPDRevisionForBaseConfigurationParameters" xml:space="preserve">
+    <value>SPD Revision for Base Configuration Parameters</value>
+  </data>
+  <data name="SPDRevisionForStandardModuleParameters" xml:space="preserve">
+    <value>SPD Revision for Standard Module Parameters</value>
+  </data>
+  <data name="StandardModuleParameters" xml:space="preserve">
+    <value>Стандартні параметри модуля</value>
+  </data>
+  <data name="Timebases" xml:space="preserve">
+    <value>Бази часу</value>
+  </data>
+  <data name="TRASminAndTRCmin" xml:space="preserve">
+    <value>tRASmin і tRCmin</value>
+  </data>
+</root>

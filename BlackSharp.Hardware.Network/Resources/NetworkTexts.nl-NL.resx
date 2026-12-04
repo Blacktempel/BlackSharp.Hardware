@@ -1,0 +1,258 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CategoryAdapter" xml:space="preserve">
+    <value>Adapter</value>
+  </data>
+  <data name="CategoryAddressing" xml:space="preserve">
+    <value>Adressering</value>
+  </data>
+  <data name="CategoryConnection" xml:space="preserve">
+    <value>Verbinding</value>
+  </data>
+  <data name="CategoryWireless" xml:space="preserve">
+    <value>Draadloos</value>
+  </data>
+  <data name="AddressSingular" xml:space="preserve">
+    <value>adres</value>
+  </data>
+  <data name="AddressPlural" xml:space="preserve">
+    <value>adressen</value>
+  </data>
+  <data name="BusAddress" xml:space="preserve">
+    <value>Busadres</value>
+  </data>
+  <data name="CurrentReceiveLinkSpeed" xml:space="preserve">
+    <value>Huidige ontvangstverbindingssnelheid</value>
+  </data>
+  <data name="CurrentTransmitLinkSpeed" xml:space="preserve">
+    <value>Huidige verzendverbindingssnelheid</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>Beschrijving</value>
+  </data>
+  <data name="DescriptorSingular" xml:space="preserve">
+    <value>descriptor</value>
+  </data>
+  <data name="DescriptorPlural" xml:space="preserve">
+    <value>beschrijvingen</value>
+  </data>
+  <data name="DeviceID" xml:space="preserve">
+    <value>Apparaat-ID</value>
+  </data>
+  <data name="DHCPEnabled" xml:space="preserve">
+    <value>DHCP ingeschakeld</value>
+  </data>
+  <data name="DHCPServerAddresses" xml:space="preserve">
+    <value>DHCP-serveradressen</value>
+  </data>
+  <data name="DNSAddresses" xml:space="preserve">
+    <value>DNS-adressen</value>
+  </data>
+  <data name="DNSEnabled" xml:space="preserve">
+    <value>DNS ingeschakeld</value>
+  </data>
+  <data name="DNSSuffix" xml:space="preserve">
+    <value>DNS-achtervoegsel</value>
+  </data>
+  <data name="Driver" xml:space="preserve">
+    <value>Bestuurder</value>
+  </data>
+  <data name="DriverDate" xml:space="preserve">
+    <value>Datum chauffeur</value>
+  </data>
+  <data name="DriverVersion" xml:space="preserve">
+    <value>Stuurprogrammaversie</value>
+  </data>
+  <data name="DynamicDNSEnabled" xml:space="preserve">
+    <value>Dynamische DNS ingeschakeld</value>
+  </data>
+  <data name="GatewayAddresses" xml:space="preserve">
+    <value>Gateway-adressen</value>
+  </data>
+  <data name="HiddenOrFilterInterface" xml:space="preserve">
+    <value>Verborgen of filterinterface</value>
+  </data>
+  <data name="InterfaceID" xml:space="preserve">
+    <value>Interface-ID</value>
+  </data>
+  <data name="InterfaceType" xml:space="preserve">
+    <value>Interfacetype</value>
+  </data>
+  <data name="IPAddresses" xml:space="preserve">
+    <value>IP-adressen</value>
+  </data>
+  <data name="IPv4Supported" xml:space="preserve">
+    <value>IPv4 ondersteund</value>
+  </data>
+  <data name="IPv6Supported" xml:space="preserve">
+    <value>IPv6 ondersteund</value>
+  </data>
+  <data name="MACAddresses" xml:space="preserve">
+    <value>MAC-adressen</value>
+  </data>
+  <data name="MaximumLinkSpeed" xml:space="preserve">
+    <value>Maximale verbindingssnelheid</value>
+  </data>
+  <data name="MTU" xml:space="preserve">
+    <value>MTU</value>
+  </data>
+  <data name="MulticastSupported" xml:space="preserve">
+    <value>Multicast ondersteund</value>
+  </data>
+  <data name="NetworkNameSSID" xml:space="preserve">
+    <value>Netwerknaam (SSID)</value>
+  </data>
+  <data name="OperationalStatus" xml:space="preserve">
+    <value>Operationele status</value>
+  </data>
+  <data name="PnPDeviceID" xml:space="preserve">
+    <value>PnP-apparaat-ID</value>
+  </data>
+  <data name="ReceiveBufferSize" xml:space="preserve">
+    <value>Buffergrootte ontvangen</value>
+  </data>
+  <data name="ReceiveOnly" xml:space="preserve">
+    <value>Alleen ontvangen</value>
+  </data>
+  <data name="SignalQuality" xml:space="preserve">
+    <value>Signaalkwaliteit</value>
+  </data>
+  <data name="SubsystemDeviceID" xml:space="preserve">
+    <value>Subsysteemapparaat-ID</value>
+  </data>
+  <data name="SubsystemVendorID" xml:space="preserve">
+    <value>Leveranciers-ID van subsysteem</value>
+  </data>
+  <data name="TransmitBufferSize" xml:space="preserve">
+    <value>Buffergrootte verzenden</value>
+  </data>
+  <data name="Unavailable" xml:space="preserve">
+    <value>Niet beschikbaar</value>
+  </data>
+  <data name="ValueSingular" xml:space="preserve">
+    <value>waarde</value>
+  </data>
+  <data name="ValuePlural" xml:space="preserve">
+    <value>waarden</value>
+  </data>
+  <data name="VendorID" xml:space="preserve">
+    <value>Leverancier-ID</value>
+  </data>
+  <data name="VirtualInterface" xml:space="preserve">
+    <value>Virtuele interface</value>
+  </data>
+  <data name="InterfaceTypeAsymmetricDSL" xml:space="preserve">
+    <value>Asymmetrische DSL</value>
+  </data>
+  <data name="InterfaceTypeATM" xml:space="preserve">
+    <value>Geldautomaat</value>
+  </data>
+  <data name="InterfaceTypeBasicISDN" xml:space="preserve">
+    <value>Basis-ISDN</value>
+  </data>
+  <data name="InterfaceTypeEthernet" xml:space="preserve">
+    <value>Ethernet</value>
+  </data>
+  <data name="InterfaceTypeEthernet3Megabit" xml:space="preserve">
+    <value>3 Mbit-ethernet</value>
+  </data>
+  <data name="InterfaceTypeFastEthernetFX" xml:space="preserve">
+    <value>Snelle EthernetFX</value>
+  </data>
+  <data name="InterfaceTypeFastEthernetT" xml:space="preserve">
+    <value>Fast Ethernet T</value>
+  </data>
+  <data name="InterfaceTypeFDDI" xml:space="preserve">
+    <value>FDDI</value>
+  </data>
+  <data name="InterfaceTypeGenericModem" xml:space="preserve">
+    <value>Generieke modem</value>
+  </data>
+  <data name="InterfaceTypeGigabitEthernet" xml:space="preserve">
+    <value>Gigabit-Ethernet</value>
+  </data>
+  <data name="InterfaceTypeHighPerformanceSerialBus" xml:space="preserve">
+    <value>Hoogwaardige seriële bus</value>
+  </data>
+  <data name="InterfaceTypeIPOverATM" xml:space="preserve">
+    <value>IP via geldautomaat</value>
+  </data>
+  <data name="InterfaceTypeISDN" xml:space="preserve">
+    <value>ISDN</value>
+  </data>
+  <data name="InterfaceTypeLoopback" xml:space="preserve">
+    <value>Loopback</value>
+  </data>
+  <data name="InterfaceTypeMultiRateSymmetricDSL" xml:space="preserve">
+    <value>Symmetrische DSL met meerdere tarieven</value>
+  </data>
+  <data name="InterfaceTypePPP" xml:space="preserve">
+    <value>PPP</value>
+  </data>
+  <data name="InterfaceTypePrimaryISDN" xml:space="preserve">
+    <value>Primair ISDN</value>
+  </data>
+  <data name="InterfaceTypeRateAdaptDSL" xml:space="preserve">
+    <value>Tariefadaptieve DSL</value>
+  </data>
+  <data name="InterfaceTypeSLIP" xml:space="preserve">
+    <value>SLIP</value>
+  </data>
+  <data name="InterfaceTypeSymmetricDSL" xml:space="preserve">
+    <value>Symmetrische DSL</value>
+  </data>
+  <data name="InterfaceTypeTokenRing" xml:space="preserve">
+    <value>Token-ring</value>
+  </data>
+  <data name="InterfaceTypeTunnel" xml:space="preserve">
+    <value>Tunnel</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Onbekend</value>
+  </data>
+  <data name="InterfaceTypeVeryHighSpeedDSL" xml:space="preserve">
+    <value>Zeer snelle DSL</value>
+  </data>
+  <data name="InterfaceTypeWireless80211" xml:space="preserve">
+    <value>Draadloos 802.11</value>
+  </data>
+  <data name="InterfaceTypeWMAN" xml:space="preserve">
+    <value>WMAN</value>
+  </data>
+  <data name="InterfaceTypeWWANPP" xml:space="preserve">
+    <value>WWANPP</value>
+  </data>
+  <data name="InterfaceTypeWWANPP2" xml:space="preserve">
+    <value>WWANPP2</value>
+  </data>
+  <data name="OperationalStatusDormant" xml:space="preserve">
+    <value>Slapend</value>
+  </data>
+  <data name="OperationalStatusDown" xml:space="preserve">
+    <value>Naar beneden</value>
+  </data>
+  <data name="OperationalStatusLowerLayerDown" xml:space="preserve">
+    <value>Lagere laag naar beneden</value>
+  </data>
+  <data name="OperationalStatusNotPresent" xml:space="preserve">
+    <value>Niet aanwezig</value>
+  </data>
+  <data name="OperationalStatusTesting" xml:space="preserve">
+    <value>Testen</value>
+  </data>
+  <data name="OperationalStatusUp" xml:space="preserve">
+    <value>Op</value>
+  </data>
+</root>

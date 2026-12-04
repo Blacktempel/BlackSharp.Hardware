@@ -1,0 +1,258 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CategoryAdapter" xml:space="preserve">
+    <value>適配器</value>
+  </data>
+  <data name="CategoryAddressing" xml:space="preserve">
+    <value>尋址</value>
+  </data>
+  <data name="CategoryConnection" xml:space="preserve">
+    <value>連接方式</value>
+  </data>
+  <data name="CategoryWireless" xml:space="preserve">
+    <value>無線</value>
+  </data>
+  <data name="AddressSingular" xml:space="preserve">
+    <value>位址</value>
+  </data>
+  <data name="AddressPlural" xml:space="preserve">
+    <value>位址</value>
+  </data>
+  <data name="BusAddress" xml:space="preserve">
+    <value>巴士地址</value>
+  </data>
+  <data name="CurrentReceiveLinkSpeed" xml:space="preserve">
+    <value>目前接收鏈路速度</value>
+  </data>
+  <data name="CurrentTransmitLinkSpeed" xml:space="preserve">
+    <value>目前傳輸鏈路速度</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>描述</value>
+  </data>
+  <data name="DescriptorSingular" xml:space="preserve">
+    <value>描述元</value>
+  </data>
+  <data name="DescriptorPlural" xml:space="preserve">
+    <value>描述元</value>
+  </data>
+  <data name="DeviceID" xml:space="preserve">
+    <value>設備ID</value>
+  </data>
+  <data name="DHCPEnabled" xml:space="preserve">
+    <value>啟用 DHCP</value>
+  </data>
+  <data name="DHCPServerAddresses" xml:space="preserve">
+    <value>DHCP 伺服器位址</value>
+  </data>
+  <data name="DNSAddresses" xml:space="preserve">
+    <value>DNS 位址</value>
+  </data>
+  <data name="DNSEnabled" xml:space="preserve">
+    <value>啟用 DNS</value>
+  </data>
+  <data name="DNSSuffix" xml:space="preserve">
+    <value>DNS後綴</value>
+  </data>
+  <data name="Driver" xml:space="preserve">
+    <value>司機</value>
+  </data>
+  <data name="DriverDate" xml:space="preserve">
+    <value>司機日期</value>
+  </data>
+  <data name="DriverVersion" xml:space="preserve">
+    <value>驅動程式版本</value>
+  </data>
+  <data name="DynamicDNSEnabled" xml:space="preserve">
+    <value>動態 DNS 啟用</value>
+  </data>
+  <data name="GatewayAddresses" xml:space="preserve">
+    <value>網關位址</value>
+  </data>
+  <data name="HiddenOrFilterInterface" xml:space="preserve">
+    <value>隱藏或篩選器介面</value>
+  </data>
+  <data name="InterfaceID" xml:space="preserve">
+    <value>介面 ID</value>
+  </data>
+  <data name="InterfaceType" xml:space="preserve">
+    <value>介面類型</value>
+  </data>
+  <data name="IPAddresses" xml:space="preserve">
+    <value>IP 位址</value>
+  </data>
+  <data name="IPv4Supported" xml:space="preserve">
+    <value>支援 IPv4</value>
+  </data>
+  <data name="IPv6Supported" xml:space="preserve">
+    <value>支援 IPv6</value>
+  </data>
+  <data name="MACAddresses" xml:space="preserve">
+    <value>MAC 位址</value>
+  </data>
+  <data name="MaximumLinkSpeed" xml:space="preserve">
+    <value>最大鏈路速度</value>
+  </data>
+  <data name="MTU" xml:space="preserve">
+    <value>MTU</value>
+  </data>
+  <data name="MulticastSupported" xml:space="preserve">
+    <value>支援組播</value>
+  </data>
+  <data name="NetworkNameSSID" xml:space="preserve">
+    <value>網路名稱 (SSID)</value>
+  </data>
+  <data name="OperationalStatus" xml:space="preserve">
+    <value>運作狀態</value>
+  </data>
+  <data name="PnPDeviceID" xml:space="preserve">
+    <value>即插即用裝置 ID</value>
+  </data>
+  <data name="ReceiveBufferSize" xml:space="preserve">
+    <value>接收緩衝區大小</value>
+  </data>
+  <data name="ReceiveOnly" xml:space="preserve">
+    <value>僅接收</value>
+  </data>
+  <data name="SignalQuality" xml:space="preserve">
+    <value>訊號品質</value>
+  </data>
+  <data name="SubsystemDeviceID" xml:space="preserve">
+    <value>子系統設備 ID</value>
+  </data>
+  <data name="SubsystemVendorID" xml:space="preserve">
+    <value>子系統供應商 ID</value>
+  </data>
+  <data name="TransmitBufferSize" xml:space="preserve">
+    <value>傳送緩衝區大小</value>
+  </data>
+  <data name="Unavailable" xml:space="preserve">
+    <value>不可用</value>
+  </data>
+  <data name="ValueSingular" xml:space="preserve">
+    <value>值</value>
+  </data>
+  <data name="ValuePlural" xml:space="preserve">
+    <value>值</value>
+  </data>
+  <data name="VendorID" xml:space="preserve">
+    <value>廠商 ID</value>
+  </data>
+  <data name="VirtualInterface" xml:space="preserve">
+    <value>虛擬介面</value>
+  </data>
+  <data name="InterfaceTypeAsymmetricDSL" xml:space="preserve">
+    <value>非對稱DSL</value>
+  </data>
+  <data name="InterfaceTypeATM" xml:space="preserve">
+    <value>自動提款機</value>
+  </data>
+  <data name="InterfaceTypeBasicISDN" xml:space="preserve">
+    <value>基本綜合業務數位網</value>
+  </data>
+  <data name="InterfaceTypeEthernet" xml:space="preserve">
+    <value>乙太網路</value>
+  </data>
+  <data name="InterfaceTypeEthernet3Megabit" xml:space="preserve">
+    <value>3兆以太網</value>
+  </data>
+  <data name="InterfaceTypeFastEthernetFX" xml:space="preserve">
+    <value>快速乙太網路FX</value>
+  </data>
+  <data name="InterfaceTypeFastEthernetT" xml:space="preserve">
+    <value>快速乙太網路T</value>
+  </data>
+  <data name="InterfaceTypeFDDI" xml:space="preserve">
+    <value>FDDI</value>
+  </data>
+  <data name="InterfaceTypeGenericModem" xml:space="preserve">
+    <value>通用數據機</value>
+  </data>
+  <data name="InterfaceTypeGigabitEthernet" xml:space="preserve">
+    <value>千兆乙太網</value>
+  </data>
+  <data name="InterfaceTypeHighPerformanceSerialBus" xml:space="preserve">
+    <value>高效能序列匯流排</value>
+  </data>
+  <data name="InterfaceTypeIPOverATM" xml:space="preserve">
+    <value>ATM 上的 IP</value>
+  </data>
+  <data name="InterfaceTypeISDN" xml:space="preserve">
+    <value>ISDN</value>
+  </data>
+  <data name="InterfaceTypeLoopback" xml:space="preserve">
+    <value>環回</value>
+  </data>
+  <data name="InterfaceTypeMultiRateSymmetricDSL" xml:space="preserve">
+    <value>多速率對稱DSL</value>
+  </data>
+  <data name="InterfaceTypePPP" xml:space="preserve">
+    <value>PPP</value>
+  </data>
+  <data name="InterfaceTypePrimaryISDN" xml:space="preserve">
+    <value>主 ISDN</value>
+  </data>
+  <data name="InterfaceTypeRateAdaptDSL" xml:space="preserve">
+    <value>速率自適應 DSL</value>
+  </data>
+  <data name="InterfaceTypeSLIP" xml:space="preserve">
+    <value>SLIP</value>
+  </data>
+  <data name="InterfaceTypeSymmetricDSL" xml:space="preserve">
+    <value>對稱 DSL</value>
+  </data>
+  <data name="InterfaceTypeTokenRing" xml:space="preserve">
+    <value>令牌環</value>
+  </data>
+  <data name="InterfaceTypeTunnel" xml:space="preserve">
+    <value>隧道</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>未知</value>
+  </data>
+  <data name="InterfaceTypeVeryHighSpeedDSL" xml:space="preserve">
+    <value>超高速 DSL</value>
+  </data>
+  <data name="InterfaceTypeWireless80211" xml:space="preserve">
+    <value>無線 802.11</value>
+  </data>
+  <data name="InterfaceTypeWMAN" xml:space="preserve">
+    <value>WMAN</value>
+  </data>
+  <data name="InterfaceTypeWWANPP" xml:space="preserve">
+    <value>WWANPP</value>
+  </data>
+  <data name="InterfaceTypeWWANPP2" xml:space="preserve">
+    <value>WWANPP2</value>
+  </data>
+  <data name="OperationalStatusDormant" xml:space="preserve">
+    <value>休眠狀態</value>
+  </data>
+  <data name="OperationalStatusDown" xml:space="preserve">
+    <value>向下</value>
+  </data>
+  <data name="OperationalStatusLowerLayerDown" xml:space="preserve">
+    <value>最低層故障</value>
+  </data>
+  <data name="OperationalStatusNotPresent" xml:space="preserve">
+    <value>不存在</value>
+  </data>
+  <data name="OperationalStatusTesting" xml:space="preserve">
+    <value>測試</value>
+  </data>
+  <data name="OperationalStatusUp" xml:space="preserve">
+    <value>向上</value>
+  </data>
+</root>

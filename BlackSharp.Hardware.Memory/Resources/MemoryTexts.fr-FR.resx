@@ -1,0 +1,186 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CategoryBase" xml:space="preserve">
+    <value>Socle</value>
+  </data>
+  <data name="CategoryConnector" xml:space="preserve">
+    <value>Connecteur</value>
+  </data>
+  <data name="CategoryExtended" xml:space="preserve">
+    <value>Étendu</value>
+  </data>
+  <data name="BaseModuleTypeSection" xml:space="preserve">
+    <value>Section Type de module de base</value>
+  </data>
+  <data name="CommonModuleParameters" xml:space="preserve">
+    <value>Paramètres communs du module</value>
+  </data>
+  <data name="ConnectorToSDRAMBitMapping" xml:space="preserve">
+    <value>Connecteur vers le mappage de bits SDRAM</value>
+  </data>
+  <data name="CRC" xml:space="preserve">
+    <value>CRC</value>
+  </data>
+  <data name="CRCForBaseConfigurationSection" xml:space="preserve">
+    <value>CRC pour la section de configuration de base</value>
+  </data>
+  <data name="CRCForSPDBytes0To509" xml:space="preserve">
+    <value>CRC pour les octets SPD 0 ~ 509</value>
+  </data>
+  <data name="DRAMDeviceType" xml:space="preserve">
+    <value>Type de périphérique DRAM</value>
+  </data>
+  <data name="DRAMManufacturerID" xml:space="preserve">
+    <value>ID du fabricant de DRAM</value>
+  </data>
+  <data name="ExtendedFunctionParameterBlock" xml:space="preserve">
+    <value>Bloc de paramètres de fonction étendue</value>
+  </data>
+  <data name="ExtendedModuleType" xml:space="preserve">
+    <value>Type de module étendu</value>
+  </data>
+  <data name="FineTimebaseDividendDivisor" xml:space="preserve">
+    <value>Dividende / Diviseur de base de temps fin</value>
+  </data>
+  <data name="FineTimingOffsets" xml:space="preserve">
+    <value>Décalages temporels fins</value>
+  </data>
+  <data name="FirstSDRAMAddressing" xml:space="preserve">
+    <value>Premier adressage SDRAM</value>
+  </data>
+  <data name="FirstSDRAMBankGroupsAndBanksPerBankGroup" xml:space="preserve">
+    <value>Premiers groupes bancaires SDRAM et banques par groupe bancaire</value>
+  </data>
+  <data name="FirstSDRAMDensityAndPackage" xml:space="preserve">
+    <value>Première densité et package SDRAM</value>
+  </data>
+  <data name="FirstSDRAMIOWidth" xml:space="preserve">
+    <value>Première largeur d'E/S SDRAM</value>
+  </data>
+  <data name="KeyByteHostBusCommandProtocolType" xml:space="preserve">
+    <value>Octet clé/Type de protocole de commande du bus hôte</value>
+  </data>
+  <data name="KeyByteModuleType" xml:space="preserve">
+    <value>Octet clé/Type de module</value>
+  </data>
+  <data name="MediumTimebaseDividend" xml:space="preserve">
+    <value>Dividende de base de temps moyen</value>
+  </data>
+  <data name="MediumTimebaseDivisor" xml:space="preserve">
+    <value>Diviseur de base de temps moyen</value>
+  </data>
+  <data name="ModuleManufacturerID" xml:space="preserve">
+    <value>ID du fabricant du module</value>
+  </data>
+  <data name="ModuleNominalVoltage" xml:space="preserve">
+    <value>Tension nominale du module</value>
+  </data>
+  <data name="ModuleThermalSensor" xml:space="preserve">
+    <value>Module capteur thermique</value>
+  </data>
+  <data name="ModuleTypeSpecificSection" xml:space="preserve">
+    <value>Section spécifique au type de module</value>
+  </data>
+  <data name="NumberOfBytesInSPDDeviceAndBetaLevel" xml:space="preserve">
+    <value>Nombre d'octets dans le périphérique SPD et niveau bêta</value>
+  </data>
+  <data name="NumberOfSPDBytesUsedAndSPDDeviceSize" xml:space="preserve">
+    <value>Nombre d'octets SPD utilisés/taille du périphérique SPD</value>
+  </data>
+  <data name="NumberOfSPDBytesWrittenDeviceSizeAndCRCCoverage" xml:space="preserve">
+    <value>Nombre d'octets SPD écrits/taille du périphérique SPD/couverture CRC</value>
+  </data>
+  <data name="OtherSDRAMOptionalFeatures" xml:space="preserve">
+    <value>Autres fonctionnalités optionnelles de la SDRAM</value>
+  </data>
+  <data name="RefreshManagementAndAdaptiveRefreshManagement" xml:space="preserve">
+    <value>Gestion des actualisations et gestion adaptative des actualisations</value>
+  </data>
+  <data name="SDRAMActivationCountingFaultHandlingAndTemperatureSense" xml:space="preserve">
+    <value>Comptage d'activation SDRAM, gestion des défauts et détection de température</value>
+  </data>
+  <data name="SDRAMAddressing" xml:space="preserve">
+    <value>Adressage SDRAM</value>
+  </data>
+  <data name="SDRAMBL32AndPostPackageRepair" xml:space="preserve">
+    <value>SDRAM BL32 et réparation post-paquet</value>
+  </data>
+  <data name="SDRAMDensityAndBanks" xml:space="preserve">
+    <value>Densité et banques SDRAM</value>
+  </data>
+  <data name="SDRAMDeviceType" xml:space="preserve">
+    <value>Type de périphérique SDRAM</value>
+  </data>
+  <data name="SDRAMDutyCycleAdjusterAndPartialArraySelfRefresh" xml:space="preserve">
+    <value>Ajusteur de cycle de service SDRAM et rafraichissement automatique de la baie partielle</value>
+  </data>
+  <data name="SDRAMMaximumActivateCount" xml:space="preserve">
+    <value>Valeur du nombre maximal d'activations (MAC) de la SDRAM</value>
+  </data>
+  <data name="SDRAMNominalVoltageVDD" xml:space="preserve">
+    <value>Tension nominale SDRAM, VDD</value>
+  </data>
+  <data name="SDRAMNominalVoltageVDDQ" xml:space="preserve">
+    <value>Tension nominale SDRAM, VDDQ</value>
+  </data>
+  <data name="SDRAMNominalVoltageVPP" xml:space="preserve">
+    <value>Tension nominale SDRAM, VPP</value>
+  </data>
+  <data name="SDRAMOptionalFeatures" xml:space="preserve">
+    <value>Fonctionnalités optionnelles de la SDRAM</value>
+  </data>
+  <data name="SDRAMPackageType" xml:space="preserve">
+    <value>Type de paquet SDRAM</value>
+  </data>
+  <data name="SDRAMThermalAndRefreshOptions" xml:space="preserve">
+    <value>Options thermiques et de rafraîchissement SDRAM</value>
+  </data>
+  <data name="SDRAMTiming" xml:space="preserve">
+    <value>Synchronisation SDRAM</value>
+  </data>
+  <data name="SecondSDRAMAddressing" xml:space="preserve">
+    <value>Deuxième adressage SDRAM</value>
+  </data>
+  <data name="SecondSDRAMBankGroupsAndBanksPerBankGroup" xml:space="preserve">
+    <value>Deuxièmes groupes de banques SDRAM et banques par groupe de banques</value>
+  </data>
+  <data name="SecondSDRAMDensityAndPackage" xml:space="preserve">
+    <value>Deuxième densité et paquet SDRAM</value>
+  </data>
+  <data name="SecondSDRAMIOWidth" xml:space="preserve">
+    <value>Deuxième largeur d'E/S SDRAM</value>
+  </data>
+  <data name="SecondarySDRAMPackageType" xml:space="preserve">
+    <value>Type de package SDRAM secondaire</value>
+  </data>
+  <data name="SecondaryTimingParameters" xml:space="preserve">
+    <value>Paramètres de synchronisation secondaires</value>
+  </data>
+  <data name="SPDRevisionForBaseConfigurationParameters" xml:space="preserve">
+    <value>Révision SPD pour les paramètres de configuration de base</value>
+  </data>
+  <data name="SPDRevisionForStandardModuleParameters" xml:space="preserve">
+    <value>Révision SPD pour les paramètres du module standard</value>
+  </data>
+  <data name="StandardModuleParameters" xml:space="preserve">
+    <value>Paramètres du module standard</value>
+  </data>
+  <data name="Timebases" xml:space="preserve">
+    <value>Bases de temps</value>
+  </data>
+  <data name="TRASminAndTRCmin" xml:space="preserve">
+    <value>tRASmin et tRCmin</value>
+  </data>
+</root>

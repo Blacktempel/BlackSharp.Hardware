@@ -1,0 +1,1020 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="FieldAccessMethod" xml:space="preserve">
+    <value>Adgangsmetode</value>
+  </data>
+  <data name="FieldAccessMethodAddress" xml:space="preserve">
+    <value>Adgangsmetode adresse</value>
+  </data>
+  <data name="FieldAccuracy" xml:space="preserve">
+    <value>Nøjagtighed</value>
+  </data>
+  <data name="FieldAddress" xml:space="preserve">
+    <value>Adresse</value>
+  </data>
+  <data name="FieldAddressType" xml:space="preserve">
+    <value>Adressetype</value>
+  </data>
+  <data name="FieldAssetTag" xml:space="preserve">
+    <value>Asset Tag</value>
+  </data>
+  <data name="FieldAssetTagNumber" xml:space="preserve">
+    <value>Asset Tag nummer</value>
+  </data>
+  <data name="FieldAssociatedMemorySlots" xml:space="preserve">
+    <value>Tilknyttede hukommelsespladser</value>
+  </data>
+  <data name="FieldAssociativity" xml:space="preserve">
+    <value>Associativitet</value>
+  </data>
+  <data name="FieldAttributes" xml:space="preserve">
+    <value>Attributter</value>
+  </data>
+  <data name="FieldBankConnections" xml:space="preserve">
+    <value>Bankforbindelser</value>
+  </data>
+  <data name="FieldBankLocator" xml:space="preserve">
+    <value>Bank Locator</value>
+  </data>
+  <data name="FieldBaseAddress" xml:space="preserve">
+    <value>Base adresse</value>
+  </data>
+  <data name="FieldBaseAddressModifierInterruptInfo" xml:space="preserve">
+    <value>Basisadressemodifikator/afbrydelsesinfo</value>
+  </data>
+  <data name="FieldBIOSStartingAddressSegment" xml:space="preserve">
+    <value>BIOS-startadressesegment</value>
+  </data>
+  <data name="FieldBISEntryPointData" xml:space="preserve">
+    <value>BIS Entry Point Data</value>
+  </data>
+  <data name="FieldBoardType" xml:space="preserve">
+    <value>Board Type</value>
+  </data>
+  <data name="FieldBootStatus" xml:space="preserve">
+    <value>Boot Status</value>
+  </data>
+  <data name="FieldBootupState" xml:space="preserve">
+    <value>Opstartstilstand</value>
+  </data>
+  <data name="FieldBusNumber" xml:space="preserve">
+    <value>Bus nummer</value>
+  </data>
+  <data name="FieldButtons" xml:space="preserve">
+    <value>Knapper</value>
+  </data>
+  <data name="FieldCacheConfiguration" xml:space="preserve">
+    <value>Cache-konfiguration</value>
+  </data>
+  <data name="FieldCacheSize" xml:space="preserve">
+    <value>Cache størrelse</value>
+  </data>
+  <data name="FieldCacheSpeed" xml:space="preserve">
+    <value>Cache hastighed</value>
+  </data>
+  <data name="FieldCapabilities" xml:space="preserve">
+    <value>Evner</value>
+  </data>
+  <data name="FieldChannelType" xml:space="preserve">
+    <value>Kanaltype</value>
+  </data>
+  <data name="FieldCharacteristics" xml:space="preserve">
+    <value>Karakteristika</value>
+  </data>
+  <data name="FieldChassisHandle" xml:space="preserve">
+    <value>Chassis håndtag</value>
+  </data>
+  <data name="FieldComponentHandle" xml:space="preserve">
+    <value>Komponenthåndtag</value>
+  </data>
+  <data name="FieldConfiguredMemorySpeed" xml:space="preserve">
+    <value>Konfigureret hukommelseshastighed</value>
+  </data>
+  <data name="FieldConfiguredVoltage" xml:space="preserve">
+    <value>Konfigureret spænding</value>
+  </data>
+  <data name="FieldConnections" xml:space="preserve">
+    <value>Forbindelser</value>
+  </data>
+  <data name="FieldContainedElementCount" xml:space="preserve">
+    <value>Antal indeholdte elementer</value>
+  </data>
+  <data name="FieldContainedElementRecordLength" xml:space="preserve">
+    <value>Indeholdt Element Record Længde</value>
+  </data>
+  <data name="FieldCoolingDeviceHandle" xml:space="preserve">
+    <value>Køleenhedshåndtag</value>
+  </data>
+  <data name="FieldCoolingUnitGroup" xml:space="preserve">
+    <value>Køleenhedsgruppe</value>
+  </data>
+  <data name="FieldCoreCount" xml:space="preserve">
+    <value>Kernetælling</value>
+  </data>
+  <data name="FieldCoreCount2" xml:space="preserve">
+    <value>Kerneantal 2</value>
+  </data>
+  <data name="FieldCoreEnabled" xml:space="preserve">
+    <value>Kerne aktiveret</value>
+  </data>
+  <data name="FieldCoreEnabled2" xml:space="preserve">
+    <value>Kerneaktiveret 2</value>
+  </data>
+  <data name="FieldCurrentInterleave" xml:space="preserve">
+    <value>Aktuel interleave</value>
+  </data>
+  <data name="FieldCurrentLanguage" xml:space="preserve">
+    <value>Aktuelt sprog</value>
+  </data>
+  <data name="FieldCurrentMemoryType" xml:space="preserve">
+    <value>Aktuel hukommelsestype</value>
+  </data>
+  <data name="FieldCurrentSpeed" xml:space="preserve">
+    <value>Nuværende hastighed</value>
+  </data>
+  <data name="FieldCurrentSRAMType" xml:space="preserve">
+    <value>Nuværende SRAM-type</value>
+  </data>
+  <data name="FieldCurrentUsage" xml:space="preserve">
+    <value>Nuværende brug</value>
+  </data>
+  <data name="FieldDataBusWidth" xml:space="preserve">
+    <value>Databusbredde</value>
+  </data>
+  <data name="FieldDataWidth" xml:space="preserve">
+    <value>Databredde</value>
+  </data>
+  <data name="FieldDescription" xml:space="preserve">
+    <value>Beskrivelse</value>
+  </data>
+  <data name="FieldDesignCapacity" xml:space="preserve">
+    <value>Design kapacitet</value>
+  </data>
+  <data name="FieldDesignCapacityMultiplier" xml:space="preserve">
+    <value>Designkapacitetsmultiplikator</value>
+  </data>
+  <data name="FieldDesignVoltage" xml:space="preserve">
+    <value>Design spænding</value>
+  </data>
+  <data name="FieldDeviceChemistry" xml:space="preserve">
+    <value>Enhedskemi</value>
+  </data>
+  <data name="FieldDeviceCount" xml:space="preserve">
+    <value>Antal enheder</value>
+  </data>
+  <data name="FieldDeviceErrorAddress" xml:space="preserve">
+    <value>Enhedsfejladresse</value>
+  </data>
+  <data name="FieldDeviceLocator" xml:space="preserve">
+    <value>Enhedsfinder</value>
+  </data>
+  <data name="FieldDeviceName" xml:space="preserve">
+    <value>Enhedens navn</value>
+  </data>
+  <data name="FieldDeviceSet" xml:space="preserve">
+    <value>Enhedssæt</value>
+  </data>
+  <data name="FieldDeviceType" xml:space="preserve">
+    <value>Enhedstype</value>
+  </data>
+  <data name="FieldDeviceTypeAndStatus" xml:space="preserve">
+    <value>Enhedstype og status</value>
+  </data>
+  <data name="FieldDeviceTypeInstance" xml:space="preserve">
+    <value>Enhedstype Forekomst</value>
+  </data>
+  <data name="FieldDeviceFunctionNumber" xml:space="preserve">
+    <value>Enheds-/funktionsnummer</value>
+  </data>
+  <data name="FieldEmbeddedControllerFirmwareMajorRelease" xml:space="preserve">
+    <value>Embedded Controller Firmware Major Release</value>
+  </data>
+  <data name="FieldEmbeddedControllerFirmwareMinorRelease" xml:space="preserve">
+    <value>Embedded Controller Firmware Mindre udgivelse</value>
+  </data>
+  <data name="FieldEnabledSize" xml:space="preserve">
+    <value>Aktiveret størrelse</value>
+  </data>
+  <data name="FieldEndingAddress" xml:space="preserve">
+    <value>Slutadresse</value>
+  </data>
+  <data name="FieldErrorCorrectingCapability" xml:space="preserve">
+    <value>Fejlretningsevne</value>
+  </data>
+  <data name="FieldErrorCorrectionType" xml:space="preserve">
+    <value>Fejlkorrektionstype</value>
+  </data>
+  <data name="FieldErrorDetectingMethod" xml:space="preserve">
+    <value>Fejldetekteringsmetode</value>
+  </data>
+  <data name="FieldErrorGranularity" xml:space="preserve">
+    <value>Fejlgranularitet</value>
+  </data>
+  <data name="FieldErrorOperation" xml:space="preserve">
+    <value>Fejlbetjening</value>
+  </data>
+  <data name="FieldErrorResolution" xml:space="preserve">
+    <value>Fejlopløsning</value>
+  </data>
+  <data name="FieldErrorStatus" xml:space="preserve">
+    <value>Fejlstatus</value>
+  </data>
+  <data name="FieldErrorType" xml:space="preserve">
+    <value>Fejltype</value>
+  </data>
+  <data name="FieldExtendedConfiguredMemorySpeed" xml:space="preserve">
+    <value>Udvidet konfigureret hukommelseshastighed</value>
+  </data>
+  <data name="FieldExtendedEndingAddress" xml:space="preserve">
+    <value>Udvidet endeadresse</value>
+  </data>
+  <data name="FieldExtendedFirmwareROMSize" xml:space="preserve">
+    <value>Udvidet firmware-ROM-størrelse</value>
+  </data>
+  <data name="FieldExtendedMaximumCapacity" xml:space="preserve">
+    <value>Udvidet maksimal kapacitet</value>
+  </data>
+  <data name="FieldExtendedSize" xml:space="preserve">
+    <value>Udvidet størrelse</value>
+  </data>
+  <data name="FieldExtendedSpeed" xml:space="preserve">
+    <value>Udvidet hastighed</value>
+  </data>
+  <data name="FieldExtendedStartingAddress" xml:space="preserve">
+    <value>Udvidet startadresse</value>
+  </data>
+  <data name="FieldExternalClock" xml:space="preserve">
+    <value>Eksternt ur</value>
+  </data>
+  <data name="FieldExternalConnectorType" xml:space="preserve">
+    <value>Ekstern stiktype</value>
+  </data>
+  <data name="FieldExternalReferenceDesignator" xml:space="preserve">
+    <value>Ekstern referencebetegnelse</value>
+  </data>
+  <data name="FieldFamily" xml:space="preserve">
+    <value>Familie</value>
+  </data>
+  <data name="FieldFeatureFlags" xml:space="preserve">
+    <value>Feature Flag</value>
+  </data>
+  <data name="FieldFirmwareCharacteristics" xml:space="preserve">
+    <value>Firmware-egenskaber</value>
+  </data>
+  <data name="FieldFirmwareCharacteristicsExtensionByte1" xml:space="preserve">
+    <value>Firmwarekarakteristika Udvidelsesbyte 1</value>
+  </data>
+  <data name="FieldFirmwareCharacteristicsExtensionByte2" xml:space="preserve">
+    <value>Firmwarekarakteristika Udvidelsesbyte 2</value>
+  </data>
+  <data name="FieldFirmwareComponentName" xml:space="preserve">
+    <value>Firmware-komponentnavn</value>
+  </data>
+  <data name="FieldFirmwareID" xml:space="preserve">
+    <value>Firmware-id</value>
+  </data>
+  <data name="FieldFirmwareIDFormat" xml:space="preserve">
+    <value>Firmware ID-format</value>
+  </data>
+  <data name="FieldFirmwareReleaseDate" xml:space="preserve">
+    <value>Firmware-udgivelsesdato</value>
+  </data>
+  <data name="FieldFirmwareROMSize" xml:space="preserve">
+    <value>Firmware ROM størrelse</value>
+  </data>
+  <data name="FieldFirmwareVersion" xml:space="preserve">
+    <value>Firmware version</value>
+  </data>
+  <data name="FieldFirmwareVersion1" xml:space="preserve">
+    <value>Firmware version 1</value>
+  </data>
+  <data name="FieldFirmwareVersion2" xml:space="preserve">
+    <value>Firmware version 2</value>
+  </data>
+  <data name="FieldFlags" xml:space="preserve">
+    <value>Flag</value>
+  </data>
+  <data name="FieldFormFactor" xml:space="preserve">
+    <value>Formfaktor</value>
+  </data>
+  <data name="FieldGroupName" xml:space="preserve">
+    <value>Gruppenavn</value>
+  </data>
+  <data name="FieldHandle" xml:space="preserve">
+    <value>Håndtag</value>
+  </data>
+  <data name="FieldHardwareSecuritySettings" xml:space="preserve">
+    <value>Hardwaresikkerhedsindstillinger</value>
+  </data>
+  <data name="FieldHeight" xml:space="preserve">
+    <value>Højde</value>
+  </data>
+  <data name="FieldHostInterfaceDataLength" xml:space="preserve">
+    <value>Værtsgrænsefladedatalængde</value>
+  </data>
+  <data name="FieldHostInterfaceType" xml:space="preserve">
+    <value>Værtsgrænsefladetype</value>
+  </data>
+  <data name="FieldI2CSlaveAddress" xml:space="preserve">
+    <value>I2C-slaveadresse</value>
+  </data>
+  <data name="FieldImageSize" xml:space="preserve">
+    <value>Billedstørrelse</value>
+  </data>
+  <data name="FieldInputCurrentProbeHandle" xml:space="preserve">
+    <value>Indgangsstrømprobehåndtag</value>
+  </data>
+  <data name="FieldInputVoltageProbeHandle" xml:space="preserve">
+    <value>Indgangsspændingssondehåndtag</value>
+  </data>
+  <data name="FieldInstallableLanguages" xml:space="preserve">
+    <value>Installerbare sprog</value>
+  </data>
+  <data name="FieldInstalledCacheSize2" xml:space="preserve">
+    <value>Installeret cachestørrelse 2</value>
+  </data>
+  <data name="FieldInstalledSize" xml:space="preserve">
+    <value>Installeret størrelse</value>
+  </data>
+  <data name="FieldInterface" xml:space="preserve">
+    <value>Interface</value>
+  </data>
+  <data name="FieldInterfaceType" xml:space="preserve">
+    <value>Interface Type</value>
+  </data>
+  <data name="FieldInterleavePosition" xml:space="preserve">
+    <value>Interleave position</value>
+  </data>
+  <data name="FieldInterleavedDataDepth" xml:space="preserve">
+    <value>Interleaved Data Depth</value>
+  </data>
+  <data name="FieldInternalConnectorType" xml:space="preserve">
+    <value>Intern forbindelsestype</value>
+  </data>
+  <data name="FieldInternalReferenceDesignator" xml:space="preserve">
+    <value>Intern referencedesignator</value>
+  </data>
+  <data name="FieldInterruptNumber" xml:space="preserve">
+    <value>Afbrydelsesnummer</value>
+  </data>
+  <data name="FieldL1CacheHandle" xml:space="preserve">
+    <value>L1 Cache-håndtag</value>
+  </data>
+  <data name="FieldL2CacheHandle" xml:space="preserve">
+    <value>L2 Cache-håndtag</value>
+  </data>
+  <data name="FieldL3CacheHandle" xml:space="preserve">
+    <value>L3 Cache-håndtag</value>
+  </data>
+  <data name="FieldLength" xml:space="preserve">
+    <value>Længde</value>
+  </data>
+  <data name="FieldLengthOfEachLogTypeDescriptor" xml:space="preserve">
+    <value>Længden af hver logtypebeskrivelse</value>
+  </data>
+  <data name="FieldLocation" xml:space="preserve">
+    <value>Beliggenhed</value>
+  </data>
+  <data name="FieldLocationAndStatus" xml:space="preserve">
+    <value>Placering og status</value>
+  </data>
+  <data name="FieldLocationInChassis" xml:space="preserve">
+    <value>Placering i chassis</value>
+  </data>
+  <data name="FieldLogAreaLength" xml:space="preserve">
+    <value>Logarealets længde</value>
+  </data>
+  <data name="FieldLogChangeToken" xml:space="preserve">
+    <value>Log Change Token</value>
+  </data>
+  <data name="FieldLogDataStartOffset" xml:space="preserve">
+    <value>Log Data Start Offset</value>
+  </data>
+  <data name="FieldLogHeaderFormat" xml:space="preserve">
+    <value>Loghovedformat</value>
+  </data>
+  <data name="FieldLogHeaderStartOffset" xml:space="preserve">
+    <value>Log Header Start Offset</value>
+  </data>
+  <data name="FieldLogStatus" xml:space="preserve">
+    <value>Log Status</value>
+  </data>
+  <data name="FieldLogicalSize" xml:space="preserve">
+    <value>Logisk størrelse</value>
+  </data>
+  <data name="FieldLowerCriticalThreshold" xml:space="preserve">
+    <value>Lavere kritisk tærskel</value>
+  </data>
+  <data name="FieldLowerNoncriticalThreshold" xml:space="preserve">
+    <value>Lavere ikke-kritisk tærskel</value>
+  </data>
+  <data name="FieldLowerNonrecoverableThreshold" xml:space="preserve">
+    <value>Lavere ikke-genoprettelig tærskel</value>
+  </data>
+  <data name="FieldLowestSupportedFirmwareVersion" xml:space="preserve">
+    <value>Laveste understøttede firmwareversion</value>
+  </data>
+  <data name="FieldMajorSpecificationVersion" xml:space="preserve">
+    <value>Større specifikationsversion</value>
+  </data>
+  <data name="FieldManagementDeviceHandle" xml:space="preserve">
+    <value>Håndtag til administrationsenhed</value>
+  </data>
+  <data name="FieldManufactureDate" xml:space="preserve">
+    <value>Fremstillingsdato</value>
+  </data>
+  <data name="FieldManufacturer" xml:space="preserve">
+    <value>Producent</value>
+  </data>
+  <data name="FieldManufacturerName" xml:space="preserve">
+    <value>Fabrikantens navn</value>
+  </data>
+  <data name="FieldMaxSpeed" xml:space="preserve">
+    <value>Max hastighed</value>
+  </data>
+  <data name="FieldMaximumCacheSize" xml:space="preserve">
+    <value>Maksimal cachestørrelse</value>
+  </data>
+  <data name="FieldMaximumCacheSize2" xml:space="preserve">
+    <value>Maksimal cachestørrelse 2</value>
+  </data>
+  <data name="FieldMaximumCapacity" xml:space="preserve">
+    <value>Maksimal kapacitet</value>
+  </data>
+  <data name="FieldMaximumChannelLoad" xml:space="preserve">
+    <value>Maksimal kanalbelastning</value>
+  </data>
+  <data name="FieldMaximumError" xml:space="preserve">
+    <value>Maksimal fejl</value>
+  </data>
+  <data name="FieldMaximumMemoryModuleSize" xml:space="preserve">
+    <value>Maksimal hukommelsesmodulstørrelse</value>
+  </data>
+  <data name="FieldMaximumPowerCapacity" xml:space="preserve">
+    <value>Maksimal effektkapacitet</value>
+  </data>
+  <data name="FieldMaximumValue" xml:space="preserve">
+    <value>Maksimal værdi</value>
+  </data>
+  <data name="FieldMaximumVoltage" xml:space="preserve">
+    <value>Maksimal spænding</value>
+  </data>
+  <data name="FieldMemoryArrayErrorAddress" xml:space="preserve">
+    <value>Memory Array Error Address</value>
+  </data>
+  <data name="FieldMemoryArrayHandle" xml:space="preserve">
+    <value>Memory Array Håndtag</value>
+  </data>
+  <data name="FieldMemoryArrayMappedAddressHandle" xml:space="preserve">
+    <value>Memory Array Mapped Address Håndtag</value>
+  </data>
+  <data name="FieldMemoryDeviceCount" xml:space="preserve">
+    <value>Antal hukommelsesenheder</value>
+  </data>
+  <data name="FieldMemoryDeviceHandle" xml:space="preserve">
+    <value>Hukommelsesenhedshåndtag</value>
+  </data>
+  <data name="FieldMemoryErrorCorrection" xml:space="preserve">
+    <value>Hukommelsesfejlkorrektion</value>
+  </data>
+  <data name="FieldMemoryErrorInformationHandle" xml:space="preserve">
+    <value>Hukommelsesfejlinformationshåndtag</value>
+  </data>
+  <data name="FieldMemoryModuleVoltage" xml:space="preserve">
+    <value>Hukommelsesmodul spænding</value>
+  </data>
+  <data name="FieldMemoryOperatingModeCapability" xml:space="preserve">
+    <value>Mulighed for hukommelsesdrift</value>
+  </data>
+  <data name="FieldMemorySubsystemControllerManufacturerID" xml:space="preserve">
+    <value>Memory Subsystem Controller Producent ID</value>
+  </data>
+  <data name="FieldMemorySubsystemControllerProductID" xml:space="preserve">
+    <value>Memory Subsystem Controller Produkt ID</value>
+  </data>
+  <data name="FieldMemoryTechnology" xml:space="preserve">
+    <value>Hukommelsesteknologi</value>
+  </data>
+  <data name="FieldMemoryType" xml:space="preserve">
+    <value>Hukommelsestype</value>
+  </data>
+  <data name="FieldMinimumValue" xml:space="preserve">
+    <value>Minimum værdi</value>
+  </data>
+  <data name="FieldMinimumVoltage" xml:space="preserve">
+    <value>Minimum spænding</value>
+  </data>
+  <data name="FieldMinorSpecificationVersion" xml:space="preserve">
+    <value>Mindre specifikationsversion</value>
+  </data>
+  <data name="FieldModelPartNumber" xml:space="preserve">
+    <value>Model varenummer</value>
+  </data>
+  <data name="FieldModuleManufacturerID" xml:space="preserve">
+    <value>Modulproducent-id</value>
+  </data>
+  <data name="FieldModuleProductID" xml:space="preserve">
+    <value>Modul Produkt ID</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnDayOfMonth" xml:space="preserve">
+    <value>Næste planlagte startdag i måneden</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnHour" xml:space="preserve">
+    <value>Næste planlagte opstartstime</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnMinute" xml:space="preserve">
+    <value>Næste planlagte startminut</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnMonth" xml:space="preserve">
+    <value>Næste planlagte startmåned</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnSecond" xml:space="preserve">
+    <value>Næste planlagte opstart sekund</value>
+  </data>
+  <data name="FieldNominalSpeed" xml:space="preserve">
+    <value>Nominel hastighed</value>
+  </data>
+  <data name="FieldNominalValue" xml:space="preserve">
+    <value>Nominel værdi</value>
+  </data>
+  <data name="FieldNonvolatileSize" xml:space="preserve">
+    <value>Ikke-flygtig størrelse</value>
+  </data>
+  <data name="FieldNumberOfAdditionalInformationEntries" xml:space="preserve">
+    <value>Antal yderligere oplysninger</value>
+  </data>
+  <data name="FieldNumberOfAssociatedComponents" xml:space="preserve">
+    <value>Antal tilknyttede komponenter</value>
+  </data>
+  <data name="FieldNumberOfContainedObjectHandles" xml:space="preserve">
+    <value>Antal indeholdte objekthåndtag</value>
+  </data>
+  <data name="FieldNumberOfMemoryDevices" xml:space="preserve">
+    <value>Antal hukommelsesenheder</value>
+  </data>
+  <data name="FieldNumberOfPowerCords" xml:space="preserve">
+    <value>Antal strømkabler</value>
+  </data>
+  <data name="FieldNumberOfSupportedLogTypeDescriptors" xml:space="preserve">
+    <value>Antal understøttede logtypebeskrivelser</value>
+  </data>
+  <data name="FieldNVStorageDeviceAddress" xml:space="preserve">
+    <value>NV Storage Device Adresse</value>
+  </data>
+  <data name="FieldOEMDefined" xml:space="preserve">
+    <value>OEM-defineret</value>
+  </data>
+  <data name="FieldOEMspecific" xml:space="preserve">
+    <value>OEM-specifikke</value>
+  </data>
+  <data name="FieldParentHandle" xml:space="preserve">
+    <value>Forældrehåndtag</value>
+  </data>
+  <data name="FieldPartNumber" xml:space="preserve">
+    <value>Varenummer</value>
+  </data>
+  <data name="FieldPartitionRowPosition" xml:space="preserve">
+    <value>Skillerækkens position</value>
+  </data>
+  <data name="FieldPartitionWidth" xml:space="preserve">
+    <value>Skillevægsbredde</value>
+  </data>
+  <data name="FieldPeerGroupingCount" xml:space="preserve">
+    <value>Peer Grouping Count</value>
+  </data>
+  <data name="FieldPhysicalMemoryArrayHandle" xml:space="preserve">
+    <value>Håndtag til fysisk hukommelsesarray</value>
+  </data>
+  <data name="FieldPlatformFirmwareMajorRelease" xml:space="preserve">
+    <value>Stor udgivelse af platformsfirmware</value>
+  </data>
+  <data name="FieldPlatformFirmwareMinorRelease" xml:space="preserve">
+    <value>Mindre udgivelse af platformsfirmware</value>
+  </data>
+  <data name="FieldPMIC0ManufacturerID" xml:space="preserve">
+    <value>PMIC0 Producent-id</value>
+  </data>
+  <data name="FieldPMIC0RevisionNumber" xml:space="preserve">
+    <value>PMIC0 revisionsnummer</value>
+  </data>
+  <data name="FieldPortType" xml:space="preserve">
+    <value>Porttype</value>
+  </data>
+  <data name="FieldPowerSupplyCharacteristics" xml:space="preserve">
+    <value>Strømforsyningsegenskaber</value>
+  </data>
+  <data name="FieldPowerSupplyState" xml:space="preserve">
+    <value>Strømforsyningstilstand</value>
+  </data>
+  <data name="FieldPowerUnitGroup" xml:space="preserve">
+    <value>Power Unit Group</value>
+  </data>
+  <data name="FieldProcessorCharacteristics" xml:space="preserve">
+    <value>Processor egenskaber</value>
+  </data>
+  <data name="FieldProcessorFamily" xml:space="preserve">
+    <value>Processor familie</value>
+  </data>
+  <data name="FieldProcessorFamily2" xml:space="preserve">
+    <value>Processorfamilie 2</value>
+  </data>
+  <data name="FieldProcessorID" xml:space="preserve">
+    <value>Processor-id</value>
+  </data>
+  <data name="FieldProcessorManufacturer" xml:space="preserve">
+    <value>Processor producent</value>
+  </data>
+  <data name="FieldProcessorSpecificBlockLength" xml:space="preserve">
+    <value>Processorspecifik bloklængde</value>
+  </data>
+  <data name="FieldProcessorSpecificBlockType" xml:space="preserve">
+    <value>Processorspecifik bloktype</value>
+  </data>
+  <data name="FieldProcessorType" xml:space="preserve">
+    <value>Processor type</value>
+  </data>
+  <data name="FieldProcessorUpgrade" xml:space="preserve">
+    <value>Processor opgradering</value>
+  </data>
+  <data name="FieldProcessorVersion" xml:space="preserve">
+    <value>Processor version</value>
+  </data>
+  <data name="FieldProduct" xml:space="preserve">
+    <value>Produkt</value>
+  </data>
+  <data name="FieldProductName" xml:space="preserve">
+    <value>Produktnavn</value>
+  </data>
+  <data name="FieldRCDManufacturerID" xml:space="preserve">
+    <value>RCD producent-id</value>
+  </data>
+  <data name="FieldRCDRevisionNumber" xml:space="preserve">
+    <value>RCD revisionsnummer</value>
+  </data>
+  <data name="FieldReferenceDesignation" xml:space="preserve">
+    <value>Referencebetegnelse</value>
+  </data>
+  <data name="FieldReferencedHandle" xml:space="preserve">
+    <value>Referencehåndtag</value>
+  </data>
+  <data name="FieldReleaseDate" xml:space="preserve">
+    <value>Udgivelsesdato</value>
+  </data>
+  <data name="FieldReserved" xml:space="preserve">
+    <value>Reserveret</value>
+  </data>
+  <data name="FieldResetCount" xml:space="preserve">
+    <value>Nulstil antal</value>
+  </data>
+  <data name="FieldResetLimit" xml:space="preserve">
+    <value>Nulstil grænse</value>
+  </data>
+  <data name="FieldResolution" xml:space="preserve">
+    <value>Opløsning</value>
+  </data>
+  <data name="FieldRevisionLevel" xml:space="preserve">
+    <value>Revisionsniveau</value>
+  </data>
+  <data name="FieldSBDSDeviceChemistry" xml:space="preserve">
+    <value>SBDS Device Kemi</value>
+  </data>
+  <data name="FieldSBDSManufactureDate" xml:space="preserve">
+    <value>SBDS fremstillingsdato</value>
+  </data>
+  <data name="FieldSBDSSerialNumber" xml:space="preserve">
+    <value>SBDS serienummer</value>
+  </data>
+  <data name="FieldSBDSVersionNumber" xml:space="preserve">
+    <value>SBDS versionsnummer</value>
+  </data>
+  <data name="FieldSecurityStatus" xml:space="preserve">
+    <value>Sikkerhedsstatus</value>
+  </data>
+  <data name="FieldSegmentGroupNumber" xml:space="preserve">
+    <value>Segmentgruppenummer</value>
+  </data>
+  <data name="FieldSerialNumber" xml:space="preserve">
+    <value>Serienummer</value>
+  </data>
+  <data name="FieldSize" xml:space="preserve">
+    <value>Størrelse</value>
+  </data>
+  <data name="FieldSKUNumber" xml:space="preserve">
+    <value>SKU nummer</value>
+  </data>
+  <data name="FieldSlotCharacteristics1" xml:space="preserve">
+    <value>Slotskarakteristika 1</value>
+  </data>
+  <data name="FieldSlotCharacteristics2" xml:space="preserve">
+    <value>Slots egenskaber 2</value>
+  </data>
+  <data name="FieldSlotDataBusWidth" xml:space="preserve">
+    <value>Slot Data Bus Bredde</value>
+  </data>
+  <data name="FieldSlotDesignation" xml:space="preserve">
+    <value>Slotsbetegnelse</value>
+  </data>
+  <data name="FieldSlotID" xml:space="preserve">
+    <value>Slot ID</value>
+  </data>
+  <data name="FieldSlotLength" xml:space="preserve">
+    <value>Slidslængde</value>
+  </data>
+  <data name="FieldSlotType" xml:space="preserve">
+    <value>Slot Type</value>
+  </data>
+  <data name="FieldSocketDesignation" xml:space="preserve">
+    <value>Sokkelbetegnelse</value>
+  </data>
+  <data name="FieldSpecificationRevision" xml:space="preserve">
+    <value>Specifikationsrevision</value>
+  </data>
+  <data name="FieldSpeed" xml:space="preserve">
+    <value>Hastighed</value>
+  </data>
+  <data name="FieldStartingAddress" xml:space="preserve">
+    <value>Startadresse</value>
+  </data>
+  <data name="FieldState" xml:space="preserve">
+    <value>stat</value>
+  </data>
+  <data name="FieldStatus" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="FieldStringCount" xml:space="preserve">
+    <value>Strengtælling</value>
+  </data>
+  <data name="FieldStringPropertyID" xml:space="preserve">
+    <value>Strengegenskabs-id</value>
+  </data>
+  <data name="FieldStringPropertyValue" xml:space="preserve">
+    <value>Streng ejendomsværdi</value>
+  </data>
+  <data name="FieldSupportedInterleave" xml:space="preserve">
+    <value>Understøttet interleave</value>
+  </data>
+  <data name="FieldSupportedMemoryTypes" xml:space="preserve">
+    <value>Understøttede hukommelsestyper</value>
+  </data>
+  <data name="FieldSupportedSpeeds" xml:space="preserve">
+    <value>Understøttede hastigheder</value>
+  </data>
+  <data name="FieldSupportedSRAMType" xml:space="preserve">
+    <value>Understøttet SRAM-type</value>
+  </data>
+  <data name="FieldSystemCacheType" xml:space="preserve">
+    <value>System Cache Type</value>
+  </data>
+  <data name="FieldTemperatureProbeHandle" xml:space="preserve">
+    <value>Temperatursondehåndtag</value>
+  </data>
+  <data name="FieldThermalState" xml:space="preserve">
+    <value>Termisk tilstand</value>
+  </data>
+  <data name="FieldThreadCount" xml:space="preserve">
+    <value>Trådtælling</value>
+  </data>
+  <data name="FieldThreadCount2" xml:space="preserve">
+    <value>Trådtælling 2</value>
+  </data>
+  <data name="FieldThreadEnabled" xml:space="preserve">
+    <value>Tråd aktiveret</value>
+  </data>
+  <data name="FieldThresholdHandle" xml:space="preserve">
+    <value>Tærskelhåndtag</value>
+  </data>
+  <data name="FieldTimeout" xml:space="preserve">
+    <value>Timeout</value>
+  </data>
+  <data name="FieldTimerInterval" xml:space="preserve">
+    <value>Timer interval</value>
+  </data>
+  <data name="FieldTolerance" xml:space="preserve">
+    <value>Tolerance</value>
+  </data>
+  <data name="FieldTotalWidth" xml:space="preserve">
+    <value>Samlet bredde</value>
+  </data>
+  <data name="FieldType" xml:space="preserve">
+    <value>Type</value>
+  </data>
+  <data name="FieldTypeDetail" xml:space="preserve">
+    <value>Type detalje</value>
+  </data>
+  <data name="FieldUpperCriticalThreshold" xml:space="preserve">
+    <value>Øvre kritisk tærskel</value>
+  </data>
+  <data name="FieldUpperNoncriticalThreshold" xml:space="preserve">
+    <value>Øvre ikke-kritisk tærskel</value>
+  </data>
+  <data name="FieldUpperNonrecoverableThreshold" xml:space="preserve">
+    <value>Øvre ikke-genoprettelig tærskel</value>
+  </data>
+  <data name="FieldUse" xml:space="preserve">
+    <value>Brug</value>
+  </data>
+  <data name="FieldUUID" xml:space="preserve">
+    <value>UUID</value>
+  </data>
+  <data name="FieldVendor" xml:space="preserve">
+    <value>Sælger</value>
+  </data>
+  <data name="FieldVendorID" xml:space="preserve">
+    <value>Leverandør-id</value>
+  </data>
+  <data name="FieldVendorSyndrome" xml:space="preserve">
+    <value>Sælger syndrom</value>
+  </data>
+  <data name="FieldVersion" xml:space="preserve">
+    <value>version</value>
+  </data>
+  <data name="FieldVersionFormat" xml:space="preserve">
+    <value>Versionsformat</value>
+  </data>
+  <data name="FieldVolatileSize" xml:space="preserve">
+    <value>Flygtig størrelse</value>
+  </data>
+  <data name="FieldVoltage" xml:space="preserve">
+    <value>Spænding</value>
+  </data>
+  <data name="FieldWakeupType" xml:space="preserve">
+    <value>Wake-up type</value>
+  </data>
+  <data name="FieldStringIndex" xml:space="preserve">
+    <value>Streng[{0}]</value>
+  </data>
+  <data name="FieldFormattedDataOffset" xml:space="preserve">
+    <value>Formaterede data[{0}]</value>
+  </data>
+  <data name="FieldDeviceTypeAndStatusIndex" xml:space="preserve">
+    <value>Enhed[{0}].TypeAndStatus</value>
+  </data>
+  <data name="FieldDeviceDescriptionIndex" xml:space="preserve">
+    <value>Enhed[{0}].Beskrivelse</value>
+  </data>
+  <data name="StructureTypePlatformFirmwareInformation" xml:space="preserve">
+    <value>Platform Firmware Information</value>
+  </data>
+  <data name="StructureTypeSystemInformation" xml:space="preserve">
+    <value>Systemoplysninger</value>
+  </data>
+  <data name="StructureTypeBaseboardOrModuleInformation" xml:space="preserve">
+    <value>Baseboard eller moduloplysninger</value>
+  </data>
+  <data name="StructureTypeSystemEnclosureOrChassis" xml:space="preserve">
+    <value>Systemkabinet eller chassis</value>
+  </data>
+  <data name="StructureTypeProcessorInformation" xml:space="preserve">
+    <value>Behandleroplysninger</value>
+  </data>
+  <data name="StructureTypeMemoryControllerInformation" xml:space="preserve">
+    <value>Hukommelsescontrolleroplysninger</value>
+  </data>
+  <data name="StructureTypeMemoryModuleInformation" xml:space="preserve">
+    <value>Hukommelsesmoduloplysninger</value>
+  </data>
+  <data name="StructureTypeCacheInformation" xml:space="preserve">
+    <value>Cacheoplysninger</value>
+  </data>
+  <data name="StructureTypePortConnectorInformation" xml:space="preserve">
+    <value>Port Connector Information</value>
+  </data>
+  <data name="StructureTypeSystemSlots" xml:space="preserve">
+    <value>System Slots</value>
+  </data>
+  <data name="StructureTypeOnboardDevicesInformation" xml:space="preserve">
+    <value>Oplysninger om indbyggede enheder</value>
+  </data>
+  <data name="StructureTypeOEMStrings" xml:space="preserve">
+    <value>OEM strenge</value>
+  </data>
+  <data name="StructureTypeSystemConfigurationOptions" xml:space="preserve">
+    <value>Systemkonfigurationsmuligheder</value>
+  </data>
+  <data name="StructureTypeFirmwareLanguageInformation" xml:space="preserve">
+    <value>Firmwaresprogoplysninger</value>
+  </data>
+  <data name="StructureTypeGroupAssociations" xml:space="preserve">
+    <value>Gruppeforeninger</value>
+  </data>
+  <data name="StructureTypeSystemEventLog" xml:space="preserve">
+    <value>Systemhændelseslog</value>
+  </data>
+  <data name="StructureTypePhysicalMemoryArray" xml:space="preserve">
+    <value>Fysisk hukommelsesarray</value>
+  </data>
+  <data name="StructureTypeMemoryDevice" xml:space="preserve">
+    <value>Hukommelsesenhed</value>
+  </data>
+  <data name="StructureTypeMemoryErrorInformation32Bit" xml:space="preserve">
+    <value>32-bit hukommelsesfejlinformation</value>
+  </data>
+  <data name="StructureTypeMemoryArrayMappedAddress" xml:space="preserve">
+    <value>Memory Array Mapped Address</value>
+  </data>
+  <data name="StructureTypeMemoryDeviceMappedAddress" xml:space="preserve">
+    <value>Hukommelsesenhed tilknyttet adresse</value>
+  </data>
+  <data name="StructureTypeBuiltInPointingDevice" xml:space="preserve">
+    <value>Indbygget pegeenhed</value>
+  </data>
+  <data name="StructureTypePortableBattery" xml:space="preserve">
+    <value>Bærbart batteri</value>
+  </data>
+  <data name="StructureTypeSystemReset" xml:space="preserve">
+    <value>Systemnulstilling</value>
+  </data>
+  <data name="StructureTypeHardwareSecurity" xml:space="preserve">
+    <value>Hardware sikkerhed</value>
+  </data>
+  <data name="StructureTypeSystemPowerControls" xml:space="preserve">
+    <value>System Power Controls</value>
+  </data>
+  <data name="StructureTypeVoltageProbe" xml:space="preserve">
+    <value>Spændingssonde</value>
+  </data>
+  <data name="StructureTypeCoolingDevice" xml:space="preserve">
+    <value>Kølingsenhed</value>
+  </data>
+  <data name="StructureTypeTemperatureProbe" xml:space="preserve">
+    <value>Temperatursonde</value>
+  </data>
+  <data name="StructureTypeElectricalCurrentProbe" xml:space="preserve">
+    <value>Elektrisk strømsonde</value>
+  </data>
+  <data name="StructureTypeOutOfBandRemoteAccess" xml:space="preserve">
+    <value>Out-of-Band fjernadgang</value>
+  </data>
+  <data name="StructureTypeBootIntegrityServicesEntryPoint" xml:space="preserve">
+    <value>Boot Integrity Services Entry Point</value>
+  </data>
+  <data name="StructureTypeSystemBootInformation" xml:space="preserve">
+    <value>System Boot Information</value>
+  </data>
+  <data name="StructureTypeMemoryErrorInformation64Bit" xml:space="preserve">
+    <value>64-bit hukommelsesfejlinformation</value>
+  </data>
+  <data name="StructureTypeManagementDevice" xml:space="preserve">
+    <value>Management enhed</value>
+  </data>
+  <data name="StructureTypeManagementDeviceComponent" xml:space="preserve">
+    <value>Management Device Component</value>
+  </data>
+  <data name="StructureTypeManagementDeviceThresholdData" xml:space="preserve">
+    <value>Tærskeldata for administrationsenhed</value>
+  </data>
+  <data name="StructureTypeMemoryChannel" xml:space="preserve">
+    <value>Hukommelseskanal</value>
+  </data>
+  <data name="StructureTypeIPMIDeviceInformation" xml:space="preserve">
+    <value>IPMI-enhedsoplysninger</value>
+  </data>
+  <data name="StructureTypeSystemPowerSupply" xml:space="preserve">
+    <value>System strømforsyning</value>
+  </data>
+  <data name="StructureTypeAdditionalInformation" xml:space="preserve">
+    <value>Yderligere oplysninger</value>
+  </data>
+  <data name="StructureTypeOnboardDevicesExtendedInformation" xml:space="preserve">
+    <value>Udvidede oplysninger om indbyggede enheder</value>
+  </data>
+  <data name="StructureTypeManagementControllerHostInterface" xml:space="preserve">
+    <value>Management Controller Host Interface</value>
+  </data>
+  <data name="StructureTypeTPMDevice" xml:space="preserve">
+    <value>TPM-enhed</value>
+  </data>
+  <data name="StructureTypeProcessorAdditionalInformation" xml:space="preserve">
+    <value>Yderligere processoroplysninger</value>
+  </data>
+  <data name="StructureTypeFirmwareInventoryInformation" xml:space="preserve">
+    <value>Firmware Inventory Information</value>
+  </data>
+  <data name="StructureTypeStringProperty" xml:space="preserve">
+    <value>Strengegenskab</value>
+  </data>
+  <data name="StructureTypeInactive" xml:space="preserve">
+    <value>Inaktiv</value>
+  </data>
+  <data name="StructureTypeEndOfTable" xml:space="preserve">
+    <value>Slut på tabellen</value>
+  </data>
+  <data name="StructureTypeOEMSpecificStart" xml:space="preserve">
+    <value>OEM-specifik start</value>
+  </data>
+  <data name="StructureTypeOEMSpecificEnd" xml:space="preserve">
+    <value>OEM-specifik ende</value>
+  </data>
+</root>

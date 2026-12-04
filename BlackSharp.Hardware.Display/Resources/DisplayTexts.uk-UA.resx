@@ -1,0 +1,172 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="CategoryColorGamut" xml:space="preserve">
+    <value>Колірна гамма</value>
+  </data>
+  <data name="CategoryDisplay" xml:space="preserve">
+    <value>Дисплей</value>
+  </data>
+  <data name="CategoryDisplayModes" xml:space="preserve">
+    <value>Режими відображення</value>
+  </data>
+  <data name="CategoryEDID" xml:space="preserve">
+    <value>EDID</value>
+  </data>
+  <data name="AdvertisedDisplayModes" xml:space="preserve">
+    <value>Рекламовані режими відображення</value>
+  </data>
+  <data name="BluePrimary" xml:space="preserve">
+    <value>Синій первинний</value>
+  </data>
+  <data name="ColorBitDepth" xml:space="preserve">
+    <value>Бітова глибина кольору</value>
+  </data>
+  <data name="ConnectionType" xml:space="preserve">
+    <value>Тип підключення</value>
+  </data>
+  <data name="Connector" xml:space="preserve">
+    <value>Роз'єм</value>
+  </data>
+  <data name="Coverage" xml:space="preserve">
+    <value>Покриття</value>
+  </data>
+  <data name="CurrentDisplayMode" xml:space="preserve">
+    <value>Поточний режим відображення</value>
+  </data>
+  <data name="CurrentHorizontalFrequency" xml:space="preserve">
+    <value>Поточна горизонтальна частота</value>
+  </data>
+  <data name="CurrentVerticalFrequency" xml:space="preserve">
+    <value>Поточна вертикальна частота</value>
+  </data>
+  <data name="DevicePath" xml:space="preserve">
+    <value>Шлях пристрою</value>
+  </data>
+  <data name="DiagonalSize" xml:space="preserve">
+    <value>Розмір діагоналі</value>
+  </data>
+  <data name="EDIDBlockChecksums" xml:space="preserve">
+    <value>Контрольні суми блоку EDID</value>
+  </data>
+  <data name="EDIDComplete" xml:space="preserve">
+    <value>EDID завершено</value>
+  </data>
+  <data name="EDIDValid" xml:space="preserve">
+    <value>EDID дійсний</value>
+  </data>
+  <data name="EDIDVersion" xml:space="preserve">
+    <value>Версія EDID</value>
+  </data>
+  <data name="Gamma" xml:space="preserve">
+    <value>Гамма</value>
+  </data>
+  <data name="GreenPrimary" xml:space="preserve">
+    <value>Зелений первинний</value>
+  </data>
+  <data name="HorizontalFrequency" xml:space="preserve">
+    <value>Горизонтальна частота</value>
+  </data>
+  <data name="InternalDisplay" xml:space="preserve">
+    <value>Внутрішній дисплей</value>
+  </data>
+  <data name="ManufactureDate" xml:space="preserve">
+    <value>Дата виготовлення</value>
+  </data>
+  <data name="ManufacturerID" xml:space="preserve">
+    <value>ID виробника</value>
+  </data>
+  <data name="ManufacturerName" xml:space="preserve">
+    <value>Назва виробника</value>
+  </data>
+  <data name="MaximumHorizontalSize" xml:space="preserve">
+    <value>Макс. Горизонтальний розмір</value>
+  </data>
+  <data name="MaximumPixelClock" xml:space="preserve">
+    <value>Макс. Pixel Clock</value>
+  </data>
+  <data name="MaximumVerticalSize" xml:space="preserve">
+    <value>Макс. Вертикальний розмір</value>
+  </data>
+  <data name="ModeSingular" xml:space="preserve">
+    <value>режим</value>
+  </data>
+  <data name="ModePlural" xml:space="preserve">
+    <value>режими</value>
+  </data>
+  <data name="ModelYear" xml:space="preserve">
+    <value>Модельний рік</value>
+  </data>
+  <data name="MonitorName" xml:space="preserve">
+    <value>Назва монітора</value>
+  </data>
+  <data name="OperatingSystemDisplayModes" xml:space="preserve">
+    <value>Режими відображення операційної системи</value>
+  </data>
+  <data name="PanelType" xml:space="preserve">
+    <value>Тип панелі</value>
+  </data>
+  <data name="PrimaryDisplay" xml:space="preserve">
+    <value>Основний дисплей</value>
+  </data>
+  <data name="ProductCode" xml:space="preserve">
+    <value>Код товару</value>
+  </data>
+  <data name="RawEDID" xml:space="preserve">
+    <value>Необроблений EDID</value>
+  </data>
+  <data name="RedPrimary" xml:space="preserve">
+    <value>Червоний первинний</value>
+  </data>
+  <data name="SerialNumber" xml:space="preserve">
+    <value>Серійний номер</value>
+  </data>
+  <data name="VerticalFrequency" xml:space="preserve">
+    <value>Вертикальна частота</value>
+  </data>
+  <data name="Week" xml:space="preserve">
+    <value>тиждень</value>
+  </data>
+  <data name="WhitePoint" xml:space="preserve">
+    <value>White Point</value>
+  </data>
+  <data name="ComponentVideo" xml:space="preserve">
+    <value>Компонентне відео</value>
+  </data>
+  <data name="CompositeVideo" xml:space="preserve">
+    <value>Композитне відео</value>
+  </data>
+  <data name="CurrentConfiguration" xml:space="preserve">
+    <value>Поточна конфігурація</value>
+  </data>
+  <data name="EmbeddedDisplayPort" xml:space="preserve">
+    <value>Вбудований DisplayPort</value>
+  </data>
+  <data name="Internal" xml:space="preserve">
+    <value>внутрішній</value>
+  </data>
+  <data name="Interlaced" xml:space="preserve">
+    <value>переплетені</value>
+  </data>
+  <data name="OperatingSystem" xml:space="preserve">
+    <value>Операційна система</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Невідомий</value>
+  </data>
+  <data name="Virtual" xml:space="preserve">
+    <value>віртуальний</value>
+  </data>
+  <data name="Wireless" xml:space="preserve">
+    <value>Бездротовий</value>
+  </data>
+  <data name="VCPBrightness" xml:space="preserve">
+    <value>Яскравість VCP</value>
+  </data>
+  <data name="VCPPowerMode" xml:space="preserve">
+    <value>Режим живлення VCP</value>
+  </data>
+</root>

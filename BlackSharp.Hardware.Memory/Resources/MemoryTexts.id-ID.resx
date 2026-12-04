@@ -1,0 +1,186 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CategoryBase" xml:space="preserve">
+    <value>Pangkalan</value>
+  </data>
+  <data name="CategoryConnector" xml:space="preserve">
+    <value>Konektor</value>
+  </data>
+  <data name="CategoryExtended" xml:space="preserve">
+    <value>Diperpanjang</value>
+  </data>
+  <data name="BaseModuleTypeSection" xml:space="preserve">
+    <value>Bagian Jenis Modul Dasar</value>
+  </data>
+  <data name="CommonModuleParameters" xml:space="preserve">
+    <value>Parameter Modul Umum</value>
+  </data>
+  <data name="ConnectorToSDRAMBitMapping" xml:space="preserve">
+    <value>Konektor ke Pemetaan Bit SDRAM</value>
+  </data>
+  <data name="CRC" xml:space="preserve">
+    <value>CRC</value>
+  </data>
+  <data name="CRCForBaseConfigurationSection" xml:space="preserve">
+    <value>CRC untuk Bagian Konfigurasi Dasar</value>
+  </data>
+  <data name="CRCForSPDBytes0To509" xml:space="preserve">
+    <value>CRC untuk byte SPD 0~509</value>
+  </data>
+  <data name="DRAMDeviceType" xml:space="preserve">
+    <value>Jenis Perangkat DRAM</value>
+  </data>
+  <data name="DRAMManufacturerID" xml:space="preserve">
+    <value>ID Produsen DRAM</value>
+  </data>
+  <data name="ExtendedFunctionParameterBlock" xml:space="preserve">
+    <value>Blok Parameter Fungsi yang Diperluas</value>
+  </data>
+  <data name="ExtendedModuleType" xml:space="preserve">
+    <value>Jenis Modul yang Diperluas</value>
+  </data>
+  <data name="FineTimebaseDividendDivisor" xml:space="preserve">
+    <value>Dividen / Pembagi Timebase Baik</value>
+  </data>
+  <data name="FineTimingOffsets" xml:space="preserve">
+    <value>Penyeimbangan Waktu yang Baik</value>
+  </data>
+  <data name="FirstSDRAMAddressing" xml:space="preserve">
+    <value>Pengalamatan SDRAM Pertama</value>
+  </data>
+  <data name="FirstSDRAMBankGroupsAndBanksPerBankGroup" xml:space="preserve">
+    <value>Grup Bank SDRAM Pertama dan Bank Per Grup Bank</value>
+  </data>
+  <data name="FirstSDRAMDensityAndPackage" xml:space="preserve">
+    <value>Kepadatan dan Paket SDRAM Pertama</value>
+  </data>
+  <data name="FirstSDRAMIOWidth" xml:space="preserve">
+    <value>Lebar I/O SDRAM pertama</value>
+  </data>
+  <data name="KeyByteHostBusCommandProtocolType" xml:space="preserve">
+    <value>Tipe Protokol Perintah Byte Kunci / Host Bus</value>
+  </data>
+  <data name="KeyByteModuleType" xml:space="preserve">
+    <value>Byte Kunci / Tipe Modul</value>
+  </data>
+  <data name="MediumTimebaseDividend" xml:space="preserve">
+    <value>Dividen Timebase Sedang</value>
+  </data>
+  <data name="MediumTimebaseDivisor" xml:space="preserve">
+    <value>Pembagi Timebase Sedang</value>
+  </data>
+  <data name="ModuleManufacturerID" xml:space="preserve">
+    <value>ID Produsen Modul</value>
+  </data>
+  <data name="ModuleNominalVoltage" xml:space="preserve">
+    <value>Tegangan Nominal Modul</value>
+  </data>
+  <data name="ModuleThermalSensor" xml:space="preserve">
+    <value>Modul Sensor Termal</value>
+  </data>
+  <data name="ModuleTypeSpecificSection" xml:space="preserve">
+    <value>Bagian Tertentu Jenis Modul</value>
+  </data>
+  <data name="NumberOfBytesInSPDDeviceAndBetaLevel" xml:space="preserve">
+    <value>Jumlah Byte di Perangkat SPD dan Tingkat Beta</value>
+  </data>
+  <data name="NumberOfSPDBytesUsedAndSPDDeviceSize" xml:space="preserve">
+    <value>Jumlah Byte SPD yang Digunakan / Ukuran Perangkat SPD</value>
+  </data>
+  <data name="NumberOfSPDBytesWrittenDeviceSizeAndCRCCoverage" xml:space="preserve">
+    <value>Jumlah Byte SPD Tertulis / Ukuran Perangkat SPD / Cakupan CRC</value>
+  </data>
+  <data name="OtherSDRAMOptionalFeatures" xml:space="preserve">
+    <value>Fitur Opsional SDRAM Lainnya</value>
+  </data>
+  <data name="RefreshManagementAndAdaptiveRefreshManagement" xml:space="preserve">
+    <value>Manajemen Penyegaran dan Manajemen Penyegaran Adaptif</value>
+  </data>
+  <data name="SDRAMActivationCountingFaultHandlingAndTemperatureSense" xml:space="preserve">
+    <value>Penghitungan Aktivasi SDRAM, Penanganan Kesalahan, dan Sensor Suhu</value>
+  </data>
+  <data name="SDRAMAddressing" xml:space="preserve">
+    <value>Pengalamatan SDRAM</value>
+  </data>
+  <data name="SDRAMBL32AndPostPackageRepair" xml:space="preserve">
+    <value>SDRAM BL32 dan Perbaikan Paket Pasca</value>
+  </data>
+  <data name="SDRAMDensityAndBanks" xml:space="preserve">
+    <value>Kepadatan SDRAM dan Bank</value>
+  </data>
+  <data name="SDRAMDeviceType" xml:space="preserve">
+    <value>Jenis Perangkat SDRAM</value>
+  </data>
+  <data name="SDRAMDutyCycleAdjusterAndPartialArraySelfRefresh" xml:space="preserve">
+    <value>Penyetel Siklus Tugas SDRAM dan Penyegaran Mandiri Array Parsial</value>
+  </data>
+  <data name="SDRAMMaximumActivateCount" xml:space="preserve">
+    <value>Nilai Hitungan Aktif Maksimum (MAC) SDRAM</value>
+  </data>
+  <data name="SDRAMNominalVoltageVDD" xml:space="preserve">
+    <value>Tegangan Nominal SDRAM, VDD</value>
+  </data>
+  <data name="SDRAMNominalVoltageVDDQ" xml:space="preserve">
+    <value>Tegangan Nominal SDRAM, VDDQ</value>
+  </data>
+  <data name="SDRAMNominalVoltageVPP" xml:space="preserve">
+    <value>Tegangan Nominal SDRAM, VPP</value>
+  </data>
+  <data name="SDRAMOptionalFeatures" xml:space="preserve">
+    <value>Fitur Opsional SDRAM</value>
+  </data>
+  <data name="SDRAMPackageType" xml:space="preserve">
+    <value>Jenis Paket SDRAM</value>
+  </data>
+  <data name="SDRAMThermalAndRefreshOptions" xml:space="preserve">
+    <value>Opsi Termal dan Penyegaran SDRAM</value>
+  </data>
+  <data name="SDRAMTiming" xml:space="preserve">
+    <value>Waktu SDRAM</value>
+  </data>
+  <data name="SecondSDRAMAddressing" xml:space="preserve">
+    <value>Pengalamatan SDRAM Kedua</value>
+  </data>
+  <data name="SecondSDRAMBankGroupsAndBanksPerBankGroup" xml:space="preserve">
+    <value>Kelompok Bank SDRAM Kedua dan Bank Per Kelompok Bank</value>
+  </data>
+  <data name="SecondSDRAMDensityAndPackage" xml:space="preserve">
+    <value>Kepadatan dan Paket SDRAM Kedua</value>
+  </data>
+  <data name="SecondSDRAMIOWidth" xml:space="preserve">
+    <value>Lebar I/O SDRAM Kedua</value>
+  </data>
+  <data name="SecondarySDRAMPackageType" xml:space="preserve">
+    <value>Jenis Paket SDRAM Sekunder</value>
+  </data>
+  <data name="SecondaryTimingParameters" xml:space="preserve">
+    <value>Parameter Waktu Sekunder</value>
+  </data>
+  <data name="SPDRevisionForBaseConfigurationParameters" xml:space="preserve">
+    <value>Revisi SPD untuk Parameter Konfigurasi Dasar</value>
+  </data>
+  <data name="SPDRevisionForStandardModuleParameters" xml:space="preserve">
+    <value>Revisi SPD untuk Parameter Modul Standar</value>
+  </data>
+  <data name="StandardModuleParameters" xml:space="preserve">
+    <value>Parameter Modul Standar</value>
+  </data>
+  <data name="Timebases" xml:space="preserve">
+    <value>Basis waktu</value>
+  </data>
+  <data name="TRASminAndTRCmin" xml:space="preserve">
+    <value>tRASmin dan tRCmin</value>
+  </data>
+</root>

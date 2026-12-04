@@ -1,0 +1,172 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="CategoryColorGamut" xml:space="preserve">
+    <value>Farbraum</value>
+  </data>
+  <data name="CategoryDisplay" xml:space="preserve">
+    <value>Anzeige</value>
+  </data>
+  <data name="CategoryDisplayModes" xml:space="preserve">
+    <value>Anzeigemodi</value>
+  </data>
+  <data name="CategoryEDID" xml:space="preserve">
+    <value>EDID</value>
+  </data>
+  <data name="AdvertisedDisplayModes" xml:space="preserve">
+    <value>Angekündigte Anzeigemodi</value>
+  </data>
+  <data name="BluePrimary" xml:space="preserve">
+    <value>Blauer Primärpunkt</value>
+  </data>
+  <data name="ColorBitDepth" xml:space="preserve">
+    <value>Farbbittiefe</value>
+  </data>
+  <data name="ConnectionType" xml:space="preserve">
+    <value>Verbindungstyp</value>
+  </data>
+  <data name="Connector" xml:space="preserve">
+    <value>Anschluss</value>
+  </data>
+  <data name="Coverage" xml:space="preserve">
+    <value>Abdeckung</value>
+  </data>
+  <data name="CurrentDisplayMode" xml:space="preserve">
+    <value>Aktueller Anzeigemodus</value>
+  </data>
+  <data name="CurrentHorizontalFrequency" xml:space="preserve">
+    <value>Aktuelle Horizontalfrequenz</value>
+  </data>
+  <data name="CurrentVerticalFrequency" xml:space="preserve">
+    <value>Aktuelle Vertikalfrequenz</value>
+  </data>
+  <data name="DevicePath" xml:space="preserve">
+    <value>Gerätepfad</value>
+  </data>
+  <data name="DiagonalSize" xml:space="preserve">
+    <value>Bildschirmdiagonale</value>
+  </data>
+  <data name="EDIDBlockChecksums" xml:space="preserve">
+    <value>EDID-Blockprüfsummen</value>
+  </data>
+  <data name="EDIDComplete" xml:space="preserve">
+    <value>EDID vollständig</value>
+  </data>
+  <data name="EDIDValid" xml:space="preserve">
+    <value>EDID gültig</value>
+  </data>
+  <data name="EDIDVersion" xml:space="preserve">
+    <value>EDID-Version</value>
+  </data>
+  <data name="Gamma" xml:space="preserve">
+    <value>Gamma</value>
+  </data>
+  <data name="GreenPrimary" xml:space="preserve">
+    <value>Grüner Primärpunkt</value>
+  </data>
+  <data name="HorizontalFrequency" xml:space="preserve">
+    <value>Horizontalfrequenz</value>
+  </data>
+  <data name="InternalDisplay" xml:space="preserve">
+    <value>Interne Anzeige</value>
+  </data>
+  <data name="ManufactureDate" xml:space="preserve">
+    <value>Herstellungsdatum</value>
+  </data>
+  <data name="ManufacturerID" xml:space="preserve">
+    <value>Hersteller-ID</value>
+  </data>
+  <data name="ManufacturerName" xml:space="preserve">
+    <value>Herstellername</value>
+  </data>
+  <data name="MaximumHorizontalSize" xml:space="preserve">
+    <value>Maximale horizontale Größe</value>
+  </data>
+  <data name="MaximumPixelClock" xml:space="preserve">
+    <value>Maximaler Pixeltakt</value>
+  </data>
+  <data name="MaximumVerticalSize" xml:space="preserve">
+    <value>Maximale vertikale Größe</value>
+  </data>
+  <data name="ModeSingular" xml:space="preserve">
+    <value>Modus</value>
+  </data>
+  <data name="ModePlural" xml:space="preserve">
+    <value>Modi</value>
+  </data>
+  <data name="ModelYear" xml:space="preserve">
+    <value>Modelljahr</value>
+  </data>
+  <data name="MonitorName" xml:space="preserve">
+    <value>Monitorname</value>
+  </data>
+  <data name="OperatingSystemDisplayModes" xml:space="preserve">
+    <value>Anzeigemodi des Betriebssystems</value>
+  </data>
+  <data name="PanelType" xml:space="preserve">
+    <value>Paneltyp</value>
+  </data>
+  <data name="PrimaryDisplay" xml:space="preserve">
+    <value>Primäre Anzeige</value>
+  </data>
+  <data name="ProductCode" xml:space="preserve">
+    <value>Produktcode</value>
+  </data>
+  <data name="RawEDID" xml:space="preserve">
+    <value>EDID-Rohdaten</value>
+  </data>
+  <data name="RedPrimary" xml:space="preserve">
+    <value>Roter Primärpunkt</value>
+  </data>
+  <data name="SerialNumber" xml:space="preserve">
+    <value>Seriennummer</value>
+  </data>
+  <data name="VerticalFrequency" xml:space="preserve">
+    <value>Vertikalfrequenz</value>
+  </data>
+  <data name="Week" xml:space="preserve">
+    <value>Woche</value>
+  </data>
+  <data name="WhitePoint" xml:space="preserve">
+    <value>Weißpunkt</value>
+  </data>
+  <data name="ComponentVideo" xml:space="preserve">
+    <value>Komponenten-Video</value>
+  </data>
+  <data name="CompositeVideo" xml:space="preserve">
+    <value>Composite-Video</value>
+  </data>
+  <data name="CurrentConfiguration" xml:space="preserve">
+    <value>Aktuelle Konfiguration</value>
+  </data>
+  <data name="EmbeddedDisplayPort" xml:space="preserve">
+    <value>Embedded DisplayPort</value>
+  </data>
+  <data name="Internal" xml:space="preserve">
+    <value>Intern</value>
+  </data>
+  <data name="Interlaced" xml:space="preserve">
+    <value>Zeilensprungverfahren</value>
+  </data>
+  <data name="OperatingSystem" xml:space="preserve">
+    <value>Betriebssystem</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Unbekannt</value>
+  </data>
+  <data name="Virtual" xml:space="preserve">
+    <value>Virtuell</value>
+  </data>
+  <data name="Wireless" xml:space="preserve">
+    <value>Drahtlos</value>
+  </data>
+  <data name="VCPBrightness" xml:space="preserve">
+    <value>VCP-Helligkeit</value>
+  </data>
+  <data name="VCPPowerMode" xml:space="preserve">
+    <value>VCP-Energiemodus</value>
+  </data>
+</root>

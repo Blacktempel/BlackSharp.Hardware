@@ -1,0 +1,1020 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="FieldAccessMethod" xml:space="preserve">
+    <value>Metoda přístupu</value>
+  </data>
+  <data name="FieldAccessMethodAddress" xml:space="preserve">
+    <value>Adresa přístupové metody</value>
+  </data>
+  <data name="FieldAccuracy" xml:space="preserve">
+    <value>Přesnost</value>
+  </data>
+  <data name="FieldAddress" xml:space="preserve">
+    <value>Adresa</value>
+  </data>
+  <data name="FieldAddressType" xml:space="preserve">
+    <value>Typ adresy</value>
+  </data>
+  <data name="FieldAssetTag" xml:space="preserve">
+    <value>Asset Tag</value>
+  </data>
+  <data name="FieldAssetTagNumber" xml:space="preserve">
+    <value>Číslo majetkové značky</value>
+  </data>
+  <data name="FieldAssociatedMemorySlots" xml:space="preserve">
+    <value>Přidružené paměťové sloty</value>
+  </data>
+  <data name="FieldAssociativity" xml:space="preserve">
+    <value>Asociativnost</value>
+  </data>
+  <data name="FieldAttributes" xml:space="preserve">
+    <value>Atributy</value>
+  </data>
+  <data name="FieldBankConnections" xml:space="preserve">
+    <value>Bankovní spojení</value>
+  </data>
+  <data name="FieldBankLocator" xml:space="preserve">
+    <value>Bank Locator</value>
+  </data>
+  <data name="FieldBaseAddress" xml:space="preserve">
+    <value>Základní adresa</value>
+  </data>
+  <data name="FieldBaseAddressModifierInterruptInfo" xml:space="preserve">
+    <value>Základní informace o modifikátoru adresy/přerušení</value>
+  </data>
+  <data name="FieldBIOSStartingAddressSegment" xml:space="preserve">
+    <value>Segment počáteční adresy systému BIOS</value>
+  </data>
+  <data name="FieldBISEntryPointData" xml:space="preserve">
+    <value>Data vstupních bodů BIS</value>
+  </data>
+  <data name="FieldBoardType" xml:space="preserve">
+    <value>Typ desky</value>
+  </data>
+  <data name="FieldBootStatus" xml:space="preserve">
+    <value>Stav spouštění</value>
+  </data>
+  <data name="FieldBootupState" xml:space="preserve">
+    <value>Stav spuštění</value>
+  </data>
+  <data name="FieldBusNumber" xml:space="preserve">
+    <value>Číslo autobusu</value>
+  </data>
+  <data name="FieldButtons" xml:space="preserve">
+    <value>Tlačítka</value>
+  </data>
+  <data name="FieldCacheConfiguration" xml:space="preserve">
+    <value>Konfigurace mezipaměti</value>
+  </data>
+  <data name="FieldCacheSize" xml:space="preserve">
+    <value>Velikost mezipaměti</value>
+  </data>
+  <data name="FieldCacheSpeed" xml:space="preserve">
+    <value>Rychlost mezipaměti</value>
+  </data>
+  <data name="FieldCapabilities" xml:space="preserve">
+    <value>Schopnosti</value>
+  </data>
+  <data name="FieldChannelType" xml:space="preserve">
+    <value>Typ kanálu</value>
+  </data>
+  <data name="FieldCharacteristics" xml:space="preserve">
+    <value>Charakteristika</value>
+  </data>
+  <data name="FieldChassisHandle" xml:space="preserve">
+    <value>Rukojeť podvozku</value>
+  </data>
+  <data name="FieldComponentHandle" xml:space="preserve">
+    <value>Komponentní rukojeť</value>
+  </data>
+  <data name="FieldConfiguredMemorySpeed" xml:space="preserve">
+    <value>Konfigurovaná rychlost paměti</value>
+  </data>
+  <data name="FieldConfiguredVoltage" xml:space="preserve">
+    <value>Konfigurované napětí</value>
+  </data>
+  <data name="FieldConnections" xml:space="preserve">
+    <value>Spojení</value>
+  </data>
+  <data name="FieldContainedElementCount" xml:space="preserve">
+    <value>Počet obsažených prvků</value>
+  </data>
+  <data name="FieldContainedElementRecordLength" xml:space="preserve">
+    <value>Délka záznamu obsaženého prvku</value>
+  </data>
+  <data name="FieldCoolingDeviceHandle" xml:space="preserve">
+    <value>Rukojeť chladicího zařízení</value>
+  </data>
+  <data name="FieldCoolingUnitGroup" xml:space="preserve">
+    <value>Skupina chladicích jednotek</value>
+  </data>
+  <data name="FieldCoreCount" xml:space="preserve">
+    <value>Počet jader</value>
+  </data>
+  <data name="FieldCoreCount2" xml:space="preserve">
+    <value>Počet jader 2</value>
+  </data>
+  <data name="FieldCoreEnabled" xml:space="preserve">
+    <value>Jádro povoleno</value>
+  </data>
+  <data name="FieldCoreEnabled2" xml:space="preserve">
+    <value>Jádro povoleno 2</value>
+  </data>
+  <data name="FieldCurrentInterleave" xml:space="preserve">
+    <value>Aktuální prokládání</value>
+  </data>
+  <data name="FieldCurrentLanguage" xml:space="preserve">
+    <value>Aktuální jazyk</value>
+  </data>
+  <data name="FieldCurrentMemoryType" xml:space="preserve">
+    <value>Aktuální typ paměti</value>
+  </data>
+  <data name="FieldCurrentSpeed" xml:space="preserve">
+    <value>Aktuální rychlost</value>
+  </data>
+  <data name="FieldCurrentSRAMType" xml:space="preserve">
+    <value>Aktuální typ SRAM</value>
+  </data>
+  <data name="FieldCurrentUsage" xml:space="preserve">
+    <value>Aktuální využití</value>
+  </data>
+  <data name="FieldDataBusWidth" xml:space="preserve">
+    <value>Šířka datové sběrnice</value>
+  </data>
+  <data name="FieldDataWidth" xml:space="preserve">
+    <value>Šířka dat</value>
+  </data>
+  <data name="FieldDescription" xml:space="preserve">
+    <value>Popis</value>
+  </data>
+  <data name="FieldDesignCapacity" xml:space="preserve">
+    <value>Kapacita designu</value>
+  </data>
+  <data name="FieldDesignCapacityMultiplier" xml:space="preserve">
+    <value>Násobitel kapacity návrhu</value>
+  </data>
+  <data name="FieldDesignVoltage" xml:space="preserve">
+    <value>Návrhové napětí</value>
+  </data>
+  <data name="FieldDeviceChemistry" xml:space="preserve">
+    <value>Chemie zařízení</value>
+  </data>
+  <data name="FieldDeviceCount" xml:space="preserve">
+    <value>Počet zařízení</value>
+  </data>
+  <data name="FieldDeviceErrorAddress" xml:space="preserve">
+    <value>Adresa chyby zařízení</value>
+  </data>
+  <data name="FieldDeviceLocator" xml:space="preserve">
+    <value>Lokátor zařízení</value>
+  </data>
+  <data name="FieldDeviceName" xml:space="preserve">
+    <value>Název zařízení</value>
+  </data>
+  <data name="FieldDeviceSet" xml:space="preserve">
+    <value>Sada zařízení</value>
+  </data>
+  <data name="FieldDeviceType" xml:space="preserve">
+    <value>Typ zařízení</value>
+  </data>
+  <data name="FieldDeviceTypeAndStatus" xml:space="preserve">
+    <value>Typ a stav zařízení</value>
+  </data>
+  <data name="FieldDeviceTypeInstance" xml:space="preserve">
+    <value>Instance typu zařízení</value>
+  </data>
+  <data name="FieldDeviceFunctionNumber" xml:space="preserve">
+    <value>Číslo zařízení/funkce</value>
+  </data>
+  <data name="FieldEmbeddedControllerFirmwareMajorRelease" xml:space="preserve">
+    <value>Hlavní vydání firmwaru vestavěného ovladače</value>
+  </data>
+  <data name="FieldEmbeddedControllerFirmwareMinorRelease" xml:space="preserve">
+    <value>Malá verze firmwaru vestavěného ovladače</value>
+  </data>
+  <data name="FieldEnabledSize" xml:space="preserve">
+    <value>Povolená velikost</value>
+  </data>
+  <data name="FieldEndingAddress" xml:space="preserve">
+    <value>Koncová adresa</value>
+  </data>
+  <data name="FieldErrorCorrectingCapability" xml:space="preserve">
+    <value>Možnost opravy chyb</value>
+  </data>
+  <data name="FieldErrorCorrectionType" xml:space="preserve">
+    <value>Typ opravy chyb</value>
+  </data>
+  <data name="FieldErrorDetectingMethod" xml:space="preserve">
+    <value>Metoda detekce chyb</value>
+  </data>
+  <data name="FieldErrorGranularity" xml:space="preserve">
+    <value>Chyba Granularita</value>
+  </data>
+  <data name="FieldErrorOperation" xml:space="preserve">
+    <value>Chybová operace</value>
+  </data>
+  <data name="FieldErrorResolution" xml:space="preserve">
+    <value>Rozlišení chyb</value>
+  </data>
+  <data name="FieldErrorStatus" xml:space="preserve">
+    <value>Stav chyby</value>
+  </data>
+  <data name="FieldErrorType" xml:space="preserve">
+    <value>Typ chyby</value>
+  </data>
+  <data name="FieldExtendedConfiguredMemorySpeed" xml:space="preserve">
+    <value>Rozšířená rychlost konfigurované paměti</value>
+  </data>
+  <data name="FieldExtendedEndingAddress" xml:space="preserve">
+    <value>Rozšířená koncová adresa</value>
+  </data>
+  <data name="FieldExtendedFirmwareROMSize" xml:space="preserve">
+    <value>Rozšířená velikost paměti ROM firmwaru</value>
+  </data>
+  <data name="FieldExtendedMaximumCapacity" xml:space="preserve">
+    <value>Rozšířená maximální kapacita</value>
+  </data>
+  <data name="FieldExtendedSize" xml:space="preserve">
+    <value>Rozšířená velikost</value>
+  </data>
+  <data name="FieldExtendedSpeed" xml:space="preserve">
+    <value>Rozšířená rychlost</value>
+  </data>
+  <data name="FieldExtendedStartingAddress" xml:space="preserve">
+    <value>Rozšířená počáteční adresa</value>
+  </data>
+  <data name="FieldExternalClock" xml:space="preserve">
+    <value>Externí hodiny</value>
+  </data>
+  <data name="FieldExternalConnectorType" xml:space="preserve">
+    <value>Typ externího konektoru</value>
+  </data>
+  <data name="FieldExternalReferenceDesignator" xml:space="preserve">
+    <value>Externí referenční označení</value>
+  </data>
+  <data name="FieldFamily" xml:space="preserve">
+    <value>Rodina</value>
+  </data>
+  <data name="FieldFeatureFlags" xml:space="preserve">
+    <value>Příznaky funkcí</value>
+  </data>
+  <data name="FieldFirmwareCharacteristics" xml:space="preserve">
+    <value>Vlastnosti firmwaru</value>
+  </data>
+  <data name="FieldFirmwareCharacteristicsExtensionByte1" xml:space="preserve">
+    <value>Firmware Characteristics Extension Byte 1</value>
+  </data>
+  <data name="FieldFirmwareCharacteristicsExtensionByte2" xml:space="preserve">
+    <value>Firmware Characteristics Extension Byte 2</value>
+  </data>
+  <data name="FieldFirmwareComponentName" xml:space="preserve">
+    <value>Název součásti firmwaru</value>
+  </data>
+  <data name="FieldFirmwareID" xml:space="preserve">
+    <value>ID firmwaru</value>
+  </data>
+  <data name="FieldFirmwareIDFormat" xml:space="preserve">
+    <value>Formát ID firmwaru</value>
+  </data>
+  <data name="FieldFirmwareReleaseDate" xml:space="preserve">
+    <value>Datum vydání firmwaru</value>
+  </data>
+  <data name="FieldFirmwareROMSize" xml:space="preserve">
+    <value>Velikost ROM firmwaru</value>
+  </data>
+  <data name="FieldFirmwareVersion" xml:space="preserve">
+    <value>Verze firmwaru</value>
+  </data>
+  <data name="FieldFirmwareVersion1" xml:space="preserve">
+    <value>Firmware verze 1</value>
+  </data>
+  <data name="FieldFirmwareVersion2" xml:space="preserve">
+    <value>Firmware verze 2</value>
+  </data>
+  <data name="FieldFlags" xml:space="preserve">
+    <value>Vlajky</value>
+  </data>
+  <data name="FieldFormFactor" xml:space="preserve">
+    <value>Form Factor</value>
+  </data>
+  <data name="FieldGroupName" xml:space="preserve">
+    <value>Název skupiny</value>
+  </data>
+  <data name="FieldHandle" xml:space="preserve">
+    <value>Rukojeť</value>
+  </data>
+  <data name="FieldHardwareSecuritySettings" xml:space="preserve">
+    <value>Nastavení zabezpečení hardwaru</value>
+  </data>
+  <data name="FieldHeight" xml:space="preserve">
+    <value>Výška</value>
+  </data>
+  <data name="FieldHostInterfaceDataLength" xml:space="preserve">
+    <value>Délka dat hostitelského rozhraní</value>
+  </data>
+  <data name="FieldHostInterfaceType" xml:space="preserve">
+    <value>Typ hostitelského rozhraní</value>
+  </data>
+  <data name="FieldI2CSlaveAddress" xml:space="preserve">
+    <value>Adresa I2C Slave</value>
+  </data>
+  <data name="FieldImageSize" xml:space="preserve">
+    <value>Velikost obrázku</value>
+  </data>
+  <data name="FieldInputCurrentProbeHandle" xml:space="preserve">
+    <value>Rukojeť sondy vstupního proudu</value>
+  </data>
+  <data name="FieldInputVoltageProbeHandle" xml:space="preserve">
+    <value>Rukojeť sondy vstupního napětí</value>
+  </data>
+  <data name="FieldInstallableLanguages" xml:space="preserve">
+    <value>Instalovatelné jazyky</value>
+  </data>
+  <data name="FieldInstalledCacheSize2" xml:space="preserve">
+    <value>Velikost nainstalované mezipaměti 2</value>
+  </data>
+  <data name="FieldInstalledSize" xml:space="preserve">
+    <value>Instalovaná velikost</value>
+  </data>
+  <data name="FieldInterface" xml:space="preserve">
+    <value>Rozhraní</value>
+  </data>
+  <data name="FieldInterfaceType" xml:space="preserve">
+    <value>Typ rozhraní</value>
+  </data>
+  <data name="FieldInterleavePosition" xml:space="preserve">
+    <value>Pozice prokládání</value>
+  </data>
+  <data name="FieldInterleavedDataDepth" xml:space="preserve">
+    <value>Hloubka prokládaných dat</value>
+  </data>
+  <data name="FieldInternalConnectorType" xml:space="preserve">
+    <value>Typ vnitřního konektoru</value>
+  </data>
+  <data name="FieldInternalReferenceDesignator" xml:space="preserve">
+    <value>Interní referenční označení</value>
+  </data>
+  <data name="FieldInterruptNumber" xml:space="preserve">
+    <value>Číslo přerušení</value>
+  </data>
+  <data name="FieldL1CacheHandle" xml:space="preserve">
+    <value>Rukojeť mezipaměti L1</value>
+  </data>
+  <data name="FieldL2CacheHandle" xml:space="preserve">
+    <value>Rukojeť mezipaměti L2</value>
+  </data>
+  <data name="FieldL3CacheHandle" xml:space="preserve">
+    <value>Rukojeť mezipaměti L3</value>
+  </data>
+  <data name="FieldLength" xml:space="preserve">
+    <value>Délka</value>
+  </data>
+  <data name="FieldLengthOfEachLogTypeDescriptor" xml:space="preserve">
+    <value>Délka každého deskriptoru typu protokolu</value>
+  </data>
+  <data name="FieldLocation" xml:space="preserve">
+    <value>Umístění</value>
+  </data>
+  <data name="FieldLocationAndStatus" xml:space="preserve">
+    <value>Umístění a stav</value>
+  </data>
+  <data name="FieldLocationInChassis" xml:space="preserve">
+    <value>Umístění v podvozku</value>
+  </data>
+  <data name="FieldLogAreaLength" xml:space="preserve">
+    <value>Délka oblasti protokolu</value>
+  </data>
+  <data name="FieldLogChangeToken" xml:space="preserve">
+    <value>Log Change Token</value>
+  </data>
+  <data name="FieldLogDataStartOffset" xml:space="preserve">
+    <value>Log Data Start Offset</value>
+  </data>
+  <data name="FieldLogHeaderFormat" xml:space="preserve">
+    <value>Formát záhlaví protokolu</value>
+  </data>
+  <data name="FieldLogHeaderStartOffset" xml:space="preserve">
+    <value>Posun začátku záhlaví protokolu</value>
+  </data>
+  <data name="FieldLogStatus" xml:space="preserve">
+    <value>Stav protokolu</value>
+  </data>
+  <data name="FieldLogicalSize" xml:space="preserve">
+    <value>Logická velikost</value>
+  </data>
+  <data name="FieldLowerCriticalThreshold" xml:space="preserve">
+    <value>Dolní kritický práh</value>
+  </data>
+  <data name="FieldLowerNoncriticalThreshold" xml:space="preserve">
+    <value>Nižší nekritický práh</value>
+  </data>
+  <data name="FieldLowerNonrecoverableThreshold" xml:space="preserve">
+    <value>Nižší neobnovitelný práh</value>
+  </data>
+  <data name="FieldLowestSupportedFirmwareVersion" xml:space="preserve">
+    <value>Nejnižší podporovaná verze firmwaru</value>
+  </data>
+  <data name="FieldMajorSpecificationVersion" xml:space="preserve">
+    <value>Verze hlavní specifikace</value>
+  </data>
+  <data name="FieldManagementDeviceHandle" xml:space="preserve">
+    <value>Rukojeť zařízení pro správu</value>
+  </data>
+  <data name="FieldManufactureDate" xml:space="preserve">
+    <value>Datum výroby</value>
+  </data>
+  <data name="FieldManufacturer" xml:space="preserve">
+    <value>Výrobce</value>
+  </data>
+  <data name="FieldManufacturerName" xml:space="preserve">
+    <value>Název výrobce</value>
+  </data>
+  <data name="FieldMaxSpeed" xml:space="preserve">
+    <value>Maximální rychlost</value>
+  </data>
+  <data name="FieldMaximumCacheSize" xml:space="preserve">
+    <value>Maximální velikost mezipaměti</value>
+  </data>
+  <data name="FieldMaximumCacheSize2" xml:space="preserve">
+    <value>Maximální velikost mezipaměti 2</value>
+  </data>
+  <data name="FieldMaximumCapacity" xml:space="preserve">
+    <value>Maximální kapacita</value>
+  </data>
+  <data name="FieldMaximumChannelLoad" xml:space="preserve">
+    <value>Maximální zatížení kanálu</value>
+  </data>
+  <data name="FieldMaximumError" xml:space="preserve">
+    <value>Maximální chyba</value>
+  </data>
+  <data name="FieldMaximumMemoryModuleSize" xml:space="preserve">
+    <value>Maximální velikost paměťového modulu</value>
+  </data>
+  <data name="FieldMaximumPowerCapacity" xml:space="preserve">
+    <value>Maximální výkon</value>
+  </data>
+  <data name="FieldMaximumValue" xml:space="preserve">
+    <value>Maximální hodnota</value>
+  </data>
+  <data name="FieldMaximumVoltage" xml:space="preserve">
+    <value>Maximální napětí</value>
+  </data>
+  <data name="FieldMemoryArrayErrorAddress" xml:space="preserve">
+    <value>Adresa chyby paměťového pole</value>
+  </data>
+  <data name="FieldMemoryArrayHandle" xml:space="preserve">
+    <value>Rukojeť paměťového pole</value>
+  </data>
+  <data name="FieldMemoryArrayMappedAddressHandle" xml:space="preserve">
+    <value>Memory Array Maped Address Handle</value>
+  </data>
+  <data name="FieldMemoryDeviceCount" xml:space="preserve">
+    <value>Počet paměťových zařízení</value>
+  </data>
+  <data name="FieldMemoryDeviceHandle" xml:space="preserve">
+    <value>Rukojeť paměťového zařízení</value>
+  </data>
+  <data name="FieldMemoryErrorCorrection" xml:space="preserve">
+    <value>Oprava chyb paměti</value>
+  </data>
+  <data name="FieldMemoryErrorInformationHandle" xml:space="preserve">
+    <value>Popisovač informací o chybě paměti</value>
+  </data>
+  <data name="FieldMemoryModuleVoltage" xml:space="preserve">
+    <value>Napětí paměťového modulu</value>
+  </data>
+  <data name="FieldMemoryOperatingModeCapability" xml:space="preserve">
+    <value>Možnosti provozního režimu paměti</value>
+  </data>
+  <data name="FieldMemorySubsystemControllerManufacturerID" xml:space="preserve">
+    <value>ID výrobce řadiče paměťového subsystému</value>
+  </data>
+  <data name="FieldMemorySubsystemControllerProductID" xml:space="preserve">
+    <value>ID produktu řadiče paměťového subsystému</value>
+  </data>
+  <data name="FieldMemoryTechnology" xml:space="preserve">
+    <value>Technologie paměti</value>
+  </data>
+  <data name="FieldMemoryType" xml:space="preserve">
+    <value>Typ paměti</value>
+  </data>
+  <data name="FieldMinimumValue" xml:space="preserve">
+    <value>Minimální hodnota</value>
+  </data>
+  <data name="FieldMinimumVoltage" xml:space="preserve">
+    <value>Minimální napětí</value>
+  </data>
+  <data name="FieldMinorSpecificationVersion" xml:space="preserve">
+    <value>Verze vedlejší specifikace</value>
+  </data>
+  <data name="FieldModelPartNumber" xml:space="preserve">
+    <value>Číslo dílu modelu</value>
+  </data>
+  <data name="FieldModuleManufacturerID" xml:space="preserve">
+    <value>ID výrobce modulu</value>
+  </data>
+  <data name="FieldModuleProductID" xml:space="preserve">
+    <value>ID produktu modulu</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnDayOfMonth" xml:space="preserve">
+    <value>Další plánovaný den v měsíci</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnHour" xml:space="preserve">
+    <value>Další plánovaná hodina zapnutí</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnMinute" xml:space="preserve">
+    <value>Další plánovaná minuta zapnutí</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnMonth" xml:space="preserve">
+    <value>Příští měsíc plánovaného zapnutí</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnSecond" xml:space="preserve">
+    <value>Další plánované zapnutí jako sekunda</value>
+  </data>
+  <data name="FieldNominalSpeed" xml:space="preserve">
+    <value>Nominální rychlost</value>
+  </data>
+  <data name="FieldNominalValue" xml:space="preserve">
+    <value>Nominální hodnota</value>
+  </data>
+  <data name="FieldNonvolatileSize" xml:space="preserve">
+    <value>Nevolatilní Velikost</value>
+  </data>
+  <data name="FieldNumberOfAdditionalInformationEntries" xml:space="preserve">
+    <value>Počet záznamů dodatečných informací</value>
+  </data>
+  <data name="FieldNumberOfAssociatedComponents" xml:space="preserve">
+    <value>Počet přidružených komponent</value>
+  </data>
+  <data name="FieldNumberOfContainedObjectHandles" xml:space="preserve">
+    <value>Počet úchytů obsažených objektů</value>
+  </data>
+  <data name="FieldNumberOfMemoryDevices" xml:space="preserve">
+    <value>Počet paměťových zařízení</value>
+  </data>
+  <data name="FieldNumberOfPowerCords" xml:space="preserve">
+    <value>Počet napájecích kabelů</value>
+  </data>
+  <data name="FieldNumberOfSupportedLogTypeDescriptors" xml:space="preserve">
+    <value>Počet podporovaných deskriptorů typu protokolu</value>
+  </data>
+  <data name="FieldNVStorageDeviceAddress" xml:space="preserve">
+    <value>Adresa úložného zařízení NV</value>
+  </data>
+  <data name="FieldOEMDefined" xml:space="preserve">
+    <value>Definováno OEM</value>
+  </data>
+  <data name="FieldOEMspecific" xml:space="preserve">
+    <value>Specifické pro OEM</value>
+  </data>
+  <data name="FieldParentHandle" xml:space="preserve">
+    <value>Rodičovská rukojeť</value>
+  </data>
+  <data name="FieldPartNumber" xml:space="preserve">
+    <value>Číslo dílu</value>
+  </data>
+  <data name="FieldPartitionRowPosition" xml:space="preserve">
+    <value>Pozice řádku oddílu</value>
+  </data>
+  <data name="FieldPartitionWidth" xml:space="preserve">
+    <value>Šířka oddílu</value>
+  </data>
+  <data name="FieldPeerGroupingCount" xml:space="preserve">
+    <value>Počet seskupení vrstevníků</value>
+  </data>
+  <data name="FieldPhysicalMemoryArrayHandle" xml:space="preserve">
+    <value>Rukojeť fyzické paměti</value>
+  </data>
+  <data name="FieldPlatformFirmwareMajorRelease" xml:space="preserve">
+    <value>Hlavní vydání firmwaru platformy</value>
+  </data>
+  <data name="FieldPlatformFirmwareMinorRelease" xml:space="preserve">
+    <value>Malá verze firmwaru platformy</value>
+  </data>
+  <data name="FieldPMIC0ManufacturerID" xml:space="preserve">
+    <value>PMIC0 ID výrobce</value>
+  </data>
+  <data name="FieldPMIC0RevisionNumber" xml:space="preserve">
+    <value>Číslo revize PMIC0</value>
+  </data>
+  <data name="FieldPortType" xml:space="preserve">
+    <value>Typ portu</value>
+  </data>
+  <data name="FieldPowerSupplyCharacteristics" xml:space="preserve">
+    <value>Vlastnosti napájecího zdroje</value>
+  </data>
+  <data name="FieldPowerSupplyState" xml:space="preserve">
+    <value>Stav napájení</value>
+  </data>
+  <data name="FieldPowerUnitGroup" xml:space="preserve">
+    <value>Skupina pohonných jednotek</value>
+  </data>
+  <data name="FieldProcessorCharacteristics" xml:space="preserve">
+    <value>Vlastnosti procesoru</value>
+  </data>
+  <data name="FieldProcessorFamily" xml:space="preserve">
+    <value>Rodina procesorů</value>
+  </data>
+  <data name="FieldProcessorFamily2" xml:space="preserve">
+    <value>Rodina procesorů 2</value>
+  </data>
+  <data name="FieldProcessorID" xml:space="preserve">
+    <value>ID procesoru</value>
+  </data>
+  <data name="FieldProcessorManufacturer" xml:space="preserve">
+    <value>Výrobce procesoru</value>
+  </data>
+  <data name="FieldProcessorSpecificBlockLength" xml:space="preserve">
+    <value>Délka bloku specifická pro procesor</value>
+  </data>
+  <data name="FieldProcessorSpecificBlockType" xml:space="preserve">
+    <value>Typ bloku specifický pro procesor</value>
+  </data>
+  <data name="FieldProcessorType" xml:space="preserve">
+    <value>Typ procesoru</value>
+  </data>
+  <data name="FieldProcessorUpgrade" xml:space="preserve">
+    <value>Upgrade procesoru</value>
+  </data>
+  <data name="FieldProcessorVersion" xml:space="preserve">
+    <value>Verze procesoru</value>
+  </data>
+  <data name="FieldProduct" xml:space="preserve">
+    <value>Produkt</value>
+  </data>
+  <data name="FieldProductName" xml:space="preserve">
+    <value>Název produktu</value>
+  </data>
+  <data name="FieldRCDManufacturerID" xml:space="preserve">
+    <value>ID výrobce RCD</value>
+  </data>
+  <data name="FieldRCDRevisionNumber" xml:space="preserve">
+    <value>Číslo revize RCD</value>
+  </data>
+  <data name="FieldReferenceDesignation" xml:space="preserve">
+    <value>Referenční označení</value>
+  </data>
+  <data name="FieldReferencedHandle" xml:space="preserve">
+    <value>Referenční rukojeť</value>
+  </data>
+  <data name="FieldReleaseDate" xml:space="preserve">
+    <value>Datum vydání</value>
+  </data>
+  <data name="FieldReserved" xml:space="preserve">
+    <value>Rezervováno</value>
+  </data>
+  <data name="FieldResetCount" xml:space="preserve">
+    <value>Resetovat počet</value>
+  </data>
+  <data name="FieldResetLimit" xml:space="preserve">
+    <value>Resetovat limit</value>
+  </data>
+  <data name="FieldResolution" xml:space="preserve">
+    <value>Rozlišení</value>
+  </data>
+  <data name="FieldRevisionLevel" xml:space="preserve">
+    <value>Úroveň revize</value>
+  </data>
+  <data name="FieldSBDSDeviceChemistry" xml:space="preserve">
+    <value>Chemie zařízení SBDS</value>
+  </data>
+  <data name="FieldSBDSManufactureDate" xml:space="preserve">
+    <value>Datum výroby SBDS</value>
+  </data>
+  <data name="FieldSBDSSerialNumber" xml:space="preserve">
+    <value>Sériové číslo SBDS</value>
+  </data>
+  <data name="FieldSBDSVersionNumber" xml:space="preserve">
+    <value>Číslo verze SBDS</value>
+  </data>
+  <data name="FieldSecurityStatus" xml:space="preserve">
+    <value>Stav zabezpečení</value>
+  </data>
+  <data name="FieldSegmentGroupNumber" xml:space="preserve">
+    <value>Číslo skupiny segmentu</value>
+  </data>
+  <data name="FieldSerialNumber" xml:space="preserve">
+    <value>sériové číslo</value>
+  </data>
+  <data name="FieldSize" xml:space="preserve">
+    <value>Velikost</value>
+  </data>
+  <data name="FieldSKUNumber" xml:space="preserve">
+    <value>Číslo SKU</value>
+  </data>
+  <data name="FieldSlotCharacteristics1" xml:space="preserve">
+    <value>Charakteristika slotu 1</value>
+  </data>
+  <data name="FieldSlotCharacteristics2" xml:space="preserve">
+    <value>Charakteristika slotu 2</value>
+  </data>
+  <data name="FieldSlotDataBusWidth" xml:space="preserve">
+    <value>Šířka datové sběrnice slotu</value>
+  </data>
+  <data name="FieldSlotDesignation" xml:space="preserve">
+    <value>Označení slotu</value>
+  </data>
+  <data name="FieldSlotID" xml:space="preserve">
+    <value>ID slotu</value>
+  </data>
+  <data name="FieldSlotLength" xml:space="preserve">
+    <value>Délka slotu</value>
+  </data>
+  <data name="FieldSlotType" xml:space="preserve">
+    <value>Typ slotu</value>
+  </data>
+  <data name="FieldSocketDesignation" xml:space="preserve">
+    <value>Označení zásuvky</value>
+  </data>
+  <data name="FieldSpecificationRevision" xml:space="preserve">
+    <value>Revize specifikace</value>
+  </data>
+  <data name="FieldSpeed" xml:space="preserve">
+    <value>Rychlost</value>
+  </data>
+  <data name="FieldStartingAddress" xml:space="preserve">
+    <value>Počáteční adresa</value>
+  </data>
+  <data name="FieldState" xml:space="preserve">
+    <value>stát</value>
+  </data>
+  <data name="FieldStatus" xml:space="preserve">
+    <value>Stav</value>
+  </data>
+  <data name="FieldStringCount" xml:space="preserve">
+    <value>Počet řetězců</value>
+  </data>
+  <data name="FieldStringPropertyID" xml:space="preserve">
+    <value>ID vlastnosti řetězce</value>
+  </data>
+  <data name="FieldStringPropertyValue" xml:space="preserve">
+    <value>Hodnota vlastnosti řetězce</value>
+  </data>
+  <data name="FieldSupportedInterleave" xml:space="preserve">
+    <value>Podporované prokládání</value>
+  </data>
+  <data name="FieldSupportedMemoryTypes" xml:space="preserve">
+    <value>Podporované typy paměti</value>
+  </data>
+  <data name="FieldSupportedSpeeds" xml:space="preserve">
+    <value>Podporované rychlosti</value>
+  </data>
+  <data name="FieldSupportedSRAMType" xml:space="preserve">
+    <value>Podporovaný typ SRAM</value>
+  </data>
+  <data name="FieldSystemCacheType" xml:space="preserve">
+    <value>Typ systémové mezipaměti</value>
+  </data>
+  <data name="FieldTemperatureProbeHandle" xml:space="preserve">
+    <value>Rukojeť teplotní sondy</value>
+  </data>
+  <data name="FieldThermalState" xml:space="preserve">
+    <value>Tepelný stav</value>
+  </data>
+  <data name="FieldThreadCount" xml:space="preserve">
+    <value>Počet vláken</value>
+  </data>
+  <data name="FieldThreadCount2" xml:space="preserve">
+    <value>Počet vláken 2</value>
+  </data>
+  <data name="FieldThreadEnabled" xml:space="preserve">
+    <value>Vlákno povoleno</value>
+  </data>
+  <data name="FieldThresholdHandle" xml:space="preserve">
+    <value>Prahová rukojeť</value>
+  </data>
+  <data name="FieldTimeout" xml:space="preserve">
+    <value>Časový limit</value>
+  </data>
+  <data name="FieldTimerInterval" xml:space="preserve">
+    <value>Interval časovače</value>
+  </data>
+  <data name="FieldTolerance" xml:space="preserve">
+    <value>Tolerance</value>
+  </data>
+  <data name="FieldTotalWidth" xml:space="preserve">
+    <value>Celková šířka</value>
+  </data>
+  <data name="FieldType" xml:space="preserve">
+    <value>Typ</value>
+  </data>
+  <data name="FieldTypeDetail" xml:space="preserve">
+    <value>Detail typu</value>
+  </data>
+  <data name="FieldUpperCriticalThreshold" xml:space="preserve">
+    <value>Horní kritický práh</value>
+  </data>
+  <data name="FieldUpperNoncriticalThreshold" xml:space="preserve">
+    <value>Horní nekritický práh</value>
+  </data>
+  <data name="FieldUpperNonrecoverableThreshold" xml:space="preserve">
+    <value>Horní neobnovitelný práh</value>
+  </data>
+  <data name="FieldUse" xml:space="preserve">
+    <value>Použijte</value>
+  </data>
+  <data name="FieldUUID" xml:space="preserve">
+    <value>UUID</value>
+  </data>
+  <data name="FieldVendor" xml:space="preserve">
+    <value>Prodejce</value>
+  </data>
+  <data name="FieldVendorID" xml:space="preserve">
+    <value>ID dodavatele</value>
+  </data>
+  <data name="FieldVendorSyndrome" xml:space="preserve">
+    <value>Syndrom dodavatele</value>
+  </data>
+  <data name="FieldVersion" xml:space="preserve">
+    <value>Verze</value>
+  </data>
+  <data name="FieldVersionFormat" xml:space="preserve">
+    <value>Formát verze</value>
+  </data>
+  <data name="FieldVolatileSize" xml:space="preserve">
+    <value>Nestálá velikost</value>
+  </data>
+  <data name="FieldVoltage" xml:space="preserve">
+    <value>Napětí</value>
+  </data>
+  <data name="FieldWakeupType" xml:space="preserve">
+    <value>Typ buzení</value>
+  </data>
+  <data name="FieldStringIndex" xml:space="preserve">
+    <value>Řetězec[{0}]</value>
+  </data>
+  <data name="FieldFormattedDataOffset" xml:space="preserve">
+    <value>FormattedData[{0}]</value>
+  </data>
+  <data name="FieldDeviceTypeAndStatusIndex" xml:space="preserve">
+    <value>Zařízení[{0}].TypAndStatus</value>
+  </data>
+  <data name="FieldDeviceDescriptionIndex" xml:space="preserve">
+    <value>Zařízení[{0}].Popis</value>
+  </data>
+  <data name="StructureTypePlatformFirmwareInformation" xml:space="preserve">
+    <value>Informace o firmwaru platformy</value>
+  </data>
+  <data name="StructureTypeSystemInformation" xml:space="preserve">
+    <value>Systémové informace</value>
+  </data>
+  <data name="StructureTypeBaseboardOrModuleInformation" xml:space="preserve">
+    <value>Základní deska nebo informace o modulu</value>
+  </data>
+  <data name="StructureTypeSystemEnclosureOrChassis" xml:space="preserve">
+    <value>Kryt systému nebo šasi</value>
+  </data>
+  <data name="StructureTypeProcessorInformation" xml:space="preserve">
+    <value>Informace o procesoru</value>
+  </data>
+  <data name="StructureTypeMemoryControllerInformation" xml:space="preserve">
+    <value>Informace o řadiči paměti</value>
+  </data>
+  <data name="StructureTypeMemoryModuleInformation" xml:space="preserve">
+    <value>Informace o paměťovém modulu</value>
+  </data>
+  <data name="StructureTypeCacheInformation" xml:space="preserve">
+    <value>Informace o mezipaměti</value>
+  </data>
+  <data name="StructureTypePortConnectorInformation" xml:space="preserve">
+    <value>Informace o konektoru portu</value>
+  </data>
+  <data name="StructureTypeSystemSlots" xml:space="preserve">
+    <value>Systémové sloty</value>
+  </data>
+  <data name="StructureTypeOnboardDevicesInformation" xml:space="preserve">
+    <value>Informace o palubních zařízeních</value>
+  </data>
+  <data name="StructureTypeOEMStrings" xml:space="preserve">
+    <value>OEM struny</value>
+  </data>
+  <data name="StructureTypeSystemConfigurationOptions" xml:space="preserve">
+    <value>Možnosti konfigurace systému</value>
+  </data>
+  <data name="StructureTypeFirmwareLanguageInformation" xml:space="preserve">
+    <value>Informace o jazyce firmwaru</value>
+  </data>
+  <data name="StructureTypeGroupAssociations" xml:space="preserve">
+    <value>Skupinové asociace</value>
+  </data>
+  <data name="StructureTypeSystemEventLog" xml:space="preserve">
+    <value>Protokol systémových událostí</value>
+  </data>
+  <data name="StructureTypePhysicalMemoryArray" xml:space="preserve">
+    <value>Pole fyzické paměti</value>
+  </data>
+  <data name="StructureTypeMemoryDevice" xml:space="preserve">
+    <value>Paměťové zařízení</value>
+  </data>
+  <data name="StructureTypeMemoryErrorInformation32Bit" xml:space="preserve">
+    <value>Informace o chybě 32bitové paměti</value>
+  </data>
+  <data name="StructureTypeMemoryArrayMappedAddress" xml:space="preserve">
+    <value>Adresa mapovaná paměťovým polem</value>
+  </data>
+  <data name="StructureTypeMemoryDeviceMappedAddress" xml:space="preserve">
+    <value>Adresa namapovaného paměťového zařízení</value>
+  </data>
+  <data name="StructureTypeBuiltInPointingDevice" xml:space="preserve">
+    <value>Vestavěné polohovací zařízení</value>
+  </data>
+  <data name="StructureTypePortableBattery" xml:space="preserve">
+    <value>Přenosná baterie</value>
+  </data>
+  <data name="StructureTypeSystemReset" xml:space="preserve">
+    <value>Resetování systému</value>
+  </data>
+  <data name="StructureTypeHardwareSecurity" xml:space="preserve">
+    <value>Zabezpečení hardwaru</value>
+  </data>
+  <data name="StructureTypeSystemPowerControls" xml:space="preserve">
+    <value>Ovládání napájení systému</value>
+  </data>
+  <data name="StructureTypeVoltageProbe" xml:space="preserve">
+    <value>Napěťová sonda</value>
+  </data>
+  <data name="StructureTypeCoolingDevice" xml:space="preserve">
+    <value>Chladicí zařízení</value>
+  </data>
+  <data name="StructureTypeTemperatureProbe" xml:space="preserve">
+    <value>Teplotní sonda</value>
+  </data>
+  <data name="StructureTypeElectricalCurrentProbe" xml:space="preserve">
+    <value>Sonda elektrického proudu</value>
+  </data>
+  <data name="StructureTypeOutOfBandRemoteAccess" xml:space="preserve">
+    <value>Vzdálený přístup mimo pásmo</value>
+  </data>
+  <data name="StructureTypeBootIntegrityServicesEntryPoint" xml:space="preserve">
+    <value>Vstupní bod Boot Integrity Services</value>
+  </data>
+  <data name="StructureTypeSystemBootInformation" xml:space="preserve">
+    <value>Informace o spouštění systému</value>
+  </data>
+  <data name="StructureTypeMemoryErrorInformation64Bit" xml:space="preserve">
+    <value>Informace o chybě 64bitové paměti</value>
+  </data>
+  <data name="StructureTypeManagementDevice" xml:space="preserve">
+    <value>Zařízení pro správu</value>
+  </data>
+  <data name="StructureTypeManagementDeviceComponent" xml:space="preserve">
+    <value>Komponenta zařízení pro správu</value>
+  </data>
+  <data name="StructureTypeManagementDeviceThresholdData" xml:space="preserve">
+    <value>Správa prahových dat zařízení</value>
+  </data>
+  <data name="StructureTypeMemoryChannel" xml:space="preserve">
+    <value>Paměťový kanál</value>
+  </data>
+  <data name="StructureTypeIPMIDeviceInformation" xml:space="preserve">
+    <value>Informace o zařízení IPMI</value>
+  </data>
+  <data name="StructureTypeSystemPowerSupply" xml:space="preserve">
+    <value>Napájení systému</value>
+  </data>
+  <data name="StructureTypeAdditionalInformation" xml:space="preserve">
+    <value>Další informace</value>
+  </data>
+  <data name="StructureTypeOnboardDevicesExtendedInformation" xml:space="preserve">
+    <value>Rozšířené informace o palubních zařízeních</value>
+  </data>
+  <data name="StructureTypeManagementControllerHostInterface" xml:space="preserve">
+    <value>Hostitelské rozhraní řídicího řadiče</value>
+  </data>
+  <data name="StructureTypeTPMDevice" xml:space="preserve">
+    <value>Zařízení TPM</value>
+  </data>
+  <data name="StructureTypeProcessorAdditionalInformation" xml:space="preserve">
+    <value>Další informace o procesoru</value>
+  </data>
+  <data name="StructureTypeFirmwareInventoryInformation" xml:space="preserve">
+    <value>Informace o inventáři firmwaru</value>
+  </data>
+  <data name="StructureTypeStringProperty" xml:space="preserve">
+    <value>Vlastnost řetězce</value>
+  </data>
+  <data name="StructureTypeInactive" xml:space="preserve">
+    <value>Neaktivní</value>
+  </data>
+  <data name="StructureTypeEndOfTable" xml:space="preserve">
+    <value>Konec tabulky</value>
+  </data>
+  <data name="StructureTypeOEMSpecificStart" xml:space="preserve">
+    <value>Start specifický pro OEM</value>
+  </data>
+  <data name="StructureTypeOEMSpecificEnd" xml:space="preserve">
+    <value>Konec specifický pro OEM</value>
+  </data>
+</root>

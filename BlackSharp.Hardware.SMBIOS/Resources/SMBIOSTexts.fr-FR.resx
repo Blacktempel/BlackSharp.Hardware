@@ -1,0 +1,1020 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="FieldAccessMethod" xml:space="preserve">
+    <value>Méthode d'accès</value>
+  </data>
+  <data name="FieldAccessMethodAddress" xml:space="preserve">
+    <value>Adresse de la méthode d'accès</value>
+  </data>
+  <data name="FieldAccuracy" xml:space="preserve">
+    <value>Précision</value>
+  </data>
+  <data name="FieldAddress" xml:space="preserve">
+    <value>Adresse</value>
+  </data>
+  <data name="FieldAddressType" xml:space="preserve">
+    <value>Type d'adresse</value>
+  </data>
+  <data name="FieldAssetTag" xml:space="preserve">
+    <value>Étiquette d'actif</value>
+  </data>
+  <data name="FieldAssetTagNumber" xml:space="preserve">
+    <value>Numéro d'étiquette d'actif</value>
+  </data>
+  <data name="FieldAssociatedMemorySlots" xml:space="preserve">
+    <value>Emplacements de mémoire associés</value>
+  </data>
+  <data name="FieldAssociativity" xml:space="preserve">
+    <value>Associativité</value>
+  </data>
+  <data name="FieldAttributes" xml:space="preserve">
+    <value>Attributs</value>
+  </data>
+  <data name="FieldBankConnections" xml:space="preserve">
+    <value>Connexions bancaires</value>
+  </data>
+  <data name="FieldBankLocator" xml:space="preserve">
+    <value>Localisateur de banque</value>
+  </data>
+  <data name="FieldBaseAddress" xml:space="preserve">
+    <value>Adresse de base</value>
+  </data>
+  <data name="FieldBaseAddressModifierInterruptInfo" xml:space="preserve">
+    <value>Modificateur d'adresse de base/informations sur l'interruption</value>
+  </data>
+  <data name="FieldBIOSStartingAddressSegment" xml:space="preserve">
+    <value>Segment d'adresse de démarrage du BIOS</value>
+  </data>
+  <data name="FieldBISEntryPointData" xml:space="preserve">
+    <value>Données du point d’entrée BIS</value>
+  </data>
+  <data name="FieldBoardType" xml:space="preserve">
+    <value>Type de carte</value>
+  </data>
+  <data name="FieldBootStatus" xml:space="preserve">
+    <value>État de démarrage</value>
+  </data>
+  <data name="FieldBootupState" xml:space="preserve">
+    <value>État de mise sous tension</value>
+  </data>
+  <data name="FieldBusNumber" xml:space="preserve">
+    <value>Numéro d'autobus</value>
+  </data>
+  <data name="FieldButtons" xml:space="preserve">
+    <value>Boutons</value>
+  </data>
+  <data name="FieldCacheConfiguration" xml:space="preserve">
+    <value>Configuration du cache</value>
+  </data>
+  <data name="FieldCacheSize" xml:space="preserve">
+    <value>Taille du cache</value>
+  </data>
+  <data name="FieldCacheSpeed" xml:space="preserve">
+    <value>Vitesse du cache</value>
+  </data>
+  <data name="FieldCapabilities" xml:space="preserve">
+    <value>Capacités</value>
+  </data>
+  <data name="FieldChannelType" xml:space="preserve">
+    <value>Type de canal</value>
+  </data>
+  <data name="FieldCharacteristics" xml:space="preserve">
+    <value>Caractéristiques</value>
+  </data>
+  <data name="FieldChassisHandle" xml:space="preserve">
+    <value>Poignée de châssis</value>
+  </data>
+  <data name="FieldComponentHandle" xml:space="preserve">
+    <value>Poignée de composant</value>
+  </data>
+  <data name="FieldConfiguredMemorySpeed" xml:space="preserve">
+    <value>Vitesse de mémoire configurée</value>
+  </data>
+  <data name="FieldConfiguredVoltage" xml:space="preserve">
+    <value>Tension configurée</value>
+  </data>
+  <data name="FieldConnections" xml:space="preserve">
+    <value>Connexions</value>
+  </data>
+  <data name="FieldContainedElementCount" xml:space="preserve">
+    <value>Nombre d'éléments contenus</value>
+  </data>
+  <data name="FieldContainedElementRecordLength" xml:space="preserve">
+    <value>Longueur d'enregistrement de l'élément contenu</value>
+  </data>
+  <data name="FieldCoolingDeviceHandle" xml:space="preserve">
+    <value>Poignée du dispositif de refroidissement</value>
+  </data>
+  <data name="FieldCoolingUnitGroup" xml:space="preserve">
+    <value>Groupe d'unités de refroidissement</value>
+  </data>
+  <data name="FieldCoreCount" xml:space="preserve">
+    <value>Nombre de noyaux</value>
+  </data>
+  <data name="FieldCoreCount2" xml:space="preserve">
+    <value>Nombre de noyaux 2</value>
+  </data>
+  <data name="FieldCoreEnabled" xml:space="preserve">
+    <value>Activé par le cœur</value>
+  </data>
+  <data name="FieldCoreEnabled2" xml:space="preserve">
+    <value>Core activé 2</value>
+  </data>
+  <data name="FieldCurrentInterleave" xml:space="preserve">
+    <value>Entrelacement actuel</value>
+  </data>
+  <data name="FieldCurrentLanguage" xml:space="preserve">
+    <value>Langue actuelle</value>
+  </data>
+  <data name="FieldCurrentMemoryType" xml:space="preserve">
+    <value>Type de mémoire actuel</value>
+  </data>
+  <data name="FieldCurrentSpeed" xml:space="preserve">
+    <value>Vitesse actuelle</value>
+  </data>
+  <data name="FieldCurrentSRAMType" xml:space="preserve">
+    <value>Type de SRAM actuel</value>
+  </data>
+  <data name="FieldCurrentUsage" xml:space="preserve">
+    <value>Utilisation actuelle</value>
+  </data>
+  <data name="FieldDataBusWidth" xml:space="preserve">
+    <value>Largeur du bus de données</value>
+  </data>
+  <data name="FieldDataWidth" xml:space="preserve">
+    <value>Largeur des données</value>
+  </data>
+  <data name="FieldDescription" xml:space="preserve">
+    <value>Descriptif</value>
+  </data>
+  <data name="FieldDesignCapacity" xml:space="preserve">
+    <value>Capacité de conception</value>
+  </data>
+  <data name="FieldDesignCapacityMultiplier" xml:space="preserve">
+    <value>Multiplicateur de capacité de conception</value>
+  </data>
+  <data name="FieldDesignVoltage" xml:space="preserve">
+    <value>Tension de conception</value>
+  </data>
+  <data name="FieldDeviceChemistry" xml:space="preserve">
+    <value>Chimie de l'appareil</value>
+  </data>
+  <data name="FieldDeviceCount" xml:space="preserve">
+    <value>Nombre d'appareils</value>
+  </data>
+  <data name="FieldDeviceErrorAddress" xml:space="preserve">
+    <value>Adresse d'erreur du périphérique</value>
+  </data>
+  <data name="FieldDeviceLocator" xml:space="preserve">
+    <value>Localisateur de périphérique</value>
+  </data>
+  <data name="FieldDeviceName" xml:space="preserve">
+    <value>Nom de l'appareil</value>
+  </data>
+  <data name="FieldDeviceSet" xml:space="preserve">
+    <value>Ensemble de périphériques</value>
+  </data>
+  <data name="FieldDeviceType" xml:space="preserve">
+    <value>Type d'appareil</value>
+  </data>
+  <data name="FieldDeviceTypeAndStatus" xml:space="preserve">
+    <value>Type et état de l'appareil</value>
+  </data>
+  <data name="FieldDeviceTypeInstance" xml:space="preserve">
+    <value>Instance de type de périphérique</value>
+  </data>
+  <data name="FieldDeviceFunctionNumber" xml:space="preserve">
+    <value>Numéro de périphérique/fonction</value>
+  </data>
+  <data name="FieldEmbeddedControllerFirmwareMajorRelease" xml:space="preserve">
+    <value>Version majeure du micrologiciel du contrôleur intégré</value>
+  </data>
+  <data name="FieldEmbeddedControllerFirmwareMinorRelease" xml:space="preserve">
+    <value>Version mineure du micrologiciel du contrôleur intégré</value>
+  </data>
+  <data name="FieldEnabledSize" xml:space="preserve">
+    <value>Taille activée</value>
+  </data>
+  <data name="FieldEndingAddress" xml:space="preserve">
+    <value>Adresse de fin</value>
+  </data>
+  <data name="FieldErrorCorrectingCapability" xml:space="preserve">
+    <value>Capacité de correction des erreurs</value>
+  </data>
+  <data name="FieldErrorCorrectionType" xml:space="preserve">
+    <value>Type de correction d'erreur</value>
+  </data>
+  <data name="FieldErrorDetectingMethod" xml:space="preserve">
+    <value>Méthode de détection d'erreur</value>
+  </data>
+  <data name="FieldErrorGranularity" xml:space="preserve">
+    <value>Granularité des erreurs</value>
+  </data>
+  <data name="FieldErrorOperation" xml:space="preserve">
+    <value>Erreur de fonctionnement</value>
+  </data>
+  <data name="FieldErrorResolution" xml:space="preserve">
+    <value>Résolution d'erreur</value>
+  </data>
+  <data name="FieldErrorStatus" xml:space="preserve">
+    <value>Statut d'erreur</value>
+  </data>
+  <data name="FieldErrorType" xml:space="preserve">
+    <value>Type d'erreur</value>
+  </data>
+  <data name="FieldExtendedConfiguredMemorySpeed" xml:space="preserve">
+    <value>Vitesse de mémoire configurée étendue</value>
+  </data>
+  <data name="FieldExtendedEndingAddress" xml:space="preserve">
+    <value>Adresse de fin étendue</value>
+  </data>
+  <data name="FieldExtendedFirmwareROMSize" xml:space="preserve">
+    <value>Taille étendue de la ROM du micrologiciel</value>
+  </data>
+  <data name="FieldExtendedMaximumCapacity" xml:space="preserve">
+    <value>Capacité maximale étendue</value>
+  </data>
+  <data name="FieldExtendedSize" xml:space="preserve">
+    <value>Taille étendue</value>
+  </data>
+  <data name="FieldExtendedSpeed" xml:space="preserve">
+    <value>Vitesse étendue</value>
+  </data>
+  <data name="FieldExtendedStartingAddress" xml:space="preserve">
+    <value>Adresse de départ étendue</value>
+  </data>
+  <data name="FieldExternalClock" xml:space="preserve">
+    <value>Horloge externe</value>
+  </data>
+  <data name="FieldExternalConnectorType" xml:space="preserve">
+    <value>Type de connecteur externe</value>
+  </data>
+  <data name="FieldExternalReferenceDesignator" xml:space="preserve">
+    <value>Indicateur de référence externe</value>
+  </data>
+  <data name="FieldFamily" xml:space="preserve">
+    <value>Famille</value>
+  </data>
+  <data name="FieldFeatureFlags" xml:space="preserve">
+    <value>Indicateurs de fonctionnalités</value>
+  </data>
+  <data name="FieldFirmwareCharacteristics" xml:space="preserve">
+    <value>Caractéristiques du micrologiciel</value>
+  </data>
+  <data name="FieldFirmwareCharacteristicsExtensionByte1" xml:space="preserve">
+    <value>Octet d’extension des caractéristiques du micrologiciel 1</value>
+  </data>
+  <data name="FieldFirmwareCharacteristicsExtensionByte2" xml:space="preserve">
+    <value>Extension des caractéristiques du micrologiciel, octet 2</value>
+  </data>
+  <data name="FieldFirmwareComponentName" xml:space="preserve">
+    <value>Nom du composant du micrologiciel</value>
+  </data>
+  <data name="FieldFirmwareID" xml:space="preserve">
+    <value>ID du micrologiciel</value>
+  </data>
+  <data name="FieldFirmwareIDFormat" xml:space="preserve">
+    <value>Format d'identification du micrologiciel</value>
+  </data>
+  <data name="FieldFirmwareReleaseDate" xml:space="preserve">
+    <value>Date de sortie du micrologiciel</value>
+  </data>
+  <data name="FieldFirmwareROMSize" xml:space="preserve">
+    <value>Taille de la ROM du micrologiciel</value>
+  </data>
+  <data name="FieldFirmwareVersion" xml:space="preserve">
+    <value>Version du micrologiciel</value>
+  </data>
+  <data name="FieldFirmwareVersion1" xml:space="preserve">
+    <value>Version 1 du micrologiciel</value>
+  </data>
+  <data name="FieldFirmwareVersion2" xml:space="preserve">
+    <value>Version 2 du micrologiciel</value>
+  </data>
+  <data name="FieldFlags" xml:space="preserve">
+    <value>Drapeaux</value>
+  </data>
+  <data name="FieldFormFactor" xml:space="preserve">
+    <value>Facteur de forme</value>
+  </data>
+  <data name="FieldGroupName" xml:space="preserve">
+    <value>Nom du groupe</value>
+  </data>
+  <data name="FieldHandle" xml:space="preserve">
+    <value>Poignée</value>
+  </data>
+  <data name="FieldHardwareSecuritySettings" xml:space="preserve">
+    <value>Paramètres de sécurité matérielle</value>
+  </data>
+  <data name="FieldHeight" xml:space="preserve">
+    <value>Hauteur</value>
+  </data>
+  <data name="FieldHostInterfaceDataLength" xml:space="preserve">
+    <value>Longueur des données de l'interface hôte</value>
+  </data>
+  <data name="FieldHostInterfaceType" xml:space="preserve">
+    <value>Type d'interface hôte</value>
+  </data>
+  <data name="FieldI2CSlaveAddress" xml:space="preserve">
+    <value>Adresse esclave I2C</value>
+  </data>
+  <data name="FieldImageSize" xml:space="preserve">
+    <value>Taille de l'image</value>
+  </data>
+  <data name="FieldInputCurrentProbeHandle" xml:space="preserve">
+    <value>Poignée de sonde de courant d'entrée</value>
+  </data>
+  <data name="FieldInputVoltageProbeHandle" xml:space="preserve">
+    <value>Poignée de la sonde de tension d'entrée</value>
+  </data>
+  <data name="FieldInstallableLanguages" xml:space="preserve">
+    <value>Langues installables</value>
+  </data>
+  <data name="FieldInstalledCacheSize2" xml:space="preserve">
+    <value>Taille du cache installé 2</value>
+  </data>
+  <data name="FieldInstalledSize" xml:space="preserve">
+    <value>Taille installée</value>
+  </data>
+  <data name="FieldInterface" xml:space="preserve">
+    <value>Interface</value>
+  </data>
+  <data name="FieldInterfaceType" xml:space="preserve">
+    <value>Type d'interface</value>
+  </data>
+  <data name="FieldInterleavePosition" xml:space="preserve">
+    <value>Position d'entrelacement</value>
+  </data>
+  <data name="FieldInterleavedDataDepth" xml:space="preserve">
+    <value>Profondeur des données entrelacées</value>
+  </data>
+  <data name="FieldInternalConnectorType" xml:space="preserve">
+    <value>Type de connecteur interne</value>
+  </data>
+  <data name="FieldInternalReferenceDesignator" xml:space="preserve">
+    <value>Indicateur de référence interne</value>
+  </data>
+  <data name="FieldInterruptNumber" xml:space="preserve">
+    <value>Numéro d'interruption</value>
+  </data>
+  <data name="FieldL1CacheHandle" xml:space="preserve">
+    <value>Poignée de cache L1</value>
+  </data>
+  <data name="FieldL2CacheHandle" xml:space="preserve">
+    <value>Poignée de cache L2</value>
+  </data>
+  <data name="FieldL3CacheHandle" xml:space="preserve">
+    <value>Poignée de cache L3</value>
+  </data>
+  <data name="FieldLength" xml:space="preserve">
+    <value>Longueur</value>
+  </data>
+  <data name="FieldLengthOfEachLogTypeDescriptor" xml:space="preserve">
+    <value>Longueur de chaque descripteur de type de journal</value>
+  </data>
+  <data name="FieldLocation" xml:space="preserve">
+    <value>Emplacement</value>
+  </data>
+  <data name="FieldLocationAndStatus" xml:space="preserve">
+    <value>Emplacement et statut</value>
+  </data>
+  <data name="FieldLocationInChassis" xml:space="preserve">
+    <value>Emplacement dans le châssis</value>
+  </data>
+  <data name="FieldLogAreaLength" xml:space="preserve">
+    <value>Longueur de la zone de journal</value>
+  </data>
+  <data name="FieldLogChangeToken" xml:space="preserve">
+    <value>Jeton de changement de journal</value>
+  </data>
+  <data name="FieldLogDataStartOffset" xml:space="preserve">
+    <value>Décalage de début des données du journal</value>
+  </data>
+  <data name="FieldLogHeaderFormat" xml:space="preserve">
+    <value>Format d'en-tête de journal</value>
+  </data>
+  <data name="FieldLogHeaderStartOffset" xml:space="preserve">
+    <value>Décalage de début d'en-tête de journal</value>
+  </data>
+  <data name="FieldLogStatus" xml:space="preserve">
+    <value>Statut du journal</value>
+  </data>
+  <data name="FieldLogicalSize" xml:space="preserve">
+    <value>Taille logique</value>
+  </data>
+  <data name="FieldLowerCriticalThreshold" xml:space="preserve">
+    <value>Seuil critique inférieur</value>
+  </data>
+  <data name="FieldLowerNoncriticalThreshold" xml:space="preserve">
+    <value>Seuil inférieur non critique</value>
+  </data>
+  <data name="FieldLowerNonrecoverableThreshold" xml:space="preserve">
+    <value>Seuil inférieur non récupérable</value>
+  </data>
+  <data name="FieldLowestSupportedFirmwareVersion" xml:space="preserve">
+    <value>Version du micrologiciel la plus basse prise en charge</value>
+  </data>
+  <data name="FieldMajorSpecificationVersion" xml:space="preserve">
+    <value>Version de spécification majeure</value>
+  </data>
+  <data name="FieldManagementDeviceHandle" xml:space="preserve">
+    <value>Poignée du périphérique de gestion</value>
+  </data>
+  <data name="FieldManufactureDate" xml:space="preserve">
+    <value>Date de fabrication</value>
+  </data>
+  <data name="FieldManufacturer" xml:space="preserve">
+    <value>Fabricant</value>
+  </data>
+  <data name="FieldManufacturerName" xml:space="preserve">
+    <value>Nom du fabricant</value>
+  </data>
+  <data name="FieldMaxSpeed" xml:space="preserve">
+    <value>Vitesse maximale</value>
+  </data>
+  <data name="FieldMaximumCacheSize" xml:space="preserve">
+    <value>Taille maximale du cache</value>
+  </data>
+  <data name="FieldMaximumCacheSize2" xml:space="preserve">
+    <value>Taille maximale du cache 2</value>
+  </data>
+  <data name="FieldMaximumCapacity" xml:space="preserve">
+    <value>Capacité maximale</value>
+  </data>
+  <data name="FieldMaximumChannelLoad" xml:space="preserve">
+    <value>Charge maximale des canaux</value>
+  </data>
+  <data name="FieldMaximumError" xml:space="preserve">
+    <value>Erreur maximale</value>
+  </data>
+  <data name="FieldMaximumMemoryModuleSize" xml:space="preserve">
+    <value>Taille maximale du module de mémoire</value>
+  </data>
+  <data name="FieldMaximumPowerCapacity" xml:space="preserve">
+    <value>Capacité de puissance maximale</value>
+  </data>
+  <data name="FieldMaximumValue" xml:space="preserve">
+    <value>Valeur maximale</value>
+  </data>
+  <data name="FieldMaximumVoltage" xml:space="preserve">
+    <value>Tension maximale</value>
+  </data>
+  <data name="FieldMemoryArrayErrorAddress" xml:space="preserve">
+    <value>Adresse d'erreur de la matrice de mémoire</value>
+  </data>
+  <data name="FieldMemoryArrayHandle" xml:space="preserve">
+    <value>Poignée de matrice de mémoire</value>
+  </data>
+  <data name="FieldMemoryArrayMappedAddressHandle" xml:space="preserve">
+    <value>Poignée d’adresse mappée sur la matrice de mémoire</value>
+  </data>
+  <data name="FieldMemoryDeviceCount" xml:space="preserve">
+    <value>Nombre de périphériques de mémoire</value>
+  </data>
+  <data name="FieldMemoryDeviceHandle" xml:space="preserve">
+    <value>Poignée du périphérique de mémoire</value>
+  </data>
+  <data name="FieldMemoryErrorCorrection" xml:space="preserve">
+    <value>Correction des erreurs de mémoire</value>
+  </data>
+  <data name="FieldMemoryErrorInformationHandle" xml:space="preserve">
+    <value>Poignée d’informations sur les erreurs de mémoire</value>
+  </data>
+  <data name="FieldMemoryModuleVoltage" xml:space="preserve">
+    <value>Tension du module de mémoire</value>
+  </data>
+  <data name="FieldMemoryOperatingModeCapability" xml:space="preserve">
+    <value>Capacité du mode de fonctionnement de la mémoire</value>
+  </data>
+  <data name="FieldMemorySubsystemControllerManufacturerID" xml:space="preserve">
+    <value>ID du fabricant du contrôleur du sous-système de mémoire</value>
+  </data>
+  <data name="FieldMemorySubsystemControllerProductID" xml:space="preserve">
+    <value>ID produit du contrôleur de sous-système de mémoire</value>
+  </data>
+  <data name="FieldMemoryTechnology" xml:space="preserve">
+    <value>Technologie de mémoire</value>
+  </data>
+  <data name="FieldMemoryType" xml:space="preserve">
+    <value>Type de mémoire</value>
+  </data>
+  <data name="FieldMinimumValue" xml:space="preserve">
+    <value>Valeur minimale</value>
+  </data>
+  <data name="FieldMinimumVoltage" xml:space="preserve">
+    <value>Tension minimale</value>
+  </data>
+  <data name="FieldMinorSpecificationVersion" xml:space="preserve">
+    <value>Version de spécification mineure</value>
+  </data>
+  <data name="FieldModelPartNumber" xml:space="preserve">
+    <value>Numéro de pièce du modèle</value>
+  </data>
+  <data name="FieldModuleManufacturerID" xml:space="preserve">
+    <value>ID du fabricant du module</value>
+  </data>
+  <data name="FieldModuleProductID" xml:space="preserve">
+    <value>ID produit du module</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnDayOfMonth" xml:space="preserve">
+    <value>Prochain jour de mise sous tension programmé du mois</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnHour" xml:space="preserve">
+    <value>Prochaine heure de mise sous tension programmée</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnMinute" xml:space="preserve">
+    <value>Prochaine minute de mise sous tension programmée</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnMonth" xml:space="preserve">
+    <value>Prochain mois de mise sous tension programmé</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnSecond" xml:space="preserve">
+    <value>Seconde mise sous tension programmée suivante</value>
+  </data>
+  <data name="FieldNominalSpeed" xml:space="preserve">
+    <value>Vitesse nominale</value>
+  </data>
+  <data name="FieldNominalValue" xml:space="preserve">
+    <value>Valeur nominale</value>
+  </data>
+  <data name="FieldNonvolatileSize" xml:space="preserve">
+    <value>Taille non volatile</value>
+  </data>
+  <data name="FieldNumberOfAdditionalInformationEntries" xml:space="preserve">
+    <value>Nombre d'entrées d'informations supplémentaires</value>
+  </data>
+  <data name="FieldNumberOfAssociatedComponents" xml:space="preserve">
+    <value>Nombre de composants associés</value>
+  </data>
+  <data name="FieldNumberOfContainedObjectHandles" xml:space="preserve">
+    <value>Nombre de handles d'objets contenus</value>
+  </data>
+  <data name="FieldNumberOfMemoryDevices" xml:space="preserve">
+    <value>Nombre de périphériques de mémoire</value>
+  </data>
+  <data name="FieldNumberOfPowerCords" xml:space="preserve">
+    <value>Nombre de cordons d'alimentation</value>
+  </data>
+  <data name="FieldNumberOfSupportedLogTypeDescriptors" xml:space="preserve">
+    <value>Nombre de descripteurs de types de journaux pris en charge</value>
+  </data>
+  <data name="FieldNVStorageDeviceAddress" xml:space="preserve">
+    <value>Adresse du périphérique de stockage NV</value>
+  </data>
+  <data name="FieldOEMDefined" xml:space="preserve">
+    <value>Défini par l'OEM</value>
+  </data>
+  <data name="FieldOEMspecific" xml:space="preserve">
+    <value>Spécifique aux OEM</value>
+  </data>
+  <data name="FieldParentHandle" xml:space="preserve">
+    <value>Poignée parentale</value>
+  </data>
+  <data name="FieldPartNumber" xml:space="preserve">
+    <value>Numéro de pièce</value>
+  </data>
+  <data name="FieldPartitionRowPosition" xml:space="preserve">
+    <value>Position de la ligne de partition</value>
+  </data>
+  <data name="FieldPartitionWidth" xml:space="preserve">
+    <value>Largeur de partition</value>
+  </data>
+  <data name="FieldPeerGroupingCount" xml:space="preserve">
+    <value>Nombre de groupes de pairs</value>
+  </data>
+  <data name="FieldPhysicalMemoryArrayHandle" xml:space="preserve">
+    <value>Poignée de matrice de mémoire physique</value>
+  </data>
+  <data name="FieldPlatformFirmwareMajorRelease" xml:space="preserve">
+    <value>Version majeure du micrologiciel de la plate-forme</value>
+  </data>
+  <data name="FieldPlatformFirmwareMinorRelease" xml:space="preserve">
+    <value>Version mineure du micrologiciel de la plate-forme</value>
+  </data>
+  <data name="FieldPMIC0ManufacturerID" xml:space="preserve">
+    <value>PMIC0 ID du fabricant</value>
+  </data>
+  <data name="FieldPMIC0RevisionNumber" xml:space="preserve">
+    <value>Numéro de révision PMIC0</value>
+  </data>
+  <data name="FieldPortType" xml:space="preserve">
+    <value>Type de port</value>
+  </data>
+  <data name="FieldPowerSupplyCharacteristics" xml:space="preserve">
+    <value>Caractéristiques de l'alimentation</value>
+  </data>
+  <data name="FieldPowerSupplyState" xml:space="preserve">
+    <value>État de l'alimentation</value>
+  </data>
+  <data name="FieldPowerUnitGroup" xml:space="preserve">
+    <value>Groupe d'unités de puissance</value>
+  </data>
+  <data name="FieldProcessorCharacteristics" xml:space="preserve">
+    <value>Caractéristiques du processeur</value>
+  </data>
+  <data name="FieldProcessorFamily" xml:space="preserve">
+    <value>Famille de processeurs</value>
+  </data>
+  <data name="FieldProcessorFamily2" xml:space="preserve">
+    <value>Famille de processeurs 2</value>
+  </data>
+  <data name="FieldProcessorID" xml:space="preserve">
+    <value>ID du processeur</value>
+  </data>
+  <data name="FieldProcessorManufacturer" xml:space="preserve">
+    <value>Fabricant de processeur</value>
+  </data>
+  <data name="FieldProcessorSpecificBlockLength" xml:space="preserve">
+    <value>Longueur de bloc spécifique au processeur</value>
+  </data>
+  <data name="FieldProcessorSpecificBlockType" xml:space="preserve">
+    <value>Type de bloc spécifique au processeur</value>
+  </data>
+  <data name="FieldProcessorType" xml:space="preserve">
+    <value>Type de processeur</value>
+  </data>
+  <data name="FieldProcessorUpgrade" xml:space="preserve">
+    <value>Mise à niveau du processeur</value>
+  </data>
+  <data name="FieldProcessorVersion" xml:space="preserve">
+    <value>Version du processeur</value>
+  </data>
+  <data name="FieldProduct" xml:space="preserve">
+    <value>Produit</value>
+  </data>
+  <data name="FieldProductName" xml:space="preserve">
+    <value>Nom du produit</value>
+  </data>
+  <data name="FieldRCDManufacturerID" xml:space="preserve">
+    <value>ID du fabricant du RCD</value>
+  </data>
+  <data name="FieldRCDRevisionNumber" xml:space="preserve">
+    <value>Numéro de révision du RCD</value>
+  </data>
+  <data name="FieldReferenceDesignation" xml:space="preserve">
+    <value>Désignation de référence</value>
+  </data>
+  <data name="FieldReferencedHandle" xml:space="preserve">
+    <value>Poignée référencée</value>
+  </data>
+  <data name="FieldReleaseDate" xml:space="preserve">
+    <value>Date de sortie</value>
+  </data>
+  <data name="FieldReserved" xml:space="preserve">
+    <value>Réservé</value>
+  </data>
+  <data name="FieldResetCount" xml:space="preserve">
+    <value>Réinitialiser le compte</value>
+  </data>
+  <data name="FieldResetLimit" xml:space="preserve">
+    <value>Réinitialiser la limite</value>
+  </data>
+  <data name="FieldResolution" xml:space="preserve">
+    <value>Résolution</value>
+  </data>
+  <data name="FieldRevisionLevel" xml:space="preserve">
+    <value>Niveau de révision</value>
+  </data>
+  <data name="FieldSBDSDeviceChemistry" xml:space="preserve">
+    <value>Chimie des dispositifs SBDS</value>
+  </data>
+  <data name="FieldSBDSManufactureDate" xml:space="preserve">
+    <value>Date de fabrication du SBDS</value>
+  </data>
+  <data name="FieldSBDSSerialNumber" xml:space="preserve">
+    <value>Numéro de série SBDS</value>
+  </data>
+  <data name="FieldSBDSVersionNumber" xml:space="preserve">
+    <value>Numéro de version SBDS</value>
+  </data>
+  <data name="FieldSecurityStatus" xml:space="preserve">
+    <value>Statut de sécurité</value>
+  </data>
+  <data name="FieldSegmentGroupNumber" xml:space="preserve">
+    <value>Numéro de groupe de segments</value>
+  </data>
+  <data name="FieldSerialNumber" xml:space="preserve">
+    <value>Numéro de série</value>
+  </data>
+  <data name="FieldSize" xml:space="preserve">
+    <value>Taille</value>
+  </data>
+  <data name="FieldSKUNumber" xml:space="preserve">
+    <value>Numéro SKU</value>
+  </data>
+  <data name="FieldSlotCharacteristics1" xml:space="preserve">
+    <value>Caractéristiques des emplacements 1</value>
+  </data>
+  <data name="FieldSlotCharacteristics2" xml:space="preserve">
+    <value>Caractéristiques des emplacements 2</value>
+  </data>
+  <data name="FieldSlotDataBusWidth" xml:space="preserve">
+    <value>Largeur du bus de données du logement</value>
+  </data>
+  <data name="FieldSlotDesignation" xml:space="preserve">
+    <value>Désignation de l'emplacement</value>
+  </data>
+  <data name="FieldSlotID" xml:space="preserve">
+    <value>ID d'emplacement</value>
+  </data>
+  <data name="FieldSlotLength" xml:space="preserve">
+    <value>Longueur de la fente</value>
+  </data>
+  <data name="FieldSlotType" xml:space="preserve">
+    <value>Type de fente</value>
+  </data>
+  <data name="FieldSocketDesignation" xml:space="preserve">
+    <value>Désignation de la prise</value>
+  </data>
+  <data name="FieldSpecificationRevision" xml:space="preserve">
+    <value>Révision des spécifications</value>
+  </data>
+  <data name="FieldSpeed" xml:space="preserve">
+    <value>Vitesse</value>
+  </data>
+  <data name="FieldStartingAddress" xml:space="preserve">
+    <value>Adresse de départ</value>
+  </data>
+  <data name="FieldState" xml:space="preserve">
+    <value>État</value>
+  </data>
+  <data name="FieldStatus" xml:space="preserve">
+    <value>Statut</value>
+  </data>
+  <data name="FieldStringCount" xml:space="preserve">
+    <value>Nombre de chaînes</value>
+  </data>
+  <data name="FieldStringPropertyID" xml:space="preserve">
+    <value>ID de propriété de chaîne</value>
+  </data>
+  <data name="FieldStringPropertyValue" xml:space="preserve">
+    <value>Valeur de la propriété de chaîne</value>
+  </data>
+  <data name="FieldSupportedInterleave" xml:space="preserve">
+    <value>Entrelacement pris en charge</value>
+  </data>
+  <data name="FieldSupportedMemoryTypes" xml:space="preserve">
+    <value>Types de mémoire pris en charge</value>
+  </data>
+  <data name="FieldSupportedSpeeds" xml:space="preserve">
+    <value>Vitesses prises en charge</value>
+  </data>
+  <data name="FieldSupportedSRAMType" xml:space="preserve">
+    <value>Type de SRAM pris en charge</value>
+  </data>
+  <data name="FieldSystemCacheType" xml:space="preserve">
+    <value>Type de cache système</value>
+  </data>
+  <data name="FieldTemperatureProbeHandle" xml:space="preserve">
+    <value>Poignée de sonde de température</value>
+  </data>
+  <data name="FieldThermalState" xml:space="preserve">
+    <value>État thermique</value>
+  </data>
+  <data name="FieldThreadCount" xml:space="preserve">
+    <value>Nombre de fils</value>
+  </data>
+  <data name="FieldThreadCount2" xml:space="preserve">
+    <value>Nombre de fils 2</value>
+  </data>
+  <data name="FieldThreadEnabled" xml:space="preserve">
+    <value>Sujet activé</value>
+  </data>
+  <data name="FieldThresholdHandle" xml:space="preserve">
+    <value>Poignée de seuil</value>
+  </data>
+  <data name="FieldTimeout" xml:space="preserve">
+    <value>Délai d'attente</value>
+  </data>
+  <data name="FieldTimerInterval" xml:space="preserve">
+    <value>Intervalle de minuterie</value>
+  </data>
+  <data name="FieldTolerance" xml:space="preserve">
+    <value>Tolérance</value>
+  </data>
+  <data name="FieldTotalWidth" xml:space="preserve">
+    <value>Largeur totale</value>
+  </data>
+  <data name="FieldType" xml:space="preserve">
+    <value>Tapez</value>
+  </data>
+  <data name="FieldTypeDetail" xml:space="preserve">
+    <value>Type Détail</value>
+  </data>
+  <data name="FieldUpperCriticalThreshold" xml:space="preserve">
+    <value>Seuil critique supérieur</value>
+  </data>
+  <data name="FieldUpperNoncriticalThreshold" xml:space="preserve">
+    <value>Seuil supérieur non critique</value>
+  </data>
+  <data name="FieldUpperNonrecoverableThreshold" xml:space="preserve">
+    <value>Seuil supérieur non récupérable</value>
+  </data>
+  <data name="FieldUse" xml:space="preserve">
+    <value>Utiliser</value>
+  </data>
+  <data name="FieldUUID" xml:space="preserve">
+    <value>UUID</value>
+  </data>
+  <data name="FieldVendor" xml:space="preserve">
+    <value>Vendeur</value>
+  </data>
+  <data name="FieldVendorID" xml:space="preserve">
+    <value>Identifiant du fournisseur</value>
+  </data>
+  <data name="FieldVendorSyndrome" xml:space="preserve">
+    <value>Syndrome du vendeur</value>
+  </data>
+  <data name="FieldVersion" xml:space="preserve">
+    <value>Version</value>
+  </data>
+  <data name="FieldVersionFormat" xml:space="preserve">
+    <value>Format de version</value>
+  </data>
+  <data name="FieldVolatileSize" xml:space="preserve">
+    <value>Taille volatile</value>
+  </data>
+  <data name="FieldVoltage" xml:space="preserve">
+    <value>Tension</value>
+  </data>
+  <data name="FieldWakeupType" xml:space="preserve">
+    <value>Type de réveil</value>
+  </data>
+  <data name="FieldStringIndex" xml:space="preserve">
+    <value>Chaîne[{0}]</value>
+  </data>
+  <data name="FieldFormattedDataOffset" xml:space="preserve">
+    <value>Données formatées[{0}]</value>
+  </data>
+  <data name="FieldDeviceTypeAndStatusIndex" xml:space="preserve">
+    <value>Périphérique[{0}].TypeAndStatus</value>
+  </data>
+  <data name="FieldDeviceDescriptionIndex" xml:space="preserve">
+    <value>Appareil[{0}].Description</value>
+  </data>
+  <data name="StructureTypePlatformFirmwareInformation" xml:space="preserve">
+    <value>Informations sur le micrologiciel de la plate-forme</value>
+  </data>
+  <data name="StructureTypeSystemInformation" xml:space="preserve">
+    <value>Informations système</value>
+  </data>
+  <data name="StructureTypeBaseboardOrModuleInformation" xml:space="preserve">
+    <value>Informations sur la plinthe ou le module</value>
+  </data>
+  <data name="StructureTypeSystemEnclosureOrChassis" xml:space="preserve">
+    <value>Boîtier ou châssis du système</value>
+  </data>
+  <data name="StructureTypeProcessorInformation" xml:space="preserve">
+    <value>Informations sur le processeur</value>
+  </data>
+  <data name="StructureTypeMemoryControllerInformation" xml:space="preserve">
+    <value>Informations sur le contrôleur de mémoire</value>
+  </data>
+  <data name="StructureTypeMemoryModuleInformation" xml:space="preserve">
+    <value>Informations sur le module de mémoire</value>
+  </data>
+  <data name="StructureTypeCacheInformation" xml:space="preserve">
+    <value>Informations sur le cache</value>
+  </data>
+  <data name="StructureTypePortConnectorInformation" xml:space="preserve">
+    <value>Informations sur le connecteur de port</value>
+  </data>
+  <data name="StructureTypeSystemSlots" xml:space="preserve">
+    <value>Emplacements système</value>
+  </data>
+  <data name="StructureTypeOnboardDevicesInformation" xml:space="preserve">
+    <value>Informations sur les appareils embarqués</value>
+  </data>
+  <data name="StructureTypeOEMStrings" xml:space="preserve">
+    <value>Cordes OEM</value>
+  </data>
+  <data name="StructureTypeSystemConfigurationOptions" xml:space="preserve">
+    <value>Options de configuration du système</value>
+  </data>
+  <data name="StructureTypeFirmwareLanguageInformation" xml:space="preserve">
+    <value>Informations sur la langue du micrologiciel</value>
+  </data>
+  <data name="StructureTypeGroupAssociations" xml:space="preserve">
+    <value>Associations de groupe</value>
+  </data>
+  <data name="StructureTypeSystemEventLog" xml:space="preserve">
+    <value>Journal des événements système</value>
+  </data>
+  <data name="StructureTypePhysicalMemoryArray" xml:space="preserve">
+    <value>Matrice de mémoire physique</value>
+  </data>
+  <data name="StructureTypeMemoryDevice" xml:space="preserve">
+    <value>Périphérique de mémoire</value>
+  </data>
+  <data name="StructureTypeMemoryErrorInformation32Bit" xml:space="preserve">
+    <value>Informations sur les erreurs de mémoire 32 bits</value>
+  </data>
+  <data name="StructureTypeMemoryArrayMappedAddress" xml:space="preserve">
+    <value>Adresse mappée de la matrice de mémoire</value>
+  </data>
+  <data name="StructureTypeMemoryDeviceMappedAddress" xml:space="preserve">
+    <value>Adresse mappée du périphérique de mémoire</value>
+  </data>
+  <data name="StructureTypeBuiltInPointingDevice" xml:space="preserve">
+    <value>Dispositif de pointage intégré</value>
+  </data>
+  <data name="StructureTypePortableBattery" xml:space="preserve">
+    <value>Batterie portative</value>
+  </data>
+  <data name="StructureTypeSystemReset" xml:space="preserve">
+    <value>Réinitialisation du système</value>
+  </data>
+  <data name="StructureTypeHardwareSecurity" xml:space="preserve">
+    <value>Sécurité matérielle</value>
+  </data>
+  <data name="StructureTypeSystemPowerControls" xml:space="preserve">
+    <value>Contrôles d'alimentation du système</value>
+  </data>
+  <data name="StructureTypeVoltageProbe" xml:space="preserve">
+    <value>Sonde de tension</value>
+  </data>
+  <data name="StructureTypeCoolingDevice" xml:space="preserve">
+    <value>Dispositif de refroidissement</value>
+  </data>
+  <data name="StructureTypeTemperatureProbe" xml:space="preserve">
+    <value>Sonde de température</value>
+  </data>
+  <data name="StructureTypeElectricalCurrentProbe" xml:space="preserve">
+    <value>Sonde de courant électrique</value>
+  </data>
+  <data name="StructureTypeOutOfBandRemoteAccess" xml:space="preserve">
+    <value>Accès à distance hors bande</value>
+  </data>
+  <data name="StructureTypeBootIntegrityServicesEntryPoint" xml:space="preserve">
+    <value>Point d’entrée des services d’intégrité de démarrage</value>
+  </data>
+  <data name="StructureTypeSystemBootInformation" xml:space="preserve">
+    <value>Informations de démarrage du système</value>
+  </data>
+  <data name="StructureTypeMemoryErrorInformation64Bit" xml:space="preserve">
+    <value>Informations sur les erreurs de mémoire 64 bits</value>
+  </data>
+  <data name="StructureTypeManagementDevice" xml:space="preserve">
+    <value>Dispositif de gestion</value>
+  </data>
+  <data name="StructureTypeManagementDeviceComponent" xml:space="preserve">
+    <value>Composant du périphérique de gestion</value>
+  </data>
+  <data name="StructureTypeManagementDeviceThresholdData" xml:space="preserve">
+    <value>Données de seuil du périphérique de gestion</value>
+  </data>
+  <data name="StructureTypeMemoryChannel" xml:space="preserve">
+    <value>Canal mémoire</value>
+  </data>
+  <data name="StructureTypeIPMIDeviceInformation" xml:space="preserve">
+    <value>Informations sur le périphérique IPMI</value>
+  </data>
+  <data name="StructureTypeSystemPowerSupply" xml:space="preserve">
+    <value>Alimentation du système</value>
+  </data>
+  <data name="StructureTypeAdditionalInformation" xml:space="preserve">
+    <value>Informations supplémentaires</value>
+  </data>
+  <data name="StructureTypeOnboardDevicesExtendedInformation" xml:space="preserve">
+    <value>Informations étendues sur les appareils embarqués</value>
+  </data>
+  <data name="StructureTypeManagementControllerHostInterface" xml:space="preserve">
+    <value>Interface hôte du contrôleur de gestion</value>
+  </data>
+  <data name="StructureTypeTPMDevice" xml:space="preserve">
+    <value>Périphérique TPM</value>
+  </data>
+  <data name="StructureTypeProcessorAdditionalInformation" xml:space="preserve">
+    <value>Informations supplémentaires sur le processeur</value>
+  </data>
+  <data name="StructureTypeFirmwareInventoryInformation" xml:space="preserve">
+    <value>Informations sur l'inventaire du micrologiciel</value>
+  </data>
+  <data name="StructureTypeStringProperty" xml:space="preserve">
+    <value>Propriété de chaîne</value>
+  </data>
+  <data name="StructureTypeInactive" xml:space="preserve">
+    <value>Inactif</value>
+  </data>
+  <data name="StructureTypeEndOfTable" xml:space="preserve">
+    <value>Fin de tableau</value>
+  </data>
+  <data name="StructureTypeOEMSpecificStart" xml:space="preserve">
+    <value>Démarrage spécifique au OEM</value>
+  </data>
+  <data name="StructureTypeOEMSpecificEnd" xml:space="preserve">
+    <value>Extrémité spécifique au OEM</value>
+  </data>
+</root>

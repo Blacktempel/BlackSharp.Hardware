@@ -1,0 +1,12 @@
+<Project>
+  <ItemGroup>
+    <HardwareTestProject Include="$(MSBuildThisFileDirectory)**/*.Tests.csproj" />
+    <HardwareTestProject Update="$(MSBuildThisFileDirectory)ConsoleLogCollector.Tests/ConsoleLogCollector.Tests.csproj;
+                                 $(MSBuildThisFileDirectory)BlackSharp.Tools.JEDECManufacturerGenerator.Tests/BlackSharp.Tools.JEDECManufacturerGenerator.Tests.csproj"
+                         RemoveProperties="TargetFrameworks" />
+  </ItemGroup>
+
+  <Target Name="Build">
+    <MSBuild Projects="@(HardwareTestProject)" Targets="Build" BuildInParallel="true" Properties="BuildProjectReferences=false" />
+  </Target>
+</Project>

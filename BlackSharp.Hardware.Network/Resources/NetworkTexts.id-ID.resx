@@ -1,0 +1,258 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CategoryAdapter" xml:space="preserve">
+    <value>Adaptor</value>
+  </data>
+  <data name="CategoryAddressing" xml:space="preserve">
+    <value>Mengatasi</value>
+  </data>
+  <data name="CategoryConnection" xml:space="preserve">
+    <value>Koneksi</value>
+  </data>
+  <data name="CategoryWireless" xml:space="preserve">
+    <value>Nirkabel</value>
+  </data>
+  <data name="AddressSingular" xml:space="preserve">
+    <value>alamat</value>
+  </data>
+  <data name="AddressPlural" xml:space="preserve">
+    <value>alamat</value>
+  </data>
+  <data name="BusAddress" xml:space="preserve">
+    <value>Alamat Bus</value>
+  </data>
+  <data name="CurrentReceiveLinkSpeed" xml:space="preserve">
+    <value>Kecepatan Tautan Terima Saat Ini</value>
+  </data>
+  <data name="CurrentTransmitLinkSpeed" xml:space="preserve">
+    <value>Kecepatan Tautan Transmisi Saat Ini</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>Deskripsi</value>
+  </data>
+  <data name="DescriptorSingular" xml:space="preserve">
+    <value>deskriptor</value>
+  </data>
+  <data name="DescriptorPlural" xml:space="preserve">
+    <value>deskriptor</value>
+  </data>
+  <data name="DeviceID" xml:space="preserve">
+    <value>ID Perangkat</value>
+  </data>
+  <data name="DHCPEnabled" xml:space="preserve">
+    <value>DHCP Diaktifkan</value>
+  </data>
+  <data name="DHCPServerAddresses" xml:space="preserve">
+    <value>Alamat Server DHCP</value>
+  </data>
+  <data name="DNSAddresses" xml:space="preserve">
+    <value>Alamat DNS</value>
+  </data>
+  <data name="DNSEnabled" xml:space="preserve">
+    <value>DNS Diaktifkan</value>
+  </data>
+  <data name="DNSSuffix" xml:space="preserve">
+    <value>Akhiran DNS</value>
+  </data>
+  <data name="Driver" xml:space="preserve">
+    <value>Sopir</value>
+  </data>
+  <data name="DriverDate" xml:space="preserve">
+    <value>Tanggal Pengemudi</value>
+  </data>
+  <data name="DriverVersion" xml:space="preserve">
+    <value>Versi Pengemudi</value>
+  </data>
+  <data name="DynamicDNSEnabled" xml:space="preserve">
+    <value>DNS Dinamis Diaktifkan</value>
+  </data>
+  <data name="GatewayAddresses" xml:space="preserve">
+    <value>Alamat Gerbang</value>
+  </data>
+  <data name="HiddenOrFilterInterface" xml:space="preserve">
+    <value>Antarmuka Tersembunyi atau Filter</value>
+  </data>
+  <data name="InterfaceID" xml:space="preserve">
+    <value>ID Antarmuka</value>
+  </data>
+  <data name="InterfaceType" xml:space="preserve">
+    <value>Tipe Antarmuka</value>
+  </data>
+  <data name="IPAddresses" xml:space="preserve">
+    <value>Alamat IP</value>
+  </data>
+  <data name="IPv4Supported" xml:space="preserve">
+    <value>Didukung IPv4</value>
+  </data>
+  <data name="IPv6Supported" xml:space="preserve">
+    <value>Didukung IPv6</value>
+  </data>
+  <data name="MACAddresses" xml:space="preserve">
+    <value>Alamat MAC</value>
+  </data>
+  <data name="MaximumLinkSpeed" xml:space="preserve">
+    <value>Kecepatan Tautan Maksimum</value>
+  </data>
+  <data name="MTU" xml:space="preserve">
+    <value>MTU</value>
+  </data>
+  <data name="MulticastSupported" xml:space="preserve">
+    <value>Didukung Multicast</value>
+  </data>
+  <data name="NetworkNameSSID" xml:space="preserve">
+    <value>Nama Jaringan (SSID)</value>
+  </data>
+  <data name="OperationalStatus" xml:space="preserve">
+    <value>Status Operasional</value>
+  </data>
+  <data name="PnPDeviceID" xml:space="preserve">
+    <value>ID Perangkat PnP</value>
+  </data>
+  <data name="ReceiveBufferSize" xml:space="preserve">
+    <value>Terima Ukuran Buffer</value>
+  </data>
+  <data name="ReceiveOnly" xml:space="preserve">
+    <value>Terima Saja</value>
+  </data>
+  <data name="SignalQuality" xml:space="preserve">
+    <value>Kualitas Sinyal</value>
+  </data>
+  <data name="SubsystemDeviceID" xml:space="preserve">
+    <value>ID Perangkat Subsistem</value>
+  </data>
+  <data name="SubsystemVendorID" xml:space="preserve">
+    <value>ID Vendor Subsistem</value>
+  </data>
+  <data name="TransmitBufferSize" xml:space="preserve">
+    <value>Mengirimkan Ukuran Buffer</value>
+  </data>
+  <data name="Unavailable" xml:space="preserve">
+    <value>Tidak tersedia</value>
+  </data>
+  <data name="ValueSingular" xml:space="preserve">
+    <value>nilai</value>
+  </data>
+  <data name="ValuePlural" xml:space="preserve">
+    <value>nilai-nilai</value>
+  </data>
+  <data name="VendorID" xml:space="preserve">
+    <value>ID Penjual</value>
+  </data>
+  <data name="VirtualInterface" xml:space="preserve">
+    <value>Antarmuka Virtual</value>
+  </data>
+  <data name="InterfaceTypeAsymmetricDSL" xml:space="preserve">
+    <value>DSL asimetris</value>
+  </data>
+  <data name="InterfaceTypeATM" xml:space="preserve">
+    <value>ATM</value>
+  </data>
+  <data name="InterfaceTypeBasicISDN" xml:space="preserve">
+    <value>ISDN Dasar</value>
+  </data>
+  <data name="InterfaceTypeEthernet" xml:space="preserve">
+    <value>Ethernet</value>
+  </data>
+  <data name="InterfaceTypeEthernet3Megabit" xml:space="preserve">
+    <value>Ethernet 3Mbit</value>
+  </data>
+  <data name="InterfaceTypeFastEthernetFX" xml:space="preserve">
+    <value>FX Ethernet Cepat</value>
+  </data>
+  <data name="InterfaceTypeFastEthernetT" xml:space="preserve">
+    <value>Ethernet Cepat T</value>
+  </data>
+  <data name="InterfaceTypeFDDI" xml:space="preserve">
+    <value>FDDI</value>
+  </data>
+  <data name="InterfaceTypeGenericModem" xml:space="preserve">
+    <value>Modem Generik</value>
+  </data>
+  <data name="InterfaceTypeGigabitEthernet" xml:space="preserve">
+    <value>Gigabit Ethernet</value>
+  </data>
+  <data name="InterfaceTypeHighPerformanceSerialBus" xml:space="preserve">
+    <value>Bus Serial Berkinerja Tinggi</value>
+  </data>
+  <data name="InterfaceTypeIPOverATM" xml:space="preserve">
+    <value>IP melalui ATM</value>
+  </data>
+  <data name="InterfaceTypeISDN" xml:space="preserve">
+    <value>ISDN</value>
+  </data>
+  <data name="InterfaceTypeLoopback" xml:space="preserve">
+    <value>Putar balik</value>
+  </data>
+  <data name="InterfaceTypeMultiRateSymmetricDSL" xml:space="preserve">
+    <value>DSL Simetris Multi-Tingkat</value>
+  </data>
+  <data name="InterfaceTypePPP" xml:space="preserve">
+    <value>PPP</value>
+  </data>
+  <data name="InterfaceTypePrimaryISDN" xml:space="preserve">
+    <value>ISDN primer</value>
+  </data>
+  <data name="InterfaceTypeRateAdaptDSL" xml:space="preserve">
+    <value>DSL Tingkat-Adaptif</value>
+  </data>
+  <data name="InterfaceTypeSLIP" xml:space="preserve">
+    <value>TERSElip</value>
+  </data>
+  <data name="InterfaceTypeSymmetricDSL" xml:space="preserve">
+    <value>DSL simetris</value>
+  </data>
+  <data name="InterfaceTypeTokenRing" xml:space="preserve">
+    <value>Cincin Token</value>
+  </data>
+  <data name="InterfaceTypeTunnel" xml:space="preserve">
+    <value>Terowongan</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Tidak diketahui</value>
+  </data>
+  <data name="InterfaceTypeVeryHighSpeedDSL" xml:space="preserve">
+    <value>DSL Berkecepatan Sangat Tinggi</value>
+  </data>
+  <data name="InterfaceTypeWireless80211" xml:space="preserve">
+    <value>Nirkabel 802.11</value>
+  </data>
+  <data name="InterfaceTypeWMAN" xml:space="preserve">
+    <value>WMAN</value>
+  </data>
+  <data name="InterfaceTypeWWANPP" xml:space="preserve">
+    <value>WWANPP</value>
+  </data>
+  <data name="InterfaceTypeWWANPP2" xml:space="preserve">
+    <value>WWANPP2</value>
+  </data>
+  <data name="OperationalStatusDormant" xml:space="preserve">
+    <value>Tidak aktif</value>
+  </data>
+  <data name="OperationalStatusDown" xml:space="preserve">
+    <value>Turun</value>
+  </data>
+  <data name="OperationalStatusLowerLayerDown" xml:space="preserve">
+    <value>Lapisan Bawah Ke Bawah</value>
+  </data>
+  <data name="OperationalStatusNotPresent" xml:space="preserve">
+    <value>Tidak Hadir</value>
+  </data>
+  <data name="OperationalStatusTesting" xml:space="preserve">
+    <value>Pengujian</value>
+  </data>
+  <data name="OperationalStatusUp" xml:space="preserve">
+    <value>Naik</value>
+  </data>
+</root>

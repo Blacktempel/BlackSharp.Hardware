@@ -1,0 +1,172 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="CategoryColorGamut" xml:space="preserve">
+    <value>色域</value>
+  </data>
+  <data name="CategoryDisplay" xml:space="preserve">
+    <value>ディスプレイ</value>
+  </data>
+  <data name="CategoryDisplayModes" xml:space="preserve">
+    <value>表示モード</value>
+  </data>
+  <data name="CategoryEDID" xml:space="preserve">
+    <value>EDID</value>
+  </data>
+  <data name="AdvertisedDisplayModes" xml:space="preserve">
+    <value>アドバタイズされた表示モード</value>
+  </data>
+  <data name="BluePrimary" xml:space="preserve">
+    <value>ブループライマリー</value>
+  </data>
+  <data name="ColorBitDepth" xml:space="preserve">
+    <value>カラービット深度</value>
+  </data>
+  <data name="ConnectionType" xml:space="preserve">
+    <value>接続タイプ</value>
+  </data>
+  <data name="Connector" xml:space="preserve">
+    <value>コネクタ</value>
+  </data>
+  <data name="Coverage" xml:space="preserve">
+    <value>適用範囲</value>
+  </data>
+  <data name="CurrentDisplayMode" xml:space="preserve">
+    <value>現在の表示モード</value>
+  </data>
+  <data name="CurrentHorizontalFrequency" xml:space="preserve">
+    <value>現在の水平周波数</value>
+  </data>
+  <data name="CurrentVerticalFrequency" xml:space="preserve">
+    <value>現在の垂直周波数</value>
+  </data>
+  <data name="DevicePath" xml:space="preserve">
+    <value>デバイスパス</value>
+  </data>
+  <data name="DiagonalSize" xml:space="preserve">
+    <value>対角線のサイズ</value>
+  </data>
+  <data name="EDIDBlockChecksums" xml:space="preserve">
+    <value>EDID ブロック チェックサム</value>
+  </data>
+  <data name="EDIDComplete" xml:space="preserve">
+    <value>EDID完了</value>
+  </data>
+  <data name="EDIDValid" xml:space="preserve">
+    <value>EDID有効</value>
+  </data>
+  <data name="EDIDVersion" xml:space="preserve">
+    <value>EDIDバージョン</value>
+  </data>
+  <data name="Gamma" xml:space="preserve">
+    <value>ガンマ</value>
+  </data>
+  <data name="GreenPrimary" xml:space="preserve">
+    <value>グリーンプライマリー</value>
+  </data>
+  <data name="HorizontalFrequency" xml:space="preserve">
+    <value>水平周波数</value>
+  </data>
+  <data name="InternalDisplay" xml:space="preserve">
+    <value>内部ディスプレイ</value>
+  </data>
+  <data name="ManufactureDate" xml:space="preserve">
+    <value>製造日</value>
+  </data>
+  <data name="ManufacturerID" xml:space="preserve">
+    <value>メーカーID</value>
+  </data>
+  <data name="ManufacturerName" xml:space="preserve">
+    <value>メーカー名</value>
+  </data>
+  <data name="MaximumHorizontalSize" xml:space="preserve">
+    <value>最大。横サイズ</value>
+  </data>
+  <data name="MaximumPixelClock" xml:space="preserve">
+    <value>最大。ピクセルクロック</value>
+  </data>
+  <data name="MaximumVerticalSize" xml:space="preserve">
+    <value>最大。縦サイズ</value>
+  </data>
+  <data name="ModeSingular" xml:space="preserve">
+    <value>モード</value>
+  </data>
+  <data name="ModePlural" xml:space="preserve">
+    <value>モード</value>
+  </data>
+  <data name="ModelYear" xml:space="preserve">
+    <value>モデルイヤー</value>
+  </data>
+  <data name="MonitorName" xml:space="preserve">
+    <value>モニター名</value>
+  </data>
+  <data name="OperatingSystemDisplayModes" xml:space="preserve">
+    <value>オペレーティング システムの表示モード</value>
+  </data>
+  <data name="PanelType" xml:space="preserve">
+    <value>パネルの種類</value>
+  </data>
+  <data name="PrimaryDisplay" xml:space="preserve">
+    <value>プライマリディスプレイ</value>
+  </data>
+  <data name="ProductCode" xml:space="preserve">
+    <value>製品コード</value>
+  </data>
+  <data name="RawEDID" xml:space="preserve">
+    <value>生のEDID</value>
+  </data>
+  <data name="RedPrimary" xml:space="preserve">
+    <value>レッドプライマリ</value>
+  </data>
+  <data name="SerialNumber" xml:space="preserve">
+    <value>シリアル番号</value>
+  </data>
+  <data name="VerticalFrequency" xml:space="preserve">
+    <value>垂直周波数</value>
+  </data>
+  <data name="Week" xml:space="preserve">
+    <value>週</value>
+  </data>
+  <data name="WhitePoint" xml:space="preserve">
+    <value>ホワイトポイント</value>
+  </data>
+  <data name="ComponentVideo" xml:space="preserve">
+    <value>コンポーネントビデオ</value>
+  </data>
+  <data name="CompositeVideo" xml:space="preserve">
+    <value>コンポジットビデオ</value>
+  </data>
+  <data name="CurrentConfiguration" xml:space="preserve">
+    <value>現在の構成</value>
+  </data>
+  <data name="EmbeddedDisplayPort" xml:space="preserve">
+    <value>内蔵ディスプレイポート</value>
+  </data>
+  <data name="Internal" xml:space="preserve">
+    <value>内部</value>
+  </data>
+  <data name="Interlaced" xml:space="preserve">
+    <value>インターレースされた</value>
+  </data>
+  <data name="OperatingSystem" xml:space="preserve">
+    <value>オペレーティングシステム</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>不明</value>
+  </data>
+  <data name="Virtual" xml:space="preserve">
+    <value>仮想</value>
+  </data>
+  <data name="Wireless" xml:space="preserve">
+    <value>ワイヤレス</value>
+  </data>
+  <data name="VCPBrightness" xml:space="preserve">
+    <value>VCP の明るさ</value>
+  </data>
+  <data name="VCPPowerMode" xml:space="preserve">
+    <value>VCP 電源モード</value>
+  </data>
+</root>

@@ -1,0 +1,66 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net472;net481;netstandard2.0;net8.0;net9.0;net10.0;net11.0</TargetFrameworks>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+    <Description>DDR3, DDR4 and DDR5 SPD, telemetry and memory module support.</Description>
+    <Copyright>Florian K.</Copyright>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <PackageProjectUrl>https://github.com/Blacktempel/BlackSharp.Hardware</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/Blacktempel/BlackSharp.Hardware</RepositoryUrl>
+    <PackageTags>blacksharp;hardware;memory;ram;ddr3;ddr4;ddr5;spd;temperature;monitoring;sensors;windows;linux</PackageTags>
+    <PackageLicenseExpression>MPL-2.0</PackageLicenseExpression>
+    <PackageIcon>BlackSharpHardwareLogo.png</PackageIcon>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(TargetFramework)'=='net11.0'">
+    <Features>$(Features);runtime-async=on</Features>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="$(AssemblyName).Tests" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <JEP106ManufacturerGeneratorDirectory>$(MSBuildThisFileDirectory)../Tools/BlackSharp.Tools.JEDECManufacturerGenerator</JEP106ManufacturerGeneratorDirectory>
+    <JEP106ManufacturerInputDirectory>$(JEP106ManufacturerGeneratorDirectory)/Input</JEP106ManufacturerInputDirectory>
+    <JEP106ManufacturerGeneratorProject>$(JEP106ManufacturerGeneratorDirectory)/BlackSharp.Tools.JEDECManufacturerGenerator.csproj</JEP106ManufacturerGeneratorProject>
+    <JEP106ManufacturerOutputFile>$(MSBuildThisFileDirectory)Generated/JEP106ManufacturerMapping.g.cs</JEP106ManufacturerOutputFile>
+    <JEP106ManufacturerStampFile>$(BaseIntermediateOutputPath)JEP106ManufacturerMapping.stamp</JEP106ManufacturerStampFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <JEP106ManufacturerPDF Include="$(JEP106ManufacturerInputDirectory)/*.pdf" />
+    <JEP106ManufacturerGeneratorInput Include="$(JEP106ManufacturerGeneratorDirectory)/**/*.cs;$(JEP106ManufacturerGeneratorProject)" Exclude="$(JEP106ManufacturerGeneratorDirectory)/bin/**/*;$(JEP106ManufacturerGeneratorDirectory)/obj/**/*" />
+  </ItemGroup>
+
+  <Target Name="GenerateJEP106ManufacturerMapping" BeforeTargets="DispatchToInnerBuilds;CoreCompile" Inputs="$(MSBuildProjectFullPath);@(JEP106ManufacturerPDF);@(JEP106ManufacturerGeneratorInput)" Outputs="$(JEP106ManufacturerOutputFile);$(JEP106ManufacturerStampFile)" Condition="'$(DesignTimeBuild)' != 'true' and '@(JEP106ManufacturerPDF)' != ''">
+    <MSBuild Projects="$(JEP106ManufacturerGeneratorProject)" Targets="Restore;Build" BuildInParallel="false" RemoveProperties="TargetFramework;TargetFrameworks;RuntimeIdentifier;RuntimeIdentifiers;PublishRuntimeIdentifier;SelfContained;PublishSelfContained;PublishSingleFile;PublishDir;PublishProfile;PublishProfileFullPath;BlackSharpSingleFilePackage" Properties="Configuration=$(Configuration);Platform=x64;PlatformTarget=x64;SelfContained=false;PublishSelfContained=false;PublishSingleFile=false;BlackSharpSingleFilePackage=false">
+      <Output TaskParameter="TargetOutputs" ItemName="_JEP106ManufacturerGeneratorAssembly" />
+    </MSBuild>
+    <Exec Command="dotnet &quot;@(_JEP106ManufacturerGeneratorAssembly)&quot; --input-directory &quot;$(JEP106ManufacturerInputDirectory)&quot; --output &quot;$(JEP106ManufacturerOutputFile)&quot; --stamp &quot;$(JEP106ManufacturerStampFile)&quot;" />
+    <Touch Files="$(JEP106ManufacturerOutputFile);$(JEP106ManufacturerStampFile)" />
+  </Target>
+
+  <ItemGroup>
+    <PackageReference Include="BlackSharp.Core" Version="1.3.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="BlackSharp.Driver" Version="1.0.0" Condition="'$(BlackSharpUseLocalProjects)' != 'true' Or !Exists('..\..\BlackSharp.Driver\BlackSharp.Driver\BlackSharp.Driver.csproj')" />
+    <ProjectReference Include="..\..\BlackSharp.Driver\BlackSharp.Driver\BlackSharp.Driver.csproj" Condition="'$(BlackSharpUseLocalProjects)' == 'true' And Exists('..\..\BlackSharp.Driver\BlackSharp.Driver\BlackSharp.Driver.csproj')" />
+    <ProjectReference Include="..\BlackSharp.Hardware.Abstractions\BlackSharp.Hardware.Abstractions.csproj" />
+    <ProjectReference Include="..\BlackSharp.Hardware.Chipset\BlackSharp.Hardware.Chipset.csproj" />
+    <ProjectReference Include="..\BlackSharp.Hardware.Localization\BlackSharp.Hardware.Localization.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\Assets\BlackSharpHardwareLogo.png" Pack="true" PackagePath="\" />
+    <None Include="README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+</Project>

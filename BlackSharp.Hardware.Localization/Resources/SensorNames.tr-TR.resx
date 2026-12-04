@@ -1,0 +1,1422 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActiveProfile" xml:space="preserve">
+    <value>Aktif Profil</value>
+  </data>
+  <data name="AirVolume" xml:space="preserve">
+    <value>Hava Hacmi</value>
+  </data>
+  <data name="AlarmBuffer1" xml:space="preserve">
+    <value>Alarm Tamponu 1</value>
+  </data>
+  <data name="AlarmBuffer2" xml:space="preserve">
+    <value>Alarm Tamponu 2</value>
+  </data>
+  <data name="AlarmLevel" xml:space="preserve">
+    <value>Alarm Seviyesi</value>
+  </data>
+  <data name="AlarmState1" xml:space="preserve">
+    <value>Alarm Durumu 1</value>
+  </data>
+  <data name="AlarmState2" xml:space="preserve">
+    <value>Alarm Durumu 2</value>
+  </data>
+  <data name="AlarmTimer" xml:space="preserve">
+    <value>Alarm Zamanlayıcısı</value>
+  </data>
+  <data name="AmbientTemperature" xml:space="preserve">
+    <value>Ortam Sıcaklığı</value>
+  </data>
+  <data name="AtxPowerTotal" xml:space="preserve">
+    <value>ATX Güç Toplamı</value>
+  </data>
+  <data name="AverageActiveCores" xml:space="preserve">
+    <value>Ortalama Aktif Çekirdekler</value>
+  </data>
+  <data name="AverageEffectiveClock" xml:space="preserve">
+    <value>Ortalama Etkili Saat</value>
+  </data>
+  <data name="AverageInputVoltage" xml:space="preserve">
+    <value>Ortalama Giriş Gerilimi</value>
+  </data>
+  <data name="AveragePinVoltage" xml:space="preserve">
+    <value>Ortalama Pim Gerilimi</value>
+  </data>
+  <data name="BalanceCurrentLimit" xml:space="preserve">
+    <value>Denge Akım Limiti</value>
+  </data>
+  <data name="BalancePowerLimit" xml:space="preserve">
+    <value>Denge Güç Limiti</value>
+  </data>
+  <data name="BatteryTemperature" xml:space="preserve">
+    <value>Pil Sıcaklığı</value>
+  </data>
+  <data name="BusClock" xml:space="preserve">
+    <value>Otobüs Saati</value>
+  </data>
+  <data name="Channel" xml:space="preserve">
+    <value>Kanal</value>
+  </data>
+  <data name="ChargeCurrent" xml:space="preserve">
+    <value>Şarj Akımı</value>
+  </data>
+  <data name="ChargeDischargeCurrent" xml:space="preserve">
+    <value>Şarj/Deşarj Akımı</value>
+  </data>
+  <data name="ChargeDischargeRate" xml:space="preserve">
+    <value>Şarj/Deşarj Oranı</value>
+  </data>
+  <data name="ChargeLevel" xml:space="preserve">
+    <value>Şarj Seviyesi</value>
+  </data>
+  <data name="ChargeLevelEstimated" xml:space="preserve">
+    <value>Şarj düzeyi (tahmini)</value>
+  </data>
+  <data name="ChargeRate" xml:space="preserve">
+    <value>Şarj Oranı</value>
+  </data>
+  <data name="DischargeCurrent" xml:space="preserve">
+    <value>Deşarj Akımı</value>
+  </data>
+  <data name="DischargeRate" xml:space="preserve">
+    <value>Deşarj Hızı</value>
+  </data>
+  <data name="ChipTemperature" xml:space="preserve">
+    <value>Çip Sıcaklığı</value>
+  </data>
+  <data name="Clock" xml:space="preserve">
+    <value>Saat</value>
+  </data>
+  <data name="Conductivity" xml:space="preserve">
+    <value>İletkenlik</value>
+  </data>
+  <data name="ConfigurationVersion" xml:space="preserve">
+    <value>Yapılandırma Sürümü</value>
+  </data>
+  <data name="ConnectorInputTemperature" xml:space="preserve">
+    <value>Konektör Giriş Sıcaklığı</value>
+  </data>
+  <data name="ConnectorOutputTemperature" xml:space="preserve">
+    <value>Konektör Çıkış Sıcaklığı</value>
+  </data>
+  <data name="ControlMode" xml:space="preserve">
+    <value>Kontrol Modu</value>
+  </data>
+  <data name="Core" xml:space="preserve">
+    <value>Çekirdek</value>
+  </data>
+  <data name="CoreC3ResidencyNumber" xml:space="preserve">
+    <value>Çekirdek {0} C3 Uzmanlığı</value>
+  </data>
+  <data name="CoreC6ResidencyNumber" xml:space="preserve">
+    <value>Çekirdek {0} C6 İhtisası</value>
+  </data>
+  <data name="CoreC7ResidencyNumber" xml:space="preserve">
+    <value>Çekirdek {0} C7 Uzmanlığı</value>
+  </data>
+  <data name="CoreClockNumber" xml:space="preserve">
+    <value>Çekirdek {0} Saat</value>
+  </data>
+  <data name="CoreCriticalTemperatureNumber" xml:space="preserve">
+    <value>Çekirdek {0} Kritik Sıcaklık</value>
+  </data>
+  <data name="CoreDistanceToTjMaxNumber" xml:space="preserve">
+    <value>Çekirdek {0} TjMAX'a Uzaklık</value>
+  </data>
+  <data name="CoreEffectiveClockNumber" xml:space="preserve">
+    <value>Çekirdek {0} Etkin Saat</value>
+  </data>
+  <data name="CoreEnergyNumber" xml:space="preserve">
+    <value>Çekirdek {0} Enerji</value>
+  </data>
+  <data name="CoreMax" xml:space="preserve">
+    <value>Çekirdek Maksimum</value>
+  </data>
+  <data name="CoreNumber" xml:space="preserve">
+    <value>Çekirdek {0}</value>
+  </data>
+  <data name="CorePowerLimitExceededNumber" xml:space="preserve">
+    <value>Çekirdek {0} Güç Sınırı Aşıldı</value>
+  </data>
+  <data name="CorePowerNumber" xml:space="preserve">
+    <value>Çekirdek {0} Gücü</value>
+  </data>
+  <data name="CoreRatioNumber" xml:space="preserve">
+    <value>Çekirdek {0} Oranı</value>
+  </data>
+  <data name="CoreThermalThrottlingNumber" xml:space="preserve">
+    <value>Çekirdek {0} Termal Azaltma</value>
+  </data>
+  <data name="CoreUsageNumber" xml:space="preserve">
+    <value>Çekirdek {0} Kullanımı</value>
+  </data>
+  <data name="CoreVoltageNumber" xml:space="preserve">
+    <value>Çekirdek {0} Gerilimi</value>
+  </data>
+  <data name="Counter" xml:space="preserve">
+    <value>Sayaç</value>
+  </data>
+  <data name="CpuCcd" xml:space="preserve">
+    <value>CPU CCD'si</value>
+  </data>
+  <data name="CpuCcdTdieNumber" xml:space="preserve">
+    <value>CPU CCD{0} (Tdie)</value>
+  </data>
+  <data name="CpuCoresEnergy" xml:space="preserve">
+    <value>CPU Çekirdek Enerjisi</value>
+  </data>
+  <data name="CpuCoresPower" xml:space="preserve">
+    <value>CPU Çekirdek Gücü</value>
+  </data>
+  <data name="CpuDpcUsage" xml:space="preserve">
+    <value>CPU DPC Kullanımı</value>
+  </data>
+  <data name="CpuGraphicsEnergy" xml:space="preserve">
+    <value>CPU Grafik Enerjisi</value>
+  </data>
+  <data name="CpuInterruptUsage" xml:space="preserve">
+    <value>CPU Kesinti Kullanımı</value>
+  </data>
+  <data name="CpuKernelUsage" xml:space="preserve">
+    <value>CPU Çekirdek Kullanımı</value>
+  </data>
+  <data name="CpuPackage" xml:space="preserve">
+    <value>CPU Paketi</value>
+  </data>
+  <data name="CpuPackageDistanceToTemperatureTarget" xml:space="preserve">
+    <value>CPU Paketinin Sıcaklık Hedefine Uzaklığı</value>
+  </data>
+  <data name="CpuPackageEnergy" xml:space="preserve">
+    <value>CPU Paket Enerjisi</value>
+  </data>
+  <data name="CpuPackagePower" xml:space="preserve">
+    <value>CPU Paket Gücü</value>
+  </data>
+  <data name="CpuPackagePowerLimit1" xml:space="preserve">
+    <value>CPU Paketi Güç Limiti 1</value>
+  </data>
+  <data name="CpuPackagePowerLimit2" xml:space="preserve">
+    <value>CPU Paketi Güç Limiti 2</value>
+  </data>
+  <data name="CpuPower" xml:space="preserve">
+    <value>CPU Gücü</value>
+  </data>
+  <data name="CpuTctl" xml:space="preserve">
+    <value>CPU (Tctl)</value>
+  </data>
+  <data name="CpuTctlTdie" xml:space="preserve">
+    <value>CPU (Tctl/Tdie)</value>
+  </data>
+  <data name="CpuTdie" xml:space="preserve">
+    <value>CPU (Tdie)</value>
+  </data>
+  <data name="CpuUserUsage" xml:space="preserve">
+    <value>CPU Kullanıcı Kullanımı</value>
+  </data>
+  <data name="CriticalTemperature" xml:space="preserve">
+    <value>Kritik Sıcaklık</value>
+  </data>
+  <data name="Current" xml:space="preserve">
+    <value>Mevcut</value>
+  </data>
+  <data name="CurrentDeviation" xml:space="preserve">
+    <value>Akım Sapması</value>
+  </data>
+  <data name="DataDownloaded" xml:space="preserve">
+    <value>İndirilen Veriler</value>
+  </data>
+  <data name="DataUploaded" xml:space="preserve">
+    <value>Yüklenen Veriler</value>
+  </data>
+  <data name="DedicatedMemoryUsed" xml:space="preserve">
+    <value>Kullanılan Özel Bellek</value>
+  </data>
+  <data name="DegradationLevel" xml:space="preserve">
+    <value>Bozunma Düzeyi</value>
+  </data>
+  <data name="DesignedCapacity" xml:space="preserve">
+    <value>Tasarlanmış Kapasite</value>
+  </data>
+  <data name="Dimm" xml:space="preserve">
+    <value>DIMM</value>
+  </data>
+  <data name="DimmNumber" xml:space="preserve">
+    <value>DIMM #{0}</value>
+  </data>
+  <data name="DownloadSpeed" xml:space="preserve">
+    <value>İndirme Hızı</value>
+  </data>
+  <data name="DownloadUtilization" xml:space="preserve">
+    <value>Kullanımı İndir</value>
+  </data>
+  <data name="Efficiency" xml:space="preserve">
+    <value>Verimlilik</value>
+  </data>
+  <data name="Energy" xml:space="preserve">
+    <value>Enerji</value>
+  </data>
+  <data name="EpsPowerTotal" xml:space="preserve">
+    <value>EPS Güç Toplamı</value>
+  </data>
+  <data name="EstimatedInputPower" xml:space="preserve">
+    <value>Tahmini Giriş Gücü</value>
+  </data>
+  <data name="Ext1" xml:space="preserve">
+    <value>Dahili1</value>
+  </data>
+  <data name="Ext2" xml:space="preserve">
+    <value>Dahili2</value>
+  </data>
+  <data name="ExternalTemperature" xml:space="preserve">
+    <value>Dış Sıcaklık</value>
+  </data>
+  <data name="ExternalTemperatureAlarm" xml:space="preserve">
+    <value>Harici Sıcaklık Alarmı</value>
+  </data>
+  <data name="Fan" xml:space="preserve">
+    <value>hayran</value>
+  </data>
+  <data name="FanDuty" xml:space="preserve">
+    <value>Fan Görevi</value>
+  </data>
+  <data name="Fans" xml:space="preserve">
+    <value>Hayranlar</value>
+  </data>
+  <data name="FlowAlarm" xml:space="preserve">
+    <value>Akış Alarmı</value>
+  </data>
+  <data name="FreeSpace" xml:space="preserve">
+    <value>Boş Alan</value>
+  </data>
+  <data name="FullyChargedCapacity" xml:space="preserve">
+    <value>Tam Şarjlı Kapasite</value>
+  </data>
+  <data name="GearMode" xml:space="preserve">
+    <value>Dişli Modu</value>
+  </data>
+  <data name="Gpu12VHPWRConnectorTotalPower" xml:space="preserve">
+    <value>GPU 12VHPWR Konektörü Toplam Güç</value>
+  </data>
+  <data name="Gpu12VHPWRPinCurrentNumber" xml:space="preserve">
+    <value>GPU 12VHPWR Pimi {0} Mevcut</value>
+  </data>
+  <data name="Gpu12VHPWRPinPowerNumber" xml:space="preserve">
+    <value>GPU 12VHPWR Pim {0} Gücü</value>
+  </data>
+  <data name="Gpu12VHPWRPinVoltageNumber" xml:space="preserve">
+    <value>GPU 12VHPWR Pim {0} Gerilimi</value>
+  </data>
+  <data name="Gpu3DLoad" xml:space="preserve">
+    <value>GPU 3D Yükü</value>
+  </data>
+  <data name="GpuBoard" xml:space="preserve">
+    <value>GPU Kartı</value>
+  </data>
+  <data name="GpuBoardInputCurrent" xml:space="preserve">
+    <value>GPU kartı giriş akımı</value>
+  </data>
+  <data name="GpuBoardPowerNumber" xml:space="preserve">
+    <value>GPU kartı gücü {0}</value>
+  </data>
+  <data name="GpuComputeLoad" xml:space="preserve">
+    <value>GPU İşlem Yükü</value>
+  </data>
+  <data name="GpuCoolerCoolant" xml:space="preserve">
+    <value>GPU Soğutucu Soğutucu</value>
+  </data>
+  <data name="GpuCopyLoad" xml:space="preserve">
+    <value>GPU Kopyalama Yükü</value>
+  </data>
+  <data name="GpuCore" xml:space="preserve">
+    <value>GPU Çekirdeği</value>
+  </data>
+  <data name="GpuCoreLoad" xml:space="preserve">
+    <value>GPU Çekirdek Yükü</value>
+  </data>
+  <data name="GpuCoreVID" xml:space="preserve">
+    <value>GPU çekirdeği VID değeri</value>
+  </data>
+  <data name="GpuDispIOTemperature" xml:space="preserve">
+    <value>GPU TS0 (DispIO)</value>
+  </data>
+  <data name="GpuFan" xml:space="preserve">
+    <value>GPU Fanı</value>
+  </data>
+  <data name="GpuFanDuty" xml:space="preserve">
+    <value>GPU Fan Görevi</value>
+  </data>
+  <data name="GpuFanDutyNumber" xml:space="preserve">
+    <value>GPU Fanı {0} Görevi</value>
+  </data>
+  <data name="GpuFanNumber" xml:space="preserve">
+    <value>GPU Fanı {0}</value>
+  </data>
+  <data name="GpuGTUsage" xml:space="preserve">
+    <value>GPU GT kullanımı</value>
+  </data>
+  <data name="GpuHotSpot" xml:space="preserve">
+    <value>GPU Sıcak Noktası</value>
+  </data>
+  <data name="GpuHotSpotSensorNumber" xml:space="preserve">
+    <value>GPU Sıcak Nokta Sensörü {0}</value>
+  </data>
+  <data name="GpuLiquid" xml:space="preserve">
+    <value>GPU Sıvısı</value>
+  </data>
+  <data name="GpuMediaEngineLoad" xml:space="preserve">
+    <value>GPU medya motoru</value>
+  </data>
+  <data name="GpuMemory" xml:space="preserve">
+    <value>GPU Belleği</value>
+  </data>
+  <data name="GpuMemoryJunction" xml:space="preserve">
+    <value>GPU bellek jonksiyon sıcaklığı</value>
+  </data>
+  <data name="GpuMemoryBandwidth" xml:space="preserve">
+    <value>GPU Bellek Bant Genişliği</value>
+  </data>
+  <data name="GpuMemoryLoad" xml:space="preserve">
+    <value>GPU Bellek Yükü</value>
+  </data>
+  <data name="GpuMemoryRead" xml:space="preserve">
+    <value>GPU Bellek Okuması</value>
+  </data>
+  <data name="GpuMemoryWrite" xml:space="preserve">
+    <value>GPU Bellek Yazma</value>
+  </data>
+  <data name="GpuMemoryChipBackTemperature" xml:space="preserve">
+    <value>GPU Bellek {0} Sıcaklığı (arka)</value>
+  </data>
+  <data name="GpuMemoryChipTemperature" xml:space="preserve">
+    <value>GPU Bellek {0} Sıcaklığı</value>
+  </data>
+  <data name="GpuMemoryTemperatureNumber" xml:space="preserve">
+    <value>GPU Bellek Sıcaklığı {0}</value>
+  </data>
+  <data name="GpuMeasuredCoreClock" xml:space="preserve">
+    <value>GPU Saati (ölçülen)</value>
+  </data>
+  <data name="GpuMeasuredCrossbarClock" xml:space="preserve">
+    <value>GPU Crossbar Saati (ölçülen)</value>
+  </data>
+  <data name="GpuMeasuredMemoryClock" xml:space="preserve">
+    <value>GPU Bellek Saati (ölçülen)</value>
+  </data>
+  <data name="GpuMsvddCurrent" xml:space="preserve">
+    <value>GPU MSVDD akımı</value>
+  </data>
+  <data name="GpuNvvddCurrent" xml:space="preserve">
+    <value>GPU NVVDD akımı</value>
+  </data>
+  <data name="GpuPackage" xml:space="preserve">
+    <value>GPU Paketi</value>
+  </data>
+  <data name="GpuPlx" xml:space="preserve">
+    <value>GPU PLX'i</value>
+  </data>
+  <data name="GpuPowerLimit" xml:space="preserve">
+    <value>GPU güç sınırı (etkin)</value>
+  </data>
+  <data name="GpuPowerLimitDefault" xml:space="preserve">
+    <value>GPU güç sınırı (varsayılan)</value>
+  </data>
+  <data name="GpuPowerLimitMaximum" xml:space="preserve">
+    <value>GPU güç sınırı (ayarlanabilir en yüksek değer)</value>
+  </data>
+  <data name="GpuPowerPolicyNumber" xml:space="preserve">
+    <value>GPU güç ilkesi {0}</value>
+  </data>
+  <data name="GpuPowerRailBoard" xml:space="preserve">
+    <value>Kart {0}</value>
+  </data>
+  <data name="GpuPowerRailChannel" xml:space="preserve">
+    <value>{0} (kanal {1})</value>
+  </data>
+  <data name="GpuPowerRailConnector" xml:space="preserve">
+    <value>{0} pimli bağlantı #{1}</value>
+  </data>
+  <data name="GpuPowerRailCore" xml:space="preserve">
+    <value>Çekirdek ({0})</value>
+  </data>
+  <data name="GpuPowerRailEstimated" xml:space="preserve">
+    <value>{0} (tahmini)</value>
+  </data>
+  <data name="GpuPowerRailHighVoltage" xml:space="preserve">
+    <value>Yüksek gerilim {0}</value>
+  </data>
+  <data name="GpuPowerRailInput" xml:space="preserve">
+    <value>GPU {0} giriş: {1}</value>
+  </data>
+  <data name="GpuPowerRailMemory" xml:space="preserve">
+    <value>Bellek ({0})</value>
+  </data>
+  <data name="GpuPowerRailMiscellaneous" xml:space="preserve">
+    <value>Diğer {0}</value>
+  </data>
+  <data name="GpuPowerRailOutput" xml:space="preserve">
+    <value>GPU {0} çıkış: {1}</value>
+  </data>
+  <data name="GpuPowerRailQuantity" xml:space="preserve">
+    <value>GPU {0}: {1}</value>
+  </data>
+  <data name="GpuPowerRailSum" xml:space="preserve">
+    <value>{0} (toplam)</value>
+  </data>
+  <data name="GpuPowerRailTotal" xml:space="preserve">
+    <value>Tümü</value>
+  </data>
+  <data name="GpuPowerRailUnknown" xml:space="preserve">
+    <value>GPU besleme hattı {0}, kanal {1}: {2}</value>
+  </data>
+  <data name="GpuPowerTotal" xml:space="preserve">
+    <value>GPU Gücü Toplamı</value>
+  </data>
+  <data name="GpuPsu" xml:space="preserve">
+    <value>GPU PSU'su</value>
+  </data>
+  <data name="GpuPsuFanFault" xml:space="preserve">
+    <value>GPU PSU Fan Arızası</value>
+  </data>
+  <data name="GpuPsuVoltageStatus" xml:space="preserve">
+    <value>GPU PSU Gerilim Durumu</value>
+  </data>
+  <data name="GpuRepairStatus" xml:space="preserve">
+    <value>GPU Onarım Durumu</value>
+  </data>
+  <data name="GpuResetReasons" xml:space="preserve">
+    <value>GPU Sıfırlama Nedenleri</value>
+  </data>
+  <data name="GpuShader" xml:space="preserve">
+    <value>GPU Gölgelendirici</value>
+  </data>
+  <data name="GpuSoc" xml:space="preserve">
+    <value>GPU SoC'si</value>
+  </data>
+  <data name="GpuSocVrm" xml:space="preserve">
+    <value>GPU SoC VRM</value>
+  </data>
+  <data name="GpuThermalDiode" xml:space="preserve">
+    <value>GPU Termal Diyodu</value>
+  </data>
+  <data name="GpuThermalLimit" xml:space="preserve">
+    <value>GPU sıcaklık sınırı</value>
+  </data>
+  <data name="GpuVideo" xml:space="preserve">
+    <value>GPU Videosu</value>
+  </data>
+  <data name="GpuVramVrm" xml:space="preserve">
+    <value>GPU VRAM VRM</value>
+  </data>
+  <data name="GpuVrm" xml:space="preserve">
+    <value>GPU VRM'si</value>
+  </data>
+  <data name="GridNoise" xml:space="preserve">
+    <value>IZGARA Gürültüsü</value>
+  </data>
+  <data name="GtCoresPower" xml:space="preserve">
+    <value>GT Çekirdek Gücü</value>
+  </data>
+  <data name="HotspotTemperature" xml:space="preserve">
+    <value>Sıcak Nokta Sıcaklığı</value>
+  </data>
+  <data name="InfinityFabricClock" xml:space="preserve">
+    <value>Sonsuzluk Kumaş Saati (FCLK)</value>
+  </data>
+  <data name="IaCoresPower" xml:space="preserve">
+    <value>IA Çekirdek Gücü</value>
+  </data>
+  <data name="InletTemperature" xml:space="preserve">
+    <value>Giriş Sıcaklığı</value>
+  </data>
+  <data name="InputCurrent" xml:space="preserve">
+    <value>Giriş Akımı</value>
+  </data>
+  <data name="InputPower" xml:space="preserve">
+    <value>Giriş Gücü</value>
+  </data>
+  <data name="InputVoltage" xml:space="preserve">
+    <value>Giriş Gerilimi</value>
+  </data>
+  <data name="InternalSupplyVoltage" xml:space="preserve">
+    <value>Dahili Besleme Gerilimi</value>
+  </data>
+  <data name="L3Cache" xml:space="preserve">
+    <value>L3 Önbellek</value>
+  </data>
+  <data name="L3CachePowerNumber" xml:space="preserve">
+    <value>L3 Önbellek {0} Gücü</value>
+  </data>
+  <data name="LeakageIndicator" xml:space="preserve">
+    <value>Sızıntı Göstergesi</value>
+  </data>
+  <data name="Liquid" xml:space="preserve">
+    <value>Sıvı</value>
+  </data>
+  <data name="LiquidTemperature" xml:space="preserve">
+    <value>Sıvı Sıcaklığı</value>
+  </data>
+  <data name="Load" xml:space="preserve">
+    <value>Yük</value>
+  </data>
+  <data name="MaximumHotspotTemperature" xml:space="preserve">
+    <value>Maksimum Sıcak Nokta Sıcaklığı</value>
+  </data>
+  <data name="MaximumLinkSpeed" xml:space="preserve">
+    <value>Maksimum Bağlantı Hızı</value>
+  </data>
+  <data name="MaximumTotalCurrent" xml:space="preserve">
+    <value>Maksimum Toplam Akım</value>
+  </data>
+  <data name="MaximumTotalPower" xml:space="preserve">
+    <value>Maksimum Toplam Güç</value>
+  </data>
+  <data name="MemoryClock" xml:space="preserve">
+    <value>Geçerli Sistem Bellek Saati (MCLK)</value>
+  </data>
+  <data name="MemoryController" xml:space="preserve">
+    <value>Bellek Denetleyicisi</value>
+  </data>
+  <data name="MemoryControllerClock" xml:space="preserve">
+    <value>Bellek Denetleyici Saati (UCLK)</value>
+  </data>
+  <data name="MemoryControllerRatio" xml:space="preserve">
+    <value>UCLK Oranı</value>
+  </data>
+  <data name="MemoryControllerReferenceClock" xml:space="preserve">
+    <value>Bellek Denetleyicisi Referans Saati</value>
+  </data>
+  <data name="MemoryEffectiveClock" xml:space="preserve">
+    <value>Geçerli Sistem Belleği Etkin Saati</value>
+  </data>
+  <data name="MemoryEnergy" xml:space="preserve">
+    <value>Bellek Enerjisi</value>
+  </data>
+  <data name="MemoryRatio" xml:space="preserve">
+    <value>MCLK Oranı</value>
+  </data>
+  <data name="MemoryReferenceClock" xml:space="preserve">
+    <value>Geçerli Sistem Belleği Referans Saati</value>
+  </data>
+  <data name="NetworkUtilization" xml:space="preserve">
+    <value>Ağ Kullanımı</value>
+  </data>
+  <data name="NominalClock" xml:space="preserve">
+    <value>Nominal Saat</value>
+  </data>
+  <data name="OutputPower" xml:space="preserve">
+    <value>Çıkış Gücü</value>
+  </data>
+  <data name="OutputQueueLength" xml:space="preserve">
+    <value>Çıkış Kuyruğu Uzunluğu</value>
+  </data>
+  <data name="PackageRingCriticalTemperature" xml:space="preserve">
+    <value>Paket/Halka Kritik Sıcaklık</value>
+  </data>
+  <data name="PackageRingPowerLimitExceeded" xml:space="preserve">
+    <value>Paket/Zil Gücü Sınırı Aşıldı</value>
+  </data>
+  <data name="PackageRingThermalThrottling" xml:space="preserve">
+    <value>Paket/Halka Termal Kısma</value>
+  </data>
+  <data name="PacketsReceived" xml:space="preserve">
+    <value>Alınan Paketler</value>
+  </data>
+  <data name="PacketsSent" xml:space="preserve">
+    <value>Gönderilen Paketler</value>
+  </data>
+  <data name="Pcb1Temperature" xml:space="preserve">
+    <value>PCB 1 Sıcaklığı</value>
+  </data>
+  <data name="Pcb2Temperature" xml:space="preserve">
+    <value>PCB 2 Sıcaklığı</value>
+  </data>
+  <data name="PcbHotspotTemperature" xml:space="preserve">
+    <value>PCB Sıcak Nokta Sıcaklığı</value>
+  </data>
+  <data name="PcieConnectorPowerTotal" xml:space="preserve">
+    <value>PCIe Konektör Gücü Toplamı</value>
+  </data>
+  <data name="PcieLinkBandwidth" xml:space="preserve">
+    <value>PCIe Bağlantı Bant Genişliği</value>
+  </data>
+  <data name="PcieLinkStatus" xml:space="preserve">
+    <value>PCIe Bağlantı Durumu</value>
+  </data>
+  <data name="PcieLinkWidth" xml:space="preserve">
+    <value>PCIe Bağlantı Genişliği</value>
+  </data>
+  <data name="PcieRx" xml:space="preserve">
+    <value>PCIe RX</value>
+  </data>
+  <data name="PcieSlotPowerTotal" xml:space="preserve">
+    <value>PCIe Yuvası Güç Toplamı</value>
+  </data>
+  <data name="PcieTx" xml:space="preserve">
+    <value>PCIe TX</value>
+  </data>
+  <data name="PhysicalFree" xml:space="preserve">
+    <value>Fiziksel Belleksiz</value>
+  </data>
+  <data name="PhysicalLoad" xml:space="preserve">
+    <value>Fiziksel Bellek Yükü</value>
+  </data>
+  <data name="PhysicalTotal" xml:space="preserve">
+    <value>Fiziksel Bellek Toplamı</value>
+  </data>
+  <data name="PhysicalUsed" xml:space="preserve">
+    <value>Kullanılan Fiziksel Bellek</value>
+  </data>
+  <data name="Pin" xml:space="preserve">
+    <value>Sabitle</value>
+  </data>
+  <data name="PlatformEnergy" xml:space="preserve">
+    <value>Platform Enerjisi</value>
+  </data>
+  <data name="PositiveVoltage12" xml:space="preserve">
+    <value>+12V</value>
+  </data>
+  <data name="PositiveVoltage3Point3" xml:space="preserve">
+    <value>+3,3V</value>
+  </data>
+  <data name="PositiveVoltage5" xml:space="preserve">
+    <value>+5V</value>
+  </data>
+  <data name="Power" xml:space="preserve">
+    <value>Güç</value>
+  </data>
+  <data name="PowerCapability" xml:space="preserve">
+    <value>Güç Yeteneği</value>
+  </data>
+  <data name="PowerLimitExceeded" xml:space="preserve">
+    <value>Güç Sınırı Aşıldı</value>
+  </data>
+  <data name="Pressure" xml:space="preserve">
+    <value>Basınç</value>
+  </data>
+  <data name="PressureLeakRate1" xml:space="preserve">
+    <value>Basınç Kaçak Oranı 1</value>
+  </data>
+  <data name="PressureLeakRate2" xml:space="preserve">
+    <value>Basınç Kaçak Oranı 2</value>
+  </data>
+  <data name="Pump" xml:space="preserve">
+    <value>Pompa</value>
+  </data>
+  <data name="PumpFrequency" xml:space="preserve">
+    <value>Pompa Frekansı</value>
+  </data>
+  <data name="PumpMaxFrequency" xml:space="preserve">
+    <value>Maksimum Pompa Frekansı</value>
+  </data>
+  <data name="PumpPressure" xml:space="preserve">
+    <value>Pompa Basıncı</value>
+  </data>
+  <data name="ReceiveDiscards" xml:space="preserve">
+    <value>Atılanları Alma</value>
+  </data>
+  <data name="ReceiveErrors" xml:space="preserve">
+    <value>Hata Alma</value>
+  </data>
+  <data name="ReceiveLinkSpeed" xml:space="preserve">
+    <value>Bağlantı Hızını Alın</value>
+  </data>
+  <data name="RemainingCapacity" xml:space="preserve">
+    <value>Kalan Kapasite</value>
+  </data>
+  <data name="RemainingLife" xml:space="preserve">
+    <value>Kalan Ömür</value>
+  </data>
+  <data name="RemainingTimeEstimated" xml:space="preserve">
+    <value>Kalan Süre (Tahmini)</value>
+  </data>
+  <data name="Runtime" xml:space="preserve">
+    <value>Çalışma zamanı</value>
+  </data>
+  <data name="SensorMode" xml:space="preserve">
+    <value>Sensör Modu</value>
+  </data>
+  <data name="SettingsChanged" xml:space="preserve">
+    <value>Ayarlar Değiştirildi</value>
+  </data>
+  <data name="SharedMemoryUsed" xml:space="preserve">
+    <value>Kullanılan Paylaşılan Bellek</value>
+  </data>
+  <data name="SupplyVoltage" xml:space="preserve">
+    <value>Besleme Gerilimi</value>
+  </data>
+  <data name="StorageDevice" xml:space="preserve">
+    <value>Depolama Cihazı</value>
+  </data>
+  <data name="SystemPowerTotal" xml:space="preserve">
+    <value>Sistem Gücü Toplamı</value>
+  </data>
+  <data name="Temperature" xml:space="preserve">
+    <value>Sıcaklık</value>
+  </data>
+  <data name="TemperatureIn" xml:space="preserve">
+    <value>Sıcaklık Girişi</value>
+  </data>
+  <data name="TemperatureOut" xml:space="preserve">
+    <value>Sıcaklık Çıkışı</value>
+  </data>
+  <data name="TemperatureSensor1" xml:space="preserve">
+    <value>Sıcaklık Sensörü 1</value>
+  </data>
+  <data name="TemperatureSensor2" xml:space="preserve">
+    <value>Sıcaklık Sensörü 2</value>
+  </data>
+  <data name="ThermalThrottling" xml:space="preserve">
+    <value>Termal Kısma</value>
+  </data>
+  <data name="ThreadDpcUsageNumber" xml:space="preserve">
+    <value>Konu {0} DPC Kullanımı</value>
+  </data>
+  <data name="ThreadInterruptUsageNumber" xml:space="preserve">
+    <value>Konu {0} Kullanımı Kesinti</value>
+  </data>
+  <data name="ThreadKernelUsageNumber" xml:space="preserve">
+    <value>Konu {0} Çekirdek Kullanımı</value>
+  </data>
+  <data name="ThreadUsageNumber" xml:space="preserve">
+    <value>Konu {0} Kullanımı</value>
+  </data>
+  <data name="ThreadUserUsageNumber" xml:space="preserve">
+    <value>Konu {0} Kullanıcı Kullanımı</value>
+  </data>
+  <data name="TotalCpuUsage" xml:space="preserve">
+    <value>Toplam CPU Kullanımı</value>
+  </data>
+  <data name="TotalCurrent" xml:space="preserve">
+    <value>Toplam Akım</value>
+  </data>
+  <data name="TotalDramPower" xml:space="preserve">
+    <value>Toplam DRAM Gücü</value>
+  </data>
+  <data name="TotalHostReads" xml:space="preserve">
+    <value>Toplam Ana Bilgisayar Okumaları</value>
+  </data>
+  <data name="TotalHostWrites" xml:space="preserve">
+    <value>Toplam Ana Bilgisayar Yazma Sayısı</value>
+  </data>
+  <data name="TotalPower" xml:space="preserve">
+    <value>Toplam Güç</value>
+  </data>
+  <data name="TotalPowerLoss" xml:space="preserve">
+    <value>Toplam Güç Kaybı</value>
+  </data>
+  <data name="TotalSystemPower" xml:space="preserve">
+    <value>Toplam Sistem Gücü</value>
+  </data>
+  <data name="TotalVolume" xml:space="preserve">
+    <value>Toplam Hacim</value>
+  </data>
+  <data name="TransmitDiscards" xml:space="preserve">
+    <value>Atılanları İlet</value>
+  </data>
+  <data name="TransmitErrors" xml:space="preserve">
+    <value>İletim Hataları</value>
+  </data>
+  <data name="TransmitLinkSpeed" xml:space="preserve">
+    <value>İletim Bağlantı Hızı</value>
+  </data>
+  <data name="UncoreClock" xml:space="preserve">
+    <value>Çekirdeksiz Saat</value>
+  </data>
+  <data name="UnknownProtocolPackets" xml:space="preserve">
+    <value>Bilinmeyen Protokol Paketleri</value>
+  </data>
+  <data name="UploadSpeed" xml:space="preserve">
+    <value>Yükleme Hızı</value>
+  </data>
+  <data name="UploadUtilization" xml:space="preserve">
+    <value>Yükleme Kullanımı</value>
+  </data>
+  <data name="VideoDecodeLoad" xml:space="preserve">
+    <value>Video Kod Çözme Yükü</value>
+  </data>
+  <data name="VideoEncodeLoad" xml:space="preserve">
+    <value>Video Kodlama Yükü</value>
+  </data>
+  <data name="VirtualFree" xml:space="preserve">
+    <value>Sanal Bellek Ücretsiz</value>
+  </data>
+  <data name="VirtualLoad" xml:space="preserve">
+    <value>Sanal Bellek Yükü</value>
+  </data>
+  <data name="VirtualTotal" xml:space="preserve">
+    <value>Sanal Bellek Toplamı</value>
+  </data>
+  <data name="VirtualUsed" xml:space="preserve">
+    <value>Kullanılan Sanal Bellek</value>
+  </data>
+  <data name="Voltage" xml:space="preserve">
+    <value>Gerilim</value>
+  </data>
+  <data name="Voltage12Current" xml:space="preserve">
+    <value>12V Akım</value>
+  </data>
+  <data name="Voltage12Power" xml:space="preserve">
+    <value>12V Güç</value>
+  </data>
+  <data name="Voltage3Point3Current" xml:space="preserve">
+    <value>3.3V Akım</value>
+  </data>
+  <data name="Voltage3Point3Power" xml:space="preserve">
+    <value>3.3V Güç</value>
+  </data>
+  <data name="Voltage5Current" xml:space="preserve">
+    <value>5V Akım</value>
+  </data>
+  <data name="Voltage5Power" xml:space="preserve">
+    <value>5V Güç</value>
+  </data>
+  <data name="VolumeChange" xml:space="preserve">
+    <value>Hacim Değişimi</value>
+  </data>
+  <data name="WaterFlow" xml:space="preserve">
+    <value>Su Akışı</value>
+  </data>
+  <data name="WaterQuality" xml:space="preserve">
+    <value>Su Kalitesi</value>
+  </data>
+  <data name="WaterQualityAlarm" xml:space="preserve">
+    <value>Su Kalitesi Alarmı</value>
+  </data>
+  <data name="WaterTemperatureAlarm" xml:space="preserve">
+    <value>Su Sıcaklığı Alarmı</value>
+  </data>
+  <data name="WaterVolume" xml:space="preserve">
+    <value>Su Hacmi</value>
+  </data>
+  <data name="WiFiSignalQuality" xml:space="preserve">
+    <value>Wi-Fi Sinyal Kalitesi</value>
+  </data>
+  <data name="Auxiliary" xml:space="preserve">
+    <value>Yardımcı</value>
+  </data>
+  <data name="AuxiliaryController" xml:space="preserve">
+    <value>Yardımcı Kontrolör</value>
+  </data>
+  <data name="AuxiliaryFan" xml:space="preserve">
+    <value>Yardımcı Fan</value>
+  </data>
+  <data name="ChassisFan" xml:space="preserve">
+    <value>Şasi Fanı</value>
+  </data>
+  <data name="Cpu" xml:space="preserve">
+    <value>CPU</value>
+  </data>
+  <data name="CpuFan" xml:space="preserve">
+    <value>CPU Fanı</value>
+  </data>
+  <data name="CpuPeci" xml:space="preserve">
+    <value>CPU PECI'sı</value>
+  </data>
+  <data name="Motherboard" xml:space="preserve">
+    <value>Anakart</value>
+  </data>
+  <data name="Pch" xml:space="preserve">
+    <value>PCH</value>
+  </data>
+  <data name="PcieX16" xml:space="preserve">
+    <value>PCIe x16</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>Sistem</value>
+  </data>
+  <data name="SystemMemory" xml:space="preserve">
+    <value>Sistem Belleği</value>
+  </data>
+  <data name="SystemFan" xml:space="preserve">
+    <value>Sistem Fanı</value>
+  </data>
+  <data name="Temp" xml:space="preserve">
+    <value>Sıcaklık</value>
+  </data>
+  <data name="Vrm" xml:space="preserve">
+    <value>VRM</value>
+  </data>
+  <data name="CpuPackageNumber" xml:space="preserve">
+    <value>CPU Paketi {0}</value>
+  </data>
+  <data name="GridFanNumber" xml:space="preserve">
+    <value>GRID Fanı #{0}</value>
+  </data>
+  <data name="GridFanControlNumber" xml:space="preserve">
+    <value>GRID Fan #{0} Kontrolü</value>
+  </data>
+  <data name="Cta861AmdVendorSpecificDataBlock" xml:space="preserve">
+    <value>CTA-861 AMD Satıcıya Özel Veri Bloğu</value>
+  </data>
+  <data name="DdcCiMonitorConfigurationApi" xml:space="preserve">
+    <value>DDC/CI Monitör Yapılandırma API'si</value>
+  </data>
+  <data name="DisplayIDDisplayDeviceDataBlock" xml:space="preserve">
+    <value>DisplayID Görüntüleme Cihazı Veri Bloğu</value>
+  </data>
+  <data name="DisplayIDDisplayParametersDataBlock" xml:space="preserve">
+    <value>DisplayID Ekran Parametreleri Veri Bloğu</value>
+  </data>
+  <data name="EdidDisplayModel" xml:space="preserve">
+    <value>EDID görüntü modeli</value>
+  </data>
+  <data name="ChannelCurrentNumber" xml:space="preserve">
+    <value>Kanal {0} Güncel</value>
+  </data>
+  <data name="ChannelVoltageNumber" xml:space="preserve">
+    <value>Kanal {0} Gerilim</value>
+  </data>
+  <data name="ChannelInputVoltageNumber" xml:space="preserve">
+    <value>Kanal {0} Giriş Gerilimi</value>
+  </data>
+  <data name="ChannelMosfetResistanceNumber" xml:space="preserve">
+    <value>Kanal {0} MOSFET Direnci</value>
+  </data>
+  <data name="ChannelOutputVoltageNumber" xml:space="preserve">
+    <value>Kanal {0} Çıkış Gerilimi</value>
+  </data>
+  <data name="ChannelPowerLossNumber" xml:space="preserve">
+    <value>Kanal {0} Güç Kaybı</value>
+  </data>
+  <data name="ChannelPowerNumber" xml:space="preserve">
+    <value>Kanal {0} Gücü</value>
+  </data>
+  <data name="CombinedName" xml:space="preserve">
+    <value>{0} {1}</value>
+  </data>
+  <data name="LimitFormat" xml:space="preserve">
+    <value>{0} sınırı</value>
+  </data>
+  <data name="ControlName" xml:space="preserve">
+    <value>{0} Kontrolü</value>
+  </data>
+  <data name="ControllerChannelName" xml:space="preserve">
+    <value>Denetleyici {0} {1}</value>
+  </data>
+  <data name="Coolant" xml:space="preserve">
+    <value>Soğutma sıvısı</value>
+  </data>
+  <data name="CoolantTemperature" xml:space="preserve">
+    <value>Soğutucu Sıcaklığı</value>
+  </data>
+  <data name="CounterNumber" xml:space="preserve">
+    <value>Sayaç {0}</value>
+  </data>
+  <data name="CpuCoolerCoolant" xml:space="preserve">
+    <value>CPU Soğutucu Soğutma Sıvısı</value>
+  </data>
+  <data name="DissipatedPower" xml:space="preserve">
+    <value>Dağılan Güç</value>
+  </data>
+  <data name="External" xml:space="preserve">
+    <value>Harici</value>
+  </data>
+  <data name="ExternalFan" xml:space="preserve">
+    <value>Harici Fan</value>
+  </data>
+  <data name="ExternalFanControl" xml:space="preserve">
+    <value>Harici Fan Kontrolü</value>
+  </data>
+  <data name="ExternalFanVrm" xml:space="preserve">
+    <value>Harici Fan VRM'si</value>
+  </data>
+  <data name="ExternalSensor" xml:space="preserve">
+    <value>Harici Sensör</value>
+  </data>
+  <data name="FanControl" xml:space="preserve">
+    <value>Fan Kontrolü</value>
+  </data>
+  <data name="FanControlNumber" xml:space="preserve">
+    <value>Fan #{0} Kontrolü</value>
+  </data>
+  <data name="FanNumber" xml:space="preserve">
+    <value>Hayran #{0}</value>
+  </data>
+  <data name="FanPower" xml:space="preserve">
+    <value>Fan Gücü</value>
+  </data>
+  <data name="FansControl" xml:space="preserve">
+    <value>Fan Kontrolü</value>
+  </data>
+  <data name="FaultsLogName" xml:space="preserve">
+    <value>Hatalar (Günlük) - {0}</value>
+  </data>
+  <data name="FaultsStatusName" xml:space="preserve">
+    <value>Hatalar (Durum) - {0}</value>
+  </data>
+  <data name="FillLevel" xml:space="preserve">
+    <value>Doldurma Seviyesi</value>
+  </data>
+  <data name="Flow" xml:space="preserve">
+    <value>Akış</value>
+  </data>
+  <data name="Input" xml:space="preserve">
+    <value>Giriş</value>
+  </data>
+  <data name="InternalWater" xml:space="preserve">
+    <value>Dahili Su</value>
+  </data>
+  <data name="PinCurrentNumber" xml:space="preserve">
+    <value>{0} Güncelini sabitle</value>
+  </data>
+  <data name="PinPowerNumber" xml:space="preserve">
+    <value>{0} Gücünü sabitle</value>
+  </data>
+  <data name="PinVoltageNumber" xml:space="preserve">
+    <value>Pin {0} Gerilimi</value>
+  </data>
+  <data name="PositiveVoltage12Voltage" xml:space="preserve">
+    <value>+12V Gerilim</value>
+  </data>
+  <data name="PositiveVoltage5Voltage" xml:space="preserve">
+    <value>+5V Gerilim</value>
+  </data>
+  <data name="PumpControl" xml:space="preserve">
+    <value>Pompa Kontrolü</value>
+  </data>
+  <data name="PumpPower" xml:space="preserve">
+    <value>Pompa Gücü</value>
+  </data>
+  <data name="PumpVoltage" xml:space="preserve">
+    <value>Pompa Gerilimi</value>
+  </data>
+  <data name="RailCurrent" xml:space="preserve">
+    <value>{0} Mevcut</value>
+  </data>
+  <data name="RailPower" xml:space="preserve">
+    <value>{0} Gücü</value>
+  </data>
+  <data name="RailVoltage" xml:space="preserve">
+    <value>{0} Gerilim</value>
+  </data>
+  <data name="TemperatureNumber" xml:space="preserve">
+    <value>Sıcaklık #{0}</value>
+  </data>
+  <data name="Vcc" xml:space="preserve">
+    <value>VCC</value>
+  </data>
+  <data name="VccUsb" xml:space="preserve">
+    <value>VCC USB</value>
+  </data>
+  <data name="VirtualFlow" xml:space="preserve">
+    <value>Sanal Akış</value>
+  </data>
+  <data name="WaterTemperature" xml:space="preserve">
+    <value>Su Sıcaklığı</value>
+  </data>
+  <data name="FanVoltage" xml:space="preserve">
+    <value>Fan Gerilimi</value>
+  </data>
+  <data name="CpuPump" xml:space="preserve">
+    <value>CPU Pompası</value>
+  </data>
+  <data name="FanSpaceNumber" xml:space="preserve">
+    <value>Hayran {0}</value>
+  </data>
+  <data name="FaultsLog" xml:space="preserve">
+    <value>Arızalar (Günlük)</value>
+  </data>
+  <data name="FaultsStatus" xml:space="preserve">
+    <value>Arızalar (Durum)</value>
+  </data>
+  <data name="GpuPump" xml:space="preserve">
+    <value>GPU Pompası</value>
+  </data>
+  <data name="PumpFan" xml:space="preserve">
+    <value>Pompa Fanı</value>
+  </data>
+  <data name="PumpNumber" xml:space="preserve">
+    <value>Pompa{0}</value>
+  </data>
+  <data name="RadiatorFan" xml:space="preserve">
+    <value>Radyatör Fanı</value>
+  </data>
+  <data name="TemperatureLimitExceededSensor" xml:space="preserve">
+    <value>Sıcaklık Sınırı Aşıldı (Sensör)</value>
+  </data>
+  <data name="TemperatureSensor" xml:space="preserve">
+    <value>Sıcaklık Sensörü</value>
+  </data>
+  <data name="TemperatureLimitExceeded" xml:space="preserve">
+    <value>Sıcaklık Sınırı Aşıldı</value>
+  </data>
+  <data name="FanNominalSpeedFormat" xml:space="preserve">
+    <value>Nominal devir hızı: {0}</value>
+  </data>
+  <data name="FanSpeedToleranceRawFormat" xml:space="preserve">
+    <value>Devir hızı toleransı (ham değer): {0}</value>
+  </data>
+  <data name="FanNotConnected" xml:space="preserve">
+    <value>Fan Bağlı Değil</value>
+  </data>
+  <data name="PumpNotConnected" xml:space="preserve">
+    <value>Pompa Bağlı Değil</value>
+  </data>
+  <data name="Fan1NotConnected" xml:space="preserve">
+    <value>Fan1 Bağlı Değil</value>
+  </data>
+  <data name="Fan2NotConnected" xml:space="preserve">
+    <value>Fan2 Bağlı Değil</value>
+  </data>
+  <data name="Fan3NotConnected" xml:space="preserve">
+    <value>Fan3 Bağlı Değil</value>
+  </data>
+  <data name="Fan4NotConnected" xml:space="preserve">
+    <value>Fan4 Bağlı Değil</value>
+  </data>
+  <data name="Pump1NotConnected" xml:space="preserve">
+    <value>Pompa1 Bağlı Değil</value>
+  </data>
+  <data name="Pump2NotConnected" xml:space="preserve">
+    <value>Pompa2 Bağlı Değil</value>
+  </data>
+  <data name="Fan1Stalled" xml:space="preserve">
+    <value>Fan1 Durdu</value>
+  </data>
+  <data name="Fan2Stalled" xml:space="preserve">
+    <value>Fan2 Durdu</value>
+  </data>
+  <data name="Fan3Stalled" xml:space="preserve">
+    <value>Fan3 Durdu</value>
+  </data>
+  <data name="Fan4Stalled" xml:space="preserve">
+    <value>Fan4 Durdu</value>
+  </data>
+  <data name="Pump1Stalled" xml:space="preserve">
+    <value>Pompa1 Durdu</value>
+  </data>
+  <data name="Pump2Stalled" xml:space="preserve">
+    <value>Pompa2 Durdu</value>
+  </data>
+  <data name="Display" xml:space="preserve">
+    <value>Ekran</value>
+  </data>
+  <data name="NetworkInterface" xml:space="preserve">
+    <value>Ağ Arayüzü</value>
+  </data>
+  <data name="SensorNumber" xml:space="preserve">
+    <value>Sensör {0}</value>
+  </data>
+  <data name="TemperatureLimitExceededChip" xml:space="preserve">
+    <value>Sıcaklık Sınırı Aşıldı (Çip)</value>
+  </data>
+  <data name="OvercurrentLimitExceededTotal" xml:space="preserve">
+    <value>Aşırı Akım Sınırı Aşıldı (Toplam)</value>
+  </data>
+  <data name="OvercurrentLimitExceededWire" xml:space="preserve">
+    <value>Aşırı Akım Sınırı Aşıldı (Kablo)</value>
+  </data>
+  <data name="CurrentImbalance" xml:space="preserve">
+    <value>Akım Dengesizliği</value>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>Diğer</value>
+  </data>
+  <data name="Ambient" xml:space="preserve">
+    <value>Ortam</value>
+  </data>
+  <data name="CpuInternal" xml:space="preserve">
+    <value>Dahili CPU</value>
+  </data>
+  <data name="Chipset" xml:space="preserve">
+    <value>Yonga Seti</value>
+  </data>
+  <data name="Charger" xml:space="preserve">
+    <value>Şarj Cihazı</value>
+  </data>
+  <data name="Backlight" xml:space="preserve">
+    <value>Arka Işık</value>
+  </data>
+  <data name="Memory" xml:space="preserve">
+    <value>Bellek</value>
+  </data>
+  <data name="TopFan" xml:space="preserve">
+    <value>Üst Fan</value>
+  </data>
+  <data name="FrontFan" xml:space="preserve">
+    <value>Ön Fan</value>
+  </data>
+  <data name="DockingFormat" xml:space="preserve">
+    <value>{0} (Bağlantı İstasyonu)</value>
+  </data>
+  <data name="DiscreteGpuFan" xml:space="preserve">
+    <value>dGPU Fanı</value>
+  </data>
+  <data name="LiquidCoolerPump" xml:space="preserve">
+    <value>Sıvı Soğutma Pompası</value>
+  </data>
+  <data name="ThermalSolutionFan" xml:space="preserve">
+    <value>Termal Çözüm Fanı</value>
+  </data>
+  <data name="InternalAmbient" xml:space="preserve">
+    <value>Dahili Ortam</value>
+  </data>
+  <data name="CpuVrm" xml:space="preserve">
+    <value>CPU VRM</value>
+  </data>
+  <data name="DiscreteGpuVrm" xml:space="preserve">
+    <value>dGPU VRM</value>
+  </data>
+  <data name="MotherboardAmbientM2" xml:space="preserve">
+    <value>Anakart Ortamı (M.2)</value>
+  </data>
+  <data name="MotherboardAmbientM2SlotFormat" xml:space="preserve">
+    <value>Anakart Ortamı (M.2 Yuvası {0})</value>
+  </data>
+  <data name="MotherboardAmbientMemory" xml:space="preserve">
+    <value>Anakart Ortamı (Bellek)</value>
+  </data>
+  <data name="MotherboardAmbientFanAirVent" xml:space="preserve">
+    <value>Anakart Ortamı (Fan Hava Çıkışı)</value>
+  </data>
+  <data name="BaseboardAmbient" xml:space="preserve">
+    <value>Temel Kart Ortamı</value>
+  </data>
+  <data name="CpuCoreVoltage" xml:space="preserve">
+    <value>CPU çekirdek voltajı</value>
+  </data>
+  <data name="CpuFanNumber" xml:space="preserve">
+    <value>CPU fanı {0}</value>
+  </data>
+  <data name="CpuIo" xml:space="preserve">
+    <value>CPU G/Ç</value>
+  </data>
+  <data name="CpuVccin" xml:space="preserve">
+    <value>CPU VCCIN</value>
+  </data>
+  <data name="DirectCurrentInput" xml:space="preserve">
+    <value>DC girişi</value>
+  </data>
+  <data name="GpuSystemAgent" xml:space="preserve">
+    <value>GPU sistem aracısı</value>
+  </data>
+  <data name="GpuSystemAgentController" xml:space="preserve">
+    <value>GPU sistem aracısı denetleyicisi</value>
+  </data>
+  <data name="IntegratedGpu" xml:space="preserve">
+    <value>iGPU</value>
+  </data>
+  <data name="PositiveVoltage3Point3Standby" xml:space="preserve">
+    <value>+3.3V VSB</value>
+  </data>
+  <data name="PositiveVoltage5Standby" xml:space="preserve">
+    <value>+5V VSB</value>
+  </data>
+  <data name="SystemFanNumber" xml:space="preserve">
+    <value>Sistem fanı {0}</value>
+  </data>
+  <data name="WaterLeak" xml:space="preserve">
+    <value>Su kaçağı</value>
+  </data>
+  <data name="TemperatureSensorResolution" xml:space="preserve">
+    <value>Sıcaklık sensörü çözünürlüğü</value>
+  </data>
+  <data name="ThermalSensorCriticalHighLimit" xml:space="preserve">
+    <value>Termal sensör kritik üst sınırı</value>
+  </data>
+  <data name="ThermalSensorCriticalLimit" xml:space="preserve">
+    <value>Termal sensör kritik sınırı</value>
+  </data>
+  <data name="ThermalSensorCriticalLowLimit" xml:space="preserve">
+    <value>Termal sensör kritik alt sınırı</value>
+  </data>
+  <data name="ThermalSensorHighLimit" xml:space="preserve">
+    <value>Termal sensör üst sınırı</value>
+  </data>
+  <data name="ThermalSensorLowLimit" xml:space="preserve">
+    <value>Termal sensör alt sınırı</value>
+  </data>
+  <data name="LastLevelCacheMisses" xml:space="preserve">
+    <value>Son seviye önbellek kaçırmaları</value>
+  </data>
+  <data name="OnBattery" xml:space="preserve">
+    <value>Pille çalışıyor</value>
+  </data>
+  <data name="OutputVoltage" xml:space="preserve">
+    <value>Çıkış gerilimi</value>
+  </data>
+  <data name="CpuCurrent" xml:space="preserve">
+    <value>CPU akımı</value>
+  </data>
+  <data name="ChipsetFan" xml:space="preserve">
+    <value>Yonga seti fanı</value>
+  </data>
+  <data name="CpuOptionalFan" xml:space="preserve">
+    <value>İsteğe bağlı CPU fanı</value>
+  </data>
+  <data name="VrmHeatSinkFan" xml:space="preserve">
+    <value>VRM soğutucu fanı</value>
+  </data>
+  <data name="WaterBlockInlet" xml:space="preserve">
+    <value>Su bloğu girişi</value>
+  </data>
+  <data name="WaterInlet" xml:space="preserve">
+    <value>Su girişi</value>
+  </data>
+  <data name="WaterOutlet" xml:space="preserve">
+    <value>Su çıkışı</value>
+  </data>
+  <data name="WaterPump" xml:space="preserve">
+    <value>Su pompası</value>
+  </data>
+  <data name="CpuLiquidCoolingPumpNumber" xml:space="preserve">
+    <value>CPU {0} sıvı soğutma pompası</value>
+  </data>
+  <data name="CpuTemperatureNumber" xml:space="preserve">
+    <value>CPU {0} sıcaklığı</value>
+  </data>
+  <data name="FrontChassisFanNumber" xml:space="preserve">
+    <value>Ön kasa fanı {0}</value>
+  </data>
+  <data name="MemoryFanNumber" xml:space="preserve">
+    <value>Bellek fanı {0}</value>
+  </data>
+  <data name="RearChassisFanNumber" xml:space="preserve">
+    <value>Arka kasa fanı {0}</value>
+  </data>
+  <data name="SystemAmbientTemperature" xml:space="preserve">
+    <value>Sistem ortam sıcaklığı</value>
+  </data>
+  <data name="SessionRuntime" xml:space="preserve">
+    <value>Güç verildiğinden beri çalışma süresi</value>
+  </data>
+  <data name="FanActualDuty" xml:space="preserve">
+    <value>Gerçek fan görev döngüsü</value>
+  </data>
+  <data name="FanCalculatedDuty" xml:space="preserve">
+    <value>Hesaplanan fan görev döngüsü</value>
+  </data>
+  <data name="FanRequestedDuty" xml:space="preserve">
+    <value>İstenen fan görev döngüsü</value>
+  </data>
+  <data name="ZeroFanMode" xml:space="preserve">
+    <value>Fan durdurma modu</value>
+  </data>
+  <data name="FanModeCode" xml:space="preserve">
+    <value>Fan modu kodu</value>
+  </data>
+  <data name="SafeguardConnectorStatusCode" xml:space="preserve">
+    <value>{0} numaralı bağlayıcı için GPU Safeguard+ durum kodu</value>
+  </data>
+  <data name="OvercurrentFaultName" xml:space="preserve">
+    <value>Aşırı akım hatası ({0})</value>
+  </data>
+  <data name="FanFailure" xml:space="preserve">
+    <value>Fan arızası</value>
+  </data>
+  <data name="ConnectorPinOvercurrent" xml:space="preserve">
+    <value>+12V-2x6 bağlayıcı {0}, pin {1} aşırı akımı</value>
+  </data>
+</root>

@@ -1,0 +1,1020 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="FieldAccessMethod" xml:space="preserve">
+    <value>Metoda de acces</value>
+  </data>
+  <data name="FieldAccessMethodAddress" xml:space="preserve">
+    <value>Adresa metodei de acces</value>
+  </data>
+  <data name="FieldAccuracy" xml:space="preserve">
+    <value>Precizie</value>
+  </data>
+  <data name="FieldAddress" xml:space="preserve">
+    <value>Adresa</value>
+  </data>
+  <data name="FieldAddressType" xml:space="preserve">
+    <value>Tip de adresă</value>
+  </data>
+  <data name="FieldAssetTag" xml:space="preserve">
+    <value>Etichetă de bun</value>
+  </data>
+  <data name="FieldAssetTagNumber" xml:space="preserve">
+    <value>Numărul etichetei activelor</value>
+  </data>
+  <data name="FieldAssociatedMemorySlots" xml:space="preserve">
+    <value>Sloturi de memorie asociate</value>
+  </data>
+  <data name="FieldAssociativity" xml:space="preserve">
+    <value>Asociativitatea</value>
+  </data>
+  <data name="FieldAttributes" xml:space="preserve">
+    <value>Atribute</value>
+  </data>
+  <data name="FieldBankConnections" xml:space="preserve">
+    <value>Conexiuni bancare</value>
+  </data>
+  <data name="FieldBankLocator" xml:space="preserve">
+    <value>Localizator banca</value>
+  </data>
+  <data name="FieldBaseAddress" xml:space="preserve">
+    <value>Adresa de bază</value>
+  </data>
+  <data name="FieldBaseAddressModifierInterruptInfo" xml:space="preserve">
+    <value>Modificator de adresă de bază/Informații de întrerupere</value>
+  </data>
+  <data name="FieldBIOSStartingAddressSegment" xml:space="preserve">
+    <value>Segmentul de adresă de pornire a BIOS</value>
+  </data>
+  <data name="FieldBISEntryPointData" xml:space="preserve">
+    <value>Datele punctului de intrare BIS</value>
+  </data>
+  <data name="FieldBoardType" xml:space="preserve">
+    <value>Tip placa</value>
+  </data>
+  <data name="FieldBootStatus" xml:space="preserve">
+    <value>Stare de pornire</value>
+  </data>
+  <data name="FieldBootupState" xml:space="preserve">
+    <value>Stare la inițializare</value>
+  </data>
+  <data name="FieldBusNumber" xml:space="preserve">
+    <value>Numărul autobuzului</value>
+  </data>
+  <data name="FieldButtons" xml:space="preserve">
+    <value>Butoane</value>
+  </data>
+  <data name="FieldCacheConfiguration" xml:space="preserve">
+    <value>Configurare cache</value>
+  </data>
+  <data name="FieldCacheSize" xml:space="preserve">
+    <value>Dimensiune cache</value>
+  </data>
+  <data name="FieldCacheSpeed" xml:space="preserve">
+    <value>Viteza cache</value>
+  </data>
+  <data name="FieldCapabilities" xml:space="preserve">
+    <value>Capabilități</value>
+  </data>
+  <data name="FieldChannelType" xml:space="preserve">
+    <value>Tip de canal</value>
+  </data>
+  <data name="FieldCharacteristics" xml:space="preserve">
+    <value>Caracteristici</value>
+  </data>
+  <data name="FieldChassisHandle" xml:space="preserve">
+    <value>Mânerul șasiului</value>
+  </data>
+  <data name="FieldComponentHandle" xml:space="preserve">
+    <value>Mânerul componentelor</value>
+  </data>
+  <data name="FieldConfiguredMemorySpeed" xml:space="preserve">
+    <value>Viteza de memorie configurată</value>
+  </data>
+  <data name="FieldConfiguredVoltage" xml:space="preserve">
+    <value>Tensiune configurată</value>
+  </data>
+  <data name="FieldConnections" xml:space="preserve">
+    <value>Conexiuni</value>
+  </data>
+  <data name="FieldContainedElementCount" xml:space="preserve">
+    <value>Număr de elemente conținute</value>
+  </data>
+  <data name="FieldContainedElementRecordLength" xml:space="preserve">
+    <value>Lungimea înregistrării elementului conținut</value>
+  </data>
+  <data name="FieldCoolingDeviceHandle" xml:space="preserve">
+    <value>Mânerul dispozitivului de răcire</value>
+  </data>
+  <data name="FieldCoolingUnitGroup" xml:space="preserve">
+    <value>Grup de unități de răcire</value>
+  </data>
+  <data name="FieldCoreCount" xml:space="preserve">
+    <value>Număr de nuclee</value>
+  </data>
+  <data name="FieldCoreCount2" xml:space="preserve">
+    <value>Număr de nuclee 2</value>
+  </data>
+  <data name="FieldCoreEnabled" xml:space="preserve">
+    <value>Core activat</value>
+  </data>
+  <data name="FieldCoreEnabled2" xml:space="preserve">
+    <value>Core activat 2</value>
+  </data>
+  <data name="FieldCurrentInterleave" xml:space="preserve">
+    <value>Intercalarea curentă</value>
+  </data>
+  <data name="FieldCurrentLanguage" xml:space="preserve">
+    <value>Limba curentă</value>
+  </data>
+  <data name="FieldCurrentMemoryType" xml:space="preserve">
+    <value>Tipul de memorie curent</value>
+  </data>
+  <data name="FieldCurrentSpeed" xml:space="preserve">
+    <value>Viteza curentă</value>
+  </data>
+  <data name="FieldCurrentSRAMType" xml:space="preserve">
+    <value>Tipul SRAM curent</value>
+  </data>
+  <data name="FieldCurrentUsage" xml:space="preserve">
+    <value>Utilizare curentă</value>
+  </data>
+  <data name="FieldDataBusWidth" xml:space="preserve">
+    <value>Lățimea magistralei de date</value>
+  </data>
+  <data name="FieldDataWidth" xml:space="preserve">
+    <value>Lățimea datelor</value>
+  </data>
+  <data name="FieldDescription" xml:space="preserve">
+    <value>Descriere</value>
+  </data>
+  <data name="FieldDesignCapacity" xml:space="preserve">
+    <value>Capacitate de proiectare</value>
+  </data>
+  <data name="FieldDesignCapacityMultiplier" xml:space="preserve">
+    <value>Multiplicator de capacitate de proiectare</value>
+  </data>
+  <data name="FieldDesignVoltage" xml:space="preserve">
+    <value>Tensiune de proiectare</value>
+  </data>
+  <data name="FieldDeviceChemistry" xml:space="preserve">
+    <value>Chimia dispozitivului</value>
+  </data>
+  <data name="FieldDeviceCount" xml:space="preserve">
+    <value>Număr de dispozitive</value>
+  </data>
+  <data name="FieldDeviceErrorAddress" xml:space="preserve">
+    <value>Adresa de eroare a dispozitivului</value>
+  </data>
+  <data name="FieldDeviceLocator" xml:space="preserve">
+    <value>Device Locator</value>
+  </data>
+  <data name="FieldDeviceName" xml:space="preserve">
+    <value>Numele dispozitivului</value>
+  </data>
+  <data name="FieldDeviceSet" xml:space="preserve">
+    <value>Set dispozitiv</value>
+  </data>
+  <data name="FieldDeviceType" xml:space="preserve">
+    <value>Tip de dispozitiv</value>
+  </data>
+  <data name="FieldDeviceTypeAndStatus" xml:space="preserve">
+    <value>Tipul și starea dispozitivului</value>
+  </data>
+  <data name="FieldDeviceTypeInstance" xml:space="preserve">
+    <value>Instanță tip dispozitiv</value>
+  </data>
+  <data name="FieldDeviceFunctionNumber" xml:space="preserve">
+    <value>Număr dispozitiv/funcție</value>
+  </data>
+  <data name="FieldEmbeddedControllerFirmwareMajorRelease" xml:space="preserve">
+    <value>Versiunea majoră a firmware-ului controlerului încorporat</value>
+  </data>
+  <data name="FieldEmbeddedControllerFirmwareMinorRelease" xml:space="preserve">
+    <value>Versiune minoră a firmware-ului controlerului încorporat</value>
+  </data>
+  <data name="FieldEnabledSize" xml:space="preserve">
+    <value>Dimensiune activată</value>
+  </data>
+  <data name="FieldEndingAddress" xml:space="preserve">
+    <value>Adresa finală</value>
+  </data>
+  <data name="FieldErrorCorrectingCapability" xml:space="preserve">
+    <value>Capacitatea de corectare a erorilor</value>
+  </data>
+  <data name="FieldErrorCorrectionType" xml:space="preserve">
+    <value>Tip de corectare a erorilor</value>
+  </data>
+  <data name="FieldErrorDetectingMethod" xml:space="preserve">
+    <value>Metoda de detectare a erorilor</value>
+  </data>
+  <data name="FieldErrorGranularity" xml:space="preserve">
+    <value>Granularitatea erorii</value>
+  </data>
+  <data name="FieldErrorOperation" xml:space="preserve">
+    <value>Eroare de operare</value>
+  </data>
+  <data name="FieldErrorResolution" xml:space="preserve">
+    <value>Rezolvarea erorilor</value>
+  </data>
+  <data name="FieldErrorStatus" xml:space="preserve">
+    <value>Stare eroare</value>
+  </data>
+  <data name="FieldErrorType" xml:space="preserve">
+    <value>Tip de eroare</value>
+  </data>
+  <data name="FieldExtendedConfiguredMemorySpeed" xml:space="preserve">
+    <value>Viteza de memorie configurată extinsă</value>
+  </data>
+  <data name="FieldExtendedEndingAddress" xml:space="preserve">
+    <value>Adresă finală extinsă</value>
+  </data>
+  <data name="FieldExtendedFirmwareROMSize" xml:space="preserve">
+    <value>Dimensiunea ROM a firmware-ului extins</value>
+  </data>
+  <data name="FieldExtendedMaximumCapacity" xml:space="preserve">
+    <value>Capacitate maximă extinsă</value>
+  </data>
+  <data name="FieldExtendedSize" xml:space="preserve">
+    <value>Dimensiune extinsă</value>
+  </data>
+  <data name="FieldExtendedSpeed" xml:space="preserve">
+    <value>Viteză extinsă</value>
+  </data>
+  <data name="FieldExtendedStartingAddress" xml:space="preserve">
+    <value>Adresă de pornire extinsă</value>
+  </data>
+  <data name="FieldExternalClock" xml:space="preserve">
+    <value>Ceas extern</value>
+  </data>
+  <data name="FieldExternalConnectorType" xml:space="preserve">
+    <value>Tip conector extern</value>
+  </data>
+  <data name="FieldExternalReferenceDesignator" xml:space="preserve">
+    <value>Designator de referință extern</value>
+  </data>
+  <data name="FieldFamily" xml:space="preserve">
+    <value>Familie</value>
+  </data>
+  <data name="FieldFeatureFlags" xml:space="preserve">
+    <value>Caracteristici Steaguri</value>
+  </data>
+  <data name="FieldFirmwareCharacteristics" xml:space="preserve">
+    <value>Caracteristicile firmware-ului</value>
+  </data>
+  <data name="FieldFirmwareCharacteristicsExtensionByte1" xml:space="preserve">
+    <value>Caracteristici firmware octet de extensie 1</value>
+  </data>
+  <data name="FieldFirmwareCharacteristicsExtensionByte2" xml:space="preserve">
+    <value>Caracteristicile firmware-ului Octet de extensie 2</value>
+  </data>
+  <data name="FieldFirmwareComponentName" xml:space="preserve">
+    <value>Numele componentei firmware-ului</value>
+  </data>
+  <data name="FieldFirmwareID" xml:space="preserve">
+    <value>ID firmware</value>
+  </data>
+  <data name="FieldFirmwareIDFormat" xml:space="preserve">
+    <value>Format ID firmware</value>
+  </data>
+  <data name="FieldFirmwareReleaseDate" xml:space="preserve">
+    <value>Data lansării firmware-ului</value>
+  </data>
+  <data name="FieldFirmwareROMSize" xml:space="preserve">
+    <value>Dimensiunea firmware-ului ROM</value>
+  </data>
+  <data name="FieldFirmwareVersion" xml:space="preserve">
+    <value>Versiune de firmware</value>
+  </data>
+  <data name="FieldFirmwareVersion1" xml:space="preserve">
+    <value>Versiunea de firmware 1</value>
+  </data>
+  <data name="FieldFirmwareVersion2" xml:space="preserve">
+    <value>Versiunea de firmware 2</value>
+  </data>
+  <data name="FieldFlags" xml:space="preserve">
+    <value>Steaguri</value>
+  </data>
+  <data name="FieldFormFactor" xml:space="preserve">
+    <value>Factor de formă</value>
+  </data>
+  <data name="FieldGroupName" xml:space="preserve">
+    <value>Numele grupului</value>
+  </data>
+  <data name="FieldHandle" xml:space="preserve">
+    <value>Mâner</value>
+  </data>
+  <data name="FieldHardwareSecuritySettings" xml:space="preserve">
+    <value>Setări de securitate hardware</value>
+  </data>
+  <data name="FieldHeight" xml:space="preserve">
+    <value>Înălțime</value>
+  </data>
+  <data name="FieldHostInterfaceDataLength" xml:space="preserve">
+    <value>Lungimea datelor interfeței gazdă</value>
+  </data>
+  <data name="FieldHostInterfaceType" xml:space="preserve">
+    <value>Tip interfață gazdă</value>
+  </data>
+  <data name="FieldI2CSlaveAddress" xml:space="preserve">
+    <value>Adresa slave I2C</value>
+  </data>
+  <data name="FieldImageSize" xml:space="preserve">
+    <value>Dimensiunea imaginii</value>
+  </data>
+  <data name="FieldInputCurrentProbeHandle" xml:space="preserve">
+    <value>Mânerul sondei de curent de intrare</value>
+  </data>
+  <data name="FieldInputVoltageProbeHandle" xml:space="preserve">
+    <value>Mânerul sondei de tensiune de intrare</value>
+  </data>
+  <data name="FieldInstallableLanguages" xml:space="preserve">
+    <value>Limbi instalabile</value>
+  </data>
+  <data name="FieldInstalledCacheSize2" xml:space="preserve">
+    <value>Dimensiunea cache instalată 2</value>
+  </data>
+  <data name="FieldInstalledSize" xml:space="preserve">
+    <value>Dimensiune instalată</value>
+  </data>
+  <data name="FieldInterface" xml:space="preserve">
+    <value>Interfață</value>
+  </data>
+  <data name="FieldInterfaceType" xml:space="preserve">
+    <value>Tip de interfață</value>
+  </data>
+  <data name="FieldInterleavePosition" xml:space="preserve">
+    <value>Poziția de intercalare</value>
+  </data>
+  <data name="FieldInterleavedDataDepth" xml:space="preserve">
+    <value>Adâncimea datelor intercalate</value>
+  </data>
+  <data name="FieldInternalConnectorType" xml:space="preserve">
+    <value>Tip conector intern</value>
+  </data>
+  <data name="FieldInternalReferenceDesignator" xml:space="preserve">
+    <value>Designator de referință intern</value>
+  </data>
+  <data name="FieldInterruptNumber" xml:space="preserve">
+    <value>Numărul de întrerupere</value>
+  </data>
+  <data name="FieldL1CacheHandle" xml:space="preserve">
+    <value>Mânerul cache L1</value>
+  </data>
+  <data name="FieldL2CacheHandle" xml:space="preserve">
+    <value>Mânerul cache L2</value>
+  </data>
+  <data name="FieldL3CacheHandle" xml:space="preserve">
+    <value>Mânerul cache L3</value>
+  </data>
+  <data name="FieldLength" xml:space="preserve">
+    <value>Lungimea</value>
+  </data>
+  <data name="FieldLengthOfEachLogTypeDescriptor" xml:space="preserve">
+    <value>Lungimea fiecărui descriptor de tip de jurnal</value>
+  </data>
+  <data name="FieldLocation" xml:space="preserve">
+    <value>Locație</value>
+  </data>
+  <data name="FieldLocationAndStatus" xml:space="preserve">
+    <value>Locație și stare</value>
+  </data>
+  <data name="FieldLocationInChassis" xml:space="preserve">
+    <value>Locație în șasiu</value>
+  </data>
+  <data name="FieldLogAreaLength" xml:space="preserve">
+    <value>Lungimea zonei buștenii</value>
+  </data>
+  <data name="FieldLogChangeToken" xml:space="preserve">
+    <value>Token de schimbare a jurnalului</value>
+  </data>
+  <data name="FieldLogDataStartOffset" xml:space="preserve">
+    <value>Înregistrare date Start Offset</value>
+  </data>
+  <data name="FieldLogHeaderFormat" xml:space="preserve">
+    <value>Format antet jurnal</value>
+  </data>
+  <data name="FieldLogHeaderStartOffset" xml:space="preserve">
+    <value>Decalaj de pornire antet jurnal</value>
+  </data>
+  <data name="FieldLogStatus" xml:space="preserve">
+    <value>Starea jurnalului</value>
+  </data>
+  <data name="FieldLogicalSize" xml:space="preserve">
+    <value>Dimensiunea logică</value>
+  </data>
+  <data name="FieldLowerCriticalThreshold" xml:space="preserve">
+    <value>Prag critic inferior</value>
+  </data>
+  <data name="FieldLowerNoncriticalThreshold" xml:space="preserve">
+    <value>Prag necritic inferior</value>
+  </data>
+  <data name="FieldLowerNonrecoverableThreshold" xml:space="preserve">
+    <value>Pragul inferior nerecuperabil</value>
+  </data>
+  <data name="FieldLowestSupportedFirmwareVersion" xml:space="preserve">
+    <value>Cea mai mică versiune de firmware acceptată</value>
+  </data>
+  <data name="FieldMajorSpecificationVersion" xml:space="preserve">
+    <value>Versiunea specificațiilor majore</value>
+  </data>
+  <data name="FieldManagementDeviceHandle" xml:space="preserve">
+    <value>Mânerul dispozitivului de management</value>
+  </data>
+  <data name="FieldManufactureDate" xml:space="preserve">
+    <value>Data fabricației</value>
+  </data>
+  <data name="FieldManufacturer" xml:space="preserve">
+    <value>Producator</value>
+  </data>
+  <data name="FieldManufacturerName" xml:space="preserve">
+    <value>Numele producătorului</value>
+  </data>
+  <data name="FieldMaxSpeed" xml:space="preserve">
+    <value>Viteza maxima</value>
+  </data>
+  <data name="FieldMaximumCacheSize" xml:space="preserve">
+    <value>Dimensiunea maximă a memoriei cache</value>
+  </data>
+  <data name="FieldMaximumCacheSize2" xml:space="preserve">
+    <value>Dimensiunea maximă a memoriei cache 2</value>
+  </data>
+  <data name="FieldMaximumCapacity" xml:space="preserve">
+    <value>Capacitate maxima</value>
+  </data>
+  <data name="FieldMaximumChannelLoad" xml:space="preserve">
+    <value>Încărcare maximă a canalului</value>
+  </data>
+  <data name="FieldMaximumError" xml:space="preserve">
+    <value>Eroare maximă</value>
+  </data>
+  <data name="FieldMaximumMemoryModuleSize" xml:space="preserve">
+    <value>Dimensiunea maximă a modulului de memorie</value>
+  </data>
+  <data name="FieldMaximumPowerCapacity" xml:space="preserve">
+    <value>Capacitate maximă de putere</value>
+  </data>
+  <data name="FieldMaximumValue" xml:space="preserve">
+    <value>Valoarea maximă</value>
+  </data>
+  <data name="FieldMaximumVoltage" xml:space="preserve">
+    <value>Tensiune maximă</value>
+  </data>
+  <data name="FieldMemoryArrayErrorAddress" xml:space="preserve">
+    <value>Adresă de eroare a matricei de memorie</value>
+  </data>
+  <data name="FieldMemoryArrayHandle" xml:space="preserve">
+    <value>Mânerul matricei de memorie</value>
+  </data>
+  <data name="FieldMemoryArrayMappedAddressHandle" xml:space="preserve">
+    <value>Mânerul de adresă mapată pentru matrice de memorie</value>
+  </data>
+  <data name="FieldMemoryDeviceCount" xml:space="preserve">
+    <value>Număr de dispozitive de memorie</value>
+  </data>
+  <data name="FieldMemoryDeviceHandle" xml:space="preserve">
+    <value>Mânerul dispozitivului de memorie</value>
+  </data>
+  <data name="FieldMemoryErrorCorrection" xml:space="preserve">
+    <value>Corectarea erorilor de memorie</value>
+  </data>
+  <data name="FieldMemoryErrorInformationHandle" xml:space="preserve">
+    <value>Mânerul informațiilor despre erori de memorie</value>
+  </data>
+  <data name="FieldMemoryModuleVoltage" xml:space="preserve">
+    <value>Tensiunea modulului de memorie</value>
+  </data>
+  <data name="FieldMemoryOperatingModeCapability" xml:space="preserve">
+    <value>Capacitatea modului de operare a memoriei</value>
+  </data>
+  <data name="FieldMemorySubsystemControllerManufacturerID" xml:space="preserve">
+    <value>ID-ul producătorului controlerului subsistemului de memorie</value>
+  </data>
+  <data name="FieldMemorySubsystemControllerProductID" xml:space="preserve">
+    <value>ID de produs al controlerului subsistemului de memorie</value>
+  </data>
+  <data name="FieldMemoryTechnology" xml:space="preserve">
+    <value>Tehnologia memoriei</value>
+  </data>
+  <data name="FieldMemoryType" xml:space="preserve">
+    <value>Tip de memorie</value>
+  </data>
+  <data name="FieldMinimumValue" xml:space="preserve">
+    <value>Valoarea minima</value>
+  </data>
+  <data name="FieldMinimumVoltage" xml:space="preserve">
+    <value>Tensiune minima</value>
+  </data>
+  <data name="FieldMinorSpecificationVersion" xml:space="preserve">
+    <value>Versiune cu specificații minore</value>
+  </data>
+  <data name="FieldModelPartNumber" xml:space="preserve">
+    <value>Numărul piesei model</value>
+  </data>
+  <data name="FieldModuleManufacturerID" xml:space="preserve">
+    <value>ID producător modul</value>
+  </data>
+  <data name="FieldModuleProductID" xml:space="preserve">
+    <value>ID produs al modulului</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnDayOfMonth" xml:space="preserve">
+    <value>Următoarea zi de pornire programată a lunii</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnHour" xml:space="preserve">
+    <value>Următoarea oră de pornire programată</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnMinute" xml:space="preserve">
+    <value>Următorul minut de pornire programat</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnMonth" xml:space="preserve">
+    <value>Următoarea lună de pornire programată</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnSecond" xml:space="preserve">
+    <value>Următoarea pornire programată a doua</value>
+  </data>
+  <data name="FieldNominalSpeed" xml:space="preserve">
+    <value>Viteza nominală</value>
+  </data>
+  <data name="FieldNominalValue" xml:space="preserve">
+    <value>Valoarea nominală</value>
+  </data>
+  <data name="FieldNonvolatileSize" xml:space="preserve">
+    <value>Dimensiune nevolatilă</value>
+  </data>
+  <data name="FieldNumberOfAdditionalInformationEntries" xml:space="preserve">
+    <value>Numărul de intrări cu informații suplimentare</value>
+  </data>
+  <data name="FieldNumberOfAssociatedComponents" xml:space="preserve">
+    <value>Numărul de componente asociate</value>
+  </data>
+  <data name="FieldNumberOfContainedObjectHandles" xml:space="preserve">
+    <value>Numărul de mânere de obiecte conținute</value>
+  </data>
+  <data name="FieldNumberOfMemoryDevices" xml:space="preserve">
+    <value>Numărul de dispozitive de memorie</value>
+  </data>
+  <data name="FieldNumberOfPowerCords" xml:space="preserve">
+    <value>Numărul de cabluri de alimentare</value>
+  </data>
+  <data name="FieldNumberOfSupportedLogTypeDescriptors" xml:space="preserve">
+    <value>Numărul de descriptori de tip de jurnal acceptați</value>
+  </data>
+  <data name="FieldNVStorageDeviceAddress" xml:space="preserve">
+    <value>Adresa dispozitivului de stocare NV</value>
+  </data>
+  <data name="FieldOEMDefined" xml:space="preserve">
+    <value>Definit de OEM</value>
+  </data>
+  <data name="FieldOEMspecific" xml:space="preserve">
+    <value>Specific OEM</value>
+  </data>
+  <data name="FieldParentHandle" xml:space="preserve">
+    <value>Mânerul părintelui</value>
+  </data>
+  <data name="FieldPartNumber" xml:space="preserve">
+    <value>Numărul piesei</value>
+  </data>
+  <data name="FieldPartitionRowPosition" xml:space="preserve">
+    <value>Poziția rândului partiției</value>
+  </data>
+  <data name="FieldPartitionWidth" xml:space="preserve">
+    <value>Lățimea partiției</value>
+  </data>
+  <data name="FieldPeerGroupingCount" xml:space="preserve">
+    <value>Număr de grupări de egali</value>
+  </data>
+  <data name="FieldPhysicalMemoryArrayHandle" xml:space="preserve">
+    <value>Mânerul matricei de memorie fizică</value>
+  </data>
+  <data name="FieldPlatformFirmwareMajorRelease" xml:space="preserve">
+    <value>Versiunea majoră a firmware-ului platformei</value>
+  </data>
+  <data name="FieldPlatformFirmwareMinorRelease" xml:space="preserve">
+    <value>Versiune minoră a firmware-ului platformei</value>
+  </data>
+  <data name="FieldPMIC0ManufacturerID" xml:space="preserve">
+    <value>PMIC0 ID producător</value>
+  </data>
+  <data name="FieldPMIC0RevisionNumber" xml:space="preserve">
+    <value>PMIC0 Număr de revizuire</value>
+  </data>
+  <data name="FieldPortType" xml:space="preserve">
+    <value>Tip port</value>
+  </data>
+  <data name="FieldPowerSupplyCharacteristics" xml:space="preserve">
+    <value>Caracteristicile sursei de alimentare</value>
+  </data>
+  <data name="FieldPowerSupplyState" xml:space="preserve">
+    <value>Starea sursei de alimentare</value>
+  </data>
+  <data name="FieldPowerUnitGroup" xml:space="preserve">
+    <value>Grup de unități de alimentare</value>
+  </data>
+  <data name="FieldProcessorCharacteristics" xml:space="preserve">
+    <value>Caracteristicile procesorului</value>
+  </data>
+  <data name="FieldProcessorFamily" xml:space="preserve">
+    <value>Familia de procesoare</value>
+  </data>
+  <data name="FieldProcessorFamily2" xml:space="preserve">
+    <value>Familia de procesoare 2</value>
+  </data>
+  <data name="FieldProcessorID" xml:space="preserve">
+    <value>ID procesor</value>
+  </data>
+  <data name="FieldProcessorManufacturer" xml:space="preserve">
+    <value>Producator procesor</value>
+  </data>
+  <data name="FieldProcessorSpecificBlockLength" xml:space="preserve">
+    <value>Lungimea blocului specific procesorului</value>
+  </data>
+  <data name="FieldProcessorSpecificBlockType" xml:space="preserve">
+    <value>Tip de bloc specific procesorului</value>
+  </data>
+  <data name="FieldProcessorType" xml:space="preserve">
+    <value>Tip procesor</value>
+  </data>
+  <data name="FieldProcessorUpgrade" xml:space="preserve">
+    <value>Upgrade procesor</value>
+  </data>
+  <data name="FieldProcessorVersion" xml:space="preserve">
+    <value>Versiune procesor</value>
+  </data>
+  <data name="FieldProduct" xml:space="preserve">
+    <value>Produs</value>
+  </data>
+  <data name="FieldProductName" xml:space="preserve">
+    <value>Numele produsului</value>
+  </data>
+  <data name="FieldRCDManufacturerID" xml:space="preserve">
+    <value>ID-ul producătorului RCD</value>
+  </data>
+  <data name="FieldRCDRevisionNumber" xml:space="preserve">
+    <value>Număr de revizuire RCD</value>
+  </data>
+  <data name="FieldReferenceDesignation" xml:space="preserve">
+    <value>Denumire de referință</value>
+  </data>
+  <data name="FieldReferencedHandle" xml:space="preserve">
+    <value>Mâner de referință</value>
+  </data>
+  <data name="FieldReleaseDate" xml:space="preserve">
+    <value>Data lansării</value>
+  </data>
+  <data name="FieldReserved" xml:space="preserve">
+    <value>Rezervat</value>
+  </data>
+  <data name="FieldResetCount" xml:space="preserve">
+    <value>Resetați numărul</value>
+  </data>
+  <data name="FieldResetLimit" xml:space="preserve">
+    <value>Resetează limita</value>
+  </data>
+  <data name="FieldResolution" xml:space="preserve">
+    <value>Rezoluție</value>
+  </data>
+  <data name="FieldRevisionLevel" xml:space="preserve">
+    <value>Nivel de revizuire</value>
+  </data>
+  <data name="FieldSBDSDeviceChemistry" xml:space="preserve">
+    <value>Chimia dispozitivului SBDS</value>
+  </data>
+  <data name="FieldSBDSManufactureDate" xml:space="preserve">
+    <value>Data fabricației SBDS</value>
+  </data>
+  <data name="FieldSBDSSerialNumber" xml:space="preserve">
+    <value>Număr de serie SBDS</value>
+  </data>
+  <data name="FieldSBDSVersionNumber" xml:space="preserve">
+    <value>Numărul versiunii SBDS</value>
+  </data>
+  <data name="FieldSecurityStatus" xml:space="preserve">
+    <value>Stare de securitate</value>
+  </data>
+  <data name="FieldSegmentGroupNumber" xml:space="preserve">
+    <value>Numărul grupului de segmente</value>
+  </data>
+  <data name="FieldSerialNumber" xml:space="preserve">
+    <value>Număr de serie</value>
+  </data>
+  <data name="FieldSize" xml:space="preserve">
+    <value>Dimensiune</value>
+  </data>
+  <data name="FieldSKUNumber" xml:space="preserve">
+    <value>Număr SKU</value>
+  </data>
+  <data name="FieldSlotCharacteristics1" xml:space="preserve">
+    <value>Caracteristicile slotului 1</value>
+  </data>
+  <data name="FieldSlotCharacteristics2" xml:space="preserve">
+    <value>Caracteristicile slotului 2</value>
+  </data>
+  <data name="FieldSlotDataBusWidth" xml:space="preserve">
+    <value>Lățimea magistralei de date slot</value>
+  </data>
+  <data name="FieldSlotDesignation" xml:space="preserve">
+    <value>Desemnarea slotului</value>
+  </data>
+  <data name="FieldSlotID" xml:space="preserve">
+    <value>ID slot</value>
+  </data>
+  <data name="FieldSlotLength" xml:space="preserve">
+    <value>Lungimea slotului</value>
+  </data>
+  <data name="FieldSlotType" xml:space="preserve">
+    <value>Tip slot</value>
+  </data>
+  <data name="FieldSocketDesignation" xml:space="preserve">
+    <value>Denumirea prizei</value>
+  </data>
+  <data name="FieldSpecificationRevision" xml:space="preserve">
+    <value>Revizuirea specificațiilor</value>
+  </data>
+  <data name="FieldSpeed" xml:space="preserve">
+    <value>Viteza</value>
+  </data>
+  <data name="FieldStartingAddress" xml:space="preserve">
+    <value>Adresa de pornire</value>
+  </data>
+  <data name="FieldState" xml:space="preserve">
+    <value>de stat</value>
+  </data>
+  <data name="FieldStatus" xml:space="preserve">
+    <value>Stare</value>
+  </data>
+  <data name="FieldStringCount" xml:space="preserve">
+    <value>Număr de șiruri</value>
+  </data>
+  <data name="FieldStringPropertyID" xml:space="preserve">
+    <value>ID de proprietate șir</value>
+  </data>
+  <data name="FieldStringPropertyValue" xml:space="preserve">
+    <value>Valoarea proprietății șir</value>
+  </data>
+  <data name="FieldSupportedInterleave" xml:space="preserve">
+    <value>Intercalare acceptată</value>
+  </data>
+  <data name="FieldSupportedMemoryTypes" xml:space="preserve">
+    <value>Tipuri de memorie acceptate</value>
+  </data>
+  <data name="FieldSupportedSpeeds" xml:space="preserve">
+    <value>Viteze acceptate</value>
+  </data>
+  <data name="FieldSupportedSRAMType" xml:space="preserve">
+    <value>Tip SRAM acceptat</value>
+  </data>
+  <data name="FieldSystemCacheType" xml:space="preserve">
+    <value>Tipul cache al sistemului</value>
+  </data>
+  <data name="FieldTemperatureProbeHandle" xml:space="preserve">
+    <value>Mânerul sondei de temperatură</value>
+  </data>
+  <data name="FieldThermalState" xml:space="preserve">
+    <value>Stare termică</value>
+  </data>
+  <data name="FieldThreadCount" xml:space="preserve">
+    <value>Număr de fire</value>
+  </data>
+  <data name="FieldThreadCount2" xml:space="preserve">
+    <value>Număr de fire 2</value>
+  </data>
+  <data name="FieldThreadEnabled" xml:space="preserve">
+    <value>Thread activat</value>
+  </data>
+  <data name="FieldThresholdHandle" xml:space="preserve">
+    <value>Mânerul de prag</value>
+  </data>
+  <data name="FieldTimeout" xml:space="preserve">
+    <value>Timeout</value>
+  </data>
+  <data name="FieldTimerInterval" xml:space="preserve">
+    <value>Interval temporizator</value>
+  </data>
+  <data name="FieldTolerance" xml:space="preserve">
+    <value>Toleranță</value>
+  </data>
+  <data name="FieldTotalWidth" xml:space="preserve">
+    <value>Lățimea totală</value>
+  </data>
+  <data name="FieldType" xml:space="preserve">
+    <value>Tip</value>
+  </data>
+  <data name="FieldTypeDetail" xml:space="preserve">
+    <value>Tip Detaliu</value>
+  </data>
+  <data name="FieldUpperCriticalThreshold" xml:space="preserve">
+    <value>Prag critic superior</value>
+  </data>
+  <data name="FieldUpperNoncriticalThreshold" xml:space="preserve">
+    <value>Pragul superior non-critic</value>
+  </data>
+  <data name="FieldUpperNonrecoverableThreshold" xml:space="preserve">
+    <value>Pragul superior nerecuperabil</value>
+  </data>
+  <data name="FieldUse" xml:space="preserve">
+    <value>Utilizați</value>
+  </data>
+  <data name="FieldUUID" xml:space="preserve">
+    <value>UUID</value>
+  </data>
+  <data name="FieldVendor" xml:space="preserve">
+    <value>Furnizor</value>
+  </data>
+  <data name="FieldVendorID" xml:space="preserve">
+    <value>ID furnizor</value>
+  </data>
+  <data name="FieldVendorSyndrome" xml:space="preserve">
+    <value>Sindromul vânzătorului</value>
+  </data>
+  <data name="FieldVersion" xml:space="preserve">
+    <value>Versiune</value>
+  </data>
+  <data name="FieldVersionFormat" xml:space="preserve">
+    <value>Format versiune</value>
+  </data>
+  <data name="FieldVolatileSize" xml:space="preserve">
+    <value>Dimensiune volatilă</value>
+  </data>
+  <data name="FieldVoltage" xml:space="preserve">
+    <value>Tensiune</value>
+  </data>
+  <data name="FieldWakeupType" xml:space="preserve">
+    <value>Tip de trezire</value>
+  </data>
+  <data name="FieldStringIndex" xml:space="preserve">
+    <value>Șir[{0}]</value>
+  </data>
+  <data name="FieldFormattedDataOffset" xml:space="preserve">
+    <value>Date formatate[{0}]</value>
+  </data>
+  <data name="FieldDeviceTypeAndStatusIndex" xml:space="preserve">
+    <value>Dispozitiv[{0}].TypeAndStatus</value>
+  </data>
+  <data name="FieldDeviceDescriptionIndex" xml:space="preserve">
+    <value>Dispozitiv[{0}].Descriere</value>
+  </data>
+  <data name="StructureTypePlatformFirmwareInformation" xml:space="preserve">
+    <value>Informații despre firmware-ul platformei</value>
+  </data>
+  <data name="StructureTypeSystemInformation" xml:space="preserve">
+    <value>Informații de sistem</value>
+  </data>
+  <data name="StructureTypeBaseboardOrModuleInformation" xml:space="preserve">
+    <value>Informații de bază sau modul</value>
+  </data>
+  <data name="StructureTypeSystemEnclosureOrChassis" xml:space="preserve">
+    <value>Carcasă sau șasiu de sistem</value>
+  </data>
+  <data name="StructureTypeProcessorInformation" xml:space="preserve">
+    <value>Informații despre procesor</value>
+  </data>
+  <data name="StructureTypeMemoryControllerInformation" xml:space="preserve">
+    <value>Informații despre controlerul de memorie</value>
+  </data>
+  <data name="StructureTypeMemoryModuleInformation" xml:space="preserve">
+    <value>Informații despre modulul de memorie</value>
+  </data>
+  <data name="StructureTypeCacheInformation" xml:space="preserve">
+    <value>Informații din cache</value>
+  </data>
+  <data name="StructureTypePortConnectorInformation" xml:space="preserve">
+    <value>Informații despre conectorul portului</value>
+  </data>
+  <data name="StructureTypeSystemSlots" xml:space="preserve">
+    <value>Sloturi de sistem</value>
+  </data>
+  <data name="StructureTypeOnboardDevicesInformation" xml:space="preserve">
+    <value>Informații despre dispozitivele de bord</value>
+  </data>
+  <data name="StructureTypeOEMStrings" xml:space="preserve">
+    <value>Corzi OEM</value>
+  </data>
+  <data name="StructureTypeSystemConfigurationOptions" xml:space="preserve">
+    <value>Opțiuni de configurare a sistemului</value>
+  </data>
+  <data name="StructureTypeFirmwareLanguageInformation" xml:space="preserve">
+    <value>Informații despre limbajul firmware-ului</value>
+  </data>
+  <data name="StructureTypeGroupAssociations" xml:space="preserve">
+    <value>Asociații de grup</value>
+  </data>
+  <data name="StructureTypeSystemEventLog" xml:space="preserve">
+    <value>Jurnal de evenimente de sistem</value>
+  </data>
+  <data name="StructureTypePhysicalMemoryArray" xml:space="preserve">
+    <value>Matrice de memorie fizică</value>
+  </data>
+  <data name="StructureTypeMemoryDevice" xml:space="preserve">
+    <value>Dispozitiv de memorie</value>
+  </data>
+  <data name="StructureTypeMemoryErrorInformation32Bit" xml:space="preserve">
+    <value>Informații despre eroarea memoriei pe 32 de biți</value>
+  </data>
+  <data name="StructureTypeMemoryArrayMappedAddress" xml:space="preserve">
+    <value>Adresă mapată a matricei de memorie</value>
+  </data>
+  <data name="StructureTypeMemoryDeviceMappedAddress" xml:space="preserve">
+    <value>Adresă mapată a dispozitivului de memorie</value>
+  </data>
+  <data name="StructureTypeBuiltInPointingDevice" xml:space="preserve">
+    <value>Dispozitiv de indicare încorporat</value>
+  </data>
+  <data name="StructureTypePortableBattery" xml:space="preserve">
+    <value>Baterie portabilă</value>
+  </data>
+  <data name="StructureTypeSystemReset" xml:space="preserve">
+    <value>Resetare sistem</value>
+  </data>
+  <data name="StructureTypeHardwareSecurity" xml:space="preserve">
+    <value>Securitate hardware</value>
+  </data>
+  <data name="StructureTypeSystemPowerControls" xml:space="preserve">
+    <value>Controlul puterii sistemului</value>
+  </data>
+  <data name="StructureTypeVoltageProbe" xml:space="preserve">
+    <value>Sonda de tensiune</value>
+  </data>
+  <data name="StructureTypeCoolingDevice" xml:space="preserve">
+    <value>Dispozitiv de răcire</value>
+  </data>
+  <data name="StructureTypeTemperatureProbe" xml:space="preserve">
+    <value>Sondă de temperatură</value>
+  </data>
+  <data name="StructureTypeElectricalCurrentProbe" xml:space="preserve">
+    <value>Sondă de curent electric</value>
+  </data>
+  <data name="StructureTypeOutOfBandRemoteAccess" xml:space="preserve">
+    <value>Acces de la distanță în afara benzii</value>
+  </data>
+  <data name="StructureTypeBootIntegrityServicesEntryPoint" xml:space="preserve">
+    <value>Punct de intrare pentru serviciile de integritate de pornire</value>
+  </data>
+  <data name="StructureTypeSystemBootInformation" xml:space="preserve">
+    <value>Informații de pornire a sistemului</value>
+  </data>
+  <data name="StructureTypeMemoryErrorInformation64Bit" xml:space="preserve">
+    <value>Informații despre eroarea memoriei pe 64 de biți</value>
+  </data>
+  <data name="StructureTypeManagementDevice" xml:space="preserve">
+    <value>Dispozitiv de management</value>
+  </data>
+  <data name="StructureTypeManagementDeviceComponent" xml:space="preserve">
+    <value>Componenta dispozitiv de management</value>
+  </data>
+  <data name="StructureTypeManagementDeviceThresholdData" xml:space="preserve">
+    <value>Datele pragului dispozitivului de gestionare</value>
+  </data>
+  <data name="StructureTypeMemoryChannel" xml:space="preserve">
+    <value>Canal de memorie</value>
+  </data>
+  <data name="StructureTypeIPMIDeviceInformation" xml:space="preserve">
+    <value>Informații despre dispozitiv IPMI</value>
+  </data>
+  <data name="StructureTypeSystemPowerSupply" xml:space="preserve">
+    <value>Sursa de alimentare a sistemului</value>
+  </data>
+  <data name="StructureTypeAdditionalInformation" xml:space="preserve">
+    <value>Informații suplimentare</value>
+  </data>
+  <data name="StructureTypeOnboardDevicesExtendedInformation" xml:space="preserve">
+    <value>Informații extinse despre dispozitivele de bord</value>
+  </data>
+  <data name="StructureTypeManagementControllerHostInterface" xml:space="preserve">
+    <value>Interfața gazdă a controlerului de management</value>
+  </data>
+  <data name="StructureTypeTPMDevice" xml:space="preserve">
+    <value>Dispozitiv TPM</value>
+  </data>
+  <data name="StructureTypeProcessorAdditionalInformation" xml:space="preserve">
+    <value>Informații suplimentare despre procesor</value>
+  </data>
+  <data name="StructureTypeFirmwareInventoryInformation" xml:space="preserve">
+    <value>Informații despre inventarul firmware-ului</value>
+  </data>
+  <data name="StructureTypeStringProperty" xml:space="preserve">
+    <value>Proprietatea șirului</value>
+  </data>
+  <data name="StructureTypeInactive" xml:space="preserve">
+    <value>Inactiv</value>
+  </data>
+  <data name="StructureTypeEndOfTable" xml:space="preserve">
+    <value>Sfârșitul tabelului</value>
+  </data>
+  <data name="StructureTypeOEMSpecificStart" xml:space="preserve">
+    <value>Pornire specifică OEM</value>
+  </data>
+  <data name="StructureTypeOEMSpecificEnd" xml:space="preserve">
+    <value>Sfârșit specific OEM</value>
+  </data>
+</root>

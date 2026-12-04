@@ -1,0 +1,186 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CategoryBase" xml:space="preserve">
+    <value>Baz</value>
+  </data>
+  <data name="CategoryConnector" xml:space="preserve">
+    <value>Bağlayıcı</value>
+  </data>
+  <data name="CategoryExtended" xml:space="preserve">
+    <value>Genişletilmiş</value>
+  </data>
+  <data name="BaseModuleTypeSection" xml:space="preserve">
+    <value>Temel Modül Tipi Bölümü</value>
+  </data>
+  <data name="CommonModuleParameters" xml:space="preserve">
+    <value>Ortak Modül Parametreleri</value>
+  </data>
+  <data name="ConnectorToSDRAMBitMapping" xml:space="preserve">
+    <value>SDRAM Bit Eşleme Konektörü</value>
+  </data>
+  <data name="CRC" xml:space="preserve">
+    <value>ÇHS</value>
+  </data>
+  <data name="CRCForBaseConfigurationSection" xml:space="preserve">
+    <value>Temel Yapılandırma Bölümü için CRC</value>
+  </data>
+  <data name="CRCForSPDBytes0To509" xml:space="preserve">
+    <value>SPD baytları için CRC 0~509</value>
+  </data>
+  <data name="DRAMDeviceType" xml:space="preserve">
+    <value>DRAM Aygıt Türü</value>
+  </data>
+  <data name="DRAMManufacturerID" xml:space="preserve">
+    <value>DRAM Üretici Kimliği</value>
+  </data>
+  <data name="ExtendedFunctionParameterBlock" xml:space="preserve">
+    <value>Genişletilmiş Fonksiyon Parametre Bloğu</value>
+  </data>
+  <data name="ExtendedModuleType" xml:space="preserve">
+    <value>Genişletilmiş Modül Türü</value>
+  </data>
+  <data name="FineTimebaseDividendDivisor" xml:space="preserve">
+    <value>İnce Zaman Tabanı Temettü / Bölen</value>
+  </data>
+  <data name="FineTimingOffsets" xml:space="preserve">
+    <value>İnce Zamanlama Ofsetleri</value>
+  </data>
+  <data name="FirstSDRAMAddressing" xml:space="preserve">
+    <value>İlk SDRAM Adresleme</value>
+  </data>
+  <data name="FirstSDRAMBankGroupsAndBanksPerBankGroup" xml:space="preserve">
+    <value>İlk SDRAM Banka Grupları ve Banka Grubu Başına Bankalar</value>
+  </data>
+  <data name="FirstSDRAMDensityAndPackage" xml:space="preserve">
+    <value>İlk SDRAM Yoğunluğu ve Paketi</value>
+  </data>
+  <data name="FirstSDRAMIOWidth" xml:space="preserve">
+    <value>İlk SDRAM G/Ç Genişliği</value>
+  </data>
+  <data name="KeyByteHostBusCommandProtocolType" xml:space="preserve">
+    <value>Anahtar Bayt / Ana Bilgisayar Veri Yolu Komut Protokolü Türü</value>
+  </data>
+  <data name="KeyByteModuleType" xml:space="preserve">
+    <value>Anahtar Bayt / Modül Türü</value>
+  </data>
+  <data name="MediumTimebaseDividend" xml:space="preserve">
+    <value>Orta Zaman Tabanı Temettü</value>
+  </data>
+  <data name="MediumTimebaseDivisor" xml:space="preserve">
+    <value>Orta Zaman Tabanı Bölen</value>
+  </data>
+  <data name="ModuleManufacturerID" xml:space="preserve">
+    <value>Modül Üretici Kimliği</value>
+  </data>
+  <data name="ModuleNominalVoltage" xml:space="preserve">
+    <value>Modül Nominal Gerilimi</value>
+  </data>
+  <data name="ModuleThermalSensor" xml:space="preserve">
+    <value>Modül Termal Sensör</value>
+  </data>
+  <data name="ModuleTypeSpecificSection" xml:space="preserve">
+    <value>Modül Tipine Özel Bölüm</value>
+  </data>
+  <data name="NumberOfBytesInSPDDeviceAndBetaLevel" xml:space="preserve">
+    <value>SPD Cihazındaki Bayt Sayısı ve Beta Düzeyi</value>
+  </data>
+  <data name="NumberOfSPDBytesUsedAndSPDDeviceSize" xml:space="preserve">
+    <value>Kullanılan SPD Bayt Sayısı / SPD Cihaz Boyutu</value>
+  </data>
+  <data name="NumberOfSPDBytesWrittenDeviceSizeAndCRCCoverage" xml:space="preserve">
+    <value>Yazılan SPD Bayt Sayısı / SPD Cihaz Boyutu / CRC Kapsamı</value>
+  </data>
+  <data name="OtherSDRAMOptionalFeatures" xml:space="preserve">
+    <value>Diğer SDRAM İsteğe Bağlı Özellikler</value>
+  </data>
+  <data name="RefreshManagementAndAdaptiveRefreshManagement" xml:space="preserve">
+    <value>Yenileme Yönetimi ve Uyarlanabilir Yenileme Yönetimi</value>
+  </data>
+  <data name="SDRAMActivationCountingFaultHandlingAndTemperatureSense" xml:space="preserve">
+    <value>SDRAM Etkinleştirme Sayımı, Arıza İşleme ve Sıcaklık Algılama</value>
+  </data>
+  <data name="SDRAMAddressing" xml:space="preserve">
+    <value>SDRAM Adresleme</value>
+  </data>
+  <data name="SDRAMBL32AndPostPackageRepair" xml:space="preserve">
+    <value>SDRAM BL32 ve Posta Paketi Onarımı</value>
+  </data>
+  <data name="SDRAMDensityAndBanks" xml:space="preserve">
+    <value>SDRAM Yoğunluğu ve Bankalar</value>
+  </data>
+  <data name="SDRAMDeviceType" xml:space="preserve">
+    <value>SDRAM Cihaz Türü</value>
+  </data>
+  <data name="SDRAMDutyCycleAdjusterAndPartialArraySelfRefresh" xml:space="preserve">
+    <value>SDRAM Görev Döngüsü Ayarlayıcı ve Kısmi Dizi Kendi Kendini Yenileme</value>
+  </data>
+  <data name="SDRAMMaximumActivateCount" xml:space="preserve">
+    <value>SDRAM Maksimum Etkinleştirme Sayısı (MAC) Değeri</value>
+  </data>
+  <data name="SDRAMNominalVoltageVDD" xml:space="preserve">
+    <value>SDRAM Nominal Gerilim, VDD</value>
+  </data>
+  <data name="SDRAMNominalVoltageVDDQ" xml:space="preserve">
+    <value>SDRAM Nominal Gerilim, VDDQ</value>
+  </data>
+  <data name="SDRAMNominalVoltageVPP" xml:space="preserve">
+    <value>SDRAM Nominal Gerilim, VPP</value>
+  </data>
+  <data name="SDRAMOptionalFeatures" xml:space="preserve">
+    <value>SDRAM İsteğe Bağlı Özellikler</value>
+  </data>
+  <data name="SDRAMPackageType" xml:space="preserve">
+    <value>SDRAM Paket Türü</value>
+  </data>
+  <data name="SDRAMThermalAndRefreshOptions" xml:space="preserve">
+    <value>SDRAM Termal ve Yenileme Seçenekleri</value>
+  </data>
+  <data name="SDRAMTiming" xml:space="preserve">
+    <value>SDRAM Zamanlaması</value>
+  </data>
+  <data name="SecondSDRAMAddressing" xml:space="preserve">
+    <value>İkinci SDRAM Adresleme</value>
+  </data>
+  <data name="SecondSDRAMBankGroupsAndBanksPerBankGroup" xml:space="preserve">
+    <value>İkinci SDRAM Banka Grupları ve Banka Grubu Başına Bankalar</value>
+  </data>
+  <data name="SecondSDRAMDensityAndPackage" xml:space="preserve">
+    <value>İkinci SDRAM Yoğunluğu ve Paketi</value>
+  </data>
+  <data name="SecondSDRAMIOWidth" xml:space="preserve">
+    <value>İkinci SDRAM G/Ç Genişliği</value>
+  </data>
+  <data name="SecondarySDRAMPackageType" xml:space="preserve">
+    <value>İkincil SDRAM Paket Türü</value>
+  </data>
+  <data name="SecondaryTimingParameters" xml:space="preserve">
+    <value>İkincil Zamanlama Parametreleri</value>
+  </data>
+  <data name="SPDRevisionForBaseConfigurationParameters" xml:space="preserve">
+    <value>Temel Yapılandırma Parametreleri için SPD Revizyonu</value>
+  </data>
+  <data name="SPDRevisionForStandardModuleParameters" xml:space="preserve">
+    <value>Standart Modül Parametreleri için SPD Revizyonu</value>
+  </data>
+  <data name="StandardModuleParameters" xml:space="preserve">
+    <value>Standart Modül Parametreleri</value>
+  </data>
+  <data name="Timebases" xml:space="preserve">
+    <value>Zaman tabanları</value>
+  </data>
+  <data name="TRASminAndTRCmin" xml:space="preserve">
+    <value>tRASmin ve tRCmin</value>
+  </data>
+</root>

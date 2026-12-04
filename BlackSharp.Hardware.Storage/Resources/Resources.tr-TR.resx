@@ -1,0 +1,828 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Smart.Attribute.AdaptiveReadRetryAttempts" xml:space="preserve">
+    <value>Uyarlanabilir Okuma Yeniden Deneme Denemeleri</value>
+  </data>
+  <data name="Smart.Attribute.AirflowTemperature" xml:space="preserve">
+    <value>Hava Akışı Sıcaklığı</value>
+  </data>
+  <data name="Smart.Attribute.AvailableReservedSpace" xml:space="preserve">
+    <value>Mevcut Ayrılmış Alan</value>
+  </data>
+  <data name="Smart.Attribute.AvailableSpare" xml:space="preserve">
+    <value>Mevcut Yedek</value>
+  </data>
+  <data name="Smart.Attribute.AvailableSpareThreshold" xml:space="preserve">
+    <value>Mevcut Yedek Eşik</value>
+  </data>
+  <data name="Smart.Attribute.AverageEraseCount" xml:space="preserve">
+    <value>Ortalama Silme Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.AverageEraseCountMaxEraseCount" xml:space="preserve">
+    <value>Ortalama Silme Sayısı, Maksimum Silme Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.AverageNANDEraseCount" xml:space="preserve">
+    <value>Ortalama NAND Silme Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.AveragePECycles" xml:space="preserve">
+    <value>Ortalama F/K Döngüleri</value>
+  </data>
+  <data name="Smart.Attribute.BackgroundProgramPageCount" xml:space="preserve">
+    <value>Arka Plan Programı Sayfa Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.BadBlockCount" xml:space="preserve">
+    <value>İlk Kötü Blok Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.BadBlockFullFlag" xml:space="preserve">
+    <value>Kötü Blok Tam Bayrağı</value>
+  </data>
+  <data name="Smart.Attribute.BadClusterTableCount" xml:space="preserve">
+    <value>Kötü Küme Tablo Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.BitErrorCount" xml:space="preserve">
+    <value>Bit Hata Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.CRCErrorCount" xml:space="preserve">
+    <value>UltraDMA CRC Hata Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.CapacitorHealth" xml:space="preserve">
+    <value>Kondansatör Sağlığı</value>
+  </data>
+  <data name="Smart.Attribute.CleanShutdownCount" xml:space="preserve">
+    <value>Kapatma Sayısını Temizle</value>
+  </data>
+  <data name="Smart.Attribute.CommandTimeout" xml:space="preserve">
+    <value>Komut Zaman Aşımı</value>
+  </data>
+  <data name="Smart.Attribute.CompositeTemperature" xml:space="preserve">
+    <value>Kompozit Sıcaklık</value>
+  </data>
+  <data name="Smart.Attribute.ControllerBusyTime" xml:space="preserve">
+    <value>Denetleyici Meşgul Süresi</value>
+  </data>
+  <data name="Smart.Attribute.CriticalCompositeTemperatureTime" xml:space="preserve">
+    <value>Kritik Kompozit Sıcaklık Süresi</value>
+  </data>
+  <data name="Smart.Attribute.CriticalWarning" xml:space="preserve">
+    <value>Kritik Uyarı</value>
+  </data>
+  <data name="Smart.Attribute.CumulativeProgramNANDPages" xml:space="preserve">
+    <value>Kümülatif Program NAND Sayfaları</value>
+  </data>
+  <data name="Smart.Attribute.CurrentHeliumLevel" xml:space="preserve">
+    <value>Mevcut Helyum Seviyesi</value>
+  </data>
+  <data name="Smart.Attribute.DASPolarity" xml:space="preserve">
+    <value>DAS Polaritesi</value>
+  </data>
+  <data name="Smart.Attribute.DRAM1BitErrorCount" xml:space="preserve">
+    <value>DRAM 1 bit Hata Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.DataAddressMarkError" xml:space="preserve">
+    <value>Veri Adresi İşaretleme Hatası</value>
+  </data>
+  <data name="Smart.Attribute.DeviceCapacity" xml:space="preserve">
+    <value>Cihaz Kapasitesi (NAND)</value>
+  </data>
+  <data name="Smart.Attribute.DiskShift" xml:space="preserve">
+    <value>Disk Kaydırma</value>
+  </data>
+  <data name="Smart.Attribute.DriveLifeProtectionStatus" xml:space="preserve">
+    <value>Sürücü Ömrü Koruma Durumu</value>
+  </data>
+  <data name="Smart.Attribute.ECCBitCorrectionCount" xml:space="preserve">
+    <value>Kümülatif ECC Bit Düzeltme Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.ECCBitsCorrected" xml:space="preserve">
+    <value>ECC Bitleri Düzeltildi</value>
+  </data>
+  <data name="Smart.Attribute.ECCCumulativeThresholdEvents" xml:space="preserve">
+    <value>ECC Kümülatif Eşik Olayları</value>
+  </data>
+  <data name="Smart.Attribute.ECCErrorRate" xml:space="preserve">
+    <value>ECC Hata Oranı</value>
+  </data>
+  <data name="Smart.Attribute.ECCFailRecord" xml:space="preserve">
+    <value>ECC Arıza Kaydı</value>
+  </data>
+  <data name="Smart.Attribute.EndToEndError" xml:space="preserve">
+    <value>Uçtan Uca Hata</value>
+  </data>
+  <data name="Smart.Attribute.EndToEndErrorsCorrected" xml:space="preserve">
+    <value>Uçtan Uca Veri Hataları Düzeltildi</value>
+  </data>
+  <data name="Smart.Attribute.EraseFailCount" xml:space="preserve">
+    <value>Başarısız Sayısını Sil</value>
+  </data>
+  <data name="Smart.Attribute.EraseFailCountInWorstDie" xml:space="preserve">
+    <value>Silme Başarısız En Kötü Kalıbı Say</value>
+  </data>
+  <data name="Smart.Attribute.EraseFailCountWorstCase" xml:space="preserve">
+    <value>Başarısız Sayıyı Silme (En Kötü Durum)</value>
+  </data>
+  <data name="Smart.Attribute.EraseFailureBlockCount" xml:space="preserve">
+    <value>Arıza Blok Sayısını Sil</value>
+  </data>
+  <data name="Smart.Attribute.ErrorCorrectionCount" xml:space="preserve">
+    <value>Hata Düzeltme Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.ErrorDetection" xml:space="preserve">
+    <value>Hata Tespiti</value>
+  </data>
+  <data name="Smart.Attribute.FirmwareVersion" xml:space="preserve">
+    <value>Firmware Sürüm Bilgisi</value>
+  </data>
+  <data name="Smart.Attribute.FlashReadSectorCount" xml:space="preserve">
+    <value>Flash Okuma Sektörü Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.FlashWriteSectorCount" xml:space="preserve">
+    <value>Flash Yazma Sektörü Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.FlyingHeight" xml:space="preserve">
+    <value>Uçan Yükseklik</value>
+  </data>
+  <data name="Smart.Attribute.FreeFallProtection" xml:space="preserve">
+    <value>Serbest Düşme Koruması</value>
+  </data>
+  <data name="Smart.Attribute.FreeSpace" xml:space="preserve">
+    <value>Boş Alan</value>
+  </data>
+  <data name="Smart.Attribute.GDN" xml:space="preserve">
+    <value>GDN</value>
+  </data>
+  <data name="Smart.Attribute.GMRHeadAmplitude" xml:space="preserve">
+    <value>GMR Baş Genliği</value>
+  </data>
+  <data name="Smart.Attribute.GSenseErrorRate" xml:space="preserve">
+    <value>G-Sense Hata Oranı</value>
+  </data>
+  <data name="Smart.Attribute.GigabytesErased" xml:space="preserve">
+    <value>Gigabayt Silindi</value>
+  </data>
+  <data name="Smart.Attribute.GoodBlockCountSystemBlockCount" xml:space="preserve">
+    <value>İyi Blok Sayımı, Sistem Blok Sayımı</value>
+  </data>
+  <data name="Smart.Attribute.GrownBadBlocks" xml:space="preserve">
+    <value>Yetiştirilen Kötü Bloklar</value>
+  </data>
+  <data name="Smart.Attribute.HaltSystemIDFlashID" xml:space="preserve">
+    <value>Sistem Kimliğini Durdur, Flash Kimliğini Durdur</value>
+  </data>
+  <data name="Smart.Attribute.HardwareECCRecovered" xml:space="preserve">
+    <value>Donanım ECC'si kurtarıldı</value>
+  </data>
+  <data name="Smart.Attribute.HeadFlyingHours" xml:space="preserve">
+    <value>Kafa Uçuş Saatleri</value>
+  </data>
+  <data name="Smart.Attribute.HeliumConditionLower" xml:space="preserve">
+    <value>Helyum Durumu Daha Düşük</value>
+  </data>
+  <data name="Smart.Attribute.HeliumConditionUpper" xml:space="preserve">
+    <value>Helyum Durumu Üst</value>
+  </data>
+  <data name="Smart.Attribute.HighFlyWrites" xml:space="preserve">
+    <value>Yüksek Uçuş Yazmaları</value>
+  </data>
+  <data name="Smart.Attribute.HostDataRead" xml:space="preserve">
+    <value>Toplam Ana Bilgisayar Okumaları</value>
+  </data>
+  <data name="Smart.Attribute.HostDataWritten" xml:space="preserve">
+    <value>Toplam Ana Bilgisayar Yazma Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.HostProgramPageCount" xml:space="preserve">
+    <value>Ana Bilgisayar Programı Sayfa Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.HostReadCommands" xml:space="preserve">
+    <value>Ana Bilgisayar Okuma Komutları</value>
+  </data>
+  <data name="Smart.Attribute.HostWriteCommands" xml:space="preserve">
+    <value>Ana Bilgisayar Yazma Komutları</value>
+  </data>
+  <data name="Smart.Attribute.IOErrorDetectionCodeErrors" xml:space="preserve">
+    <value>Bildirilen G/Ç Hatası Algılama Kodu Hataları</value>
+  </data>
+  <data name="Smart.Attribute.InWarranty" xml:space="preserve">
+    <value>Garantide</value>
+  </data>
+  <data name="Smart.Attribute.LifetimePS3EntryCount" xml:space="preserve">
+    <value>Ömür Boyu PS3 Giriş Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.LifetimePS4EntryCount" xml:space="preserve">
+    <value>Ömür Boyu PS4 Giriş Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.LifetimeUsed" xml:space="preserve">
+    <value>Kullanım Ömrü Yüzdesi</value>
+  </data>
+  <data name="Smart.Attribute.LoadFriction" xml:space="preserve">
+    <value>Yük Sürtünmesi</value>
+  </data>
+  <data name="Smart.Attribute.LoadInTime" xml:space="preserve">
+    <value>'Geliş' zamanını yükle</value>
+  </data>
+  <data name="Smart.Attribute.LoadUnloadCycleCount" xml:space="preserve">
+    <value>Yükleme/Boşaltma Döngü Sayımı</value>
+  </data>
+  <data name="Smart.Attribute.LoadedHours" xml:space="preserve">
+    <value>Yüklenme Saatleri</value>
+  </data>
+  <data name="Smart.Attribute.MAMRHealthMonitor" xml:space="preserve">
+    <value>MAMR Sağlık Monitörü</value>
+  </data>
+  <data name="Smart.Attribute.MaxEraseCountOfSpec" xml:space="preserve">
+    <value>Maksimum Özellik Silme Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.MaxRatedPECounts" xml:space="preserve">
+    <value>Maksimum Nominal PE Sayımları</value>
+  </data>
+  <data name="Smart.Attribute.MaximumBadBlocksPerDie" xml:space="preserve">
+    <value>Kalıp başına Maksimum Kötü Blok</value>
+  </data>
+  <data name="Smart.Attribute.MaximumEraseCount" xml:space="preserve">
+    <value>Maksimum Silme Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.MaximumNANDEraseCount" xml:space="preserve">
+    <value>Maksimum NAND Silme Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.MaximumPECountSpecification" xml:space="preserve">
+    <value>Maksimum PE Sayısı Spesifikasyonu</value>
+  </data>
+  <data name="Smart.Attribute.MaximumPECycles" xml:space="preserve">
+    <value>Maksimum F/K Döngüleri</value>
+  </data>
+  <data name="Smart.Attribute.MediaAndDataIntegrityErrors" xml:space="preserve">
+    <value>Medya ve Veri Bütünlüğü Hataları</value>
+  </data>
+  <data name="Smart.Attribute.MediaWearoutIndicator" xml:space="preserve">
+    <value>Medya Yıpranma Göstergesi</value>
+  </data>
+  <data name="Smart.Attribute.MinimumEraseCount" xml:space="preserve">
+    <value>Minimum Silme Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.MinimumNANDEraseCount" xml:space="preserve">
+    <value>Minimum NAND Silme Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.MinimumPECycles" xml:space="preserve">
+    <value>Minimum F/K Döngüleri</value>
+  </data>
+  <data name="Smart.Attribute.NANDTemperature" xml:space="preserve">
+    <value>NAND Sıcaklığı</value>
+  </data>
+  <data name="Smart.Attribute.NandDataRead" xml:space="preserve">
+    <value>NAND Okuma Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.NandDataWritten" xml:space="preserve">
+    <value>Toplam NAND Yazma Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.NandReadRetryCount" xml:space="preserve">
+    <value>Yeniden Deneme Sırasında NAND Sayfası Okundu</value>
+  </data>
+  <data name="Smart.Attribute.Non4KAlignedAccess" xml:space="preserve">
+    <value>4K Hizalanmamış Erişim</value>
+  </data>
+  <data name="Smart.Attribute.NumberOfCacheDataBlock" xml:space="preserve">
+    <value>Önbellek Veri Bloğu Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.NumberOfErrorInformationLogEntries" xml:space="preserve">
+    <value>Hata Bilgisi Günlüğü Girişlerinin Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.NumberOfInvalidBlocks" xml:space="preserve">
+    <value>İlk Geçersiz Bloklar</value>
+  </data>
+  <data name="Smart.Attribute.OfflineSeekPerformance" xml:space="preserve">
+    <value>Çevrimdışı Arama Performansı</value>
+  </data>
+  <data name="Smart.Attribute.OfflineUncorrectableErrors" xml:space="preserve">
+    <value>Çevrimdışı Düzeltilemez Hata Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.PORRecoveryCount" xml:space="preserve">
+    <value>POR Kurtarma Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.PartialPfail" xml:space="preserve">
+    <value>Kısmi Arıza</value>
+  </data>
+  <data name="Smart.Attribute.PendingSectorCount" xml:space="preserve">
+    <value>Mevcut Bekleyen Sektör Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.PercentOfTotalEraseCount" xml:space="preserve">
+    <value>Toplam Yazma/Silme Sayısının Yüzdesi</value>
+  </data>
+  <data name="Smart.Attribute.PercentOfTotalEraseCountBCBlocks" xml:space="preserve">
+    <value>Toplam Yazma/Silme Sayısının Yüzdesi (BC blokları)</value>
+  </data>
+  <data name="Smart.Attribute.PercentageUsed" xml:space="preserve">
+    <value>Kullanılan Yüzde</value>
+  </data>
+  <data name="Smart.Attribute.PowerCycleCount" xml:space="preserve">
+    <value>Güç Döngüsü Sayımı</value>
+  </data>
+  <data name="Smart.Attribute.PowerFailBackupHealth" xml:space="preserve">
+    <value>Elektrik Kesintisi Yedekleme Durumu</value>
+  </data>
+  <data name="Smart.Attribute.PowerLossProtectionFailure" xml:space="preserve">
+    <value>Güç Kaybı Koruma Arızası</value>
+  </data>
+  <data name="Smart.Attribute.PowerOffRetractCount" xml:space="preserve">
+    <value>Kapanma Geri Çekme Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.PowerOnHours" xml:space="preserve">
+    <value>Açılış Saatleri</value>
+  </data>
+  <data name="Smart.Attribute.ProgramFailCount" xml:space="preserve">
+    <value>Program Başarısız Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.ProgramFailCountInWorstDie" xml:space="preserve">
+    <value>Program Başarısızlığı En Kötü Kalıp Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.ProgramFailCountWorstCase" xml:space="preserve">
+    <value>Program Başarısızlık Sayısı (En Kötü Durum)</value>
+  </data>
+  <data name="Smart.Attribute.ProgramFailureBlockCount" xml:space="preserve">
+    <value>Program Arızası Blok Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.RAIDEventCount" xml:space="preserve">
+    <value>RAID Olay Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.RAIDRecoveryCount" xml:space="preserve">
+    <value>RAID Kurtarma Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.RAIDUncorrectableCount" xml:space="preserve">
+    <value>RAID Düzeltilemez Sayım</value>
+  </data>
+  <data name="Smart.Attribute.RAISEECCCorrectableCount" xml:space="preserve">
+    <value>ECC Düzeltilebilir Sayımı ARTIRIN</value>
+  </data>
+  <data name="Smart.Attribute.RawDataErrorRate" xml:space="preserve">
+    <value>Ham veri hata oranı</value>
+  </data>
+  <data name="Smart.Attribute.ReadChannelMargin" xml:space="preserve">
+    <value>Kanal Marjını Oku</value>
+  </data>
+  <data name="Smart.Attribute.ReadErrorRate" xml:space="preserve">
+    <value>Hata Oranını Oku</value>
+  </data>
+  <data name="Smart.Attribute.ReadErrorRetryRate" xml:space="preserve">
+    <value>Okuma Hatası Yeniden Deneme Oranı</value>
+  </data>
+  <data name="Smart.Attribute.ReadFailureBlockCount" xml:space="preserve">
+    <value>Arıza Blok Sayısını Oku</value>
+  </data>
+  <data name="Smart.Attribute.ReallocatedNANDBlocks" xml:space="preserve">
+    <value>Yeniden Tahsis Edilen NAND Blokları</value>
+  </data>
+  <data name="Smart.Attribute.ReallocatedSectorsCount" xml:space="preserve">
+    <value>Yeniden Tahsis Edilen Sektör Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.ReallocationEventCount" xml:space="preserve">
+    <value>Yeniden Tahsis Olay Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.RecalibrationRetries" xml:space="preserve">
+    <value>Yeniden Kalibrasyon Denemeleri</value>
+  </data>
+  <data name="Smart.Attribute.RemainingLife" xml:space="preserve">
+    <value>Kalan Ömür</value>
+  </data>
+  <data name="Smart.Attribute.RemainingSpareBlocks" xml:space="preserve">
+    <value>Kalan Yedek Bloklar</value>
+  </data>
+  <data name="Smart.Attribute.ReserveBlockCount" xml:space="preserve">
+    <value>Rezerv Blok Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.Reserved" xml:space="preserve">
+    <value>Ayrılmış</value>
+  </data>
+  <data name="Smart.Attribute.RetiredBlockCount" xml:space="preserve">
+    <value>Kullanımdan Kaldırılan Blok Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.RunOutCancel" xml:space="preserve">
+    <value>Bitti İptal</value>
+  </data>
+  <data name="Smart.Attribute.RuntimeBadBlock" xml:space="preserve">
+    <value>Çalışma Zamanı Hatalı Blok (Toplam)</value>
+  </data>
+  <data name="Smart.Attribute.SATADownshiftCount" xml:space="preserve">
+    <value>SATA Vites Küçültme Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.SATAPhysicalErrorCount" xml:space="preserve">
+    <value>SATA PHY Hata Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.SATARErrors" xml:space="preserve">
+    <value>SATA R-Hataları Hata Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.SLCAverageEraseCount" xml:space="preserve">
+    <value>Ortalama SLC Silme Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.SLCCache" xml:space="preserve">
+    <value>SLC Önbelleği</value>
+  </data>
+  <data name="Smart.Attribute.SLCMaximumEraseCount" xml:space="preserve">
+    <value>Maksimum SLC Silme Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.SLCMinimumEraseCount" xml:space="preserve">
+    <value>Minimum SLC Silme Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.SLCTotalEraseCount" xml:space="preserve">
+    <value>Toplam SLC Silme Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.SPITestsRemaining" xml:space="preserve">
+    <value>Kalan SPI Testleri</value>
+  </data>
+  <data name="Smart.Attribute.SSDModeStatus" xml:space="preserve">
+    <value>SSD Modu Durumu</value>
+  </data>
+  <data name="Smart.Attribute.SSDProtectMode" xml:space="preserve">
+    <value>SSD Koruma Modu</value>
+  </data>
+  <data name="Smart.Attribute.SeekErrorRate" xml:space="preserve">
+    <value>Hata Oranını Ara</value>
+  </data>
+  <data name="Smart.Attribute.SeekTimePerformance" xml:space="preserve">
+    <value>Zaman Performansını Arayın</value>
+  </data>
+  <data name="Smart.Attribute.ShockDuringWrite" xml:space="preserve">
+    <value>Yazma Sırasında Şok</value>
+  </data>
+  <data name="Smart.Attribute.ShockEventCount" xml:space="preserve">
+    <value>Operasyon Şoku Olay Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.SimpleReadRetryAttempts" xml:space="preserve">
+    <value>Basit Okuma Yeniden Deneme Denemeleri</value>
+  </data>
+  <data name="Smart.Attribute.SoftECCCorrection" xml:space="preserve">
+    <value>Yumuşak ECC Düzeltmesi</value>
+  </data>
+  <data name="Smart.Attribute.SoftReadErrorRate" xml:space="preserve">
+    <value>Yazılım Okuma Hata Oranı</value>
+  </data>
+  <data name="Smart.Attribute.SoftReadErrorRateStab" xml:space="preserve">
+    <value>Yazılım Okuma Hatası Oranı saplaması</value>
+  </data>
+  <data name="Smart.Attribute.SpareBlocksAvailable" xml:space="preserve">
+    <value>Yedek Bloklar Mevcuttur</value>
+  </data>
+  <data name="Smart.Attribute.SpinBuzz" xml:space="preserve">
+    <value>Döndürme Vızıltısı</value>
+  </data>
+  <data name="Smart.Attribute.SpinHighCurrent" xml:space="preserve">
+    <value>Yüksek Akımı Döndür</value>
+  </data>
+  <data name="Smart.Attribute.SpinRetryCount" xml:space="preserve">
+    <value>Döndürme Yeniden Deneme Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.SpinUpTime" xml:space="preserve">
+    <value>Döndürme Süresi</value>
+  </data>
+  <data name="Smart.Attribute.StartStopCount" xml:space="preserve">
+    <value>Sayımı Başlat/Durdur</value>
+  </data>
+  <data name="Smart.Attribute.SuccessfulRAINRecoveryCount" xml:space="preserve">
+    <value>Başarılı RAIN Kurtarma Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.SuperCapStatus" xml:space="preserve">
+    <value>Süper Sınır Durumu</value>
+  </data>
+  <data name="Smart.Attribute.Temperature" xml:space="preserve">
+    <value>Sıcaklık</value>
+  </data>
+  <data name="Smart.Attribute.TemperatureSensor1" xml:space="preserve">
+    <value>Sıcaklık Sensörü 1</value>
+  </data>
+  <data name="Smart.Attribute.TemperatureSensor2" xml:space="preserve">
+    <value>Sıcaklık Sensörü 2</value>
+  </data>
+  <data name="Smart.Attribute.TemperatureSensor3" xml:space="preserve">
+    <value>Sıcaklık Sensörü 3</value>
+  </data>
+  <data name="Smart.Attribute.TemperatureSensor4" xml:space="preserve">
+    <value>Sıcaklık Sensörü 4</value>
+  </data>
+  <data name="Smart.Attribute.TemperatureSensor5" xml:space="preserve">
+    <value>Sıcaklık Sensörü 5</value>
+  </data>
+  <data name="Smart.Attribute.TemperatureSensor6" xml:space="preserve">
+    <value>Sıcaklık Sensörü 6</value>
+  </data>
+  <data name="Smart.Attribute.TemperatureSensor7" xml:space="preserve">
+    <value>Sıcaklık Sensörü 7</value>
+  </data>
+  <data name="Smart.Attribute.TemperatureSensor8" xml:space="preserve">
+    <value>Sıcaklık Sensörü 8</value>
+  </data>
+  <data name="Smart.Attribute.ThermalAsperityRate" xml:space="preserve">
+    <value>Isıl Sertlik Oranı</value>
+  </data>
+  <data name="Smart.Attribute.ThermalManagementTemperature1TransitionCount" xml:space="preserve">
+    <value>Termal Yönetim Sıcaklığı 1 Geçiş Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.ThermalManagementTemperature2TransitionCount" xml:space="preserve">
+    <value>Termal Yönetim Sıcaklığı 2 Geçiş Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.ThermalThrottleStatus" xml:space="preserve">
+    <value>Termal Kısma Durumu</value>
+  </data>
+  <data name="Smart.Attribute.ThrottleStatistics" xml:space="preserve">
+    <value>Gaz İstatistikleri</value>
+  </data>
+  <data name="Smart.Attribute.ThroughputPerformance" xml:space="preserve">
+    <value>Üretim Performansı</value>
+  </data>
+  <data name="Smart.Attribute.TimedWorkloadHostReadWriteRatio" xml:space="preserve">
+    <value>Zamanlanmış İş Yükü Ana Bilgisayar Okuma/Yazma Oranı</value>
+  </data>
+  <data name="Smart.Attribute.TimedWorkloadMediaWear" xml:space="preserve">
+    <value>Zamanlanmış İş Yükü Medya Aşınması</value>
+  </data>
+  <data name="Smart.Attribute.TimedWorkloadTimer" xml:space="preserve">
+    <value>Zamanlanmış İş Yükü Zamanlayıcısı</value>
+  </data>
+  <data name="Smart.Attribute.TorqueAmplificationCount" xml:space="preserve">
+    <value>Tork Yükseltme Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.TotalBackgroundScan" xml:space="preserve">
+    <value>Toplam Arka Plan Taraması</value>
+  </data>
+  <data name="Smart.Attribute.TotalBackgroundScanOverLimitCount" xml:space="preserve">
+    <value>Toplam Arka Plan Tarama Limiti Aşımı Sayımı</value>
+  </data>
+  <data name="Smart.Attribute.TotalBlockEraseFailure" xml:space="preserve">
+    <value>Toplam Blok Silme Hatası</value>
+  </data>
+  <data name="Smart.Attribute.TotalBlockReMapPassCount" xml:space="preserve">
+    <value>Toplam Blok Yeniden Harita Geçiş Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.TotalBlocksErased" xml:space="preserve">
+    <value>Silinen Toplam Blok</value>
+  </data>
+  <data name="Smart.Attribute.TotalBytesRead" xml:space="preserve">
+    <value>Toplam Okunan Bayt Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.TotalCountErrorBitsFromFlash" xml:space="preserve">
+    <value>Flaştan Toplam Hata Bit Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.TotalCountReadCommands" xml:space="preserve">
+    <value>Toplam Okuma Komutu Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.TotalCountReadSectors" xml:space="preserve">
+    <value>Toplam Okuma Sektörü Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.TotalCountReadSectorsWithCorrectableBitErrors" xml:space="preserve">
+    <value>Düzeltilebilir Bit Hatalarına Sahip Toplam Okuma Sektörü Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.TotalCountWriteCommands" xml:space="preserve">
+    <value>Toplam Yazma Komutu Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.TotalCountWriteSectors" xml:space="preserve">
+    <value>Toplam Yazma Sektörü Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.TotalDoRefCalCount" xml:space="preserve">
+    <value>Toplam RefCal Yapma Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.TotalEraseCount" xml:space="preserve">
+    <value>Toplam Silme Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.TotalNANDEraseCount" xml:space="preserve">
+    <value>Toplam NAND Silme Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.TotalNANDReadPlaneCountHigh" xml:space="preserve">
+    <value>Toplam NAND Okuma Düzlemi Sayısı (Yüksek 4 Bayt)</value>
+  </data>
+  <data name="Smart.Attribute.TotalNANDReadPlaneCountLow" xml:space="preserve">
+    <value>Toplam NAND Okuma Düzlemi Sayısı (Düşük 4 Bayt)</value>
+  </data>
+  <data name="Smart.Attribute.TotalNumberCorrectedBits" xml:space="preserve">
+    <value>Toplam Düzeltilen Bit Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.TotalReadFailures" xml:space="preserve">
+    <value>Toplam Okuma Hataları (Düzeltilemez)</value>
+  </data>
+  <data name="Smart.Attribute.TotalRefreshISPCount" xml:space="preserve">
+    <value>Toplam Yenileme İSS Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.TotalTimeThermalManagementTemperature1" xml:space="preserve">
+    <value>Termal Yönetim Sıcaklığı İçin Toplam Süre 1</value>
+  </data>
+  <data name="Smart.Attribute.TotalTimeThermalManagementTemperature2" xml:space="preserve">
+    <value>Termal Yönetim Sıcaklığı 2 İçin Toplam Süre</value>
+  </data>
+  <data name="Smart.Attribute.TotalUncorrectableNANDReads" xml:space="preserve">
+    <value>Toplam Düzeltilemez NAND Okumaları</value>
+  </data>
+  <data name="Smart.Attribute.UnalignedAccessCount" xml:space="preserve">
+    <value>Hizalanmamış Erişim Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.UncorrectableErrors" xml:space="preserve">
+    <value>Bildirilen Düzeltilemez Hatalar</value>
+  </data>
+  <data name="Smart.Attribute.UncorrectableSectorCount" xml:space="preserve">
+    <value>Düzeltilemez Sektör Sayısı</value>
+  </data>
+  <data name="Smart.Attribute.UncorrectableSoftReadErrorRate" xml:space="preserve">
+    <value>Düzeltilemeyen Yazılım Okuma Hata Oranı</value>
+  </data>
+  <data name="Smart.Attribute.UnexpectedPowerLoss" xml:space="preserve">
+    <value>Beklenmeyen Güç Kaybı</value>
+  </data>
+  <data name="Smart.Attribute.UnsafeShutdownCount" xml:space="preserve">
+    <value>Güvenli Olmayan Kapatmalar</value>
+  </data>
+  <data name="Smart.Attribute.UnusedReservedBlockCount" xml:space="preserve">
+    <value>Kullanılmayan Rezerve Blok Sayısı (Toplam)</value>
+  </data>
+  <data name="Smart.Attribute.UnusedSpareNANDBlocks" xml:space="preserve">
+    <value>Kullanılmayan Yedek NAND Blokları</value>
+  </data>
+  <data name="Smart.Attribute.UsedReservedBlockCount" xml:space="preserve">
+    <value>Kullanılan Rezerve Blok Sayısı (Çip)</value>
+  </data>
+  <data name="Smart.Attribute.UsedReservedBlockCountWorstCase" xml:space="preserve">
+    <value>Kullanılan Rezerve Blok Sayısı (En Kötü Durum)</value>
+  </data>
+  <data name="Smart.Attribute.UsedReservedBlockCountWorstDie" xml:space="preserve">
+    <value>Kullanılmış Rezerve Blok Sayısı En Kötü Kalıp</value>
+  </data>
+  <data name="Smart.Attribute.UserCapacity" xml:space="preserve">
+    <value>Kullanıcı Kapasitesi</value>
+  </data>
+  <data name="Smart.Attribute.VendorUnique" xml:space="preserve">
+    <value>Satıcı Benzersiz</value>
+  </data>
+  <data name="Smart.Attribute.VibrationDuringWrite" xml:space="preserve">
+    <value>Yazma Sırasında Titreşim</value>
+  </data>
+  <data name="Smart.Attribute.WarningCompositeTemperatureTime" xml:space="preserve">
+    <value>Uyarı Kompozit Sıcaklık Süresi</value>
+  </data>
+  <data name="Smart.Attribute.WearLevelingCount" xml:space="preserve">
+    <value>Aşınma Tesviye Sayımı</value>
+  </data>
+  <data name="Smart.Attribute.WearRangeDelta" xml:space="preserve">
+    <value>Aşınma Aralığı Deltası</value>
+  </data>
+  <data name="Smart.Attribute.WriteAmplificationFactor" xml:space="preserve">
+    <value>Yükseltme Faktörünü Yaz</value>
+  </data>
+  <data name="Smart.Attribute.WriteAmplificationMultipliedBy100" xml:space="preserve">
+    <value>Yazma Yükseltmesi 100 ile çarpılır</value>
+  </data>
+  <data name="Smart.Attribute.WriteErrorRate" xml:space="preserve">
+    <value>Hata Oranı Yazma</value>
+  </data>
+  <data name="Smart.Attribute.WriteHead" xml:space="preserve">
+    <value>Yazma Başlığı</value>
+  </data>
+  <data name="Smart.Attribute.WriteProtectProgress" xml:space="preserve">
+    <value>Yazma Koruma İlerlemesi</value>
+  </data>
+  <data name="Smart.Attribute.WriteThrottlingActivationFlag" xml:space="preserve">
+    <value>Azaltma Etkinleştirme Bayrağını Yaz</value>
+  </data>
+  <data name="HealthStatus.Reason.NvmeAvailableSpareBelowThreshold" xml:space="preserve">
+    <value>Kullanılabilir yedek eşiğin altına düştü ({0}% &lt; {1}%).</value>
+  </data>
+  <data name="HealthStatus.Reason.NvmeTemperatureError" xml:space="preserve">
+    <value>Sıcaklık hatası bildirildi (aşırı ısınma veya aşırı soğutma).</value>
+  </data>
+  <data name="HealthStatus.Reason.NvmeSubsystemReliabilityDegraded" xml:space="preserve">
+    <value>NVM alt sisteminin güvenilirliği azaldı.</value>
+  </data>
+  <data name="HealthStatus.Reason.NvmeReadOnlyMode" xml:space="preserve">
+    <value>Medya salt okunur moda yerleştirildi.</value>
+  </data>
+  <data name="HealthStatus.Reason.NvmeVolatileMemoryBackupFailed" xml:space="preserve">
+    <value>Geçici bellek yedekleme aygıtı arızalandı.</value>
+  </data>
+  <data name="HealthStatus.Reason.NvmePersistentMemoryReadOnly" xml:space="preserve">
+    <value>Kalıcı bellek bölgesi salt okunur hale geldi.</value>
+  </data>
+  <data name="HealthStatus.Reason.NvmeAvailableSpareAtThreshold" xml:space="preserve">
+    <value>Kullanılabilir yedek eşiğe ulaştı ({0}% = {1}%).</value>
+  </data>
+  <data name="HealthStatus.Reason.AttributeBelowThreshold" xml:space="preserve">
+    <value>{0} ({1}) özelliği eşiğinin altında ({2} &lt; {3}).</value>
+  </data>
+  <data name="HealthStatus.Reason.AttributeRawValueNonZero" xml:space="preserve">
+    <value>{0} ({1}) özelliği sıfır olmayan bir ham değer bildirir: {2}.</value>
+  </data>
+  <data name="HealthStatus.Reason.RemainingLifeLow" xml:space="preserve">
+    <value>Kalan ömür az: %{0}.</value>
+  </data>
+  <data name="HealthStatus.Reason.RemainingLifeVeryLow" xml:space="preserve">
+    <value>Kalan ömür çok düşük: %{0}.</value>
+  </data>
+  <data name="HealthStatus.Reason.RemainingLifeCritical" xml:space="preserve">
+    <value>Kalan ömür kritik derecede düşük: %{0}.</value>
+  </data>
+  <data name="StorageSpaces.PoolModel" xml:space="preserve">
+    <value>Depolama havuzu</value>
+  </data>
+  <data name="StorageSpaces.SpaceModel" xml:space="preserve">
+    <value>Depolama alanı</value>
+  </data>
+  <data name="StorageSpaces.PoolID" xml:space="preserve">
+    <value>Havuz kimliği</value>
+  </data>
+  <data name="StorageSpaces.SpaceID" xml:space="preserve">
+    <value>Depolama alanı kimliği</value>
+  </data>
+  <data name="StorageSpaces.Description" xml:space="preserve">
+    <value>Açıklama</value>
+  </data>
+  <data name="StorageSpaces.PoolHealth" xml:space="preserve">
+    <value>Havuz sağlığı</value>
+  </data>
+  <data name="StorageSpaces.SpaceHealth" xml:space="preserve">
+    <value>Depolama alanı sağlığı</value>
+  </data>
+  <data name="StorageSpaces.PhysicalCapacity" xml:space="preserve">
+    <value>Fiziksel kapasite</value>
+  </data>
+  <data name="StorageSpaces.AllocatedCapacity" xml:space="preserve">
+    <value>Ayrılmış kapasite</value>
+  </data>
+  <data name="StorageSpaces.UnallocatedCapacity" xml:space="preserve">
+    <value>Ayrılmamış kapasite</value>
+  </data>
+  <data name="StorageSpaces.MemberID" xml:space="preserve">
+    <value>Üye kimliği</value>
+  </data>
+  <data name="StorageSpaces.ReportedMemberIDs" xml:space="preserve">
+    <value>Bildirilen üye kimlikleri</value>
+  </data>
+  <data name="StorageSpaces.DetectedMemberDisks" xml:space="preserve">
+    <value>Algılanan üye diskler</value>
+  </data>
+  <data name="StorageSpaces.VirtualCapacity" xml:space="preserve">
+    <value>Sanal kapasite</value>
+  </data>
+  <data name="StorageSpaces.ProvisionedVirtualCapacity" xml:space="preserve">
+    <value>Sağlanan sanal kapasite</value>
+  </data>
+  <data name="StorageSpaces.PoolFootprint" xml:space="preserve">
+    <value>Havuz kullanımı</value>
+  </data>
+  <data name="StorageSpaces.MountedVolumeCapacity" xml:space="preserve">
+    <value>Bağlı birimlerin kapasitesi</value>
+  </data>
+  <data name="StorageSpaces.MountedVolumeUsed" xml:space="preserve">
+    <value>Bağlı birimlerde kullanılan alan</value>
+  </data>
+  <data name="StorageSpaces.MountedVolumeFree" xml:space="preserve">
+    <value>Bağlı birimlerde boş alan</value>
+  </data>
+  <data name="StorageSpaces.OperationalStatus" xml:space="preserve">
+    <value>Çalışma durumu</value>
+  </data>
+  <data name="StorageSpaces.OperationalStatuses" xml:space="preserve">
+    <value>Çalışma durumları</value>
+  </data>
+  <data name="StorageSpaces.RepairProcessedBytes" xml:space="preserve">
+    <value>Onarımda işlenen bayt</value>
+  </data>
+  <data name="StorageSpaces.RepairTotalBytes" xml:space="preserve">
+    <value>Toplam onarım baytı</value>
+  </data>
+  <data name="StorageSpaces.RepairProgress" xml:space="preserve">
+    <value>Onarım ilerlemesi</value>
+  </data>
+  <data name="StorageSpaces.HealthHealthy" xml:space="preserve">
+    <value>Sağlıklı</value>
+  </data>
+  <data name="StorageSpaces.HealthWarning" xml:space="preserve">
+    <value>Uyarı</value>
+  </data>
+  <data name="StorageSpaces.HealthUnhealthy" xml:space="preserve">
+    <value>Sağlıksız</value>
+  </data>
+  <data name="StorageSpaces.HealthUnknown" xml:space="preserve">
+    <value>Bilinmiyor</value>
+  </data>
+  <data name="StorageSpaces.OperationalOK" xml:space="preserve">
+    <value>Tamam</value>
+  </data>
+  <data name="StorageSpaces.OperationalInService" xml:space="preserve">
+    <value>Bakımda</value>
+  </data>
+  <data name="StorageSpaces.OperationalIncomplete" xml:space="preserve">
+    <value>Eksik</value>
+  </data>
+  <data name="StorageSpaces.OperationalDegraded" xml:space="preserve">
+    <value>Bozulmuş</value>
+  </data>
+  <data name="StorageSpaces.OperationalDetached" xml:space="preserve">
+    <value>Ayrılmış</value>
+  </data>
+  <data name="StorageSpaces.OperationalUnknown" xml:space="preserve">
+    <value>Bilinmiyor</value>
+  </data>
+</root>

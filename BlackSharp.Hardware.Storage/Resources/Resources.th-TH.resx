@@ -1,0 +1,828 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Smart.Attribute.AdaptiveReadRetryAttempts" xml:space="preserve">
+    <value>ความพยายามในการลองอ่านแบบอะแดปทีฟ</value>
+  </data>
+  <data name="Smart.Attribute.AirflowTemperature" xml:space="preserve">
+    <value>อุณหภูมิการไหลของอากาศ</value>
+  </data>
+  <data name="Smart.Attribute.AvailableReservedSpace" xml:space="preserve">
+    <value>พื้นที่ว่างที่สงวนไว้</value>
+  </data>
+  <data name="Smart.Attribute.AvailableSpare" xml:space="preserve">
+    <value>มีอะไหล่จำหน่าย</value>
+  </data>
+  <data name="Smart.Attribute.AvailableSpareThreshold" xml:space="preserve">
+    <value>เกณฑ์อะไหล่ที่มีอยู่</value>
+  </data>
+  <data name="Smart.Attribute.AverageEraseCount" xml:space="preserve">
+    <value>จำนวนการลบโดยเฉลี่ย</value>
+  </data>
+  <data name="Smart.Attribute.AverageEraseCountMaxEraseCount" xml:space="preserve">
+    <value>จำนวนการลบโดยเฉลี่ย จำนวนการลบสูงสุด</value>
+  </data>
+  <data name="Smart.Attribute.AverageNANDEraseCount" xml:space="preserve">
+    <value>จำนวนการลบ NAND โดยเฉลี่ย</value>
+  </data>
+  <data name="Smart.Attribute.AveragePECycles" xml:space="preserve">
+    <value>รอบ P/E เฉลี่ย</value>
+  </data>
+  <data name="Smart.Attribute.BackgroundProgramPageCount" xml:space="preserve">
+    <value>จำนวนหน้าโปรแกรมพื้นหลัง</value>
+  </data>
+  <data name="Smart.Attribute.BadBlockCount" xml:space="preserve">
+    <value>จำนวนบล็อกเริ่มต้นที่ไม่ถูกต้อง</value>
+  </data>
+  <data name="Smart.Attribute.BadBlockFullFlag" xml:space="preserve">
+    <value>สถานะบล็อกเต็มไม่ดี</value>
+  </data>
+  <data name="Smart.Attribute.BadClusterTableCount" xml:space="preserve">
+    <value>จำนวนตารางคลัสเตอร์ไม่ถูกต้อง</value>
+  </data>
+  <data name="Smart.Attribute.BitErrorCount" xml:space="preserve">
+    <value>จำนวนข้อผิดพลาดบิต</value>
+  </data>
+  <data name="Smart.Attribute.CRCErrorCount" xml:space="preserve">
+    <value>การนับข้อผิดพลาด UltraDMA CRC</value>
+  </data>
+  <data name="Smart.Attribute.CapacitorHealth" xml:space="preserve">
+    <value>สุขภาพของตัวเก็บประจุ</value>
+  </data>
+  <data name="Smart.Attribute.CleanShutdownCount" xml:space="preserve">
+    <value>ทำความสะอาดจำนวนการปิดระบบ</value>
+  </data>
+  <data name="Smart.Attribute.CommandTimeout" xml:space="preserve">
+    <value>คำสั่งหมดเวลา</value>
+  </data>
+  <data name="Smart.Attribute.CompositeTemperature" xml:space="preserve">
+    <value>อุณหภูมิคอมโพสิต</value>
+  </data>
+  <data name="Smart.Attribute.ControllerBusyTime" xml:space="preserve">
+    <value>ตัวควบคุมไม่ว่างเวลา</value>
+  </data>
+  <data name="Smart.Attribute.CriticalCompositeTemperatureTime" xml:space="preserve">
+    <value>เวลาอุณหภูมิคอมโพสิตวิกฤต</value>
+  </data>
+  <data name="Smart.Attribute.CriticalWarning" xml:space="preserve">
+    <value>คำเตือนที่สำคัญ</value>
+  </data>
+  <data name="Smart.Attribute.CumulativeProgramNANDPages" xml:space="preserve">
+    <value>โปรแกรมสะสมหน้า NAND</value>
+  </data>
+  <data name="Smart.Attribute.CurrentHeliumLevel" xml:space="preserve">
+    <value>ระดับฮีเลียมปัจจุบัน</value>
+  </data>
+  <data name="Smart.Attribute.DASPolarity" xml:space="preserve">
+    <value>ขั้ว DAS</value>
+  </data>
+  <data name="Smart.Attribute.DRAM1BitErrorCount" xml:space="preserve">
+    <value>จำนวนข้อผิดพลาด DRAM 1 บิต</value>
+  </data>
+  <data name="Smart.Attribute.DataAddressMarkError" xml:space="preserve">
+    <value>ข้อผิดพลาดเครื่องหมายที่อยู่ข้อมูล</value>
+  </data>
+  <data name="Smart.Attribute.DeviceCapacity" xml:space="preserve">
+    <value>ความจุของอุปกรณ์ (NAND)</value>
+  </data>
+  <data name="Smart.Attribute.DiskShift" xml:space="preserve">
+    <value>ดิสก์กะ</value>
+  </data>
+  <data name="Smart.Attribute.DriveLifeProtectionStatus" xml:space="preserve">
+    <value>สถานะการคุ้มครองชีวิตไดรฟ์</value>
+  </data>
+  <data name="Smart.Attribute.ECCBitCorrectionCount" xml:space="preserve">
+    <value>จำนวนการแก้ไขบิต ECC สะสม</value>
+  </data>
+  <data name="Smart.Attribute.ECCBitsCorrected" xml:space="preserve">
+    <value>แก้ไขบิต ECC แล้ว</value>
+  </data>
+  <data name="Smart.Attribute.ECCCumulativeThresholdEvents" xml:space="preserve">
+    <value>เหตุการณ์เกณฑ์สะสมของ ECC</value>
+  </data>
+  <data name="Smart.Attribute.ECCErrorRate" xml:space="preserve">
+    <value>อัตราข้อผิดพลาด ECC</value>
+  </data>
+  <data name="Smart.Attribute.ECCFailRecord" xml:space="preserve">
+    <value>บันทึกความล้มเหลวของ ECC</value>
+  </data>
+  <data name="Smart.Attribute.EndToEndError" xml:space="preserve">
+    <value>ข้อผิดพลาดจากต้นทางถึงปลายทาง</value>
+  </data>
+  <data name="Smart.Attribute.EndToEndErrorsCorrected" xml:space="preserve">
+    <value>แก้ไขข้อผิดพลาดข้อมูลตั้งแต่ต้นทางถึงปลายทาง</value>
+  </data>
+  <data name="Smart.Attribute.EraseFailCount" xml:space="preserve">
+    <value>ลบการนับความล้มเหลว</value>
+  </data>
+  <data name="Smart.Attribute.EraseFailCountInWorstDie" xml:space="preserve">
+    <value>ลบจำนวนความล้มเหลวที่เลวร้ายที่สุด</value>
+  </data>
+  <data name="Smart.Attribute.EraseFailCountWorstCase" xml:space="preserve">
+    <value>ลบจำนวนความล้มเหลว (กรณีที่แย่ที่สุด)</value>
+  </data>
+  <data name="Smart.Attribute.EraseFailureBlockCount" xml:space="preserve">
+    <value>ลบจำนวนบล็อกความล้มเหลว</value>
+  </data>
+  <data name="Smart.Attribute.ErrorCorrectionCount" xml:space="preserve">
+    <value>จำนวนการแก้ไขข้อผิดพลาด</value>
+  </data>
+  <data name="Smart.Attribute.ErrorDetection" xml:space="preserve">
+    <value>การตรวจจับข้อผิดพลาด</value>
+  </data>
+  <data name="Smart.Attribute.FirmwareVersion" xml:space="preserve">
+    <value>ข้อมูลเวอร์ชั่นเฟิร์มแวร์</value>
+  </data>
+  <data name="Smart.Attribute.FlashReadSectorCount" xml:space="preserve">
+    <value>จำนวนเซกเตอร์การอ่านแฟลช</value>
+  </data>
+  <data name="Smart.Attribute.FlashWriteSectorCount" xml:space="preserve">
+    <value>จำนวนเซกเตอร์การเขียนแฟลช</value>
+  </data>
+  <data name="Smart.Attribute.FlyingHeight" xml:space="preserve">
+    <value>ความสูงบิน</value>
+  </data>
+  <data name="Smart.Attribute.FreeFallProtection" xml:space="preserve">
+    <value>ป้องกันการตกฟรี</value>
+  </data>
+  <data name="Smart.Attribute.FreeSpace" xml:space="preserve">
+    <value>พื้นที่ว่าง</value>
+  </data>
+  <data name="Smart.Attribute.GDN" xml:space="preserve">
+    <value>จีดีเอ็น</value>
+  </data>
+  <data name="Smart.Attribute.GMRHeadAmplitude" xml:space="preserve">
+    <value>แอมพลิจูดของศีรษะ GMR</value>
+  </data>
+  <data name="Smart.Attribute.GSenseErrorRate" xml:space="preserve">
+    <value>อัตราความผิดพลาดของ G-Sense</value>
+  </data>
+  <data name="Smart.Attribute.GigabytesErased" xml:space="preserve">
+    <value>กิกะไบต์ถูกลบ</value>
+  </data>
+  <data name="Smart.Attribute.GoodBlockCountSystemBlockCount" xml:space="preserve">
+    <value>จำนวนบล็อกที่ดี จำนวนบล็อกของระบบ</value>
+  </data>
+  <data name="Smart.Attribute.GrownBadBlocks" xml:space="preserve">
+    <value>บล็อกที่ไม่ดีที่เติบโต</value>
+  </data>
+  <data name="Smart.Attribute.HaltSystemIDFlashID" xml:space="preserve">
+    <value>หยุดระบบ ID, Flash ID</value>
+  </data>
+  <data name="Smart.Attribute.HardwareECCRecovered" xml:space="preserve">
+    <value>กู้คืนฮาร์ดแวร์ ECC แล้ว</value>
+  </data>
+  <data name="Smart.Attribute.HeadFlyingHours" xml:space="preserve">
+    <value>ชั่วโมงบินหัว</value>
+  </data>
+  <data name="Smart.Attribute.HeliumConditionLower" xml:space="preserve">
+    <value>สภาพฮีเลียมลดลง</value>
+  </data>
+  <data name="Smart.Attribute.HeliumConditionUpper" xml:space="preserve">
+    <value>สภาพฮีเลียมส่วนบน</value>
+  </data>
+  <data name="Smart.Attribute.HighFlyWrites" xml:space="preserve">
+    <value>บินสูง เขียน</value>
+  </data>
+  <data name="Smart.Attribute.HostDataRead" xml:space="preserve">
+    <value>จำนวนการอ่านโฮสต์ทั้งหมด</value>
+  </data>
+  <data name="Smart.Attribute.HostDataWritten" xml:space="preserve">
+    <value>การเขียนโฮสต์ทั้งหมด</value>
+  </data>
+  <data name="Smart.Attribute.HostProgramPageCount" xml:space="preserve">
+    <value>จำนวนหน้าโปรแกรมโฮสต์</value>
+  </data>
+  <data name="Smart.Attribute.HostReadCommands" xml:space="preserve">
+    <value>โฮสต์อ่านคำสั่ง</value>
+  </data>
+  <data name="Smart.Attribute.HostWriteCommands" xml:space="preserve">
+    <value>คำสั่งเขียนโฮสต์</value>
+  </data>
+  <data name="Smart.Attribute.IOErrorDetectionCodeErrors" xml:space="preserve">
+    <value>รายงานข้อผิดพลาดรหัสการตรวจจับข้อผิดพลาด I/O</value>
+  </data>
+  <data name="Smart.Attribute.InWarranty" xml:space="preserve">
+    <value>ในการรับประกัน</value>
+  </data>
+  <data name="Smart.Attribute.LifetimePS3EntryCount" xml:space="preserve">
+    <value>จำนวนการเข้า PS3 ตลอดอายุการใช้งาน</value>
+  </data>
+  <data name="Smart.Attribute.LifetimePS4EntryCount" xml:space="preserve">
+    <value>จำนวนการเข้า PS4 ตลอดอายุการใช้งาน</value>
+  </data>
+  <data name="Smart.Attribute.LifetimeUsed" xml:space="preserve">
+    <value>เปอร์เซ็นต์อายุการใช้งานที่ใช้</value>
+  </data>
+  <data name="Smart.Attribute.LoadFriction" xml:space="preserve">
+    <value>โหลดแรงเสียดทาน</value>
+  </data>
+  <data name="Smart.Attribute.LoadInTime" xml:space="preserve">
+    <value>โหลด 'ในเวลา'</value>
+  </data>
+  <data name="Smart.Attribute.LoadUnloadCycleCount" xml:space="preserve">
+    <value>โหลด/ยกเลิกการโหลดนับรอบ</value>
+  </data>
+  <data name="Smart.Attribute.LoadedHours" xml:space="preserve">
+    <value>ชั่วโมงที่โหลด</value>
+  </data>
+  <data name="Smart.Attribute.MAMRHealthMonitor" xml:space="preserve">
+    <value>เครื่องตรวจสุขภาพ MAMR</value>
+  </data>
+  <data name="Smart.Attribute.MaxEraseCountOfSpec" xml:space="preserve">
+    <value>จำนวนการลบข้อมูลสูงสุดจำเพาะ</value>
+  </data>
+  <data name="Smart.Attribute.MaxRatedPECounts" xml:space="preserve">
+    <value>จำนวน PE ที่ได้รับคะแนนสูงสุด</value>
+  </data>
+  <data name="Smart.Attribute.MaximumBadBlocksPerDie" xml:space="preserve">
+    <value>บล็อกเสียสูงสุดต่อลูกเต๋า</value>
+  </data>
+  <data name="Smart.Attribute.MaximumEraseCount" xml:space="preserve">
+    <value>จำนวนการลบสูงสุด</value>
+  </data>
+  <data name="Smart.Attribute.MaximumNANDEraseCount" xml:space="preserve">
+    <value>จำนวนการลบ NAND สูงสุด</value>
+  </data>
+  <data name="Smart.Attribute.MaximumPECountSpecification" xml:space="preserve">
+    <value>ข้อกำหนดการนับ PE สูงสุด</value>
+  </data>
+  <data name="Smart.Attribute.MaximumPECycles" xml:space="preserve">
+    <value>รอบ P/E สูงสุด</value>
+  </data>
+  <data name="Smart.Attribute.MediaAndDataIntegrityErrors" xml:space="preserve">
+    <value>ข้อผิดพลาดด้านความสมบูรณ์ของสื่อและข้อมูล</value>
+  </data>
+  <data name="Smart.Attribute.MediaWearoutIndicator" xml:space="preserve">
+    <value>ตัวบ่งชี้การสึกหรอของสื่อ</value>
+  </data>
+  <data name="Smart.Attribute.MinimumEraseCount" xml:space="preserve">
+    <value>จำนวนการลบขั้นต่ำ</value>
+  </data>
+  <data name="Smart.Attribute.MinimumNANDEraseCount" xml:space="preserve">
+    <value>จำนวนการลบ NAND ขั้นต่ำ</value>
+  </data>
+  <data name="Smart.Attribute.MinimumPECycles" xml:space="preserve">
+    <value>รอบ P/E ขั้นต่ำ</value>
+  </data>
+  <data name="Smart.Attribute.NANDTemperature" xml:space="preserve">
+    <value>อุณหภูมิ NAND</value>
+  </data>
+  <data name="Smart.Attribute.NandDataRead" xml:space="preserve">
+    <value>จำนวนการอ่าน NAND</value>
+  </data>
+  <data name="Smart.Attribute.NandDataWritten" xml:space="preserve">
+    <value>การเขียน NAND ทั้งหมด</value>
+  </data>
+  <data name="Smart.Attribute.NandReadRetryCount" xml:space="preserve">
+    <value>หน้า NAND อ่านระหว่างการลองอีกครั้ง</value>
+  </data>
+  <data name="Smart.Attribute.Non4KAlignedAccess" xml:space="preserve">
+    <value>การเข้าถึงที่ไม่สอดคล้องกับ 4K</value>
+  </data>
+  <data name="Smart.Attribute.NumberOfCacheDataBlock" xml:space="preserve">
+    <value>จำนวนบล็อกข้อมูลแคช</value>
+  </data>
+  <data name="Smart.Attribute.NumberOfErrorInformationLogEntries" xml:space="preserve">
+    <value>จำนวนรายการบันทึกข้อมูลข้อผิดพลาด</value>
+  </data>
+  <data name="Smart.Attribute.NumberOfInvalidBlocks" xml:space="preserve">
+    <value>บล็อกเริ่มต้นที่ไม่ถูกต้อง</value>
+  </data>
+  <data name="Smart.Attribute.OfflineSeekPerformance" xml:space="preserve">
+    <value>ออฟไลน์แสวงหาประสิทธิภาพ</value>
+  </data>
+  <data name="Smart.Attribute.OfflineUncorrectableErrors" xml:space="preserve">
+    <value>จำนวนข้อผิดพลาดที่ไม่สามารถแก้ไขได้แบบออฟไลน์</value>
+  </data>
+  <data name="Smart.Attribute.PORRecoveryCount" xml:space="preserve">
+    <value>จำนวนการกู้คืน POR</value>
+  </data>
+  <data name="Smart.Attribute.PartialPfail" xml:space="preserve">
+    <value>ล้มเหลวบางส่วน</value>
+  </data>
+  <data name="Smart.Attribute.PendingSectorCount" xml:space="preserve">
+    <value>จำนวนเซกเตอร์ที่รอดำเนินการในปัจจุบัน</value>
+  </data>
+  <data name="Smart.Attribute.PercentOfTotalEraseCount" xml:space="preserve">
+    <value>เปอร์เซ็นต์ของจำนวนการเขียน/ลบทั้งหมด</value>
+  </data>
+  <data name="Smart.Attribute.PercentOfTotalEraseCountBCBlocks" xml:space="preserve">
+    <value>เปอร์เซ็นต์ของจำนวนการเขียน/ลบทั้งหมด (บล็อก BC)</value>
+  </data>
+  <data name="Smart.Attribute.PercentageUsed" xml:space="preserve">
+    <value>เปอร์เซ็นต์ที่ใช้</value>
+  </data>
+  <data name="Smart.Attribute.PowerCycleCount" xml:space="preserve">
+    <value>จำนวนรอบพลังงาน</value>
+  </data>
+  <data name="Smart.Attribute.PowerFailBackupHealth" xml:space="preserve">
+    <value>ความสมบูรณ์ของการสำรองข้อมูลไฟฟ้าขัดข้อง</value>
+  </data>
+  <data name="Smart.Attribute.PowerLossProtectionFailure" xml:space="preserve">
+    <value>ความล้มเหลวในการป้องกันการสูญเสียพลังงาน</value>
+  </data>
+  <data name="Smart.Attribute.PowerOffRetractCount" xml:space="preserve">
+    <value>จำนวนการดึงกลับการปิดเครื่อง</value>
+  </data>
+  <data name="Smart.Attribute.PowerOnHours" xml:space="preserve">
+    <value>ชั่วโมงเปิดเครื่อง</value>
+  </data>
+  <data name="Smart.Attribute.ProgramFailCount" xml:space="preserve">
+    <value>โปรแกรมนับความล้มเหลว</value>
+  </data>
+  <data name="Smart.Attribute.ProgramFailCountInWorstDie" xml:space="preserve">
+    <value>โปรแกรมล้มเหลวนับแย่ที่สุด</value>
+  </data>
+  <data name="Smart.Attribute.ProgramFailCountWorstCase" xml:space="preserve">
+    <value>จำนวนความล้มเหลวของโปรแกรม (กรณีที่แย่ที่สุด)</value>
+  </data>
+  <data name="Smart.Attribute.ProgramFailureBlockCount" xml:space="preserve">
+    <value>จำนวนบล็อกความล้มเหลวของโปรแกรม</value>
+  </data>
+  <data name="Smart.Attribute.RAIDEventCount" xml:space="preserve">
+    <value>จำนวนเหตุการณ์ RAID</value>
+  </data>
+  <data name="Smart.Attribute.RAIDRecoveryCount" xml:space="preserve">
+    <value>จำนวนการกู้คืน RAID</value>
+  </data>
+  <data name="Smart.Attribute.RAIDUncorrectableCount" xml:space="preserve">
+    <value>RAID จำนวนที่ไม่สามารถแก้ไขได้</value>
+  </data>
+  <data name="Smart.Attribute.RAISEECCCorrectableCount" xml:space="preserve">
+    <value>RAISE ECC จำนวนที่แก้ไขได้</value>
+  </data>
+  <data name="Smart.Attribute.RawDataErrorRate" xml:space="preserve">
+    <value>อัตราความผิดพลาดของข้อมูลดิบ</value>
+  </data>
+  <data name="Smart.Attribute.ReadChannelMargin" xml:space="preserve">
+    <value>อ่านระยะขอบช่อง</value>
+  </data>
+  <data name="Smart.Attribute.ReadErrorRate" xml:space="preserve">
+    <value>อ่านอัตราข้อผิดพลาด</value>
+  </data>
+  <data name="Smart.Attribute.ReadErrorRetryRate" xml:space="preserve">
+    <value>อ่านอัตราการลองซ้ำข้อผิดพลาด</value>
+  </data>
+  <data name="Smart.Attribute.ReadFailureBlockCount" xml:space="preserve">
+    <value>อ่านจำนวนบล็อกความล้มเหลว</value>
+  </data>
+  <data name="Smart.Attribute.ReallocatedNANDBlocks" xml:space="preserve">
+    <value>บล็อก NAND ที่จัดสรรใหม่</value>
+  </data>
+  <data name="Smart.Attribute.ReallocatedSectorsCount" xml:space="preserve">
+    <value>จำนวนภาคส่วนที่จัดสรรใหม่</value>
+  </data>
+  <data name="Smart.Attribute.ReallocationEventCount" xml:space="preserve">
+    <value>จำนวนเหตุการณ์การจัดสรรใหม่</value>
+  </data>
+  <data name="Smart.Attribute.RecalibrationRetries" xml:space="preserve">
+    <value>ลองปรับเทียบใหม่อีกครั้ง</value>
+  </data>
+  <data name="Smart.Attribute.RemainingLife" xml:space="preserve">
+    <value>ชีวิตที่เหลืออยู่</value>
+  </data>
+  <data name="Smart.Attribute.RemainingSpareBlocks" xml:space="preserve">
+    <value>บล็อกอะไหล่ที่เหลืออยู่</value>
+  </data>
+  <data name="Smart.Attribute.ReserveBlockCount" xml:space="preserve">
+    <value>จำนวนบล็อคสำรอง</value>
+  </data>
+  <data name="Smart.Attribute.Reserved" xml:space="preserve">
+    <value>สงวนไว้</value>
+  </data>
+  <data name="Smart.Attribute.RetiredBlockCount" xml:space="preserve">
+    <value>จำนวนบล็อกที่เลิกใช้</value>
+  </data>
+  <data name="Smart.Attribute.RunOutCancel" xml:space="preserve">
+    <value>หมด ยกเลิก</value>
+  </data>
+  <data name="Smart.Attribute.RuntimeBadBlock" xml:space="preserve">
+    <value>บล็อกรันไทม์ที่ไม่ถูกต้อง (ทั้งหมด)</value>
+  </data>
+  <data name="Smart.Attribute.SATADownshiftCount" xml:space="preserve">
+    <value>การนับดาวน์ชิฟต์ของ SATA</value>
+  </data>
+  <data name="Smart.Attribute.SATAPhysicalErrorCount" xml:space="preserve">
+    <value>การนับข้อผิดพลาด SATA PHY</value>
+  </data>
+  <data name="Smart.Attribute.SATARErrors" xml:space="preserve">
+    <value>การนับข้อผิดพลาดข้อผิดพลาด SATA R</value>
+  </data>
+  <data name="Smart.Attribute.SLCAverageEraseCount" xml:space="preserve">
+    <value>จำนวนการลบ SLC โดยเฉลี่ย</value>
+  </data>
+  <data name="Smart.Attribute.SLCCache" xml:space="preserve">
+    <value>แคช SLC</value>
+  </data>
+  <data name="Smart.Attribute.SLCMaximumEraseCount" xml:space="preserve">
+    <value>จำนวนการลบ SLC สูงสุด</value>
+  </data>
+  <data name="Smart.Attribute.SLCMinimumEraseCount" xml:space="preserve">
+    <value>จำนวนการลบ SLC ขั้นต่ำ</value>
+  </data>
+  <data name="Smart.Attribute.SLCTotalEraseCount" xml:space="preserve">
+    <value>จำนวนการลบ SLC ทั้งหมด</value>
+  </data>
+  <data name="Smart.Attribute.SPITestsRemaining" xml:space="preserve">
+    <value>การทดสอบ SPI ที่เหลืออยู่</value>
+  </data>
+  <data name="Smart.Attribute.SSDModeStatus" xml:space="preserve">
+    <value>สถานะโหมด SSD</value>
+  </data>
+  <data name="Smart.Attribute.SSDProtectMode" xml:space="preserve">
+    <value>โหมดป้องกัน SSD</value>
+  </data>
+  <data name="Smart.Attribute.SeekErrorRate" xml:space="preserve">
+    <value>ค้นหาอัตราข้อผิดพลาด</value>
+  </data>
+  <data name="Smart.Attribute.SeekTimePerformance" xml:space="preserve">
+    <value>แสวงหาประสิทธิภาพเวลา</value>
+  </data>
+  <data name="Smart.Attribute.ShockDuringWrite" xml:space="preserve">
+    <value>ช็อกระหว่างการเขียน</value>
+  </data>
+  <data name="Smart.Attribute.ShockEventCount" xml:space="preserve">
+    <value>จำนวนเหตุการณ์ Op Shock</value>
+  </data>
+  <data name="Smart.Attribute.SimpleReadRetryAttempts" xml:space="preserve">
+    <value>ความพยายามในการอ่านซ้ำอย่างง่าย</value>
+  </data>
+  <data name="Smart.Attribute.SoftECCCorrection" xml:space="preserve">
+    <value>การแก้ไข ECC แบบนุ่มนวล</value>
+  </data>
+  <data name="Smart.Attribute.SoftReadErrorRate" xml:space="preserve">
+    <value>อัตราข้อผิดพลาดในการอ่านแบบนุ่มนวล</value>
+  </data>
+  <data name="Smart.Attribute.SoftReadErrorRateStab" xml:space="preserve">
+    <value>อัตราข้อผิดพลาดในการอ่านแบบนุ่มนวล (stab)</value>
+  </data>
+  <data name="Smart.Attribute.SpareBlocksAvailable" xml:space="preserve">
+    <value>มีบล็อกอะไหล่ให้เลือก</value>
+  </data>
+  <data name="Smart.Attribute.SpinBuzz" xml:space="preserve">
+    <value>สปินบัซ</value>
+  </data>
+  <data name="Smart.Attribute.SpinHighCurrent" xml:space="preserve">
+    <value>ปั่นกระแสสูง</value>
+  </data>
+  <data name="Smart.Attribute.SpinRetryCount" xml:space="preserve">
+    <value>หมุนจำนวนลองอีกครั้ง</value>
+  </data>
+  <data name="Smart.Attribute.SpinUpTime" xml:space="preserve">
+    <value>เวลาปั่นขึ้น</value>
+  </data>
+  <data name="Smart.Attribute.StartStopCount" xml:space="preserve">
+    <value>เริ่ม/หยุดนับ</value>
+  </data>
+  <data name="Smart.Attribute.SuccessfulRAINRecoveryCount" xml:space="preserve">
+    <value>จำนวนการกู้คืน RAIN ที่ประสบความสำเร็จ</value>
+  </data>
+  <data name="Smart.Attribute.SuperCapStatus" xml:space="preserve">
+    <value>สถานะซุปเปอร์แคป</value>
+  </data>
+  <data name="Smart.Attribute.Temperature" xml:space="preserve">
+    <value>อุณหภูมิ</value>
+  </data>
+  <data name="Smart.Attribute.TemperatureSensor1" xml:space="preserve">
+    <value>เซ็นเซอร์อุณหภูมิ 1</value>
+  </data>
+  <data name="Smart.Attribute.TemperatureSensor2" xml:space="preserve">
+    <value>เซ็นเซอร์อุณหภูมิ 2</value>
+  </data>
+  <data name="Smart.Attribute.TemperatureSensor3" xml:space="preserve">
+    <value>เซ็นเซอร์อุณหภูมิ 3</value>
+  </data>
+  <data name="Smart.Attribute.TemperatureSensor4" xml:space="preserve">
+    <value>เซ็นเซอร์อุณหภูมิ 4</value>
+  </data>
+  <data name="Smart.Attribute.TemperatureSensor5" xml:space="preserve">
+    <value>เซ็นเซอร์อุณหภูมิ 5</value>
+  </data>
+  <data name="Smart.Attribute.TemperatureSensor6" xml:space="preserve">
+    <value>เซ็นเซอร์อุณหภูมิ 6</value>
+  </data>
+  <data name="Smart.Attribute.TemperatureSensor7" xml:space="preserve">
+    <value>เซ็นเซอร์อุณหภูมิ 7</value>
+  </data>
+  <data name="Smart.Attribute.TemperatureSensor8" xml:space="preserve">
+    <value>เซ็นเซอร์อุณหภูมิ 8</value>
+  </data>
+  <data name="Smart.Attribute.ThermalAsperityRate" xml:space="preserve">
+    <value>อัตราความไม่แน่นอนของความร้อน</value>
+  </data>
+  <data name="Smart.Attribute.ThermalManagementTemperature1TransitionCount" xml:space="preserve">
+    <value>การจัดการความร้อน อุณหภูมิ 1 จำนวนการเปลี่ยนผ่าน</value>
+  </data>
+  <data name="Smart.Attribute.ThermalManagementTemperature2TransitionCount" xml:space="preserve">
+    <value>การจัดการความร้อน อุณหภูมิ 2 จำนวนการเปลี่ยนผ่าน</value>
+  </data>
+  <data name="Smart.Attribute.ThermalThrottleStatus" xml:space="preserve">
+    <value>สถานะคันเร่งความร้อน</value>
+  </data>
+  <data name="Smart.Attribute.ThrottleStatistics" xml:space="preserve">
+    <value>สถิติคันเร่ง</value>
+  </data>
+  <data name="Smart.Attribute.ThroughputPerformance" xml:space="preserve">
+    <value>ประสิทธิภาพการรับส่งข้อมูล</value>
+  </data>
+  <data name="Smart.Attribute.TimedWorkloadHostReadWriteRatio" xml:space="preserve">
+    <value>อัตราส่วนการอ่าน/เขียนโฮสต์ภาระงานตามกำหนดเวลา</value>
+  </data>
+  <data name="Smart.Attribute.TimedWorkloadMediaWear" xml:space="preserve">
+    <value>การสึกหรอของสื่อตามภาระงานตามกำหนดเวลา</value>
+  </data>
+  <data name="Smart.Attribute.TimedWorkloadTimer" xml:space="preserve">
+    <value>ตัวจับเวลาภาระงานแบบกำหนดเวลา</value>
+  </data>
+  <data name="Smart.Attribute.TorqueAmplificationCount" xml:space="preserve">
+    <value>การนับการขยายแรงบิด</value>
+  </data>
+  <data name="Smart.Attribute.TotalBackgroundScan" xml:space="preserve">
+    <value>สแกนพื้นหลังทั้งหมด</value>
+  </data>
+  <data name="Smart.Attribute.TotalBackgroundScanOverLimitCount" xml:space="preserve">
+    <value>การสแกนพื้นหลังทั้งหมดเกินขีดจำกัด</value>
+  </data>
+  <data name="Smart.Attribute.TotalBlockEraseFailure" xml:space="preserve">
+    <value>ความล้มเหลวในการลบบล็อกทั้งหมด</value>
+  </data>
+  <data name="Smart.Attribute.TotalBlockReMapPassCount" xml:space="preserve">
+    <value>จำนวนบล็อก ReMap Pass ทั้งหมด</value>
+  </data>
+  <data name="Smart.Attribute.TotalBlocksErased" xml:space="preserve">
+    <value>ลบบล็อคทั้งหมดแล้ว</value>
+  </data>
+  <data name="Smart.Attribute.TotalBytesRead" xml:space="preserve">
+    <value>จำนวนไบต์ทั้งหมดที่อ่าน</value>
+  </data>
+  <data name="Smart.Attribute.TotalCountErrorBitsFromFlash" xml:space="preserve">
+    <value>จำนวนบิตข้อผิดพลาดทั้งหมดจากแฟลช</value>
+  </data>
+  <data name="Smart.Attribute.TotalCountReadCommands" xml:space="preserve">
+    <value>จำนวนคำสั่งอ่านทั้งหมด</value>
+  </data>
+  <data name="Smart.Attribute.TotalCountReadSectors" xml:space="preserve">
+    <value>จำนวนภาคการอ่านทั้งหมด</value>
+  </data>
+  <data name="Smart.Attribute.TotalCountReadSectorsWithCorrectableBitErrors" xml:space="preserve">
+    <value>จำนวนเซกเตอร์การอ่านทั้งหมดที่มีข้อผิดพลาดบิตที่แก้ไขได้</value>
+  </data>
+  <data name="Smart.Attribute.TotalCountWriteCommands" xml:space="preserve">
+    <value>จำนวนคำสั่งเขียนทั้งหมด</value>
+  </data>
+  <data name="Smart.Attribute.TotalCountWriteSectors" xml:space="preserve">
+    <value>จำนวนภาคการเขียนทั้งหมด</value>
+  </data>
+  <data name="Smart.Attribute.TotalDoRefCalCount" xml:space="preserve">
+    <value>จำนวน RefCal ทั้งหมด</value>
+  </data>
+  <data name="Smart.Attribute.TotalEraseCount" xml:space="preserve">
+    <value>จำนวนการลบทั้งหมด</value>
+  </data>
+  <data name="Smart.Attribute.TotalNANDEraseCount" xml:space="preserve">
+    <value>จำนวนการลบ NAND ทั้งหมด</value>
+  </data>
+  <data name="Smart.Attribute.TotalNANDReadPlaneCountHigh" xml:space="preserve">
+    <value>จำนวนระนาบการอ่าน NAND ทั้งหมด (สูง 4 ไบต์)</value>
+  </data>
+  <data name="Smart.Attribute.TotalNANDReadPlaneCountLow" xml:space="preserve">
+    <value>จำนวนระนาบการอ่าน NAND ทั้งหมด (ต่ำ 4 ไบต์)</value>
+  </data>
+  <data name="Smart.Attribute.TotalNumberCorrectedBits" xml:space="preserve">
+    <value>จำนวนบิตที่แก้ไขทั้งหมด</value>
+  </data>
+  <data name="Smart.Attribute.TotalReadFailures" xml:space="preserve">
+    <value>ความล้มเหลวในการอ่านทั้งหมด (ไม่สามารถแก้ไขได้)</value>
+  </data>
+  <data name="Smart.Attribute.TotalRefreshISPCount" xml:space="preserve">
+    <value>จำนวน ISP รีเฟรชทั้งหมด</value>
+  </data>
+  <data name="Smart.Attribute.TotalTimeThermalManagementTemperature1" xml:space="preserve">
+    <value>เวลาทั้งหมดสำหรับการจัดการความร้อนอุณหภูมิ 1</value>
+  </data>
+  <data name="Smart.Attribute.TotalTimeThermalManagementTemperature2" xml:space="preserve">
+    <value>เวลาทั้งหมดสำหรับการจัดการความร้อนอุณหภูมิ 2</value>
+  </data>
+  <data name="Smart.Attribute.TotalUncorrectableNANDReads" xml:space="preserve">
+    <value>การอ่าน NAND ที่ไม่สามารถแก้ไขได้ทั้งหมด</value>
+  </data>
+  <data name="Smart.Attribute.UnalignedAccessCount" xml:space="preserve">
+    <value>จำนวนการเข้าถึงที่ไม่ได้จัดแนว</value>
+  </data>
+  <data name="Smart.Attribute.UncorrectableErrors" xml:space="preserve">
+    <value>รายงานข้อผิดพลาดที่ไม่สามารถแก้ไขได้</value>
+  </data>
+  <data name="Smart.Attribute.UncorrectableSectorCount" xml:space="preserve">
+    <value>จำนวนเซกเตอร์ที่ไม่สามารถแก้ไขได้</value>
+  </data>
+  <data name="Smart.Attribute.UncorrectableSoftReadErrorRate" xml:space="preserve">
+    <value>อัตราข้อผิดพลาดในการอ่านแบบซอฟต์ที่ไม่สามารถแก้ไขได้</value>
+  </data>
+  <data name="Smart.Attribute.UnexpectedPowerLoss" xml:space="preserve">
+    <value>การสูญเสียพลังงานที่ไม่คาดคิด</value>
+  </data>
+  <data name="Smart.Attribute.UnsafeShutdownCount" xml:space="preserve">
+    <value>การปิดระบบที่ไม่ปลอดภัย</value>
+  </data>
+  <data name="Smart.Attribute.UnusedReservedBlockCount" xml:space="preserve">
+    <value>จำนวนบล็อกที่สงวนไว้ไม่ได้ใช้ (ทั้งหมด)</value>
+  </data>
+  <data name="Smart.Attribute.UnusedSpareNANDBlocks" xml:space="preserve">
+    <value>บล็อก NAND สำรองที่ไม่ได้ใช้</value>
+  </data>
+  <data name="Smart.Attribute.UsedReservedBlockCount" xml:space="preserve">
+    <value>จำนวนบล็อกที่สงวนไว้ที่ใช้แล้ว (ชิป)</value>
+  </data>
+  <data name="Smart.Attribute.UsedReservedBlockCountWorstCase" xml:space="preserve">
+    <value>จำนวนบล็อกที่สงวนไว้ที่ใช้แล้ว (กรณีที่แย่ที่สุด)</value>
+  </data>
+  <data name="Smart.Attribute.UsedReservedBlockCountWorstDie" xml:space="preserve">
+    <value>ใช้จำนวนบล็อกที่สงวนไว้ Die แย่ที่สุด</value>
+  </data>
+  <data name="Smart.Attribute.UserCapacity" xml:space="preserve">
+    <value>ความจุของผู้ใช้</value>
+  </data>
+  <data name="Smart.Attribute.VendorUnique" xml:space="preserve">
+    <value>ผู้ขายไม่ซ้ำกัน</value>
+  </data>
+  <data name="Smart.Attribute.VibrationDuringWrite" xml:space="preserve">
+    <value>การสั่นสะเทือนระหว่างการเขียน</value>
+  </data>
+  <data name="Smart.Attribute.WarningCompositeTemperatureTime" xml:space="preserve">
+    <value>คำเตือนเวลาอุณหภูมิคอมโพสิต</value>
+  </data>
+  <data name="Smart.Attribute.WearLevelingCount" xml:space="preserve">
+    <value>การนับระดับการสึกหรอ</value>
+  </data>
+  <data name="Smart.Attribute.WearRangeDelta" xml:space="preserve">
+    <value>สวมช่วงเดลต้า</value>
+  </data>
+  <data name="Smart.Attribute.WriteAmplificationFactor" xml:space="preserve">
+    <value>เขียนปัจจัยการขยาย</value>
+  </data>
+  <data name="Smart.Attribute.WriteAmplificationMultipliedBy100" xml:space="preserve">
+    <value>เขียนการขยายคูณด้วย 100</value>
+  </data>
+  <data name="Smart.Attribute.WriteErrorRate" xml:space="preserve">
+    <value>เขียนอัตราข้อผิดพลาด</value>
+  </data>
+  <data name="Smart.Attribute.WriteHead" xml:space="preserve">
+    <value>เขียนหัว</value>
+  </data>
+  <data name="Smart.Attribute.WriteProtectProgress" xml:space="preserve">
+    <value>เขียนความคืบหน้าการป้องกัน</value>
+  </data>
+  <data name="Smart.Attribute.WriteThrottlingActivationFlag" xml:space="preserve">
+    <value>เขียนแฟล็กการเปิดใช้งานการควบคุมปริมาณ</value>
+  </data>
+  <data name="HealthStatus.Reason.NvmeAvailableSpareBelowThreshold" xml:space="preserve">
+    <value>อะไหล่ที่มีอยู่ต่ำกว่าเกณฑ์ ({0}% &lt; {1}%)</value>
+  </data>
+  <data name="HealthStatus.Reason.NvmeTemperatureError" xml:space="preserve">
+    <value>มีรายงานข้อผิดพลาดเกี่ยวกับอุณหภูมิ (ร้อนเกินไปหรือเย็นเกินไป)</value>
+  </data>
+  <data name="HealthStatus.Reason.NvmeSubsystemReliabilityDegraded" xml:space="preserve">
+    <value>ความน่าเชื่อถือของระบบย่อย NVM ลดลง</value>
+  </data>
+  <data name="HealthStatus.Reason.NvmeReadOnlyMode" xml:space="preserve">
+    <value>สื่อถูกวางไว้ในโหมดอ่านอย่างเดียว</value>
+  </data>
+  <data name="HealthStatus.Reason.NvmeVolatileMemoryBackupFailed" xml:space="preserve">
+    <value>อุปกรณ์สำรองข้อมูลหน่วยความจำชั่วคราวล้มเหลว</value>
+  </data>
+  <data name="HealthStatus.Reason.NvmePersistentMemoryReadOnly" xml:space="preserve">
+    <value>ขอบเขตหน่วยความจำถาวรกลายเป็นแบบอ่านอย่างเดียว</value>
+  </data>
+  <data name="HealthStatus.Reason.NvmeAvailableSpareAtThreshold" xml:space="preserve">
+    <value>อะไหล่ที่มีอยู่ถึงเกณฑ์ ({0}% = {1}%)</value>
+  </data>
+  <data name="HealthStatus.Reason.AttributeBelowThreshold" xml:space="preserve">
+    <value>คุณลักษณะ {0} ({1}) ต่ำกว่าเกณฑ์ ({2} &lt; {3})</value>
+  </data>
+  <data name="HealthStatus.Reason.AttributeRawValueNonZero" xml:space="preserve">
+    <value>คุณลักษณะ {0} ({1}) รายงานค่าดิบที่ไม่เป็นศูนย์: {2}</value>
+  </data>
+  <data name="HealthStatus.Reason.RemainingLifeLow" xml:space="preserve">
+    <value>อายุที่เหลืออยู่ต่ำ: {0}%</value>
+  </data>
+  <data name="HealthStatus.Reason.RemainingLifeVeryLow" xml:space="preserve">
+    <value>อายุที่เหลืออยู่ต่ำมาก: {0}%</value>
+  </data>
+  <data name="HealthStatus.Reason.RemainingLifeCritical" xml:space="preserve">
+    <value>อายุที่เหลืออยู่อยู่ในระดับวิกฤต: {0}%</value>
+  </data>
+  <data name="StorageSpaces.PoolModel" xml:space="preserve">
+    <value>พูลพื้นที่เก็บข้อมูล</value>
+  </data>
+  <data name="StorageSpaces.SpaceModel" xml:space="preserve">
+    <value>พื้นที่จัดเก็บข้อมูล</value>
+  </data>
+  <data name="StorageSpaces.PoolID" xml:space="preserve">
+    <value>รหัสพูล</value>
+  </data>
+  <data name="StorageSpaces.SpaceID" xml:space="preserve">
+    <value>รหัสพื้นที่เก็บข้อมูล</value>
+  </data>
+  <data name="StorageSpaces.Description" xml:space="preserve">
+    <value>คำอธิบาย</value>
+  </data>
+  <data name="StorageSpaces.PoolHealth" xml:space="preserve">
+    <value>สถานะพูล</value>
+  </data>
+  <data name="StorageSpaces.SpaceHealth" xml:space="preserve">
+    <value>สถานะพื้นที่เก็บข้อมูล</value>
+  </data>
+  <data name="StorageSpaces.PhysicalCapacity" xml:space="preserve">
+    <value>ความจุจริง</value>
+  </data>
+  <data name="StorageSpaces.AllocatedCapacity" xml:space="preserve">
+    <value>ความจุที่จัดสรร</value>
+  </data>
+  <data name="StorageSpaces.UnallocatedCapacity" xml:space="preserve">
+    <value>ความจุที่ยังไม่จัดสรร</value>
+  </data>
+  <data name="StorageSpaces.MemberID" xml:space="preserve">
+    <value>รหัสสมาชิก</value>
+  </data>
+  <data name="StorageSpaces.ReportedMemberIDs" xml:space="preserve">
+    <value>รหัสสมาชิกที่รายงาน</value>
+  </data>
+  <data name="StorageSpaces.DetectedMemberDisks" xml:space="preserve">
+    <value>ดิสก์สมาชิกที่ตรวจพบ</value>
+  </data>
+  <data name="StorageSpaces.VirtualCapacity" xml:space="preserve">
+    <value>ความจุเสมือน</value>
+  </data>
+  <data name="StorageSpaces.ProvisionedVirtualCapacity" xml:space="preserve">
+    <value>ความจุเสมือนที่จัดเตรียม</value>
+  </data>
+  <data name="StorageSpaces.PoolFootprint" xml:space="preserve">
+    <value>พื้นที่ที่ใช้ในพูล</value>
+  </data>
+  <data name="StorageSpaces.MountedVolumeCapacity" xml:space="preserve">
+    <value>ความจุของโวลุ่มที่เมานต์</value>
+  </data>
+  <data name="StorageSpaces.MountedVolumeUsed" xml:space="preserve">
+    <value>พื้นที่ที่ใช้ในโวลุ่มที่เมานต์</value>
+  </data>
+  <data name="StorageSpaces.MountedVolumeFree" xml:space="preserve">
+    <value>พื้นที่ว่างในโวลุ่มที่เมานต์</value>
+  </data>
+  <data name="StorageSpaces.OperationalStatus" xml:space="preserve">
+    <value>สถานะการทำงาน</value>
+  </data>
+  <data name="StorageSpaces.OperationalStatuses" xml:space="preserve">
+    <value>สถานะการทำงานทั้งหมด</value>
+  </data>
+  <data name="StorageSpaces.RepairProcessedBytes" xml:space="preserve">
+    <value>ไบต์ที่ประมวลผลในการซ่อมแซม</value>
+  </data>
+  <data name="StorageSpaces.RepairTotalBytes" xml:space="preserve">
+    <value>ไบต์ทั้งหมดในการซ่อมแซม</value>
+  </data>
+  <data name="StorageSpaces.RepairProgress" xml:space="preserve">
+    <value>ความคืบหน้าการซ่อมแซม</value>
+  </data>
+  <data name="StorageSpaces.HealthHealthy" xml:space="preserve">
+    <value>ปกติ</value>
+  </data>
+  <data name="StorageSpaces.HealthWarning" xml:space="preserve">
+    <value>คำเตือน</value>
+  </data>
+  <data name="StorageSpaces.HealthUnhealthy" xml:space="preserve">
+    <value>ผิดปกติ</value>
+  </data>
+  <data name="StorageSpaces.HealthUnknown" xml:space="preserve">
+    <value>ไม่ทราบ</value>
+  </data>
+  <data name="StorageSpaces.OperationalOK" xml:space="preserve">
+    <value>ปกติ</value>
+  </data>
+  <data name="StorageSpaces.OperationalInService" xml:space="preserve">
+    <value>กำลังบำรุงรักษา</value>
+  </data>
+  <data name="StorageSpaces.OperationalIncomplete" xml:space="preserve">
+    <value>ไม่สมบูรณ์</value>
+  </data>
+  <data name="StorageSpaces.OperationalDegraded" xml:space="preserve">
+    <value>ประสิทธิภาพลดลง</value>
+  </data>
+  <data name="StorageSpaces.OperationalDetached" xml:space="preserve">
+    <value>ถูกถอดออก</value>
+  </data>
+  <data name="StorageSpaces.OperationalUnknown" xml:space="preserve">
+    <value>ไม่ทราบ</value>
+  </data>
+</root>

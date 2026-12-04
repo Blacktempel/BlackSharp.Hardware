@@ -1,0 +1,186 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CategoryBase" xml:space="preserve">
+    <value>Căn cứ</value>
+  </data>
+  <data name="CategoryConnector" xml:space="preserve">
+    <value>Đầu nối</value>
+  </data>
+  <data name="CategoryExtended" xml:space="preserve">
+    <value>mở rộng</value>
+  </data>
+  <data name="BaseModuleTypeSection" xml:space="preserve">
+    <value>Phần loại mô-đun cơ sở</value>
+  </data>
+  <data name="CommonModuleParameters" xml:space="preserve">
+    <value>Thông số mô-đun chung</value>
+  </data>
+  <data name="ConnectorToSDRAMBitMapping" xml:space="preserve">
+    <value>Trình kết nối với ánh xạ bit SDRAM</value>
+  </data>
+  <data name="CRC" xml:space="preserve">
+    <value>CRC</value>
+  </data>
+  <data name="CRCForBaseConfigurationSection" xml:space="preserve">
+    <value>CRC cho phần cấu hình cơ sở</value>
+  </data>
+  <data name="CRCForSPDBytes0To509" xml:space="preserve">
+    <value>CRC cho byte SPD 0~509</value>
+  </data>
+  <data name="DRAMDeviceType" xml:space="preserve">
+    <value>Loại thiết bị DRAM</value>
+  </data>
+  <data name="DRAMManufacturerID" xml:space="preserve">
+    <value>ID nhà sản xuất DRAM</value>
+  </data>
+  <data name="ExtendedFunctionParameterBlock" xml:space="preserve">
+    <value>Khối tham số chức năng mở rộng</value>
+  </data>
+  <data name="ExtendedModuleType" xml:space="preserve">
+    <value>Loại mô-đun mở rộng</value>
+  </data>
+  <data name="FineTimebaseDividendDivisor" xml:space="preserve">
+    <value>Cổ tức / Số chia theo cơ sở thời gian tốt</value>
+  </data>
+  <data name="FineTimingOffsets" xml:space="preserve">
+    <value>Độ lệch thời gian tốt</value>
+  </data>
+  <data name="FirstSDRAMAddressing" xml:space="preserve">
+    <value>Địa chỉ SDRAM đầu tiên</value>
+  </data>
+  <data name="FirstSDRAMBankGroupsAndBanksPerBankGroup" xml:space="preserve">
+    <value>Nhóm ngân hàng SDRAM đầu tiên và ngân hàng trên mỗi nhóm ngân hàng</value>
+  </data>
+  <data name="FirstSDRAMDensityAndPackage" xml:space="preserve">
+    <value>Mật độ và gói SDRAM đầu tiên</value>
+  </data>
+  <data name="FirstSDRAMIOWidth" xml:space="preserve">
+    <value>Độ rộng I/O SDRAM đầu tiên</value>
+  </data>
+  <data name="KeyByteHostBusCommandProtocolType" xml:space="preserve">
+    <value>Byte chính / Loại giao thức lệnh bus máy chủ</value>
+  </data>
+  <data name="KeyByteModuleType" xml:space="preserve">
+    <value>Byte khóa / Loại mô-đun</value>
+  </data>
+  <data name="MediumTimebaseDividend" xml:space="preserve">
+    <value>Cổ tức theo thời gian trung bình</value>
+  </data>
+  <data name="MediumTimebaseDivisor" xml:space="preserve">
+    <value>Bộ chia cơ sở thời gian trung bình</value>
+  </data>
+  <data name="ModuleManufacturerID" xml:space="preserve">
+    <value>ID nhà sản xuất mô-đun</value>
+  </data>
+  <data name="ModuleNominalVoltage" xml:space="preserve">
+    <value>Mô-đun điện áp danh định</value>
+  </data>
+  <data name="ModuleThermalSensor" xml:space="preserve">
+    <value>Cảm biến nhiệt mô-đun</value>
+  </data>
+  <data name="ModuleTypeSpecificSection" xml:space="preserve">
+    <value>Phần cụ thể của loại mô-đun</value>
+  </data>
+  <data name="NumberOfBytesInSPDDeviceAndBetaLevel" xml:space="preserve">
+    <value>Số byte trong thiết bị SPD và cấp độ Beta</value>
+  </data>
+  <data name="NumberOfSPDBytesUsedAndSPDDeviceSize" xml:space="preserve">
+    <value>Số byte SPD được sử dụng / Kích thước thiết bị SPD</value>
+  </data>
+  <data name="NumberOfSPDBytesWrittenDeviceSizeAndCRCCoverage" xml:space="preserve">
+    <value>Số byte SPD được ghi/Kích thước thiết bị SPD/Phạm vi phủ sóng CRC</value>
+  </data>
+  <data name="OtherSDRAMOptionalFeatures" xml:space="preserve">
+    <value>Các tính năng tùy chọn SDRAM khác</value>
+  </data>
+  <data name="RefreshManagementAndAdaptiveRefreshManagement" xml:space="preserve">
+    <value>Quản lý làm mới và Quản lý làm mới thích ứng</value>
+  </data>
+  <data name="SDRAMActivationCountingFaultHandlingAndTemperatureSense" xml:space="preserve">
+    <value>Đếm kích hoạt SDRAM, xử lý lỗi và cảm biến nhiệt độ</value>
+  </data>
+  <data name="SDRAMAddressing" xml:space="preserve">
+    <value>Địa chỉ SDRAM</value>
+  </data>
+  <data name="SDRAMBL32AndPostPackageRepair" xml:space="preserve">
+    <value>SDRAM BL32 và sửa chữa gói sau</value>
+  </data>
+  <data name="SDRAMDensityAndBanks" xml:space="preserve">
+    <value>Mật độ và ngân hàng SDRAM</value>
+  </data>
+  <data name="SDRAMDeviceType" xml:space="preserve">
+    <value>Loại thiết bị SDRAM</value>
+  </data>
+  <data name="SDRAMDutyCycleAdjusterAndPartialArraySelfRefresh" xml:space="preserve">
+    <value>Bộ điều chỉnh chu kỳ nhiệm vụ SDRAM và tự làm mới mảng một phần</value>
+  </data>
+  <data name="SDRAMMaximumActivateCount" xml:space="preserve">
+    <value>Giá trị số lượng kích hoạt tối đa (MAC) SDRAM</value>
+  </data>
+  <data name="SDRAMNominalVoltageVDD" xml:space="preserve">
+    <value>Điện áp danh định SDRAM, VDD</value>
+  </data>
+  <data name="SDRAMNominalVoltageVDDQ" xml:space="preserve">
+    <value>Điện áp danh định SDRAM, VDDQ</value>
+  </data>
+  <data name="SDRAMNominalVoltageVPP" xml:space="preserve">
+    <value>Điện áp danh định SDRAM, VPP</value>
+  </data>
+  <data name="SDRAMOptionalFeatures" xml:space="preserve">
+    <value>Các tính năng tùy chọn của SDRAM</value>
+  </data>
+  <data name="SDRAMPackageType" xml:space="preserve">
+    <value>Loại gói SDRAM</value>
+  </data>
+  <data name="SDRAMThermalAndRefreshOptions" xml:space="preserve">
+    <value>Tùy chọn nhiệt và làm mới SDRAM</value>
+  </data>
+  <data name="SDRAMTiming" xml:space="preserve">
+    <value>Thời gian SDRAM</value>
+  </data>
+  <data name="SecondSDRAMAddressing" xml:space="preserve">
+    <value>Địa chỉ SDRAM thứ hai</value>
+  </data>
+  <data name="SecondSDRAMBankGroupsAndBanksPerBankGroup" xml:space="preserve">
+    <value>Nhóm ngân hàng SDRAM thứ hai và ngân hàng trên mỗi nhóm ngân hàng</value>
+  </data>
+  <data name="SecondSDRAMDensityAndPackage" xml:space="preserve">
+    <value>Mật độ và gói SDRAM thứ hai</value>
+  </data>
+  <data name="SecondSDRAMIOWidth" xml:space="preserve">
+    <value>Độ rộng I/O SDRAM thứ hai</value>
+  </data>
+  <data name="SecondarySDRAMPackageType" xml:space="preserve">
+    <value>Loại gói SDRAM phụ</value>
+  </data>
+  <data name="SecondaryTimingParameters" xml:space="preserve">
+    <value>Thông số thời gian phụ</value>
+  </data>
+  <data name="SPDRevisionForBaseConfigurationParameters" xml:space="preserve">
+    <value>Bản sửa đổi SPD cho các thông số cấu hình cơ sở</value>
+  </data>
+  <data name="SPDRevisionForStandardModuleParameters" xml:space="preserve">
+    <value>Bản sửa đổi SPD cho các thông số mô-đun tiêu chuẩn</value>
+  </data>
+  <data name="StandardModuleParameters" xml:space="preserve">
+    <value>Thông số mô-đun tiêu chuẩn</value>
+  </data>
+  <data name="Timebases" xml:space="preserve">
+    <value>Cơ sở thời gian</value>
+  </data>
+  <data name="TRASminAndTRCmin" xml:space="preserve">
+    <value>tRASmin và tRCmin</value>
+  </data>
+</root>

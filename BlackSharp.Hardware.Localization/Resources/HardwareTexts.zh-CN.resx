@@ -1,0 +1,471 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Battery" xml:space="preserve">
+    <value>电池</value>
+  </data>
+  <data name="BatteryTag" xml:space="preserve">
+    <value>电池标签</value>
+  </data>
+  <data name="BooleanFalse" xml:space="preserve">
+    <value>否</value>
+  </data>
+  <data name="BooleanTrue" xml:space="preserve">
+    <value>是的</value>
+  </data>
+  <data name="Capabilities" xml:space="preserve">
+    <value>能力</value>
+  </data>
+  <data name="Chemistry" xml:space="preserve">
+    <value>化学</value>
+  </data>
+  <data name="ChemistryAlkalineManganese" xml:space="preserve">
+    <value>可充电碱锰电池</value>
+  </data>
+  <data name="ChemistryLeadAcid" xml:space="preserve">
+    <value>铅酸</value>
+  </data>
+  <data name="ChemistryLithiumIon" xml:space="preserve">
+    <value>锂离子</value>
+  </data>
+  <data name="ChemistryNickelCadmium" xml:space="preserve">
+    <value>镍镉</value>
+  </data>
+  <data name="ChemistryNickelMetalHydride" xml:space="preserve">
+    <value>镍氢</value>
+  </data>
+  <data name="ChemistryNickelZinc" xml:space="preserve">
+    <value>镍锌</value>
+  </data>
+  <data name="CycleCount" xml:space="preserve">
+    <value>循环计数</value>
+  </data>
+  <data name="IsRechargeable" xml:space="preserve">
+    <value>可充电</value>
+  </data>
+  <data name="None" xml:space="preserve">
+    <value>无</value>
+  </data>
+  <data name="RelativeCapacity" xml:space="preserve">
+    <value>相对容量</value>
+  </data>
+  <data name="ShortTerm" xml:space="preserve">
+    <value>短期</value>
+  </data>
+  <data name="SystemBattery" xml:space="preserve">
+    <value>系统电池</value>
+  </data>
+  <data name="UniqueID" xml:space="preserve">
+    <value>唯一ID</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>未知</value>
+  </data>
+  <data name="BaseCRC" xml:space="preserve">
+    <value>基本CRC</value>
+  </data>
+  <data name="Capacity" xml:space="preserve">
+    <value>容量</value>
+  </data>
+  <data name="CASLatenciesSupported" xml:space="preserve">
+    <value>支持的 CAS 延迟</value>
+  </data>
+  <data name="DRAMManufacturer" xml:space="preserve">
+    <value>内存制造商</value>
+  </data>
+  <data name="DRAMStepping" xml:space="preserve">
+    <value>DRAM步进</value>
+  </data>
+  <data name="FineGranularityRefreshRecoveryTime3DSDifferentLogicalRank" xml:space="preserve">
+    <value>细粒度刷新恢复时间（3DS，不同逻辑等级）</value>
+  </data>
+  <data name="FineTimeBase" xml:space="preserve">
+    <value>精细时基</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>一般</value>
+  </data>
+  <data name="HasThermalSensor" xml:space="preserve">
+    <value>有热传感器</value>
+  </data>
+  <data name="Manufacturing" xml:space="preserve">
+    <value>制造</value>
+  </data>
+  <data name="MaximumCycleTime" xml:space="preserve">
+    <value>最大循环时间</value>
+  </data>
+  <data name="MediumTimeBase" xml:space="preserve">
+    <value>中等时基</value>
+  </data>
+  <data name="MemoryType" xml:space="preserve">
+    <value>内存类型</value>
+  </data>
+  <data name="MinimumActivateToActivateDelayDifferentBankGroup" xml:space="preserve">
+    <value>最短激活到激活延迟（不同银行集团）</value>
+  </data>
+  <data name="MinimumActivateToActivateDelaySameBankGroup" xml:space="preserve">
+    <value>最小激活到激活延迟（同一银行组）</value>
+  </data>
+  <data name="MinimumActivateToActivateDelayTime" xml:space="preserve">
+    <value>最短激活到激活延迟时间</value>
+  </data>
+  <data name="MinimumActiveToActiveRefreshDelayTime" xml:space="preserve">
+    <value>最小主动到主动刷新延迟时间</value>
+  </data>
+  <data name="MinimumActiveToPrechargeDelayTime" xml:space="preserve">
+    <value>最短激活到预充电延迟时间</value>
+  </data>
+  <data name="MinimumCASLatencyTime" xml:space="preserve">
+    <value>最短 CAS 延迟时间</value>
+  </data>
+  <data name="MinimumCASToCASDelaySameBankGroup" xml:space="preserve">
+    <value>最小 CAS 到 CAS 延迟（同一银行集团）</value>
+  </data>
+  <data name="MinimumCycleTime" xml:space="preserve">
+    <value>最短周期时间</value>
+  </data>
+  <data name="MinimumFourActivateWindowTime" xml:space="preserve">
+    <value>最小四次激活窗口时间</value>
+  </data>
+  <data name="MinimumRASToCASDelayTime" xml:space="preserve">
+    <value>RAS 到 CAS 的最小延迟时间</value>
+  </data>
+  <data name="MinimumReadToPrechargeTime" xml:space="preserve">
+    <value>最短读取到预充电时间</value>
+  </data>
+  <data name="MinimumRefreshRecoveryDelayTime" xml:space="preserve">
+    <value>最小刷新恢复延迟时间</value>
+  </data>
+  <data name="MinimumRefreshRecoveryDelayTime1" xml:space="preserve">
+    <value>最短刷新恢复延迟时间 1</value>
+  </data>
+  <data name="MinimumRefreshRecoveryDelayTime2" xml:space="preserve">
+    <value>最短刷新恢复延迟时间2</value>
+  </data>
+  <data name="MinimumRefreshRecoveryDelayTime4" xml:space="preserve">
+    <value>最短刷新恢复延迟时间 4</value>
+  </data>
+  <data name="MinimumRowPrechargeDelayTime" xml:space="preserve">
+    <value>最小行预充电延迟时间</value>
+  </data>
+  <data name="MinimumWriteRecoveryTime" xml:space="preserve">
+    <value>最短写入恢复时间</value>
+  </data>
+  <data name="MinimumWriteToReadTime" xml:space="preserve">
+    <value>最短写入到读取时间</value>
+  </data>
+  <data name="MinimumWriteToReadTimeDifferentBankGroup" xml:space="preserve">
+    <value>最短写入到读取时间（不同 Bank 组）</value>
+  </data>
+  <data name="MinimumWriteToReadTimeSameBankGroup" xml:space="preserve">
+    <value>最短写入到读取时间（同一组组）</value>
+  </data>
+  <data name="Module" xml:space="preserve">
+    <value>模块</value>
+  </data>
+  <data name="ModuleManufacturer" xml:space="preserve">
+    <value>模组制造商</value>
+  </data>
+  <data name="ModuleManufacturingDate" xml:space="preserve">
+    <value>模块制造日期</value>
+  </data>
+  <data name="ModuleManufacturingLocation" xml:space="preserve">
+    <value>模块制造地点</value>
+  </data>
+  <data name="ModuleMemoryBusWidth" xml:space="preserve">
+    <value>模块内存总线宽度</value>
+  </data>
+  <data name="ModuleOrganization" xml:space="preserve">
+    <value>模块组织</value>
+  </data>
+  <data name="ModulePartNumber" xml:space="preserve">
+    <value>模块部件号</value>
+  </data>
+  <data name="ModuleRevisionCode" xml:space="preserve">
+    <value>模块修订代码</value>
+  </data>
+  <data name="ModuleSerialNumber" xml:space="preserve">
+    <value>模块序列号</value>
+  </data>
+  <data name="ModuleType" xml:space="preserve">
+    <value>模块类型</value>
+  </data>
+  <data name="NominalVoltage" xml:space="preserve">
+    <value>标称电压</value>
+  </data>
+  <data name="NormalRefreshRecoveryTime3DSDifferentLogicalRank" xml:space="preserve">
+    <value>正常刷新恢复时间（3DS，不同逻辑等级）</value>
+  </data>
+  <data name="Profile" xml:space="preserve">
+    <value>公司简介</value>
+  </data>
+  <data name="Profiles" xml:space="preserve">
+    <value>型材</value>
+  </data>
+  <data name="ProfileVoltages" xml:space="preserve">
+    <value>配置文件电压</value>
+  </data>
+  <data name="SameBankRefreshRecoveryTime" xml:space="preserve">
+    <value>同银行刷新恢复时间</value>
+  </data>
+  <data name="SameBankRefreshRecoveryTime3DSDifferentLogicalRank" xml:space="preserve">
+    <value>同银行刷新恢复时间（3DS，不同逻辑等级）</value>
+  </data>
+  <data name="SPD" xml:space="preserve">
+    <value>SPD</value>
+  </data>
+  <data name="SPDLength" xml:space="preserve">
+    <value>浪涌保护器长度</value>
+  </data>
+  <data name="SPDMemoryType" xml:space="preserve">
+    <value>SPD内存类型</value>
+  </data>
+  <data name="SPDRevision" xml:space="preserve">
+    <value>SPD 修订</value>
+  </data>
+  <data name="Timings" xml:space="preserve">
+    <value>时间安排</value>
+  </data>
+  <data name="Voltage" xml:space="preserve">
+    <value>电压</value>
+  </data>
+  <data name="Voltages" xml:space="preserve">
+    <value>电压</value>
+  </data>
+  <data name="Endurant" xml:space="preserve">
+    <value>耐力型</value>
+  </data>
+  <data name="MemoryController" xml:space="preserve">
+    <value>内存控制器</value>
+  </data>
+  <data name="Nominal" xml:space="preserve">
+    <value>标称</value>
+  </data>
+  <data name="Operable" xml:space="preserve">
+    <value>可操作</value>
+  </data>
+  <data name="PMICCount" xml:space="preserve">
+    <value>PMIC 数量</value>
+  </data>
+  <data name="PMICVoltageStepSize" xml:space="preserve">
+    <value>PMIC 电压步长</value>
+  </data>
+  <data name="Present" xml:space="preserve">
+    <value>现在</value>
+  </data>
+  <data name="ProfileFlags" xml:space="preserve">
+    <value>配置文件标志</value>
+  </data>
+  <data name="SPDByte" xml:space="preserve">
+    <value>防雷字节</value>
+  </data>
+  <data name="TimingFlags" xml:space="preserve">
+    <value>计时标志</value>
+  </data>
+  <data name="VoltageRegulator" xml:space="preserve">
+    <value>电压调节器</value>
+  </data>
+  <data name="ASCIISignature" xml:space="preserve">
+    <value>ASCII 签名</value>
+  </data>
+  <data name="CriticalTemperature" xml:space="preserve">
+    <value>临界温度</value>
+  </data>
+  <data name="FirmwareVersion" xml:space="preserve">
+    <value>固件版本</value>
+  </data>
+  <data name="Interface" xml:space="preserve">
+    <value>接口</value>
+  </data>
+  <data name="SerialNumber" xml:space="preserve">
+    <value>序列号</value>
+  </data>
+  <data name="WarningTemperature" xml:space="preserve">
+    <value>警告温度</value>
+  </data>
+  <data name="BaseboardCount" xml:space="preserve">
+    <value>底板数量</value>
+  </data>
+  <data name="DMIRevision" xml:space="preserve">
+    <value>DMI 修订版</value>
+  </data>
+  <data name="Fields" xml:space="preserve">
+    <value>领域</value>
+  </data>
+  <data name="Handle" xml:space="preserve">
+    <value>手柄</value>
+  </data>
+  <data name="Length" xml:space="preserve">
+    <value>长度</value>
+  </data>
+  <data name="SMBIOS" xml:space="preserve">
+    <value>SMBIOS</value>
+  </data>
+  <data name="Structure" xml:space="preserve">
+    <value>结构</value>
+  </data>
+  <data name="StructureCount" xml:space="preserve">
+    <value>结构计数</value>
+  </data>
+  <data name="StructureType" xml:space="preserve">
+    <value>结构类型</value>
+  </data>
+  <data name="TableLength" xml:space="preserve">
+    <value>工作台长度</value>
+  </data>
+  <data name="Type" xml:space="preserve">
+    <value>类型</value>
+  </data>
+  <data name="Used20CallingMethod" xml:space="preserve">
+    <value>采用2.0调用方式</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>版本</value>
+  </data>
+  <data name="Strings" xml:space="preserve">
+    <value>弦乐</value>
+  </data>
+  <data name="GenericSuperIO" xml:space="preserve">
+    <value>通用SuperIO</value>
+  </data>
+  <data name="Bad" xml:space="preserve">
+    <value>不好</value>
+  </data>
+  <data name="Caution" xml:space="preserve">
+    <value>注意事项</value>
+  </data>
+  <data name="DriveLetter" xml:space="preserve">
+    <value>驱动器盘符</value>
+  </data>
+  <data name="FreeSpace" xml:space="preserve">
+    <value>自由空间</value>
+  </data>
+  <data name="Good" xml:space="preserve">
+    <value>好</value>
+  </data>
+  <data name="HealthDetails" xml:space="preserve">
+    <value>健康详情</value>
+  </data>
+  <data name="HealthStatus" xml:space="preserve">
+    <value>健康状况</value>
+  </data>
+  <data name="Partition" xml:space="preserve">
+    <value>分区</value>
+  </data>
+  <data name="Partitions" xml:space="preserve">
+    <value>分区</value>
+  </data>
+  <data name="PowerOnTime" xml:space="preserve">
+    <value>开机时间</value>
+  </data>
+  <data name="SmartAttributes" xml:space="preserve">
+    <value>智能属性</value>
+  </data>
+  <data name="Warning" xml:space="preserve">
+    <value>警告</value>
+  </data>
+  <data name="PacketUnit" xml:space="preserve">
+    <value>数据包</value>
+  </data>
+  <data name="LaneUnit" xml:space="preserve">
+    <value>通道</value>
+  </data>
+  <data name="RatioUnit" xml:space="preserve">
+    <value>比率</value>
+  </data>
+  <data name="BooleanUnit" xml:space="preserve">
+    <value>是/否</value>
+  </data>
+  <data name="FanControlWritesUnavailable" xml:space="preserve">
+    <value>对此设备的风扇控制支持尚处于实验阶段，因此写入不可用。</value>
+  </data>
+  <data name="FanControlWritesLimited" xml:space="preserve">
+    <value>对此设备的风扇控制支持尚处于实验阶段。仅可使用此处显示的受支持操作。</value>
+  </data>
+  <data name="DellGlobalFanControlSafetyNote" xml:space="preserve">
+    <value>手动模式会禁用 BIOS 对所有风扇的调节。其他检测到的风扇最初会被设为最高转速。自动模式会恢复 BIOS 对所有风扇的调节。</value>
+  </data>
+  <data name="SharedFanControlCommand" xml:space="preserve">
+    <value>此通道与另一个风扇通道共享固件命令。</value>
+  </data>
+  <data name="FanControlWritesDisabledByOptions" xml:space="preserve">
+    <value>设置中已禁用风扇控制写入。</value>
+  </data>
+  <data name="FanCurveWritesDisabledByOptions" xml:space="preserve">
+    <value>设置中已禁用风扇曲线写入。</value>
+  </data>
+  <data name="FanControlConfigurationWritesDisabledByOptions" xml:space="preserve">
+    <value>设置中已禁用风扇控制配置写入。</value>
+  </data>
+  <data name="UsageValidation" xml:space="preserve">
+    <value>驱动器使用情况检查</value>
+  </data>
+  <data name="UsageValidationBaseline" xml:space="preserve">
+    <value>基准运行小时数</value>
+  </data>
+  <data name="UsageValidationDiscrepancy" xml:space="preserve">
+    <value>驱动器日志报告的运行小时数高于标准计数器。</value>
+  </data>
+  <data name="UsageValidationNoDiscrepancy" xml:space="preserve">
+    <value>未检测到差异</value>
+  </data>
+  <data name="UsageValidationFarm" xml:space="preserve">
+    <value>Seagate FARM 运行小时数</value>
+  </data>
+  <data name="UsageValidationStatistics" xml:space="preserve">
+    <value>ATA Device Statistics 运行小时数</value>
+  </data>
+  <data name="UsageValidationUnavailable" xml:space="preserve">
+    <value>数据不足，无法比较</value>
+  </data>
+  <data name="AuthenticityControllerVendor" xml:space="preserve">
+    <value>PCI 控制器厂商 ID</value>
+  </data>
+  <data name="AuthenticityExpectedControllerVendor" xml:space="preserve">
+    <value>预期的 PCI 厂商 ID</value>
+  </data>
+  <data name="AuthenticityFarmFirmware" xml:space="preserve">
+    <value>FARM 固件</value>
+  </data>
+  <data name="AuthenticityFarmSerial" xml:space="preserve">
+    <value>FARM 序列号</value>
+  </data>
+  <data name="AuthenticityReportedFirmware" xml:space="preserve">
+    <value>报告的固件</value>
+  </data>
+  <data name="AuthenticityReportedSerial" xml:space="preserve">
+    <value>报告的序列号</value>
+  </data>
+  <data name="AuthenticityValidation" xml:space="preserve">
+    <value>驱动器真伪</value>
+  </data>
+  <data name="AuthenticityValidationControllerMismatch" xml:space="preserve">
+    <value>PCI 控制器厂商与此零售版 SSD 型号不匹配。</value>
+  </data>
+  <data name="AuthenticityValidationIdentityMismatch" xml:space="preserve">
+    <value>报告的身份信息与 FARM 日志不一致。</value>
+  </data>
+  <data name="AuthenticityValidationKnownFirmware" xml:space="preserve">
+    <value>曾在假冒驱动器上发现此型号与固件的组合。</value>
+  </data>
+  <data name="AuthenticityValidationNoDiscrepancy" xml:space="preserve">
+    <value>未检测到身份信息不一致</value>
+  </data>
+  <data name="AuthenticityValidationUnavailable" xml:space="preserve">
+    <value>数据不足，无法核验真伪</value>
+  </data>
+  <data name="LegionFanControlSafetyNote" xml:space="preserve">
+    <value>实验性风扇控制。请求的百分比以原始曲线的最高转速为基准，并非 PWM 占空比。原始曲线中的高温控制点仍保持有效。</value>
+  </data>
+</root>

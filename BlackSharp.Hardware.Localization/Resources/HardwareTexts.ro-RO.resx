@@ -1,0 +1,471 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Battery" xml:space="preserve">
+    <value>Bateria</value>
+  </data>
+  <data name="BatteryTag" xml:space="preserve">
+    <value>Eticheta bateriei</value>
+  </data>
+  <data name="BooleanFalse" xml:space="preserve">
+    <value>Nu</value>
+  </data>
+  <data name="BooleanTrue" xml:space="preserve">
+    <value>Da</value>
+  </data>
+  <data name="Capabilities" xml:space="preserve">
+    <value>Capabilități</value>
+  </data>
+  <data name="Chemistry" xml:space="preserve">
+    <value>Chimie</value>
+  </data>
+  <data name="ChemistryAlkalineManganese" xml:space="preserve">
+    <value>Reîncărcabil alcalin-mangan</value>
+  </data>
+  <data name="ChemistryLeadAcid" xml:space="preserve">
+    <value>Acid de plumb</value>
+  </data>
+  <data name="ChemistryLithiumIon" xml:space="preserve">
+    <value>Ioni de litiu</value>
+  </data>
+  <data name="ChemistryNickelCadmium" xml:space="preserve">
+    <value>Nichel-Cadmiu</value>
+  </data>
+  <data name="ChemistryNickelMetalHydride" xml:space="preserve">
+    <value>Hidrură de nichel-metal</value>
+  </data>
+  <data name="ChemistryNickelZinc" xml:space="preserve">
+    <value>Nichel-Zinc</value>
+  </data>
+  <data name="CycleCount" xml:space="preserve">
+    <value>Număr de cicluri</value>
+  </data>
+  <data name="IsRechargeable" xml:space="preserve">
+    <value>Este reîncărcabilă</value>
+  </data>
+  <data name="None" xml:space="preserve">
+    <value>Niciuna</value>
+  </data>
+  <data name="RelativeCapacity" xml:space="preserve">
+    <value>Capacitate relativă</value>
+  </data>
+  <data name="ShortTerm" xml:space="preserve">
+    <value>Termen scurt</value>
+  </data>
+  <data name="SystemBattery" xml:space="preserve">
+    <value>Baterie de sistem</value>
+  </data>
+  <data name="UniqueID" xml:space="preserve">
+    <value>ID unic</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Necunoscut</value>
+  </data>
+  <data name="BaseCRC" xml:space="preserve">
+    <value>CRC de bază</value>
+  </data>
+  <data name="Capacity" xml:space="preserve">
+    <value>Capacitate</value>
+  </data>
+  <data name="CASLatenciesSupported" xml:space="preserve">
+    <value>Latențe CAS acceptate</value>
+  </data>
+  <data name="DRAMManufacturer" xml:space="preserve">
+    <value>Producator DRAM</value>
+  </data>
+  <data name="DRAMStepping" xml:space="preserve">
+    <value>DRAM Stepping</value>
+  </data>
+  <data name="FineGranularityRefreshRecoveryTime3DSDifferentLogicalRank" xml:space="preserve">
+    <value>Timp de recuperare pentru reîmprospătare cu granularitate fină (3DS, rang logic diferit)</value>
+  </data>
+  <data name="FineTimeBase" xml:space="preserve">
+    <value>Fine Time Base</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>general</value>
+  </data>
+  <data name="HasThermalSensor" xml:space="preserve">
+    <value>Are senzor termic</value>
+  </data>
+  <data name="Manufacturing" xml:space="preserve">
+    <value>Fabricarea</value>
+  </data>
+  <data name="MaximumCycleTime" xml:space="preserve">
+    <value>Durata maximă a ciclului</value>
+  </data>
+  <data name="MediumTimeBase" xml:space="preserve">
+    <value>Baza de timp medie</value>
+  </data>
+  <data name="MemoryType" xml:space="preserve">
+    <value>Tip de memorie</value>
+  </data>
+  <data name="MinimumActivateToActivateDelayDifferentBankGroup" xml:space="preserve">
+    <value>Întârziere minimă de activare până la activare (grup bancar diferit)</value>
+  </data>
+  <data name="MinimumActivateToActivateDelaySameBankGroup" xml:space="preserve">
+    <value>Întârziere minimă de activare până la activare (același grup bancar)</value>
+  </data>
+  <data name="MinimumActivateToActivateDelayTime" xml:space="preserve">
+    <value>Timp minim de întârziere pentru activare</value>
+  </data>
+  <data name="MinimumActiveToActiveRefreshDelayTime" xml:space="preserve">
+    <value>Timp minim de întârziere de reîmprospătare de la activ la activ</value>
+  </data>
+  <data name="MinimumActiveToPrechargeDelayTime" xml:space="preserve">
+    <value>Timp minim de întârziere de la activ până la preîncărcare</value>
+  </data>
+  <data name="MinimumCASLatencyTime" xml:space="preserve">
+    <value>Timp de latență CAS minim</value>
+  </data>
+  <data name="MinimumCASToCASDelaySameBankGroup" xml:space="preserve">
+    <value>Întârziere minimă de la CAS la CAS (același grup bancar)</value>
+  </data>
+  <data name="MinimumCycleTime" xml:space="preserve">
+    <value>Timp minim de ciclu</value>
+  </data>
+  <data name="MinimumFourActivateWindowTime" xml:space="preserve">
+    <value>Timp minim de fereastră de patru activare</value>
+  </data>
+  <data name="MinimumRASToCASDelayTime" xml:space="preserve">
+    <value>Timp minim de întârziere RAS-la-CAS</value>
+  </data>
+  <data name="MinimumReadToPrechargeTime" xml:space="preserve">
+    <value>Timp minim de citire până la preîncărcare</value>
+  </data>
+  <data name="MinimumRefreshRecoveryDelayTime" xml:space="preserve">
+    <value>Timp minim de întârziere pentru reîmprospătare</value>
+  </data>
+  <data name="MinimumRefreshRecoveryDelayTime1" xml:space="preserve">
+    <value>Timp minim de întârziere pentru reîmprospătare 1</value>
+  </data>
+  <data name="MinimumRefreshRecoveryDelayTime2" xml:space="preserve">
+    <value>Timp minim de întârziere pentru reîmprospătare 2</value>
+  </data>
+  <data name="MinimumRefreshRecoveryDelayTime4" xml:space="preserve">
+    <value>Timp minim de întârziere pentru reîmprospătare 4</value>
+  </data>
+  <data name="MinimumRowPrechargeDelayTime" xml:space="preserve">
+    <value>Timp minim de întârziere de preîncărcare pe rând</value>
+  </data>
+  <data name="MinimumWriteRecoveryTime" xml:space="preserve">
+    <value>Timp minim de recuperare la scriere</value>
+  </data>
+  <data name="MinimumWriteToReadTime" xml:space="preserve">
+    <value>Timp minim de scriere pentru citire</value>
+  </data>
+  <data name="MinimumWriteToReadTimeDifferentBankGroup" xml:space="preserve">
+    <value>Timp minim de scriere pentru citire (grup bancar diferit)</value>
+  </data>
+  <data name="MinimumWriteToReadTimeSameBankGroup" xml:space="preserve">
+    <value>Timp minim de scriere până la citire (același grup bancar)</value>
+  </data>
+  <data name="Module" xml:space="preserve">
+    <value>Modul</value>
+  </data>
+  <data name="ModuleManufacturer" xml:space="preserve">
+    <value>Producator de module</value>
+  </data>
+  <data name="ModuleManufacturingDate" xml:space="preserve">
+    <value>Data fabricației modulului</value>
+  </data>
+  <data name="ModuleManufacturingLocation" xml:space="preserve">
+    <value>Locația de producție a modulelor</value>
+  </data>
+  <data name="ModuleMemoryBusWidth" xml:space="preserve">
+    <value>Lățimea magistralei de memorie a modulului</value>
+  </data>
+  <data name="ModuleOrganization" xml:space="preserve">
+    <value>Modul de organizare</value>
+  </data>
+  <data name="ModulePartNumber" xml:space="preserve">
+    <value>Numărul piesei modulului</value>
+  </data>
+  <data name="ModuleRevisionCode" xml:space="preserve">
+    <value>Cod de revizuire a modulului</value>
+  </data>
+  <data name="ModuleSerialNumber" xml:space="preserve">
+    <value>Numărul de serie al modulului</value>
+  </data>
+  <data name="ModuleType" xml:space="preserve">
+    <value>Tipul modulului</value>
+  </data>
+  <data name="NominalVoltage" xml:space="preserve">
+    <value>Tensiune nominală</value>
+  </data>
+  <data name="NormalRefreshRecoveryTime3DSDifferentLogicalRank" xml:space="preserve">
+    <value>Timp normal de recuperare la reîmprospătare (3DS, rang logic diferit)</value>
+  </data>
+  <data name="Profile" xml:space="preserve">
+    <value>Profil</value>
+  </data>
+  <data name="Profiles" xml:space="preserve">
+    <value>Profiluri</value>
+  </data>
+  <data name="ProfileVoltages" xml:space="preserve">
+    <value>Tensiuni de profil</value>
+  </data>
+  <data name="SameBankRefreshRecoveryTime" xml:space="preserve">
+    <value>Timp de recuperare pentru reîmprospătarea aceleiași banci</value>
+  </data>
+  <data name="SameBankRefreshRecoveryTime3DSDifferentLogicalRank" xml:space="preserve">
+    <value>Timp de recuperare la aceeași bancă (3DS, rang logic diferit)</value>
+  </data>
+  <data name="SPD" xml:space="preserve">
+    <value>SPD</value>
+  </data>
+  <data name="SPDLength" xml:space="preserve">
+    <value>Lungimea SPD</value>
+  </data>
+  <data name="SPDMemoryType" xml:space="preserve">
+    <value>Tip de memorie SPD</value>
+  </data>
+  <data name="SPDRevision" xml:space="preserve">
+    <value>Revizuirea SPD</value>
+  </data>
+  <data name="Timings" xml:space="preserve">
+    <value>Timinguri</value>
+  </data>
+  <data name="Voltage" xml:space="preserve">
+    <value>Tensiune</value>
+  </data>
+  <data name="Voltages" xml:space="preserve">
+    <value>Tensiuni</value>
+  </data>
+  <data name="Endurant" xml:space="preserve">
+    <value>Endurant</value>
+  </data>
+  <data name="MemoryController" xml:space="preserve">
+    <value>Controler de memorie</value>
+  </data>
+  <data name="Nominal" xml:space="preserve">
+    <value>Nominal</value>
+  </data>
+  <data name="Operable" xml:space="preserve">
+    <value>Operabil</value>
+  </data>
+  <data name="PMICCount" xml:space="preserve">
+    <value>Numărul de PMIC-uri</value>
+  </data>
+  <data name="PMICVoltageStepSize" xml:space="preserve">
+    <value>Dimensiunea pasului de tensiune PMIC</value>
+  </data>
+  <data name="Present" xml:space="preserve">
+    <value>Prezent</value>
+  </data>
+  <data name="ProfileFlags" xml:space="preserve">
+    <value>Steaguri de profil</value>
+  </data>
+  <data name="SPDByte" xml:space="preserve">
+    <value>SPD Byte</value>
+  </data>
+  <data name="TimingFlags" xml:space="preserve">
+    <value>Steaguri de cronometrare</value>
+  </data>
+  <data name="VoltageRegulator" xml:space="preserve">
+    <value>Regulator de tensiune</value>
+  </data>
+  <data name="ASCIISignature" xml:space="preserve">
+    <value>Semnătura ASCII</value>
+  </data>
+  <data name="CriticalTemperature" xml:space="preserve">
+    <value>Temperatura critică</value>
+  </data>
+  <data name="FirmwareVersion" xml:space="preserve">
+    <value>Versiune de firmware</value>
+  </data>
+  <data name="Interface" xml:space="preserve">
+    <value>Interfață</value>
+  </data>
+  <data name="SerialNumber" xml:space="preserve">
+    <value>Număr de serie</value>
+  </data>
+  <data name="WarningTemperature" xml:space="preserve">
+    <value>Temperatura de avertizare</value>
+  </data>
+  <data name="BaseboardCount" xml:space="preserve">
+    <value>Număr de plinte</value>
+  </data>
+  <data name="DMIRevision" xml:space="preserve">
+    <value>Revizie DMI</value>
+  </data>
+  <data name="Fields" xml:space="preserve">
+    <value>Câmpuri</value>
+  </data>
+  <data name="Handle" xml:space="preserve">
+    <value>Mâner</value>
+  </data>
+  <data name="Length" xml:space="preserve">
+    <value>Lungimea</value>
+  </data>
+  <data name="SMBIOS" xml:space="preserve">
+    <value>SMBIOS</value>
+  </data>
+  <data name="Structure" xml:space="preserve">
+    <value>Structura</value>
+  </data>
+  <data name="StructureCount" xml:space="preserve">
+    <value>Număr de structuri</value>
+  </data>
+  <data name="StructureType" xml:space="preserve">
+    <value>Tip de structură</value>
+  </data>
+  <data name="TableLength" xml:space="preserve">
+    <value>Lungimea mesei</value>
+  </data>
+  <data name="Type" xml:space="preserve">
+    <value>Tip</value>
+  </data>
+  <data name="Used20CallingMethod" xml:space="preserve">
+    <value>Metoda de apelare 2.0 folosită</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Versiune</value>
+  </data>
+  <data name="Strings" xml:space="preserve">
+    <value>Coarde</value>
+  </data>
+  <data name="GenericSuperIO" xml:space="preserve">
+    <value>SuperIO generic</value>
+  </data>
+  <data name="Bad" xml:space="preserve">
+    <value>Rău</value>
+  </data>
+  <data name="Caution" xml:space="preserve">
+    <value>Atenție</value>
+  </data>
+  <data name="DriveLetter" xml:space="preserve">
+    <value>Scrisoarea conducerii</value>
+  </data>
+  <data name="FreeSpace" xml:space="preserve">
+    <value>Spațiu liber</value>
+  </data>
+  <data name="Good" xml:space="preserve">
+    <value>Bun</value>
+  </data>
+  <data name="HealthDetails" xml:space="preserve">
+    <value>Detalii de sănătate</value>
+  </data>
+  <data name="HealthStatus" xml:space="preserve">
+    <value>Starea de sănătate</value>
+  </data>
+  <data name="Partition" xml:space="preserve">
+    <value>Partiție</value>
+  </data>
+  <data name="Partitions" xml:space="preserve">
+    <value>Paravane</value>
+  </data>
+  <data name="PowerOnTime" xml:space="preserve">
+    <value>Ora de pornire</value>
+  </data>
+  <data name="SmartAttributes" xml:space="preserve">
+    <value>Atribute SMART</value>
+  </data>
+  <data name="Warning" xml:space="preserve">
+    <value>Avertisment</value>
+  </data>
+  <data name="PacketUnit" xml:space="preserve">
+    <value>pachete</value>
+  </data>
+  <data name="LaneUnit" xml:space="preserve">
+    <value>benzi</value>
+  </data>
+  <data name="RatioUnit" xml:space="preserve">
+    <value>raport</value>
+  </data>
+  <data name="BooleanUnit" xml:space="preserve">
+    <value>Da/Nu</value>
+  </data>
+  <data name="FanControlWritesUnavailable" xml:space="preserve">
+    <value>Suportul pentru controlul ventilatoarelor acestui dispozitiv este experimental. Prin urmare, scrierile nu sunt disponibile.</value>
+  </data>
+  <data name="FanControlWritesLimited" xml:space="preserve">
+    <value>Suportul pentru controlul ventilatoarelor acestui dispozitiv este experimental. Sunt disponibile numai operațiile acceptate afișate aici.</value>
+  </data>
+  <data name="DellGlobalFanControlSafetyNote" xml:space="preserve">
+    <value>Modul manual dezactivează reglarea prin BIOS pentru toate ventilatoarele. Celelalte ventilatoare detectate sunt setate inițial la viteza maximă. Modul automat restabilește reglarea prin BIOS pentru toate ventilatoarele.</value>
+  </data>
+  <data name="SharedFanControlCommand" xml:space="preserve">
+    <value>Acest canal partajează comanda firmware cu un alt canal de ventilator.</value>
+  </data>
+  <data name="FanControlWritesDisabledByOptions" xml:space="preserve">
+    <value>Scrierile pentru controlul ventilatoarelor sunt dezactivate în setări.</value>
+  </data>
+  <data name="FanCurveWritesDisabledByOptions" xml:space="preserve">
+    <value>Scrierile curbelor ventilatoarelor sunt dezactivate în setări.</value>
+  </data>
+  <data name="FanControlConfigurationWritesDisabledByOptions" xml:space="preserve">
+    <value>Scrierile configurației de control al ventilatoarelor sunt dezactivate în setări.</value>
+  </data>
+  <data name="UsageValidation" xml:space="preserve">
+    <value>Verificarea utilizării unității</value>
+  </data>
+  <data name="UsageValidationBaseline" xml:space="preserve">
+    <value>Ore de funcționare de referință</value>
+  </data>
+  <data name="UsageValidationDiscrepancy" xml:space="preserve">
+    <value>Jurnalele unității indică mai multe ore de funcționare decât contorul standard.</value>
+  </data>
+  <data name="UsageValidationNoDiscrepancy" xml:space="preserve">
+    <value>Nu s-a detectat nicio discrepanță</value>
+  </data>
+  <data name="UsageValidationFarm" xml:space="preserve">
+    <value>Ore de funcționare conform Seagate FARM</value>
+  </data>
+  <data name="UsageValidationStatistics" xml:space="preserve">
+    <value>Ore de funcționare conform ATA Device Statistics</value>
+  </data>
+  <data name="UsageValidationUnavailable" xml:space="preserve">
+    <value>Date insuficiente pentru comparație</value>
+  </data>
+  <data name="AuthenticityControllerVendor" xml:space="preserve">
+    <value>ID-ul producătorului controlerului PCI</value>
+  </data>
+  <data name="AuthenticityExpectedControllerVendor" xml:space="preserve">
+    <value>ID-ul de producător PCI așteptat</value>
+  </data>
+  <data name="AuthenticityFarmFirmware" xml:space="preserve">
+    <value>Firmware FARM</value>
+  </data>
+  <data name="AuthenticityFarmSerial" xml:space="preserve">
+    <value>Număr de serie FARM</value>
+  </data>
+  <data name="AuthenticityReportedFirmware" xml:space="preserve">
+    <value>Firmware raportat</value>
+  </data>
+  <data name="AuthenticityReportedSerial" xml:space="preserve">
+    <value>Număr de serie raportat</value>
+  </data>
+  <data name="AuthenticityValidation" xml:space="preserve">
+    <value>Autenticitatea unității</value>
+  </data>
+  <data name="AuthenticityValidationControllerMismatch" xml:space="preserve">
+    <value>Producătorul controlerului PCI nu corespunde acestui model comercial de SSD.</value>
+  </data>
+  <data name="AuthenticityValidationIdentityMismatch" xml:space="preserve">
+    <value>Identitatea raportată diferă de jurnalul FARM.</value>
+  </data>
+  <data name="AuthenticityValidationKnownFirmware" xml:space="preserve">
+    <value>Această combinație de model și firmware a fost observată pe unități contrafăcute.</value>
+  </data>
+  <data name="AuthenticityValidationNoDiscrepancy" xml:space="preserve">
+    <value>Nu s-a detectat nicio neconcordanță de identitate</value>
+  </data>
+  <data name="AuthenticityValidationUnavailable" xml:space="preserve">
+    <value>Date insuficiente pentru verificarea autenticității</value>
+  </data>
+  <data name="LegionFanControlSafetyNote" xml:space="preserve">
+    <value>Control experimental al ventilatoarelor. Procentul solicitat se raportează la turația maximă a curbei originale, nu la factorul de umplere PWM. Punctul original al curbei pentru temperaturi ridicate rămâne activ.</value>
+  </data>
+</root>

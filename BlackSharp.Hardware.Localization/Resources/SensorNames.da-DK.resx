@@ -1,0 +1,1422 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActiveProfile" xml:space="preserve">
+    <value>Aktiv profil</value>
+  </data>
+  <data name="AirVolume" xml:space="preserve">
+    <value>Luftvolumen</value>
+  </data>
+  <data name="AlarmBuffer1" xml:space="preserve">
+    <value>Alarmbuffer 1</value>
+  </data>
+  <data name="AlarmBuffer2" xml:space="preserve">
+    <value>Alarmbuffer 2</value>
+  </data>
+  <data name="AlarmLevel" xml:space="preserve">
+    <value>Alarmniveau</value>
+  </data>
+  <data name="AlarmState1" xml:space="preserve">
+    <value>Alarmtilstand 1</value>
+  </data>
+  <data name="AlarmState2" xml:space="preserve">
+    <value>Alarmtilstand 2</value>
+  </data>
+  <data name="AlarmTimer" xml:space="preserve">
+    <value>Alarm timer</value>
+  </data>
+  <data name="AmbientTemperature" xml:space="preserve">
+    <value>Omgivelsestemperatur</value>
+  </data>
+  <data name="AtxPowerTotal" xml:space="preserve">
+    <value>ATX Power Total</value>
+  </data>
+  <data name="AverageActiveCores" xml:space="preserve">
+    <value>Gennemsnitlige aktive kerner</value>
+  </data>
+  <data name="AverageEffectiveClock" xml:space="preserve">
+    <value>Gennemsnitligt effektivt ur</value>
+  </data>
+  <data name="AverageInputVoltage" xml:space="preserve">
+    <value>Gennemsnitlig indgangsspænding</value>
+  </data>
+  <data name="AveragePinVoltage" xml:space="preserve">
+    <value>Gennemsnitlig benspænding</value>
+  </data>
+  <data name="BalanceCurrentLimit" xml:space="preserve">
+    <value>Balance Strømgrænse</value>
+  </data>
+  <data name="BalancePowerLimit" xml:space="preserve">
+    <value>Balance Power Limit</value>
+  </data>
+  <data name="BatteryTemperature" xml:space="preserve">
+    <value>Batteritemperatur</value>
+  </data>
+  <data name="BusClock" xml:space="preserve">
+    <value>Bus Ur</value>
+  </data>
+  <data name="Channel" xml:space="preserve">
+    <value>Kanal</value>
+  </data>
+  <data name="ChargeCurrent" xml:space="preserve">
+    <value>Ladestrøm</value>
+  </data>
+  <data name="ChargeDischargeCurrent" xml:space="preserve">
+    <value>Opladnings-/afladningsstrøm</value>
+  </data>
+  <data name="ChargeDischargeRate" xml:space="preserve">
+    <value>Opladnings-/afladningshastighed</value>
+  </data>
+  <data name="ChargeLevel" xml:space="preserve">
+    <value>Opladningsniveau</value>
+  </data>
+  <data name="ChargeLevelEstimated" xml:space="preserve">
+    <value>Ladeniveau (estimeret)</value>
+  </data>
+  <data name="ChargeRate" xml:space="preserve">
+    <value>Opladningssats</value>
+  </data>
+  <data name="DischargeCurrent" xml:space="preserve">
+    <value>Udledningsstrøm</value>
+  </data>
+  <data name="DischargeRate" xml:space="preserve">
+    <value>Udledningshastighed</value>
+  </data>
+  <data name="ChipTemperature" xml:space="preserve">
+    <value>Chip temperatur</value>
+  </data>
+  <data name="Clock" xml:space="preserve">
+    <value>Ur</value>
+  </data>
+  <data name="Conductivity" xml:space="preserve">
+    <value>Ledningsevne</value>
+  </data>
+  <data name="ConfigurationVersion" xml:space="preserve">
+    <value>Konfigurationsversion</value>
+  </data>
+  <data name="ConnectorInputTemperature" xml:space="preserve">
+    <value>Indgangstemperatur for stik</value>
+  </data>
+  <data name="ConnectorOutputTemperature" xml:space="preserve">
+    <value>Tilslutningsudgangstemperatur</value>
+  </data>
+  <data name="ControlMode" xml:space="preserve">
+    <value>Kontroltilstand</value>
+  </data>
+  <data name="Core" xml:space="preserve">
+    <value>Kerne</value>
+  </data>
+  <data name="CoreC3ResidencyNumber" xml:space="preserve">
+    <value>Core {0} C3-ophold</value>
+  </data>
+  <data name="CoreC6ResidencyNumber" xml:space="preserve">
+    <value>Core {0} C6-residency</value>
+  </data>
+  <data name="CoreC7ResidencyNumber" xml:space="preserve">
+    <value>Core {0} C7-ophold</value>
+  </data>
+  <data name="CoreClockNumber" xml:space="preserve">
+    <value>Core {0} Ur</value>
+  </data>
+  <data name="CoreCriticalTemperatureNumber" xml:space="preserve">
+    <value>Kerne {0} Kritisk temperatur</value>
+  </data>
+  <data name="CoreDistanceToTjMaxNumber" xml:space="preserve">
+    <value>Kerne {0} Afstand til TjMAX</value>
+  </data>
+  <data name="CoreEffectiveClockNumber" xml:space="preserve">
+    <value>Core {0} Effektivt ur</value>
+  </data>
+  <data name="CoreEnergyNumber" xml:space="preserve">
+    <value>Kerneenergi {0}</value>
+  </data>
+  <data name="CoreMax" xml:space="preserve">
+    <value>Kerne Max</value>
+  </data>
+  <data name="CoreNumber" xml:space="preserve">
+    <value>Kerne {0}</value>
+  </data>
+  <data name="CorePowerLimitExceededNumber" xml:space="preserve">
+    <value>Kerne {0} Effektgrænse overskredet</value>
+  </data>
+  <data name="CorePowerNumber" xml:space="preserve">
+    <value>Kerne {0} Strøm</value>
+  </data>
+  <data name="CoreRatioNumber" xml:space="preserve">
+    <value>Kerne {0}-forhold</value>
+  </data>
+  <data name="CoreThermalThrottlingNumber" xml:space="preserve">
+    <value>Kerne {0} Termisk drosling</value>
+  </data>
+  <data name="CoreUsageNumber" xml:space="preserve">
+    <value>Kerne {0} Anvendelse</value>
+  </data>
+  <data name="CoreVoltageNumber" xml:space="preserve">
+    <value>Kerne {0} Spænding</value>
+  </data>
+  <data name="Counter" xml:space="preserve">
+    <value>Tæller</value>
+  </data>
+  <data name="CpuCcd" xml:space="preserve">
+    <value>CPU CCD</value>
+  </data>
+  <data name="CpuCcdTdieNumber" xml:space="preserve">
+    <value>CPU CCD{0} (Tdie)</value>
+  </data>
+  <data name="CpuCoresEnergy" xml:space="preserve">
+    <value>CPU Cores Energi</value>
+  </data>
+  <data name="CpuCoresPower" xml:space="preserve">
+    <value>CPU Cores Power</value>
+  </data>
+  <data name="CpuDpcUsage" xml:space="preserve">
+    <value>CPU DPC-brug</value>
+  </data>
+  <data name="CpuGraphicsEnergy" xml:space="preserve">
+    <value>CPU grafik energi</value>
+  </data>
+  <data name="CpuInterruptUsage" xml:space="preserve">
+    <value>Brug af CPU-afbrydelse</value>
+  </data>
+  <data name="CpuKernelUsage" xml:space="preserve">
+    <value>CPU-kerneforbrug</value>
+  </data>
+  <data name="CpuPackage" xml:space="preserve">
+    <value>CPU-pakke</value>
+  </data>
+  <data name="CpuPackageDistanceToTemperatureTarget" xml:space="preserve">
+    <value>CPU-pakkeafstand til temperaturmål</value>
+  </data>
+  <data name="CpuPackageEnergy" xml:space="preserve">
+    <value>CPU-pakke energi</value>
+  </data>
+  <data name="CpuPackagePower" xml:space="preserve">
+    <value>CPU Pakke Power</value>
+  </data>
+  <data name="CpuPackagePowerLimit1" xml:space="preserve">
+    <value>CPU Pakke Power Limit 1</value>
+  </data>
+  <data name="CpuPackagePowerLimit2" xml:space="preserve">
+    <value>CPU-pakke Power Limit 2</value>
+  </data>
+  <data name="CpuPower" xml:space="preserve">
+    <value>CPU Power</value>
+  </data>
+  <data name="CpuTctl" xml:space="preserve">
+    <value>CPU (Tctl)</value>
+  </data>
+  <data name="CpuTctlTdie" xml:space="preserve">
+    <value>CPU (Tctl/Tdie)</value>
+  </data>
+  <data name="CpuTdie" xml:space="preserve">
+    <value>CPU (Tdie)</value>
+  </data>
+  <data name="CpuUserUsage" xml:space="preserve">
+    <value>CPU-brugerbrug</value>
+  </data>
+  <data name="CriticalTemperature" xml:space="preserve">
+    <value>Kritisk temperatur</value>
+  </data>
+  <data name="Current" xml:space="preserve">
+    <value>Nuværende</value>
+  </data>
+  <data name="CurrentDeviation" xml:space="preserve">
+    <value>Nuværende afvigelse</value>
+  </data>
+  <data name="DataDownloaded" xml:space="preserve">
+    <value>Data downloadet</value>
+  </data>
+  <data name="DataUploaded" xml:space="preserve">
+    <value>Data uploadet</value>
+  </data>
+  <data name="DedicatedMemoryUsed" xml:space="preserve">
+    <value>Brugt dedikeret hukommelse</value>
+  </data>
+  <data name="DegradationLevel" xml:space="preserve">
+    <value>Nedbrydningsniveau</value>
+  </data>
+  <data name="DesignedCapacity" xml:space="preserve">
+    <value>Designet kapacitet</value>
+  </data>
+  <data name="Dimm" xml:space="preserve">
+    <value>DIMM</value>
+  </data>
+  <data name="DimmNumber" xml:space="preserve">
+    <value>DIMM #{0}</value>
+  </data>
+  <data name="DownloadSpeed" xml:space="preserve">
+    <value>Download hastighed</value>
+  </data>
+  <data name="DownloadUtilization" xml:space="preserve">
+    <value>Download udnyttelse</value>
+  </data>
+  <data name="Efficiency" xml:space="preserve">
+    <value>Effektivitet</value>
+  </data>
+  <data name="Energy" xml:space="preserve">
+    <value>Energi</value>
+  </data>
+  <data name="EpsPowerTotal" xml:space="preserve">
+    <value>EPS Power Total</value>
+  </data>
+  <data name="EstimatedInputPower" xml:space="preserve">
+    <value>Anslået indgangseffekt</value>
+  </data>
+  <data name="Ext1" xml:space="preserve">
+    <value>Udv1</value>
+  </data>
+  <data name="Ext2" xml:space="preserve">
+    <value>Udv2</value>
+  </data>
+  <data name="ExternalTemperature" xml:space="preserve">
+    <value>Ekstern temperatur</value>
+  </data>
+  <data name="ExternalTemperatureAlarm" xml:space="preserve">
+    <value>Ekstern temperaturalarm</value>
+  </data>
+  <data name="Fan" xml:space="preserve">
+    <value>Fan</value>
+  </data>
+  <data name="FanDuty" xml:space="preserve">
+    <value>Fanpligt</value>
+  </data>
+  <data name="Fans" xml:space="preserve">
+    <value>Fans</value>
+  </data>
+  <data name="FlowAlarm" xml:space="preserve">
+    <value>Flow alarm</value>
+  </data>
+  <data name="FreeSpace" xml:space="preserve">
+    <value>Fri plads</value>
+  </data>
+  <data name="FullyChargedCapacity" xml:space="preserve">
+    <value>Fuldt opladet kapacitet</value>
+  </data>
+  <data name="GearMode" xml:space="preserve">
+    <value>Geartilstand</value>
+  </data>
+  <data name="Gpu12VHPWRConnectorTotalPower" xml:space="preserve">
+    <value>GPU 12VHPWR Connector Total Power</value>
+  </data>
+  <data name="Gpu12VHPWRPinCurrentNumber" xml:space="preserve">
+    <value>GPU 12VHPWR Pin {0} Aktuel</value>
+  </data>
+  <data name="Gpu12VHPWRPinPowerNumber" xml:space="preserve">
+    <value>GPU 12VHPWR Pin {0} Strøm</value>
+  </data>
+  <data name="Gpu12VHPWRPinVoltageNumber" xml:space="preserve">
+    <value>GPU 12VHPWR Pin {0} Spænding</value>
+  </data>
+  <data name="Gpu3DLoad" xml:space="preserve">
+    <value>GPU 3D-belastning</value>
+  </data>
+  <data name="GpuBoard" xml:space="preserve">
+    <value>GPU-kort</value>
+  </data>
+  <data name="GpuBoardInputCurrent" xml:space="preserve">
+    <value>GPU-kortets indgangsstrøm</value>
+  </data>
+  <data name="GpuBoardPowerNumber" xml:space="preserve">
+    <value>GPU-kortets effekt {0}</value>
+  </data>
+  <data name="GpuComputeLoad" xml:space="preserve">
+    <value>GPU-beregningsbelastning</value>
+  </data>
+  <data name="GpuCoolerCoolant" xml:space="preserve">
+    <value>GPU køler kølevæske</value>
+  </data>
+  <data name="GpuCopyLoad" xml:space="preserve">
+    <value>GPU Copy Load</value>
+  </data>
+  <data name="GpuCore" xml:space="preserve">
+    <value>GPU kerne</value>
+  </data>
+  <data name="GpuCoreLoad" xml:space="preserve">
+    <value>GPU-kernebelastning</value>
+  </data>
+  <data name="GpuCoreVID" xml:space="preserve">
+    <value>GPU-kernens VID</value>
+  </data>
+  <data name="GpuDispIOTemperature" xml:space="preserve">
+    <value>GPU TS0 (DispIO)</value>
+  </data>
+  <data name="GpuFan" xml:space="preserve">
+    <value>GPU blæser</value>
+  </data>
+  <data name="GpuFanDuty" xml:space="preserve">
+    <value>GPU Fan Duty</value>
+  </data>
+  <data name="GpuFanDutyNumber" xml:space="preserve">
+    <value>GPU-blæser {0} Duty</value>
+  </data>
+  <data name="GpuFanNumber" xml:space="preserve">
+    <value>GPU blæser {0}</value>
+  </data>
+  <data name="GpuGTUsage" xml:space="preserve">
+    <value>GPU GT-udnyttelse</value>
+  </data>
+  <data name="GpuHotSpot" xml:space="preserve">
+    <value>GPU Hot Spot</value>
+  </data>
+  <data name="GpuHotSpotSensorNumber" xml:space="preserve">
+    <value>GPU Hot Spot Sensor {0}</value>
+  </data>
+  <data name="GpuLiquid" xml:space="preserve">
+    <value>GPU væske</value>
+  </data>
+  <data name="GpuMediaEngineLoad" xml:space="preserve">
+    <value>GPU-medieenhed</value>
+  </data>
+  <data name="GpuMemory" xml:space="preserve">
+    <value>GPU hukommelse</value>
+  </data>
+  <data name="GpuMemoryJunction" xml:space="preserve">
+    <value>GPU-hukommelsens junction-temperatur</value>
+  </data>
+  <data name="GpuMemoryBandwidth" xml:space="preserve">
+    <value>GPU-hukommelsesbåndbredde</value>
+  </data>
+  <data name="GpuMemoryLoad" xml:space="preserve">
+    <value>GPU-hukommelsesbelastning</value>
+  </data>
+  <data name="GpuMemoryRead" xml:space="preserve">
+    <value>GPU-hukommelseslæsning</value>
+  </data>
+  <data name="GpuMemoryWrite" xml:space="preserve">
+    <value>GPU-hukommelsesskrivning</value>
+  </data>
+  <data name="GpuMemoryChipBackTemperature" xml:space="preserve">
+    <value>GPU-hukommelse {0}-temperatur (bagside)</value>
+  </data>
+  <data name="GpuMemoryChipTemperature" xml:space="preserve">
+    <value>GPU-hukommelse {0}-temperatur</value>
+  </data>
+  <data name="GpuMemoryTemperatureNumber" xml:space="preserve">
+    <value>GPU-hukommelsestemperatur {0}</value>
+  </data>
+  <data name="GpuMeasuredCoreClock" xml:space="preserve">
+    <value>GPU-ur (målt)</value>
+  </data>
+  <data name="GpuMeasuredCrossbarClock" xml:space="preserve">
+    <value>GPU Crossbar-ur (målt)</value>
+  </data>
+  <data name="GpuMeasuredMemoryClock" xml:space="preserve">
+    <value>GPU-hukommelsesur (målt)</value>
+  </data>
+  <data name="GpuMsvddCurrent" xml:space="preserve">
+    <value>GPU MSVDD-strøm</value>
+  </data>
+  <data name="GpuNvvddCurrent" xml:space="preserve">
+    <value>GPU NVVDD-strøm</value>
+  </data>
+  <data name="GpuPackage" xml:space="preserve">
+    <value>GPU-pakke</value>
+  </data>
+  <data name="GpuPlx" xml:space="preserve">
+    <value>GPU PLX</value>
+  </data>
+  <data name="GpuPowerLimit" xml:space="preserve">
+    <value>GPU-effektgrænse (aktiv)</value>
+  </data>
+  <data name="GpuPowerLimitDefault" xml:space="preserve">
+    <value>GPU-effektgrænse (standard)</value>
+  </data>
+  <data name="GpuPowerLimitMaximum" xml:space="preserve">
+    <value>GPU-effektgrænse (maks. indstillelig)</value>
+  </data>
+  <data name="GpuPowerPolicyNumber" xml:space="preserve">
+    <value>GPU-strømpolitik {0}</value>
+  </data>
+  <data name="GpuPowerRailBoard" xml:space="preserve">
+    <value>Printkort {0}</value>
+  </data>
+  <data name="GpuPowerRailChannel" xml:space="preserve">
+    <value>{0} (kanal {1})</value>
+  </data>
+  <data name="GpuPowerRailConnector" xml:space="preserve">
+    <value>{0}-benet stik nr. {1}</value>
+  </data>
+  <data name="GpuPowerRailCore" xml:space="preserve">
+    <value>Kerne ({0})</value>
+  </data>
+  <data name="GpuPowerRailEstimated" xml:space="preserve">
+    <value>{0} (estimat)</value>
+  </data>
+  <data name="GpuPowerRailHighVoltage" xml:space="preserve">
+    <value>Højspænding {0}</value>
+  </data>
+  <data name="GpuPowerRailInput" xml:space="preserve">
+    <value>GPU {0} – indgang: {1}</value>
+  </data>
+  <data name="GpuPowerRailMemory" xml:space="preserve">
+    <value>Hukommelse ({0})</value>
+  </data>
+  <data name="GpuPowerRailMiscellaneous" xml:space="preserve">
+    <value>Diverse {0}</value>
+  </data>
+  <data name="GpuPowerRailOutput" xml:space="preserve">
+    <value>GPU {0} – udgang: {1}</value>
+  </data>
+  <data name="GpuPowerRailQuantity" xml:space="preserve">
+    <value>GPU {0}: {1}</value>
+  </data>
+  <data name="GpuPowerRailSum" xml:space="preserve">
+    <value>{0} (sum)</value>
+  </data>
+  <data name="GpuPowerRailTotal" xml:space="preserve">
+    <value>I alt</value>
+  </data>
+  <data name="GpuPowerRailUnknown" xml:space="preserve">
+    <value>GPU-forsyningslinje {0}, kanal {1}: {2}</value>
+  </data>
+  <data name="GpuPowerTotal" xml:space="preserve">
+    <value>GPU Power Total</value>
+  </data>
+  <data name="GpuPsu" xml:space="preserve">
+    <value>GPU PSU</value>
+  </data>
+  <data name="GpuPsuFanFault" xml:space="preserve">
+    <value>GPU PSU blæserfejl</value>
+  </data>
+  <data name="GpuPsuVoltageStatus" xml:space="preserve">
+    <value>GPU PSU spændingsstatus</value>
+  </data>
+  <data name="GpuRepairStatus" xml:space="preserve">
+    <value>GPU reparationsstatus</value>
+  </data>
+  <data name="GpuResetReasons" xml:space="preserve">
+    <value>Årsager til nulstilling af GPU</value>
+  </data>
+  <data name="GpuShader" xml:space="preserve">
+    <value>GPU Shader</value>
+  </data>
+  <data name="GpuSoc" xml:space="preserve">
+    <value>GPU SoC</value>
+  </data>
+  <data name="GpuSocVrm" xml:space="preserve">
+    <value>GPU SoC VRM</value>
+  </data>
+  <data name="GpuThermalDiode" xml:space="preserve">
+    <value>GPU’ens termiske diode</value>
+  </data>
+  <data name="GpuThermalLimit" xml:space="preserve">
+    <value>GPU-temperaturgrænse</value>
+  </data>
+  <data name="GpuVideo" xml:space="preserve">
+    <value>GPU video</value>
+  </data>
+  <data name="GpuVramVrm" xml:space="preserve">
+    <value>GPU VRAM VRM</value>
+  </data>
+  <data name="GpuVrm" xml:space="preserve">
+    <value>GPU VRM</value>
+  </data>
+  <data name="GridNoise" xml:space="preserve">
+    <value>GRID Støj</value>
+  </data>
+  <data name="GtCoresPower" xml:space="preserve">
+    <value>GT Cores Power</value>
+  </data>
+  <data name="HotspotTemperature" xml:space="preserve">
+    <value>Hotspot temperatur</value>
+  </data>
+  <data name="InfinityFabricClock" xml:space="preserve">
+    <value>Infinity Fabric Clock (FCLK)</value>
+  </data>
+  <data name="IaCoresPower" xml:space="preserve">
+    <value>IA Cores Power</value>
+  </data>
+  <data name="InletTemperature" xml:space="preserve">
+    <value>Indløbstemperatur</value>
+  </data>
+  <data name="InputCurrent" xml:space="preserve">
+    <value>Indgangsstrøm</value>
+  </data>
+  <data name="InputPower" xml:space="preserve">
+    <value>Indgangseffekt</value>
+  </data>
+  <data name="InputVoltage" xml:space="preserve">
+    <value>Indgangsspænding</value>
+  </data>
+  <data name="InternalSupplyVoltage" xml:space="preserve">
+    <value>Intern forsyningsspænding</value>
+  </data>
+  <data name="L3Cache" xml:space="preserve">
+    <value>L3 cache</value>
+  </data>
+  <data name="L3CachePowerNumber" xml:space="preserve">
+    <value>L3 Cache {0} Strøm</value>
+  </data>
+  <data name="LeakageIndicator" xml:space="preserve">
+    <value>Lækageindikator</value>
+  </data>
+  <data name="Liquid" xml:space="preserve">
+    <value>Væske</value>
+  </data>
+  <data name="LiquidTemperature" xml:space="preserve">
+    <value>Væsketemperatur</value>
+  </data>
+  <data name="Load" xml:space="preserve">
+    <value>Indlæs</value>
+  </data>
+  <data name="MaximumHotspotTemperature" xml:space="preserve">
+    <value>Maksimal hotspot-temperatur</value>
+  </data>
+  <data name="MaximumLinkSpeed" xml:space="preserve">
+    <value>Maksimal forbindelseshastighed</value>
+  </data>
+  <data name="MaximumTotalCurrent" xml:space="preserve">
+    <value>Maksimal samlet strøm</value>
+  </data>
+  <data name="MaximumTotalPower" xml:space="preserve">
+    <value>Maksimal total effekt</value>
+  </data>
+  <data name="MemoryClock" xml:space="preserve">
+    <value>Aktuelt systemhukommelsesur (MCLK)</value>
+  </data>
+  <data name="MemoryController" xml:space="preserve">
+    <value>Hukommelsescontroller</value>
+  </data>
+  <data name="MemoryControllerClock" xml:space="preserve">
+    <value>Memory Controller Clock (UCLK)</value>
+  </data>
+  <data name="MemoryControllerRatio" xml:space="preserve">
+    <value>UCLK-forhold</value>
+  </data>
+  <data name="MemoryControllerReferenceClock" xml:space="preserve">
+    <value>Memory Controller referenceur</value>
+  </data>
+  <data name="MemoryEffectiveClock" xml:space="preserve">
+    <value>Aktuelt systemhukommelseseffektivt ur</value>
+  </data>
+  <data name="MemoryEnergy" xml:space="preserve">
+    <value>Hukommelsesenergi</value>
+  </data>
+  <data name="MemoryRatio" xml:space="preserve">
+    <value>MCLK-forhold</value>
+  </data>
+  <data name="MemoryReferenceClock" xml:space="preserve">
+    <value>Aktuelt systemhukommelsesreferenceur</value>
+  </data>
+  <data name="NetworkUtilization" xml:space="preserve">
+    <value>Netværksudnyttelse</value>
+  </data>
+  <data name="NominalClock" xml:space="preserve">
+    <value>Nominelt ur</value>
+  </data>
+  <data name="OutputPower" xml:space="preserve">
+    <value>Udgangseffekt</value>
+  </data>
+  <data name="OutputQueueLength" xml:space="preserve">
+    <value>Output kølængde</value>
+  </data>
+  <data name="PackageRingCriticalTemperature" xml:space="preserve">
+    <value>Pakke/ring Kritisk temperatur</value>
+  </data>
+  <data name="PackageRingPowerLimitExceeded" xml:space="preserve">
+    <value>Pakke/ringeffektgrænse overskredet</value>
+  </data>
+  <data name="PackageRingThermalThrottling" xml:space="preserve">
+    <value>Pakke/ring termisk drosling</value>
+  </data>
+  <data name="PacketsReceived" xml:space="preserve">
+    <value>Pakker modtaget</value>
+  </data>
+  <data name="PacketsSent" xml:space="preserve">
+    <value>Pakker sendt</value>
+  </data>
+  <data name="Pcb1Temperature" xml:space="preserve">
+    <value>PCB 1 Temperatur</value>
+  </data>
+  <data name="Pcb2Temperature" xml:space="preserve">
+    <value>PCB 2 Temperatur</value>
+  </data>
+  <data name="PcbHotspotTemperature" xml:space="preserve">
+    <value>PCB Hotspot temperatur</value>
+  </data>
+  <data name="PcieConnectorPowerTotal" xml:space="preserve">
+    <value>PCIe-stik Strøm i alt</value>
+  </data>
+  <data name="PcieLinkBandwidth" xml:space="preserve">
+    <value>PCIe Link Båndbredde</value>
+  </data>
+  <data name="PcieLinkStatus" xml:space="preserve">
+    <value>PCIe Link Status</value>
+  </data>
+  <data name="PcieLinkWidth" xml:space="preserve">
+    <value>PCIe Link Width</value>
+  </data>
+  <data name="PcieRx" xml:space="preserve">
+    <value>PCIe RX</value>
+  </data>
+  <data name="PcieSlotPowerTotal" xml:space="preserve">
+    <value>PCIe Slot Power Total</value>
+  </data>
+  <data name="PcieTx" xml:space="preserve">
+    <value>PCIe TX</value>
+  </data>
+  <data name="PhysicalFree" xml:space="preserve">
+    <value>Fysisk hukommelse fri</value>
+  </data>
+  <data name="PhysicalLoad" xml:space="preserve">
+    <value>Fysisk hukommelsesbelastning</value>
+  </data>
+  <data name="PhysicalTotal" xml:space="preserve">
+    <value>Fysisk hukommelse i alt</value>
+  </data>
+  <data name="PhysicalUsed" xml:space="preserve">
+    <value>Fysisk hukommelse brugt</value>
+  </data>
+  <data name="Pin" xml:space="preserve">
+    <value>Pin</value>
+  </data>
+  <data name="PlatformEnergy" xml:space="preserve">
+    <value>Platform energi</value>
+  </data>
+  <data name="PositiveVoltage12" xml:space="preserve">
+    <value>+12V</value>
+  </data>
+  <data name="PositiveVoltage3Point3" xml:space="preserve">
+    <value>+3,3V</value>
+  </data>
+  <data name="PositiveVoltage5" xml:space="preserve">
+    <value>+5V</value>
+  </data>
+  <data name="Power" xml:space="preserve">
+    <value>Strøm</value>
+  </data>
+  <data name="PowerCapability" xml:space="preserve">
+    <value>Strømkapacitet</value>
+  </data>
+  <data name="PowerLimitExceeded" xml:space="preserve">
+    <value>Strømgrænsen er overskredet</value>
+  </data>
+  <data name="Pressure" xml:space="preserve">
+    <value>Tryk</value>
+  </data>
+  <data name="PressureLeakRate1" xml:space="preserve">
+    <value>Tryklækagerate 1</value>
+  </data>
+  <data name="PressureLeakRate2" xml:space="preserve">
+    <value>Tryklækagerate 2</value>
+  </data>
+  <data name="Pump" xml:space="preserve">
+    <value>Pumpe</value>
+  </data>
+  <data name="PumpFrequency" xml:space="preserve">
+    <value>Pumpefrekvens</value>
+  </data>
+  <data name="PumpMaxFrequency" xml:space="preserve">
+    <value>Pumpe maks. frekvens</value>
+  </data>
+  <data name="PumpPressure" xml:space="preserve">
+    <value>Pumpetryk</value>
+  </data>
+  <data name="ReceiveDiscards" xml:space="preserve">
+    <value>Modtag kasserede</value>
+  </data>
+  <data name="ReceiveErrors" xml:space="preserve">
+    <value>Modtag fejl</value>
+  </data>
+  <data name="ReceiveLinkSpeed" xml:space="preserve">
+    <value>Modtag linkhastighed</value>
+  </data>
+  <data name="RemainingCapacity" xml:space="preserve">
+    <value>Resterende kapacitet</value>
+  </data>
+  <data name="RemainingLife" xml:space="preserve">
+    <value>Tilbageværende liv</value>
+  </data>
+  <data name="RemainingTimeEstimated" xml:space="preserve">
+    <value>Resterende tid (estimeret)</value>
+  </data>
+  <data name="Runtime" xml:space="preserve">
+    <value>Runtime</value>
+  </data>
+  <data name="SensorMode" xml:space="preserve">
+    <value>Sensortilstand</value>
+  </data>
+  <data name="SettingsChanged" xml:space="preserve">
+    <value>Indstillinger ændret</value>
+  </data>
+  <data name="SharedMemoryUsed" xml:space="preserve">
+    <value>Brugt delt hukommelse</value>
+  </data>
+  <data name="SupplyVoltage" xml:space="preserve">
+    <value>Forsyningsspænding</value>
+  </data>
+  <data name="StorageDevice" xml:space="preserve">
+    <value>Opbevaringsenhed</value>
+  </data>
+  <data name="SystemPowerTotal" xml:space="preserve">
+    <value>Systemeffekt i alt</value>
+  </data>
+  <data name="Temperature" xml:space="preserve">
+    <value>Temperatur</value>
+  </data>
+  <data name="TemperatureIn" xml:space="preserve">
+    <value>Temperatur ind</value>
+  </data>
+  <data name="TemperatureOut" xml:space="preserve">
+    <value>Temperatur ude</value>
+  </data>
+  <data name="TemperatureSensor1" xml:space="preserve">
+    <value>Temperatursensor 1</value>
+  </data>
+  <data name="TemperatureSensor2" xml:space="preserve">
+    <value>Temperatursensor 2</value>
+  </data>
+  <data name="ThermalThrottling" xml:space="preserve">
+    <value>Termisk drosling</value>
+  </data>
+  <data name="ThreadDpcUsageNumber" xml:space="preserve">
+    <value>Tråd {0} DPC-brug</value>
+  </data>
+  <data name="ThreadInterruptUsageNumber" xml:space="preserve">
+    <value>Tråd {0} Afbryd brug</value>
+  </data>
+  <data name="ThreadKernelUsageNumber" xml:space="preserve">
+    <value>Tråd {0} Kernelbrug</value>
+  </data>
+  <data name="ThreadUsageNumber" xml:space="preserve">
+    <value>Tråd {0} Brug</value>
+  </data>
+  <data name="ThreadUserUsageNumber" xml:space="preserve">
+    <value>Tråd {0} Brugerbrug</value>
+  </data>
+  <data name="TotalCpuUsage" xml:space="preserve">
+    <value>Samlet CPU-brug</value>
+  </data>
+  <data name="TotalCurrent" xml:space="preserve">
+    <value>Samlet strøm</value>
+  </data>
+  <data name="TotalDramPower" xml:space="preserve">
+    <value>Samlet DRAM Power</value>
+  </data>
+  <data name="TotalHostReads" xml:space="preserve">
+    <value>Total Host Reads</value>
+  </data>
+  <data name="TotalHostWrites" xml:space="preserve">
+    <value>Total vært skriver</value>
+  </data>
+  <data name="TotalPower" xml:space="preserve">
+    <value>Samlet kraft</value>
+  </data>
+  <data name="TotalPowerLoss" xml:space="preserve">
+    <value>Totalt strømtab</value>
+  </data>
+  <data name="TotalSystemPower" xml:space="preserve">
+    <value>Total System Power</value>
+  </data>
+  <data name="TotalVolume" xml:space="preserve">
+    <value>Samlet volumen</value>
+  </data>
+  <data name="TransmitDiscards" xml:space="preserve">
+    <value>Send kasserede</value>
+  </data>
+  <data name="TransmitErrors" xml:space="preserve">
+    <value>Transmissionsfejl</value>
+  </data>
+  <data name="TransmitLinkSpeed" xml:space="preserve">
+    <value>Transmissionsforbindelseshastighed</value>
+  </data>
+  <data name="UncoreClock" xml:space="preserve">
+    <value>Uncore ur</value>
+  </data>
+  <data name="UnknownProtocolPackets" xml:space="preserve">
+    <value>Ukendte protokolpakker</value>
+  </data>
+  <data name="UploadSpeed" xml:space="preserve">
+    <value>Uploadhastighed</value>
+  </data>
+  <data name="UploadUtilization" xml:space="preserve">
+    <value>Upload brug</value>
+  </data>
+  <data name="VideoDecodeLoad" xml:space="preserve">
+    <value>Videoafkodningsindlæsning</value>
+  </data>
+  <data name="VideoEncodeLoad" xml:space="preserve">
+    <value>Video Encode Load</value>
+  </data>
+  <data name="VirtualFree" xml:space="preserve">
+    <value>Gratis virtuel hukommelse</value>
+  </data>
+  <data name="VirtualLoad" xml:space="preserve">
+    <value>Virtuel hukommelsesbelastning</value>
+  </data>
+  <data name="VirtualTotal" xml:space="preserve">
+    <value>Virtuel hukommelse i alt</value>
+  </data>
+  <data name="VirtualUsed" xml:space="preserve">
+    <value>Brugt virtuel hukommelse</value>
+  </data>
+  <data name="Voltage" xml:space="preserve">
+    <value>Spænding</value>
+  </data>
+  <data name="Voltage12Current" xml:space="preserve">
+    <value>12V strøm</value>
+  </data>
+  <data name="Voltage12Power" xml:space="preserve">
+    <value>12V effekt</value>
+  </data>
+  <data name="Voltage3Point3Current" xml:space="preserve">
+    <value>3,3V strøm</value>
+  </data>
+  <data name="Voltage3Point3Power" xml:space="preserve">
+    <value>3,3V effekt</value>
+  </data>
+  <data name="Voltage5Current" xml:space="preserve">
+    <value>5V strøm</value>
+  </data>
+  <data name="Voltage5Power" xml:space="preserve">
+    <value>5V effekt</value>
+  </data>
+  <data name="VolumeChange" xml:space="preserve">
+    <value>Ændring af lydstyrke</value>
+  </data>
+  <data name="WaterFlow" xml:space="preserve">
+    <value>Vandflow</value>
+  </data>
+  <data name="WaterQuality" xml:space="preserve">
+    <value>Vandkvalitet</value>
+  </data>
+  <data name="WaterQualityAlarm" xml:space="preserve">
+    <value>Alarm for vandkvalitet</value>
+  </data>
+  <data name="WaterTemperatureAlarm" xml:space="preserve">
+    <value>Vandtemperaturalarm</value>
+  </data>
+  <data name="WaterVolume" xml:space="preserve">
+    <value>Vandvolumen</value>
+  </data>
+  <data name="WiFiSignalQuality" xml:space="preserve">
+    <value>Wi-Fi signalkvalitet</value>
+  </data>
+  <data name="Auxiliary" xml:space="preserve">
+    <value>Hjælpe</value>
+  </data>
+  <data name="AuxiliaryController" xml:space="preserve">
+    <value>Auxiliary Controller</value>
+  </data>
+  <data name="AuxiliaryFan" xml:space="preserve">
+    <value>Hjælpe ventilator</value>
+  </data>
+  <data name="ChassisFan" xml:space="preserve">
+    <value>Chassis blæser</value>
+  </data>
+  <data name="Cpu" xml:space="preserve">
+    <value>CPU</value>
+  </data>
+  <data name="CpuFan" xml:space="preserve">
+    <value>CPU blæser</value>
+  </data>
+  <data name="CpuPeci" xml:space="preserve">
+    <value>CPU PECI</value>
+  </data>
+  <data name="Motherboard" xml:space="preserve">
+    <value>Bundkort</value>
+  </data>
+  <data name="Pch" xml:space="preserve">
+    <value>PCH</value>
+  </data>
+  <data name="PcieX16" xml:space="preserve">
+    <value>PCIe x16</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>System</value>
+  </data>
+  <data name="SystemMemory" xml:space="preserve">
+    <value>Systemhukommelse</value>
+  </data>
+  <data name="SystemFan" xml:space="preserve">
+    <value>System blæser</value>
+  </data>
+  <data name="Temp" xml:space="preserve">
+    <value>Temp</value>
+  </data>
+  <data name="Vrm" xml:space="preserve">
+    <value>VRM</value>
+  </data>
+  <data name="CpuPackageNumber" xml:space="preserve">
+    <value>CPU-pakke {0}</value>
+  </data>
+  <data name="GridFanNumber" xml:space="preserve">
+    <value>GRID Blæser #{0}</value>
+  </data>
+  <data name="GridFanControlNumber" xml:space="preserve">
+    <value>GRID Ventilator #{0} Kontrol</value>
+  </data>
+  <data name="Cta861AmdVendorSpecificDataBlock" xml:space="preserve">
+    <value>CTA-861 AMD leverandørspecifik datablok</value>
+  </data>
+  <data name="DdcCiMonitorConfigurationApi" xml:space="preserve">
+    <value>DDC/CI Monitor Configuration API</value>
+  </data>
+  <data name="DisplayIDDisplayDeviceDataBlock" xml:space="preserve">
+    <value>DisplayID Vis enhedsdatablok</value>
+  </data>
+  <data name="DisplayIDDisplayParametersDataBlock" xml:space="preserve">
+    <value>DisplayID Display-parametre Datablok</value>
+  </data>
+  <data name="EdidDisplayModel" xml:space="preserve">
+    <value>EDID display model</value>
+  </data>
+  <data name="ChannelCurrentNumber" xml:space="preserve">
+    <value>Kanal {0} Aktuel</value>
+  </data>
+  <data name="ChannelVoltageNumber" xml:space="preserve">
+    <value>Kanal {0} Spænding</value>
+  </data>
+  <data name="ChannelInputVoltageNumber" xml:space="preserve">
+    <value>Kanal {0} Indgangsspænding</value>
+  </data>
+  <data name="ChannelMosfetResistanceNumber" xml:space="preserve">
+    <value>Kanal {0} MOSFET modstand</value>
+  </data>
+  <data name="ChannelOutputVoltageNumber" xml:space="preserve">
+    <value>Kanal {0} Udgangsspænding</value>
+  </data>
+  <data name="ChannelPowerLossNumber" xml:space="preserve">
+    <value>Kanal {0} Strømtab</value>
+  </data>
+  <data name="ChannelPowerNumber" xml:space="preserve">
+    <value>Kanal {0} Strøm</value>
+  </data>
+  <data name="CombinedName" xml:space="preserve">
+    <value>{0} {1}</value>
+  </data>
+  <data name="LimitFormat" xml:space="preserve">
+    <value>Grænse: {0}</value>
+  </data>
+  <data name="ControlName" xml:space="preserve">
+    <value>{0} Kontrol</value>
+  </data>
+  <data name="ControllerChannelName" xml:space="preserve">
+    <value>Controller {0} {1}</value>
+  </data>
+  <data name="Coolant" xml:space="preserve">
+    <value>Kølevæske</value>
+  </data>
+  <data name="CoolantTemperature" xml:space="preserve">
+    <value>Kølevæsketemperatur</value>
+  </data>
+  <data name="CounterNumber" xml:space="preserve">
+    <value>Tæller {0}</value>
+  </data>
+  <data name="CpuCoolerCoolant" xml:space="preserve">
+    <value>CPU køler kølevæske</value>
+  </data>
+  <data name="DissipatedPower" xml:space="preserve">
+    <value>Dissiperet kraft</value>
+  </data>
+  <data name="External" xml:space="preserve">
+    <value>Ekstern</value>
+  </data>
+  <data name="ExternalFan" xml:space="preserve">
+    <value>Ekstern ventilator</value>
+  </data>
+  <data name="ExternalFanControl" xml:space="preserve">
+    <value>Ekstern blæserkontrol</value>
+  </data>
+  <data name="ExternalFanVrm" xml:space="preserve">
+    <value>Ekstern blæser VRM</value>
+  </data>
+  <data name="ExternalSensor" xml:space="preserve">
+    <value>Ekstern sensor</value>
+  </data>
+  <data name="FanControl" xml:space="preserve">
+    <value>Ventilator kontrol</value>
+  </data>
+  <data name="FanControlNumber" xml:space="preserve">
+    <value>Ventilator #{0} Kontrol</value>
+  </data>
+  <data name="FanNumber" xml:space="preserve">
+    <value>Ventilator nr.{0}</value>
+  </data>
+  <data name="FanPower" xml:space="preserve">
+    <value>Fan Power</value>
+  </data>
+  <data name="FansControl" xml:space="preserve">
+    <value>Ventilatorkontrol</value>
+  </data>
+  <data name="FaultsLogName" xml:space="preserve">
+    <value>Fejl (log) - {0}</value>
+  </data>
+  <data name="FaultsStatusName" xml:space="preserve">
+    <value>Fejl (status) - {0}</value>
+  </data>
+  <data name="FillLevel" xml:space="preserve">
+    <value>Fyldniveau</value>
+  </data>
+  <data name="Flow" xml:space="preserve">
+    <value>Flow</value>
+  </data>
+  <data name="Input" xml:space="preserve">
+    <value>Input</value>
+  </data>
+  <data name="InternalWater" xml:space="preserve">
+    <value>Indre vand</value>
+  </data>
+  <data name="PinCurrentNumber" xml:space="preserve">
+    <value>Pin {0} Nuværende</value>
+  </data>
+  <data name="PinPowerNumber" xml:space="preserve">
+    <value>Pin {0} Strøm</value>
+  </data>
+  <data name="PinVoltageNumber" xml:space="preserve">
+    <value>Pin {0} Spænding</value>
+  </data>
+  <data name="PositiveVoltage12Voltage" xml:space="preserve">
+    <value>+12V spænding</value>
+  </data>
+  <data name="PositiveVoltage5Voltage" xml:space="preserve">
+    <value>+5V spænding</value>
+  </data>
+  <data name="PumpControl" xml:space="preserve">
+    <value>Pumpe kontrol</value>
+  </data>
+  <data name="PumpPower" xml:space="preserve">
+    <value>Pumpekraft</value>
+  </data>
+  <data name="PumpVoltage" xml:space="preserve">
+    <value>Pumpespænding</value>
+  </data>
+  <data name="RailCurrent" xml:space="preserve">
+    <value>{0} Nuværende</value>
+  </data>
+  <data name="RailPower" xml:space="preserve">
+    <value>{0} Strøm</value>
+  </data>
+  <data name="RailVoltage" xml:space="preserve">
+    <value>{0} Spænding</value>
+  </data>
+  <data name="TemperatureNumber" xml:space="preserve">
+    <value>Temperatur #{0}</value>
+  </data>
+  <data name="Vcc" xml:space="preserve">
+    <value>VCC</value>
+  </data>
+  <data name="VccUsb" xml:space="preserve">
+    <value>VCC USB</value>
+  </data>
+  <data name="VirtualFlow" xml:space="preserve">
+    <value>Virtuelt flow</value>
+  </data>
+  <data name="WaterTemperature" xml:space="preserve">
+    <value>Vandtemperatur</value>
+  </data>
+  <data name="FanVoltage" xml:space="preserve">
+    <value>Ventilator spænding</value>
+  </data>
+  <data name="CpuPump" xml:space="preserve">
+    <value>CPU pumpe</value>
+  </data>
+  <data name="FanSpaceNumber" xml:space="preserve">
+    <value>Ventilator {0}</value>
+  </data>
+  <data name="FaultsLog" xml:space="preserve">
+    <value>Fejl (log)</value>
+  </data>
+  <data name="FaultsStatus" xml:space="preserve">
+    <value>Fejl (status)</value>
+  </data>
+  <data name="GpuPump" xml:space="preserve">
+    <value>GPU pumpe</value>
+  </data>
+  <data name="PumpFan" xml:space="preserve">
+    <value>Pumpe blæser</value>
+  </data>
+  <data name="PumpNumber" xml:space="preserve">
+    <value>Pumpe{0}</value>
+  </data>
+  <data name="RadiatorFan" xml:space="preserve">
+    <value>Køler ventilator</value>
+  </data>
+  <data name="TemperatureLimitExceededSensor" xml:space="preserve">
+    <value>Temperaturgrænse overskredet (sensor)</value>
+  </data>
+  <data name="TemperatureSensor" xml:space="preserve">
+    <value>Temperatursensor</value>
+  </data>
+  <data name="TemperatureLimitExceeded" xml:space="preserve">
+    <value>Temperaturgrænsen er overskredet</value>
+  </data>
+  <data name="FanNominalSpeedFormat" xml:space="preserve">
+    <value>Nominel hastighed: {0}</value>
+  </data>
+  <data name="FanSpeedToleranceRawFormat" xml:space="preserve">
+    <value>Hastighedstolerance (rå værdi): {0}</value>
+  </data>
+  <data name="FanNotConnected" xml:space="preserve">
+    <value>Ventilator ikke tilsluttet</value>
+  </data>
+  <data name="PumpNotConnected" xml:space="preserve">
+    <value>Pumpe ikke tilsluttet</value>
+  </data>
+  <data name="Fan1NotConnected" xml:space="preserve">
+    <value>Ventilator1 ikke tilsluttet</value>
+  </data>
+  <data name="Fan2NotConnected" xml:space="preserve">
+    <value>Ventilator 2 ikke tilsluttet</value>
+  </data>
+  <data name="Fan3NotConnected" xml:space="preserve">
+    <value>Ventilator 3 ikke tilsluttet</value>
+  </data>
+  <data name="Fan4NotConnected" xml:space="preserve">
+    <value>Ventilator 4 ikke tilsluttet</value>
+  </data>
+  <data name="Pump1NotConnected" xml:space="preserve">
+    <value>Pumpe1 ikke tilsluttet</value>
+  </data>
+  <data name="Pump2NotConnected" xml:space="preserve">
+    <value>Pumpe2 ikke tilsluttet</value>
+  </data>
+  <data name="Fan1Stalled" xml:space="preserve">
+    <value>Ventilator 1 går i stå</value>
+  </data>
+  <data name="Fan2Stalled" xml:space="preserve">
+    <value>Ventilator 2 går i stå</value>
+  </data>
+  <data name="Fan3Stalled" xml:space="preserve">
+    <value>Fan 3 går i stå</value>
+  </data>
+  <data name="Fan4Stalled" xml:space="preserve">
+    <value>Fan 4 går i stå</value>
+  </data>
+  <data name="Pump1Stalled" xml:space="preserve">
+    <value>Pumpe1 går i stå</value>
+  </data>
+  <data name="Pump2Stalled" xml:space="preserve">
+    <value>Pumpe 2 går i stå</value>
+  </data>
+  <data name="Display" xml:space="preserve">
+    <value>Display</value>
+  </data>
+  <data name="NetworkInterface" xml:space="preserve">
+    <value>Netværksgrænseflade</value>
+  </data>
+  <data name="SensorNumber" xml:space="preserve">
+    <value>Sensor {0}</value>
+  </data>
+  <data name="TemperatureLimitExceededChip" xml:space="preserve">
+    <value>Temperaturgrænse overskredet (chip)</value>
+  </data>
+  <data name="OvercurrentLimitExceededTotal" xml:space="preserve">
+    <value>Overstrømsgrænse overskredet (samlet)</value>
+  </data>
+  <data name="OvercurrentLimitExceededWire" xml:space="preserve">
+    <value>Overstrømsgrænse overskredet (ledning)</value>
+  </data>
+  <data name="CurrentImbalance" xml:space="preserve">
+    <value>Strømubalance</value>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>Andet</value>
+  </data>
+  <data name="Ambient" xml:space="preserve">
+    <value>Omgivelser</value>
+  </data>
+  <data name="CpuInternal" xml:space="preserve">
+    <value>Intern CPU</value>
+  </data>
+  <data name="Chipset" xml:space="preserve">
+    <value>Chipsæt</value>
+  </data>
+  <data name="Charger" xml:space="preserve">
+    <value>Oplader</value>
+  </data>
+  <data name="Backlight" xml:space="preserve">
+    <value>Baggrundsbelysning</value>
+  </data>
+  <data name="Memory" xml:space="preserve">
+    <value>Hukommelse</value>
+  </data>
+  <data name="TopFan" xml:space="preserve">
+    <value>Øverste ventilator</value>
+  </data>
+  <data name="FrontFan" xml:space="preserve">
+    <value>Forreste ventilator</value>
+  </data>
+  <data name="DockingFormat" xml:space="preserve">
+    <value>{0} (docking)</value>
+  </data>
+  <data name="DiscreteGpuFan" xml:space="preserve">
+    <value>dGPU-ventilator</value>
+  </data>
+  <data name="LiquidCoolerPump" xml:space="preserve">
+    <value>Pumpe til væskekøling</value>
+  </data>
+  <data name="ThermalSolutionFan" xml:space="preserve">
+    <value>Ventilator til køleløsning</value>
+  </data>
+  <data name="InternalAmbient" xml:space="preserve">
+    <value>Interne omgivelser</value>
+  </data>
+  <data name="CpuVrm" xml:space="preserve">
+    <value>CPU VRM</value>
+  </data>
+  <data name="DiscreteGpuVrm" xml:space="preserve">
+    <value>dGPU VRM</value>
+  </data>
+  <data name="MotherboardAmbientM2" xml:space="preserve">
+    <value>Bundkortomgivelser (M.2)</value>
+  </data>
+  <data name="MotherboardAmbientM2SlotFormat" xml:space="preserve">
+    <value>Bundkortomgivelser (M.2-slot {0})</value>
+  </data>
+  <data name="MotherboardAmbientMemory" xml:space="preserve">
+    <value>Bundkortomgivelser (hukommelse)</value>
+  </data>
+  <data name="MotherboardAmbientFanAirVent" xml:space="preserve">
+    <value>Bundkortomgivelser (ventilationsåbning)</value>
+  </data>
+  <data name="BaseboardAmbient" xml:space="preserve">
+    <value>Bundkortomgivelser</value>
+  </data>
+  <data name="CpuCoreVoltage" xml:space="preserve">
+    <value>CPU-kernespænding</value>
+  </data>
+  <data name="CpuFanNumber" xml:space="preserve">
+    <value>CPU-blæser nr. {0}</value>
+  </data>
+  <data name="CpuIo" xml:space="preserve">
+    <value>CPU-I/O</value>
+  </data>
+  <data name="CpuVccin" xml:space="preserve">
+    <value>CPU VCCIN</value>
+  </data>
+  <data name="DirectCurrentInput" xml:space="preserve">
+    <value>Jævnstrømsindgang</value>
+  </data>
+  <data name="GpuSystemAgent" xml:space="preserve">
+    <value>GPU-systemagent</value>
+  </data>
+  <data name="GpuSystemAgentController" xml:space="preserve">
+    <value>GPU-systemagentcontroller</value>
+  </data>
+  <data name="IntegratedGpu" xml:space="preserve">
+    <value>iGPU</value>
+  </data>
+  <data name="PositiveVoltage3Point3Standby" xml:space="preserve">
+    <value>+3.3V VSB</value>
+  </data>
+  <data name="PositiveVoltage5Standby" xml:space="preserve">
+    <value>+5V VSB</value>
+  </data>
+  <data name="SystemFanNumber" xml:space="preserve">
+    <value>Systemblæser nr. {0}</value>
+  </data>
+  <data name="WaterLeak" xml:space="preserve">
+    <value>Vandlækage</value>
+  </data>
+  <data name="TemperatureSensorResolution" xml:space="preserve">
+    <value>Temperatursensorens opløsning</value>
+  </data>
+  <data name="ThermalSensorCriticalHighLimit" xml:space="preserve">
+    <value>Temperatursensorens kritiske øvre grænse</value>
+  </data>
+  <data name="ThermalSensorCriticalLimit" xml:space="preserve">
+    <value>Temperatursensorens kritiske grænse</value>
+  </data>
+  <data name="ThermalSensorCriticalLowLimit" xml:space="preserve">
+    <value>Temperatursensorens kritiske nedre grænse</value>
+  </data>
+  <data name="ThermalSensorHighLimit" xml:space="preserve">
+    <value>Temperatursensorens øvre grænse</value>
+  </data>
+  <data name="ThermalSensorLowLimit" xml:space="preserve">
+    <value>Temperatursensorens nedre grænse</value>
+  </data>
+  <data name="LastLevelCacheMisses" xml:space="preserve">
+    <value>Cache-miss på sidste niveau</value>
+  </data>
+  <data name="OnBattery" xml:space="preserve">
+    <value>På batteri</value>
+  </data>
+  <data name="OutputVoltage" xml:space="preserve">
+    <value>Udgangsspænding</value>
+  </data>
+  <data name="CpuCurrent" xml:space="preserve">
+    <value>CPU-strøm</value>
+  </data>
+  <data name="ChipsetFan" xml:space="preserve">
+    <value>Chipsætblæser</value>
+  </data>
+  <data name="CpuOptionalFan" xml:space="preserve">
+    <value>Valgfri CPU-blæser</value>
+  </data>
+  <data name="VrmHeatSinkFan" xml:space="preserve">
+    <value>Blæser til VRM-køleprofil</value>
+  </data>
+  <data name="WaterBlockInlet" xml:space="preserve">
+    <value>Vandblokindløb</value>
+  </data>
+  <data name="WaterInlet" xml:space="preserve">
+    <value>Vandindløb</value>
+  </data>
+  <data name="WaterOutlet" xml:space="preserve">
+    <value>Vandudløb</value>
+  </data>
+  <data name="WaterPump" xml:space="preserve">
+    <value>Vandpumpe</value>
+  </data>
+  <data name="CpuLiquidCoolingPumpNumber" xml:space="preserve">
+    <value>Pumpe til væskekøling af CPU {0}</value>
+  </data>
+  <data name="CpuTemperatureNumber" xml:space="preserve">
+    <value>Temperatur for CPU {0}</value>
+  </data>
+  <data name="FrontChassisFanNumber" xml:space="preserve">
+    <value>Kabinetblæser foran {0}</value>
+  </data>
+  <data name="MemoryFanNumber" xml:space="preserve">
+    <value>Hukommelsesblæser {0}</value>
+  </data>
+  <data name="RearChassisFanNumber" xml:space="preserve">
+    <value>Kabinetblæser bagpå {0}</value>
+  </data>
+  <data name="SystemAmbientTemperature" xml:space="preserve">
+    <value>Systemets omgivelsestemperatur</value>
+  </data>
+  <data name="SessionRuntime" xml:space="preserve">
+    <value>Driftstid siden opstart</value>
+  </data>
+  <data name="FanActualDuty" xml:space="preserve">
+    <value>Faktisk PWM for blæser</value>
+  </data>
+  <data name="FanCalculatedDuty" xml:space="preserve">
+    <value>Beregnet PWM for blæser</value>
+  </data>
+  <data name="FanRequestedDuty" xml:space="preserve">
+    <value>Anmodet PWM for blæser</value>
+  </data>
+  <data name="ZeroFanMode" xml:space="preserve">
+    <value>Blæserstoptilstand</value>
+  </data>
+  <data name="FanModeCode" xml:space="preserve">
+    <value>Kode for blæsertilstand</value>
+  </data>
+  <data name="SafeguardConnectorStatusCode" xml:space="preserve">
+    <value>GPU Safeguard+ statuskode for stik {0}</value>
+  </data>
+  <data name="OvercurrentFaultName" xml:space="preserve">
+    <value>Overstrømsfejl ({0})</value>
+  </data>
+  <data name="FanFailure" xml:space="preserve">
+    <value>Blæserfejl</value>
+  </data>
+  <data name="ConnectorPinOvercurrent" xml:space="preserve">
+    <value>Overstrøm på ben {1} i +12V-2x6-stik {0}</value>
+  </data>
+</root>

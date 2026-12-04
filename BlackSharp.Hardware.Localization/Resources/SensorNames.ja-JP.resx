@@ -1,0 +1,1422 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActiveProfile" xml:space="preserve">
+    <value>アクティブなプロファイル</value>
+  </data>
+  <data name="AirVolume" xml:space="preserve">
+    <value>風量</value>
+  </data>
+  <data name="AlarmBuffer1" xml:space="preserve">
+    <value>アラームバッファ1</value>
+  </data>
+  <data name="AlarmBuffer2" xml:space="preserve">
+    <value>アラームバッファ2</value>
+  </data>
+  <data name="AlarmLevel" xml:space="preserve">
+    <value>アラームレベル</value>
+  </data>
+  <data name="AlarmState1" xml:space="preserve">
+    <value>アラーム状態 1</value>
+  </data>
+  <data name="AlarmState2" xml:space="preserve">
+    <value>アラーム状態 2</value>
+  </data>
+  <data name="AlarmTimer" xml:space="preserve">
+    <value>アラームタイマー</value>
+  </data>
+  <data name="AmbientTemperature" xml:space="preserve">
+    <value>周囲温度</value>
+  </data>
+  <data name="AtxPowerTotal" xml:space="preserve">
+    <value>ATX 合計電力</value>
+  </data>
+  <data name="AverageActiveCores" xml:space="preserve">
+    <value>平均アクティブコア数</value>
+  </data>
+  <data name="AverageEffectiveClock" xml:space="preserve">
+    <value>平均実効クロック</value>
+  </data>
+  <data name="AverageInputVoltage" xml:space="preserve">
+    <value>平均入力電圧</value>
+  </data>
+  <data name="AveragePinVoltage" xml:space="preserve">
+    <value>平均ピン電圧</value>
+  </data>
+  <data name="BalanceCurrentLimit" xml:space="preserve">
+    <value>バランス電流制限</value>
+  </data>
+  <data name="BalancePowerLimit" xml:space="preserve">
+    <value>バランスパワーリミット</value>
+  </data>
+  <data name="BatteryTemperature" xml:space="preserve">
+    <value>バッテリー温度</value>
+  </data>
+  <data name="BusClock" xml:space="preserve">
+    <value>バスクロック</value>
+  </data>
+  <data name="Channel" xml:space="preserve">
+    <value>チャンネル</value>
+  </data>
+  <data name="ChargeCurrent" xml:space="preserve">
+    <value>充電電流</value>
+  </data>
+  <data name="ChargeDischargeCurrent" xml:space="preserve">
+    <value>充放電電流</value>
+  </data>
+  <data name="ChargeDischargeRate" xml:space="preserve">
+    <value>充放電速度</value>
+  </data>
+  <data name="ChargeLevel" xml:space="preserve">
+    <value>充電レベル</value>
+  </data>
+  <data name="ChargeLevelEstimated" xml:space="preserve">
+    <value>充電率（推定）</value>
+  </data>
+  <data name="ChargeRate" xml:space="preserve">
+    <value>充電速度</value>
+  </data>
+  <data name="DischargeCurrent" xml:space="preserve">
+    <value>放電電流</value>
+  </data>
+  <data name="DischargeRate" xml:space="preserve">
+    <value>吐出量</value>
+  </data>
+  <data name="ChipTemperature" xml:space="preserve">
+    <value>チップ温度</value>
+  </data>
+  <data name="Clock" xml:space="preserve">
+    <value>時計</value>
+  </data>
+  <data name="Conductivity" xml:space="preserve">
+    <value>導電率</value>
+  </data>
+  <data name="ConfigurationVersion" xml:space="preserve">
+    <value>構成バージョン</value>
+  </data>
+  <data name="ConnectorInputTemperature" xml:space="preserve">
+    <value>コネクタ入力温度</value>
+  </data>
+  <data name="ConnectorOutputTemperature" xml:space="preserve">
+    <value>コネクタ出力温度</value>
+  </data>
+  <data name="ControlMode" xml:space="preserve">
+    <value>制御モード</value>
+  </data>
+  <data name="Core" xml:space="preserve">
+    <value>コア</value>
+  </data>
+  <data name="CoreC3ResidencyNumber" xml:space="preserve">
+    <value>コア {0} C3 常駐</value>
+  </data>
+  <data name="CoreC6ResidencyNumber" xml:space="preserve">
+    <value>コア {0} C6 レジデンシー</value>
+  </data>
+  <data name="CoreC7ResidencyNumber" xml:space="preserve">
+    <value>コア {0} C7 レジデンシー</value>
+  </data>
+  <data name="CoreClockNumber" xml:space="preserve">
+    <value>コア {0} クロック</value>
+  </data>
+  <data name="CoreCriticalTemperatureNumber" xml:space="preserve">
+    <value>コア{0}臨界温度</value>
+  </data>
+  <data name="CoreDistanceToTjMaxNumber" xml:space="preserve">
+    <value>コア {0} TjMAX までの距離</value>
+  </data>
+  <data name="CoreEffectiveClockNumber" xml:space="preserve">
+    <value>コア {0} 実効クロック</value>
+  </data>
+  <data name="CoreEnergyNumber" xml:space="preserve">
+    <value>コア{0}エネルギー</value>
+  </data>
+  <data name="CoreMax" xml:space="preserve">
+    <value>コアマックス</value>
+  </data>
+  <data name="CoreNumber" xml:space="preserve">
+    <value>コア{0}</value>
+  </data>
+  <data name="CorePowerLimitExceededNumber" xml:space="preserve">
+    <value>コア {0} の電力制限を超えました</value>
+  </data>
+  <data name="CorePowerNumber" xml:space="preserve">
+    <value>コア {0} パワー</value>
+  </data>
+  <data name="CoreRatioNumber" xml:space="preserve">
+    <value>コア{0}比率</value>
+  </data>
+  <data name="CoreThermalThrottlingNumber" xml:space="preserve">
+    <value>コア {0} サーマル スロットリング</value>
+  </data>
+  <data name="CoreUsageNumber" xml:space="preserve">
+    <value>コア {0} の使用法</value>
+  </data>
+  <data name="CoreVoltageNumber" xml:space="preserve">
+    <value>コア{0}電圧</value>
+  </data>
+  <data name="Counter" xml:space="preserve">
+    <value>カウンター</value>
+  </data>
+  <data name="CpuCcd" xml:space="preserve">
+    <value>CPU CCD</value>
+  </data>
+  <data name="CpuCcdTdieNumber" xml:space="preserve">
+    <value>CPU CCD{0} (Tdie)</value>
+  </data>
+  <data name="CpuCoresEnergy" xml:space="preserve">
+    <value>CPU コアのエネルギー</value>
+  </data>
+  <data name="CpuCoresPower" xml:space="preserve">
+    <value>CPUコアの電力</value>
+  </data>
+  <data name="CpuDpcUsage" xml:space="preserve">
+    <value>CPU DPC 使用率</value>
+  </data>
+  <data name="CpuGraphicsEnergy" xml:space="preserve">
+    <value>CPU グラフィックス エネルギー</value>
+  </data>
+  <data name="CpuInterruptUsage" xml:space="preserve">
+    <value>CPU 割り込みの使用状況</value>
+  </data>
+  <data name="CpuKernelUsage" xml:space="preserve">
+    <value>CPU カーネルの使用率</value>
+  </data>
+  <data name="CpuPackage" xml:space="preserve">
+    <value>CPUパッケージ</value>
+  </data>
+  <data name="CpuPackageDistanceToTemperatureTarget" xml:space="preserve">
+    <value>CPU パッケージから温度目標までの距離</value>
+  </data>
+  <data name="CpuPackageEnergy" xml:space="preserve">
+    <value>CPU パッケージのエネルギー</value>
+  </data>
+  <data name="CpuPackagePower" xml:space="preserve">
+    <value>CPUパッケージの電力</value>
+  </data>
+  <data name="CpuPackagePowerLimit1" xml:space="preserve">
+    <value>CPU パッケージの電力制限 1</value>
+  </data>
+  <data name="CpuPackagePowerLimit2" xml:space="preserve">
+    <value>CPU パッケージの電力制限 2</value>
+  </data>
+  <data name="CpuPower" xml:space="preserve">
+    <value>CPUパワー</value>
+  </data>
+  <data name="CpuTctl" xml:space="preserve">
+    <value>CPU (TCTL)</value>
+  </data>
+  <data name="CpuTctlTdie" xml:space="preserve">
+    <value>CPU (Tctl/Tdie)</value>
+  </data>
+  <data name="CpuTdie" xml:space="preserve">
+    <value>CPU (Tdie)</value>
+  </data>
+  <data name="CpuUserUsage" xml:space="preserve">
+    <value>CPU ユーザー使用率</value>
+  </data>
+  <data name="CriticalTemperature" xml:space="preserve">
+    <value>臨界温度</value>
+  </data>
+  <data name="Current" xml:space="preserve">
+    <value>現在</value>
+  </data>
+  <data name="CurrentDeviation" xml:space="preserve">
+    <value>現在の偏差</value>
+  </data>
+  <data name="DataDownloaded" xml:space="preserve">
+    <value>ダウンロードされたデータ</value>
+  </data>
+  <data name="DataUploaded" xml:space="preserve">
+    <value>アップロードされたデータ</value>
+  </data>
+  <data name="DedicatedMemoryUsed" xml:space="preserve">
+    <value>専用メモリの使用</value>
+  </data>
+  <data name="DegradationLevel" xml:space="preserve">
+    <value>劣化レベル</value>
+  </data>
+  <data name="DesignedCapacity" xml:space="preserve">
+    <value>設計容量</value>
+  </data>
+  <data name="Dimm" xml:space="preserve">
+    <value>DIMM</value>
+  </data>
+  <data name="DimmNumber" xml:space="preserve">
+    <value>DIMM #{0}</value>
+  </data>
+  <data name="DownloadSpeed" xml:space="preserve">
+    <value>ダウンロード速度</value>
+  </data>
+  <data name="DownloadUtilization" xml:space="preserve">
+    <value>ダウンロードの使用率</value>
+  </data>
+  <data name="Efficiency" xml:space="preserve">
+    <value>効率</value>
+  </data>
+  <data name="Energy" xml:space="preserve">
+    <value>エネルギー</value>
+  </data>
+  <data name="EpsPowerTotal" xml:space="preserve">
+    <value>EPS 電力の合計</value>
+  </data>
+  <data name="EstimatedInputPower" xml:space="preserve">
+    <value>推定入力電力</value>
+  </data>
+  <data name="Ext1" xml:space="preserve">
+    <value>内線1</value>
+  </data>
+  <data name="Ext2" xml:space="preserve">
+    <value>内線2</value>
+  </data>
+  <data name="ExternalTemperature" xml:space="preserve">
+    <value>外部温度</value>
+  </data>
+  <data name="ExternalTemperatureAlarm" xml:space="preserve">
+    <value>外部温度アラーム</value>
+  </data>
+  <data name="Fan" xml:space="preserve">
+    <value>ファン</value>
+  </data>
+  <data name="FanDuty" xml:space="preserve">
+    <value>ファンの義務</value>
+  </data>
+  <data name="Fans" xml:space="preserve">
+    <value>ファン</value>
+  </data>
+  <data name="FlowAlarm" xml:space="preserve">
+    <value>流量アラーム</value>
+  </data>
+  <data name="FreeSpace" xml:space="preserve">
+    <value>フリースペース</value>
+  </data>
+  <data name="FullyChargedCapacity" xml:space="preserve">
+    <value>フル充電時の容量</value>
+  </data>
+  <data name="GearMode" xml:space="preserve">
+    <value>ギアモード</value>
+  </data>
+  <data name="Gpu12VHPWRConnectorTotalPower" xml:space="preserve">
+    <value>GPU 12VHPWR コネクタの合計電力</value>
+  </data>
+  <data name="Gpu12VHPWRPinCurrentNumber" xml:space="preserve">
+    <value>GPU 12VHPWR ピン {0} 電流</value>
+  </data>
+  <data name="Gpu12VHPWRPinPowerNumber" xml:space="preserve">
+    <value>GPU 12VHPWR ピン {0} 電源</value>
+  </data>
+  <data name="Gpu12VHPWRPinVoltageNumber" xml:space="preserve">
+    <value>GPU 12VHPWR ピン {0} 電圧</value>
+  </data>
+  <data name="Gpu3DLoad" xml:space="preserve">
+    <value>GPU 3D ロード</value>
+  </data>
+  <data name="GpuBoard" xml:space="preserve">
+    <value>GPUボード</value>
+  </data>
+  <data name="GpuBoardInputCurrent" xml:space="preserve">
+    <value>GPUボード入力電流</value>
+  </data>
+  <data name="GpuBoardPowerNumber" xml:space="preserve">
+    <value>GPUボード電力 {0}</value>
+  </data>
+  <data name="GpuComputeLoad" xml:space="preserve">
+    <value>GPU コンピューティング負荷</value>
+  </data>
+  <data name="GpuCoolerCoolant" xml:space="preserve">
+    <value>GPUクーラー冷却液</value>
+  </data>
+  <data name="GpuCopyLoad" xml:space="preserve">
+    <value>GPUコピーロード</value>
+  </data>
+  <data name="GpuCore" xml:space="preserve">
+    <value>GPUコア</value>
+  </data>
+  <data name="GpuCoreLoad" xml:space="preserve">
+    <value>GPUコア負荷</value>
+  </data>
+  <data name="GpuCoreVID" xml:space="preserve">
+    <value>GPUコアのVID</value>
+  </data>
+  <data name="GpuDispIOTemperature" xml:space="preserve">
+    <value>GPU TS0 (DispIO)</value>
+  </data>
+  <data name="GpuFan" xml:space="preserve">
+    <value>GPUファン</value>
+  </data>
+  <data name="GpuFanDuty" xml:space="preserve">
+    <value>GPU ファンの負荷</value>
+  </data>
+  <data name="GpuFanDutyNumber" xml:space="preserve">
+    <value>GPU ファン {0} の負荷</value>
+  </data>
+  <data name="GpuFanNumber" xml:space="preserve">
+    <value>GPU ファン {0}</value>
+  </data>
+  <data name="GpuGTUsage" xml:space="preserve">
+    <value>GPU GT 使用率</value>
+  </data>
+  <data name="GpuHotSpot" xml:space="preserve">
+    <value>GPUホットスポット</value>
+  </data>
+  <data name="GpuHotSpotSensorNumber" xml:space="preserve">
+    <value>GPU ホット スポット センサー {0}</value>
+  </data>
+  <data name="GpuLiquid" xml:space="preserve">
+    <value>GPU リキッド</value>
+  </data>
+  <data name="GpuMediaEngineLoad" xml:space="preserve">
+    <value>GPU メディアエンジン</value>
+  </data>
+  <data name="GpuMemory" xml:space="preserve">
+    <value>GPUメモリ</value>
+  </data>
+  <data name="GpuMemoryJunction" xml:space="preserve">
+    <value>GPUメモリのジャンクション温度</value>
+  </data>
+  <data name="GpuMemoryBandwidth" xml:space="preserve">
+    <value>GPU メモリ帯域幅</value>
+  </data>
+  <data name="GpuMemoryLoad" xml:space="preserve">
+    <value>GPUメモリ負荷</value>
+  </data>
+  <data name="GpuMemoryRead" xml:space="preserve">
+    <value>GPU メモリの読み取り</value>
+  </data>
+  <data name="GpuMemoryWrite" xml:space="preserve">
+    <value>GPUメモリ書き込み</value>
+  </data>
+  <data name="GpuMemoryChipBackTemperature" xml:space="preserve">
+    <value>GPU メモリ {0} 温度（背面）</value>
+  </data>
+  <data name="GpuMemoryChipTemperature" xml:space="preserve">
+    <value>GPU メモリ {0} 温度</value>
+  </data>
+  <data name="GpuMemoryTemperatureNumber" xml:space="preserve">
+    <value>GPU メモリ温度 {0}</value>
+  </data>
+  <data name="GpuMeasuredCoreClock" xml:space="preserve">
+    <value>GPU クロック（実測）</value>
+  </data>
+  <data name="GpuMeasuredCrossbarClock" xml:space="preserve">
+    <value>GPU クロスバー クロック（実測）</value>
+  </data>
+  <data name="GpuMeasuredMemoryClock" xml:space="preserve">
+    <value>GPU メモリ クロック（実測）</value>
+  </data>
+  <data name="GpuMsvddCurrent" xml:space="preserve">
+    <value>GPU MSVDD電流</value>
+  </data>
+  <data name="GpuNvvddCurrent" xml:space="preserve">
+    <value>GPU NVVDD電流</value>
+  </data>
+  <data name="GpuPackage" xml:space="preserve">
+    <value>GPUパッケージ</value>
+  </data>
+  <data name="GpuPlx" xml:space="preserve">
+    <value>GPU PLX</value>
+  </data>
+  <data name="GpuPowerLimit" xml:space="preserve">
+    <value>GPU電力制限 (有効)</value>
+  </data>
+  <data name="GpuPowerLimitDefault" xml:space="preserve">
+    <value>GPU電力制限 (既定)</value>
+  </data>
+  <data name="GpuPowerLimitMaximum" xml:space="preserve">
+    <value>GPU電力制限 (設定可能な最大値)</value>
+  </data>
+  <data name="GpuPowerPolicyNumber" xml:space="preserve">
+    <value>GPU電力ポリシー {0}</value>
+  </data>
+  <data name="GpuPowerRailBoard" xml:space="preserve">
+    <value>基板 {0}</value>
+  </data>
+  <data name="GpuPowerRailChannel" xml:space="preserve">
+    <value>{0}（チャンネル {1}）</value>
+  </data>
+  <data name="GpuPowerRailConnector" xml:space="preserve">
+    <value>{0} ピンコネクタ #{1}</value>
+  </data>
+  <data name="GpuPowerRailCore" xml:space="preserve">
+    <value>コア（{0}）</value>
+  </data>
+  <data name="GpuPowerRailEstimated" xml:space="preserve">
+    <value>{0}（推定）</value>
+  </data>
+  <data name="GpuPowerRailHighVoltage" xml:space="preserve">
+    <value>高電圧 {0}</value>
+  </data>
+  <data name="GpuPowerRailInput" xml:space="preserve">
+    <value>GPU {0} 入力{1}</value>
+  </data>
+  <data name="GpuPowerRailMemory" xml:space="preserve">
+    <value>メモリ（{0}）</value>
+  </data>
+  <data name="GpuPowerRailMiscellaneous" xml:space="preserve">
+    <value>その他 {0}</value>
+  </data>
+  <data name="GpuPowerRailOutput" xml:space="preserve">
+    <value>GPU {0} 出力{1}</value>
+  </data>
+  <data name="GpuPowerRailQuantity" xml:space="preserve">
+    <value>GPU {0} {1}</value>
+  </data>
+  <data name="GpuPowerRailSum" xml:space="preserve">
+    <value>{0}（合計）</value>
+  </data>
+  <data name="GpuPowerRailTotal" xml:space="preserve">
+    <value>全体</value>
+  </data>
+  <data name="GpuPowerRailUnknown" xml:space="preserve">
+    <value>GPU 電源レール {0} チャンネル {1} {2}</value>
+  </data>
+  <data name="GpuPowerTotal" xml:space="preserve">
+    <value>GPU 電力の合計</value>
+  </data>
+  <data name="GpuPsu" xml:space="preserve">
+    <value>GPU電源ユニット</value>
+  </data>
+  <data name="GpuPsuFanFault" xml:space="preserve">
+    <value>GPU PSU ファンの障害</value>
+  </data>
+  <data name="GpuPsuVoltageStatus" xml:space="preserve">
+    <value>GPU PSU 電圧ステータス</value>
+  </data>
+  <data name="GpuRepairStatus" xml:space="preserve">
+    <value>GPUの修理状況</value>
+  </data>
+  <data name="GpuResetReasons" xml:space="preserve">
+    <value>GPU リセットの理由</value>
+  </data>
+  <data name="GpuShader" xml:space="preserve">
+    <value>GPUシェーダ</value>
+  </data>
+  <data name="GpuSoc" xml:space="preserve">
+    <value>GPU SoC</value>
+  </data>
+  <data name="GpuSocVrm" xml:space="preserve">
+    <value>GPU SoC VRM</value>
+  </data>
+  <data name="GpuThermalDiode" xml:space="preserve">
+    <value>GPUサーマルダイオード</value>
+  </data>
+  <data name="GpuThermalLimit" xml:space="preserve">
+    <value>GPU 温度上限</value>
+  </data>
+  <data name="GpuVideo" xml:space="preserve">
+    <value>GPUビデオ</value>
+  </data>
+  <data name="GpuVramVrm" xml:space="preserve">
+    <value>GPU VRAM VRM</value>
+  </data>
+  <data name="GpuVrm" xml:space="preserve">
+    <value>GPU VRM</value>
+  </data>
+  <data name="GridNoise" xml:space="preserve">
+    <value>グリッドノイズ</value>
+  </data>
+  <data name="GtCoresPower" xml:space="preserve">
+    <value>GT コアのパワー</value>
+  </data>
+  <data name="HotspotTemperature" xml:space="preserve">
+    <value>ホットスポット温度</value>
+  </data>
+  <data name="InfinityFabricClock" xml:space="preserve">
+    <value>インフィニティ ファブリック クロック (FCLK)</value>
+  </data>
+  <data name="IaCoresPower" xml:space="preserve">
+    <value>IAコアの電力</value>
+  </data>
+  <data name="InletTemperature" xml:space="preserve">
+    <value>入口温度</value>
+  </data>
+  <data name="InputCurrent" xml:space="preserve">
+    <value>入力電流</value>
+  </data>
+  <data name="InputPower" xml:space="preserve">
+    <value>入力電力</value>
+  </data>
+  <data name="InputVoltage" xml:space="preserve">
+    <value>入力電圧</value>
+  </data>
+  <data name="InternalSupplyVoltage" xml:space="preserve">
+    <value>内部電源電圧</value>
+  </data>
+  <data name="L3Cache" xml:space="preserve">
+    <value>L3キャッシュ</value>
+  </data>
+  <data name="L3CachePowerNumber" xml:space="preserve">
+    <value>L3 キャッシュ {0} 電力</value>
+  </data>
+  <data name="LeakageIndicator" xml:space="preserve">
+    <value>漏れインジケーター</value>
+  </data>
+  <data name="Liquid" xml:space="preserve">
+    <value>液体</value>
+  </data>
+  <data name="LiquidTemperature" xml:space="preserve">
+    <value>液体温度</value>
+  </data>
+  <data name="Load" xml:space="preserve">
+    <value>ロード</value>
+  </data>
+  <data name="MaximumHotspotTemperature" xml:space="preserve">
+    <value>最大ホットスポット温度</value>
+  </data>
+  <data name="MaximumLinkSpeed" xml:space="preserve">
+    <value>最大リンク速度</value>
+  </data>
+  <data name="MaximumTotalCurrent" xml:space="preserve">
+    <value>最大合計電流</value>
+  </data>
+  <data name="MaximumTotalPower" xml:space="preserve">
+    <value>最大総電力</value>
+  </data>
+  <data name="MemoryClock" xml:space="preserve">
+    <value>現在のシステム メモリ クロック (MCLK)</value>
+  </data>
+  <data name="MemoryController" xml:space="preserve">
+    <value>メモリコントローラー</value>
+  </data>
+  <data name="MemoryControllerClock" xml:space="preserve">
+    <value>メモリ コントローラー クロック (UCLK)</value>
+  </data>
+  <data name="MemoryControllerRatio" xml:space="preserve">
+    <value>UCLK比</value>
+  </data>
+  <data name="MemoryControllerReferenceClock" xml:space="preserve">
+    <value>メモリ コントローラの基準クロック</value>
+  </data>
+  <data name="MemoryEffectiveClock" xml:space="preserve">
+    <value>現在のシステムメモリの実効クロック</value>
+  </data>
+  <data name="MemoryEnergy" xml:space="preserve">
+    <value>記憶エネルギー</value>
+  </data>
+  <data name="MemoryRatio" xml:space="preserve">
+    <value>MCLK比</value>
+  </data>
+  <data name="MemoryReferenceClock" xml:space="preserve">
+    <value>現在のシステム メモリの基準クロック</value>
+  </data>
+  <data name="NetworkUtilization" xml:space="preserve">
+    <value>ネットワークの利用状況</value>
+  </data>
+  <data name="NominalClock" xml:space="preserve">
+    <value>公称クロック</value>
+  </data>
+  <data name="OutputPower" xml:space="preserve">
+    <value>出力電力</value>
+  </data>
+  <data name="OutputQueueLength" xml:space="preserve">
+    <value>出力キューの長さ</value>
+  </data>
+  <data name="PackageRingCriticalTemperature" xml:space="preserve">
+    <value>パッケージ/リングの臨界温度</value>
+  </data>
+  <data name="PackageRingPowerLimitExceeded" xml:space="preserve">
+    <value>パッケージ/リングの電力制限を超えました</value>
+  </data>
+  <data name="PackageRingThermalThrottling" xml:space="preserve">
+    <value>パッケージ/リングのサーマル スロットリング</value>
+  </data>
+  <data name="PacketsReceived" xml:space="preserve">
+    <value>受信パケット数</value>
+  </data>
+  <data name="PacketsSent" xml:space="preserve">
+    <value>送信されたパケット数</value>
+  </data>
+  <data name="Pcb1Temperature" xml:space="preserve">
+    <value>PCB 1 の温度</value>
+  </data>
+  <data name="Pcb2Temperature" xml:space="preserve">
+    <value>PCB 2 の温度</value>
+  </data>
+  <data name="PcbHotspotTemperature" xml:space="preserve">
+    <value>PCB ホットスポット温度</value>
+  </data>
+  <data name="PcieConnectorPowerTotal" xml:space="preserve">
+    <value>PCIe コネクタの合計電力</value>
+  </data>
+  <data name="PcieLinkBandwidth" xml:space="preserve">
+    <value>PCIeリンク帯域幅</value>
+  </data>
+  <data name="PcieLinkStatus" xml:space="preserve">
+    <value>PCIeリンクステータス</value>
+  </data>
+  <data name="PcieLinkWidth" xml:space="preserve">
+    <value>PCIe リンク幅</value>
+  </data>
+  <data name="PcieRx" xml:space="preserve">
+    <value>PCIe RX</value>
+  </data>
+  <data name="PcieSlotPowerTotal" xml:space="preserve">
+    <value>PCIe スロットの合計電力</value>
+  </data>
+  <data name="PcieTx" xml:space="preserve">
+    <value>PCIe TX</value>
+  </data>
+  <data name="PhysicalFree" xml:space="preserve">
+    <value>物理メモリの空き容量</value>
+  </data>
+  <data name="PhysicalLoad" xml:space="preserve">
+    <value>物理メモリ負荷</value>
+  </data>
+  <data name="PhysicalTotal" xml:space="preserve">
+    <value>物理メモリの合計</value>
+  </data>
+  <data name="PhysicalUsed" xml:space="preserve">
+    <value>使用される物理メモリ</value>
+  </data>
+  <data name="Pin" xml:space="preserve">
+    <value>ピン</value>
+  </data>
+  <data name="PlatformEnergy" xml:space="preserve">
+    <value>プラットフォームエネルギー</value>
+  </data>
+  <data name="PositiveVoltage12" xml:space="preserve">
+    <value>+12V</value>
+  </data>
+  <data name="PositiveVoltage3Point3" xml:space="preserve">
+    <value>+3.3V</value>
+  </data>
+  <data name="PositiveVoltage5" xml:space="preserve">
+    <value>+5V</value>
+  </data>
+  <data name="Power" xml:space="preserve">
+    <value>パワー</value>
+  </data>
+  <data name="PowerCapability" xml:space="preserve">
+    <value>電力能力</value>
+  </data>
+  <data name="PowerLimitExceeded" xml:space="preserve">
+    <value>電力制限を超えました</value>
+  </data>
+  <data name="Pressure" xml:space="preserve">
+    <value>圧力</value>
+  </data>
+  <data name="PressureLeakRate1" xml:space="preserve">
+    <value>圧力リーク率1</value>
+  </data>
+  <data name="PressureLeakRate2" xml:space="preserve">
+    <value>圧力リーク率2</value>
+  </data>
+  <data name="Pump" xml:space="preserve">
+    <value>ポンプ</value>
+  </data>
+  <data name="PumpFrequency" xml:space="preserve">
+    <value>ポンプ周波数</value>
+  </data>
+  <data name="PumpMaxFrequency" xml:space="preserve">
+    <value>ポンプの最大周波数</value>
+  </data>
+  <data name="PumpPressure" xml:space="preserve">
+    <value>ポンプ圧力</value>
+  </data>
+  <data name="ReceiveDiscards" xml:space="preserve">
+    <value>破棄を受け取る</value>
+  </data>
+  <data name="ReceiveErrors" xml:space="preserve">
+    <value>受信エラー</value>
+  </data>
+  <data name="ReceiveLinkSpeed" xml:space="preserve">
+    <value>受信リンク速度</value>
+  </data>
+  <data name="RemainingCapacity" xml:space="preserve">
+    <value>残容量</value>
+  </data>
+  <data name="RemainingLife" xml:space="preserve">
+    <value>残りの寿命</value>
+  </data>
+  <data name="RemainingTimeEstimated" xml:space="preserve">
+    <value>残り時間（目安）</value>
+  </data>
+  <data name="Runtime" xml:space="preserve">
+    <value>ランタイム</value>
+  </data>
+  <data name="SensorMode" xml:space="preserve">
+    <value>センサーモード</value>
+  </data>
+  <data name="SettingsChanged" xml:space="preserve">
+    <value>設定が変更されました</value>
+  </data>
+  <data name="SharedMemoryUsed" xml:space="preserve">
+    <value>使用される共有メモリ</value>
+  </data>
+  <data name="SupplyVoltage" xml:space="preserve">
+    <value>供給電圧</value>
+  </data>
+  <data name="StorageDevice" xml:space="preserve">
+    <value>ストレージデバイス</value>
+  </data>
+  <data name="SystemPowerTotal" xml:space="preserve">
+    <value>システム合計電力</value>
+  </data>
+  <data name="Temperature" xml:space="preserve">
+    <value>温度</value>
+  </data>
+  <data name="TemperatureIn" xml:space="preserve">
+    <value>入力温度</value>
+  </data>
+  <data name="TemperatureOut" xml:space="preserve">
+    <value>出力温度</value>
+  </data>
+  <data name="TemperatureSensor1" xml:space="preserve">
+    <value>温度センサー1</value>
+  </data>
+  <data name="TemperatureSensor2" xml:space="preserve">
+    <value>温度センサー2</value>
+  </data>
+  <data name="ThermalThrottling" xml:space="preserve">
+    <value>サーマルスロットリング</value>
+  </data>
+  <data name="ThreadDpcUsageNumber" xml:space="preserve">
+    <value>スレッド {0} DPC の使用法</value>
+  </data>
+  <data name="ThreadInterruptUsageNumber" xml:space="preserve">
+    <value>スレッド {0} 割り込みの使用法</value>
+  </data>
+  <data name="ThreadKernelUsageNumber" xml:space="preserve">
+    <value>スレッド {0} カーネルの使用法</value>
+  </data>
+  <data name="ThreadUsageNumber" xml:space="preserve">
+    <value>スレッド {0} の使用法</value>
+  </data>
+  <data name="ThreadUserUsageNumber" xml:space="preserve">
+    <value>スレッド {0} ユーザーの使用状況</value>
+  </data>
+  <data name="TotalCpuUsage" xml:space="preserve">
+    <value>合計 CPU 使用率</value>
+  </data>
+  <data name="TotalCurrent" xml:space="preserve">
+    <value>合計電流</value>
+  </data>
+  <data name="TotalDramPower" xml:space="preserve">
+    <value>DRAM の合計電力</value>
+  </data>
+  <data name="TotalHostReads" xml:space="preserve">
+    <value>合計ホスト読み取り数</value>
+  </data>
+  <data name="TotalHostWrites" xml:space="preserve">
+    <value>ホストの合計書き込み数</value>
+  </data>
+  <data name="TotalPower" xml:space="preserve">
+    <value>総電力</value>
+  </data>
+  <data name="TotalPowerLoss" xml:space="preserve">
+    <value>総電力損失</value>
+  </data>
+  <data name="TotalSystemPower" xml:space="preserve">
+    <value>総システム電力</value>
+  </data>
+  <data name="TotalVolume" xml:space="preserve">
+    <value>総量</value>
+  </data>
+  <data name="TransmitDiscards" xml:space="preserve">
+    <value>送信破棄</value>
+  </data>
+  <data name="TransmitErrors" xml:space="preserve">
+    <value>送信エラー</value>
+  </data>
+  <data name="TransmitLinkSpeed" xml:space="preserve">
+    <value>送信リンク速度</value>
+  </data>
+  <data name="UncoreClock" xml:space="preserve">
+    <value>アンコアクロック</value>
+  </data>
+  <data name="UnknownProtocolPackets" xml:space="preserve">
+    <value>不明なプロトコルパケット</value>
+  </data>
+  <data name="UploadSpeed" xml:space="preserve">
+    <value>アップロード速度</value>
+  </data>
+  <data name="UploadUtilization" xml:space="preserve">
+    <value>アップロードの使用率</value>
+  </data>
+  <data name="VideoDecodeLoad" xml:space="preserve">
+    <value>ビデオデコードロード</value>
+  </data>
+  <data name="VideoEncodeLoad" xml:space="preserve">
+    <value>ビデオエンコードロード</value>
+  </data>
+  <data name="VirtualFree" xml:space="preserve">
+    <value>仮想メモリの空き容量</value>
+  </data>
+  <data name="VirtualLoad" xml:space="preserve">
+    <value>仮想メモリの負荷</value>
+  </data>
+  <data name="VirtualTotal" xml:space="preserve">
+    <value>仮想メモリの合計</value>
+  </data>
+  <data name="VirtualUsed" xml:space="preserve">
+    <value>使用される仮想メモリ</value>
+  </data>
+  <data name="Voltage" xml:space="preserve">
+    <value>電圧</value>
+  </data>
+  <data name="Voltage12Current" xml:space="preserve">
+    <value>12V電流</value>
+  </data>
+  <data name="Voltage12Power" xml:space="preserve">
+    <value>12V電源</value>
+  </data>
+  <data name="Voltage3Point3Current" xml:space="preserve">
+    <value>3.3V電流</value>
+  </data>
+  <data name="Voltage3Point3Power" xml:space="preserve">
+    <value>3.3V電源</value>
+  </data>
+  <data name="Voltage5Current" xml:space="preserve">
+    <value>5V電流</value>
+  </data>
+  <data name="Voltage5Power" xml:space="preserve">
+    <value>5V電源</value>
+  </data>
+  <data name="VolumeChange" xml:space="preserve">
+    <value>音量の変更</value>
+  </data>
+  <data name="WaterFlow" xml:space="preserve">
+    <value>水の流れ</value>
+  </data>
+  <data name="WaterQuality" xml:space="preserve">
+    <value>水質</value>
+  </data>
+  <data name="WaterQualityAlarm" xml:space="preserve">
+    <value>水質警報</value>
+  </data>
+  <data name="WaterTemperatureAlarm" xml:space="preserve">
+    <value>水温警報</value>
+  </data>
+  <data name="WaterVolume" xml:space="preserve">
+    <value>水の量</value>
+  </data>
+  <data name="WiFiSignalQuality" xml:space="preserve">
+    <value>Wi-Fi信号品質</value>
+  </data>
+  <data name="Auxiliary" xml:space="preserve">
+    <value>補助</value>
+  </data>
+  <data name="AuxiliaryController" xml:space="preserve">
+    <value>補助コントローラー</value>
+  </data>
+  <data name="AuxiliaryFan" xml:space="preserve">
+    <value>補助ファン</value>
+  </data>
+  <data name="ChassisFan" xml:space="preserve">
+    <value>シャーシファン</value>
+  </data>
+  <data name="Cpu" xml:space="preserve">
+    <value>CPU</value>
+  </data>
+  <data name="CpuFan" xml:space="preserve">
+    <value>CPUファン</value>
+  </data>
+  <data name="CpuPeci" xml:space="preserve">
+    <value>CPU PECI</value>
+  </data>
+  <data name="Motherboard" xml:space="preserve">
+    <value>マザーボード</value>
+  </data>
+  <data name="Pch" xml:space="preserve">
+    <value>PCH</value>
+  </data>
+  <data name="PcieX16" xml:space="preserve">
+    <value>PCIe x16</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>システム</value>
+  </data>
+  <data name="SystemMemory" xml:space="preserve">
+    <value>システムメモリ</value>
+  </data>
+  <data name="SystemFan" xml:space="preserve">
+    <value>システムファン</value>
+  </data>
+  <data name="Temp" xml:space="preserve">
+    <value>温度</value>
+  </data>
+  <data name="Vrm" xml:space="preserve">
+    <value>VRM</value>
+  </data>
+  <data name="CpuPackageNumber" xml:space="preserve">
+    <value>CPU パッケージ {0}</value>
+  </data>
+  <data name="GridFanNumber" xml:space="preserve">
+    <value>GRID ファン #{0}</value>
+  </data>
+  <data name="GridFanControlNumber" xml:space="preserve">
+    <value>GRID ファン #{0} 制御</value>
+  </data>
+  <data name="Cta861AmdVendorSpecificDataBlock" xml:space="preserve">
+    <value>CTA-861 AMD ベンダー固有のデータ ブロック</value>
+  </data>
+  <data name="DdcCiMonitorConfigurationApi" xml:space="preserve">
+    <value>DDC/CI モニター構成 API</value>
+  </data>
+  <data name="DisplayIDDisplayDeviceDataBlock" xml:space="preserve">
+    <value>DisplayID ディスプレイ デバイス データ ブロック</value>
+  </data>
+  <data name="DisplayIDDisplayParametersDataBlock" xml:space="preserve">
+    <value>DisplayID 表示パラメータ データ ブロック</value>
+  </data>
+  <data name="EdidDisplayModel" xml:space="preserve">
+    <value>EDID表示モデル</value>
+  </data>
+  <data name="ChannelCurrentNumber" xml:space="preserve">
+    <value>チャンネル {0} 現在</value>
+  </data>
+  <data name="ChannelVoltageNumber" xml:space="preserve">
+    <value>チャンネル {0} 電圧</value>
+  </data>
+  <data name="ChannelInputVoltageNumber" xml:space="preserve">
+    <value>チャンネル {0} 入力電圧</value>
+  </data>
+  <data name="ChannelMosfetResistanceNumber" xml:space="preserve">
+    <value>チャンネル {0} MOSFET 抵抗</value>
+  </data>
+  <data name="ChannelOutputVoltageNumber" xml:space="preserve">
+    <value>チャンネル {0} 出力電圧</value>
+  </data>
+  <data name="ChannelPowerLossNumber" xml:space="preserve">
+    <value>チャンネル {0} の電力損失</value>
+  </data>
+  <data name="ChannelPowerNumber" xml:space="preserve">
+    <value>チャンネル {0} 電力</value>
+  </data>
+  <data name="CombinedName" xml:space="preserve">
+    <value>{0} {1}</value>
+  </data>
+  <data name="LimitFormat" xml:space="preserve">
+    <value>{0}の制限値</value>
+  </data>
+  <data name="ControlName" xml:space="preserve">
+    <value>{0} コントロール</value>
+  </data>
+  <data name="ControllerChannelName" xml:space="preserve">
+    <value>コントローラ {0} {1}</value>
+  </data>
+  <data name="Coolant" xml:space="preserve">
+    <value>クーラント</value>
+  </data>
+  <data name="CoolantTemperature" xml:space="preserve">
+    <value>冷却水温度</value>
+  </data>
+  <data name="CounterNumber" xml:space="preserve">
+    <value>カウンタ {0}</value>
+  </data>
+  <data name="CpuCoolerCoolant" xml:space="preserve">
+    <value>CPUクーラー冷却液</value>
+  </data>
+  <data name="DissipatedPower" xml:space="preserve">
+    <value>消費電力</value>
+  </data>
+  <data name="External" xml:space="preserve">
+    <value>外部</value>
+  </data>
+  <data name="ExternalFan" xml:space="preserve">
+    <value>外部ファン</value>
+  </data>
+  <data name="ExternalFanControl" xml:space="preserve">
+    <value>外部ファン制御</value>
+  </data>
+  <data name="ExternalFanVrm" xml:space="preserve">
+    <value>外部ファンVRM</value>
+  </data>
+  <data name="ExternalSensor" xml:space="preserve">
+    <value>外部センサー</value>
+  </data>
+  <data name="FanControl" xml:space="preserve">
+    <value>ファン制御</value>
+  </data>
+  <data name="FanControlNumber" xml:space="preserve">
+    <value>ファン #{0} 制御</value>
+  </data>
+  <data name="FanNumber" xml:space="preserve">
+    <value>ファン番号{0}</value>
+  </data>
+  <data name="FanPower" xml:space="preserve">
+    <value>ファンの電力</value>
+  </data>
+  <data name="FansControl" xml:space="preserve">
+    <value>ファン制御</value>
+  </data>
+  <data name="FaultsLogName" xml:space="preserve">
+    <value>障害 (ログ) - {0}</value>
+  </data>
+  <data name="FaultsStatusName" xml:space="preserve">
+    <value>障害 (ステータス) - {0}</value>
+  </data>
+  <data name="FillLevel" xml:space="preserve">
+    <value>充填レベル</value>
+  </data>
+  <data name="Flow" xml:space="preserve">
+    <value>流れ</value>
+  </data>
+  <data name="Input" xml:space="preserve">
+    <value>入力</value>
+  </data>
+  <data name="InternalWater" xml:space="preserve">
+    <value>内部水</value>
+  </data>
+  <data name="PinCurrentNumber" xml:space="preserve">
+    <value>ピン {0} の電流</value>
+  </data>
+  <data name="PinPowerNumber" xml:space="preserve">
+    <value>ピン {0} 電源</value>
+  </data>
+  <data name="PinVoltageNumber" xml:space="preserve">
+    <value>ピン {0} の電圧</value>
+  </data>
+  <data name="PositiveVoltage12Voltage" xml:space="preserve">
+    <value>+12V電圧</value>
+  </data>
+  <data name="PositiveVoltage5Voltage" xml:space="preserve">
+    <value>+5V電圧</value>
+  </data>
+  <data name="PumpControl" xml:space="preserve">
+    <value>ポンプ制御</value>
+  </data>
+  <data name="PumpPower" xml:space="preserve">
+    <value>ポンプパワー</value>
+  </data>
+  <data name="PumpVoltage" xml:space="preserve">
+    <value>ポンプ電圧</value>
+  </data>
+  <data name="RailCurrent" xml:space="preserve">
+    <value>{0} 現在</value>
+  </data>
+  <data name="RailPower" xml:space="preserve">
+    <value>{0} パワー</value>
+  </data>
+  <data name="RailVoltage" xml:space="preserve">
+    <value>{0} 電圧</value>
+  </data>
+  <data name="TemperatureNumber" xml:space="preserve">
+    <value>温度 #{0}</value>
+  </data>
+  <data name="Vcc" xml:space="preserve">
+    <value>VCC</value>
+  </data>
+  <data name="VccUsb" xml:space="preserve">
+    <value>VCC USB</value>
+  </data>
+  <data name="VirtualFlow" xml:space="preserve">
+    <value>仮想フロー</value>
+  </data>
+  <data name="WaterTemperature" xml:space="preserve">
+    <value>水温</value>
+  </data>
+  <data name="FanVoltage" xml:space="preserve">
+    <value>ファン電圧</value>
+  </data>
+  <data name="CpuPump" xml:space="preserve">
+    <value>CPUポンプ</value>
+  </data>
+  <data name="FanSpaceNumber" xml:space="preserve">
+    <value>ファン {0}</value>
+  </data>
+  <data name="FaultsLog" xml:space="preserve">
+    <value>障害 (ログ)</value>
+  </data>
+  <data name="FaultsStatus" xml:space="preserve">
+    <value>障害（ステータス）</value>
+  </data>
+  <data name="GpuPump" xml:space="preserve">
+    <value>GPUポンプ</value>
+  </data>
+  <data name="PumpFan" xml:space="preserve">
+    <value>ポンプファン</value>
+  </data>
+  <data name="PumpNumber" xml:space="preserve">
+    <value>ポンプ{0}</value>
+  </data>
+  <data name="RadiatorFan" xml:space="preserve">
+    <value>ラジエーターファン</value>
+  </data>
+  <data name="TemperatureLimitExceededSensor" xml:space="preserve">
+    <value>温度制限を超えました (センサー)</value>
+  </data>
+  <data name="TemperatureSensor" xml:space="preserve">
+    <value>温度センサー</value>
+  </data>
+  <data name="TemperatureLimitExceeded" xml:space="preserve">
+    <value>温度制限を超えました</value>
+  </data>
+  <data name="FanNominalSpeedFormat" xml:space="preserve">
+    <value>公称回転数：{0}</value>
+  </data>
+  <data name="FanSpeedToleranceRawFormat" xml:space="preserve">
+    <value>回転数の許容差（生値）：{0}</value>
+  </data>
+  <data name="FanNotConnected" xml:space="preserve">
+    <value>ファンが接続されていません</value>
+  </data>
+  <data name="PumpNotConnected" xml:space="preserve">
+    <value>ポンプが接続されていません</value>
+  </data>
+  <data name="Fan1NotConnected" xml:space="preserve">
+    <value>ファン1が接続されていません</value>
+  </data>
+  <data name="Fan2NotConnected" xml:space="preserve">
+    <value>ファン2が接続されていません</value>
+  </data>
+  <data name="Fan3NotConnected" xml:space="preserve">
+    <value>ファン3が接続されていません</value>
+  </data>
+  <data name="Fan4NotConnected" xml:space="preserve">
+    <value>ファン4が接続されていません</value>
+  </data>
+  <data name="Pump1NotConnected" xml:space="preserve">
+    <value>ポンプ 1 が接続されていません</value>
+  </data>
+  <data name="Pump2NotConnected" xml:space="preserve">
+    <value>ポンプ 2 が接続されていません</value>
+  </data>
+  <data name="Fan1Stalled" xml:space="preserve">
+    <value>ファン1が停止しました</value>
+  </data>
+  <data name="Fan2Stalled" xml:space="preserve">
+    <value>ファン 2 が停止しました</value>
+  </data>
+  <data name="Fan3Stalled" xml:space="preserve">
+    <value>ファン3が停止しました</value>
+  </data>
+  <data name="Fan4Stalled" xml:space="preserve">
+    <value>Fan4 が停止しました</value>
+  </data>
+  <data name="Pump1Stalled" xml:space="preserve">
+    <value>ポンプ 1 が停止しました</value>
+  </data>
+  <data name="Pump2Stalled" xml:space="preserve">
+    <value>ポンプ 2 が停止しました</value>
+  </data>
+  <data name="Display" xml:space="preserve">
+    <value>ディスプレイ</value>
+  </data>
+  <data name="NetworkInterface" xml:space="preserve">
+    <value>ネットワークインターフェース</value>
+  </data>
+  <data name="SensorNumber" xml:space="preserve">
+    <value>センサー {0}</value>
+  </data>
+  <data name="TemperatureLimitExceededChip" xml:space="preserve">
+    <value>温度制限超過（チップ）</value>
+  </data>
+  <data name="OvercurrentLimitExceededTotal" xml:space="preserve">
+    <value>過電流制限超過（合計）</value>
+  </data>
+  <data name="OvercurrentLimitExceededWire" xml:space="preserve">
+    <value>過電流制限超過（配線）</value>
+  </data>
+  <data name="CurrentImbalance" xml:space="preserve">
+    <value>電流不均衡</value>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>その他</value>
+  </data>
+  <data name="Ambient" xml:space="preserve">
+    <value>周囲</value>
+  </data>
+  <data name="CpuInternal" xml:space="preserve">
+    <value>CPU内部</value>
+  </data>
+  <data name="Chipset" xml:space="preserve">
+    <value>チップセット</value>
+  </data>
+  <data name="Charger" xml:space="preserve">
+    <value>充電器</value>
+  </data>
+  <data name="Backlight" xml:space="preserve">
+    <value>バックライト</value>
+  </data>
+  <data name="Memory" xml:space="preserve">
+    <value>メモリ</value>
+  </data>
+  <data name="TopFan" xml:space="preserve">
+    <value>上部ファン</value>
+  </data>
+  <data name="FrontFan" xml:space="preserve">
+    <value>前面ファン</value>
+  </data>
+  <data name="DockingFormat" xml:space="preserve">
+    <value>{0}（ドッキング）</value>
+  </data>
+  <data name="DiscreteGpuFan" xml:space="preserve">
+    <value>dGPUファン</value>
+  </data>
+  <data name="LiquidCoolerPump" xml:space="preserve">
+    <value>液冷ポンプ</value>
+  </data>
+  <data name="ThermalSolutionFan" xml:space="preserve">
+    <value>冷却ソリューションファン</value>
+  </data>
+  <data name="InternalAmbient" xml:space="preserve">
+    <value>内部環境</value>
+  </data>
+  <data name="CpuVrm" xml:space="preserve">
+    <value>CPU VRM</value>
+  </data>
+  <data name="DiscreteGpuVrm" xml:space="preserve">
+    <value>dGPU VRM</value>
+  </data>
+  <data name="MotherboardAmbientM2" xml:space="preserve">
+    <value>マザーボード周囲（M.2）</value>
+  </data>
+  <data name="MotherboardAmbientM2SlotFormat" xml:space="preserve">
+    <value>マザーボード周囲（M.2スロット {0}）</value>
+  </data>
+  <data name="MotherboardAmbientMemory" xml:space="preserve">
+    <value>マザーボード周囲（メモリ）</value>
+  </data>
+  <data name="MotherboardAmbientFanAirVent" xml:space="preserve">
+    <value>マザーボード周囲（ファン排気口）</value>
+  </data>
+  <data name="BaseboardAmbient" xml:space="preserve">
+    <value>ベースボード周囲</value>
+  </data>
+  <data name="CpuCoreVoltage" xml:space="preserve">
+    <value>CPU コア電圧</value>
+  </data>
+  <data name="CpuFanNumber" xml:space="preserve">
+    <value>CPU ファン {0}</value>
+  </data>
+  <data name="CpuIo" xml:space="preserve">
+    <value>CPU I/O</value>
+  </data>
+  <data name="CpuVccin" xml:space="preserve">
+    <value>CPU VCCIN</value>
+  </data>
+  <data name="DirectCurrentInput" xml:space="preserve">
+    <value>DC 入力</value>
+  </data>
+  <data name="GpuSystemAgent" xml:space="preserve">
+    <value>GPU システムエージェント</value>
+  </data>
+  <data name="GpuSystemAgentController" xml:space="preserve">
+    <value>GPU システムエージェントコントローラー</value>
+  </data>
+  <data name="IntegratedGpu" xml:space="preserve">
+    <value>iGPU</value>
+  </data>
+  <data name="PositiveVoltage3Point3Standby" xml:space="preserve">
+    <value>+3.3V VSB</value>
+  </data>
+  <data name="PositiveVoltage5Standby" xml:space="preserve">
+    <value>+5V VSB</value>
+  </data>
+  <data name="SystemFanNumber" xml:space="preserve">
+    <value>システムファン {0}</value>
+  </data>
+  <data name="WaterLeak" xml:space="preserve">
+    <value>水漏れ</value>
+  </data>
+  <data name="TemperatureSensorResolution" xml:space="preserve">
+    <value>温度センサーの分解能</value>
+  </data>
+  <data name="ThermalSensorCriticalHighLimit" xml:space="preserve">
+    <value>温度センサーの臨界上限</value>
+  </data>
+  <data name="ThermalSensorCriticalLimit" xml:space="preserve">
+    <value>温度センサーの臨界値</value>
+  </data>
+  <data name="ThermalSensorCriticalLowLimit" xml:space="preserve">
+    <value>温度センサーの臨界下限</value>
+  </data>
+  <data name="ThermalSensorHighLimit" xml:space="preserve">
+    <value>温度センサーの上限</value>
+  </data>
+  <data name="ThermalSensorLowLimit" xml:space="preserve">
+    <value>温度センサーの下限</value>
+  </data>
+  <data name="LastLevelCacheMisses" xml:space="preserve">
+    <value>最終レベルキャッシュミス</value>
+  </data>
+  <data name="OnBattery" xml:space="preserve">
+    <value>バッテリー駆動</value>
+  </data>
+  <data name="OutputVoltage" xml:space="preserve">
+    <value>出力電圧</value>
+  </data>
+  <data name="CpuCurrent" xml:space="preserve">
+    <value>CPU電流</value>
+  </data>
+  <data name="ChipsetFan" xml:space="preserve">
+    <value>チップセットファン</value>
+  </data>
+  <data name="CpuOptionalFan" xml:space="preserve">
+    <value>CPU補助ファン</value>
+  </data>
+  <data name="VrmHeatSinkFan" xml:space="preserve">
+    <value>VRMヒートシンクファン</value>
+  </data>
+  <data name="WaterBlockInlet" xml:space="preserve">
+    <value>ウォーターブロック入口</value>
+  </data>
+  <data name="WaterInlet" xml:space="preserve">
+    <value>冷却水入口</value>
+  </data>
+  <data name="WaterOutlet" xml:space="preserve">
+    <value>冷却水出口</value>
+  </data>
+  <data name="WaterPump" xml:space="preserve">
+    <value>水冷ポンプ</value>
+  </data>
+  <data name="CpuLiquidCoolingPumpNumber" xml:space="preserve">
+    <value>CPU {0} の液冷ポンプ</value>
+  </data>
+  <data name="CpuTemperatureNumber" xml:space="preserve">
+    <value>CPU {0} の温度</value>
+  </data>
+  <data name="FrontChassisFanNumber" xml:space="preserve">
+    <value>ケース前面ファン {0}</value>
+  </data>
+  <data name="MemoryFanNumber" xml:space="preserve">
+    <value>メモリファン {0}</value>
+  </data>
+  <data name="RearChassisFanNumber" xml:space="preserve">
+    <value>ケース背面ファン {0}</value>
+  </data>
+  <data name="SystemAmbientTemperature" xml:space="preserve">
+    <value>システムの周囲温度</value>
+  </data>
+  <data name="SessionRuntime" xml:space="preserve">
+    <value>電源投入後の稼働時間</value>
+  </data>
+  <data name="FanActualDuty" xml:space="preserve">
+    <value>ファンの実際のデューティ比</value>
+  </data>
+  <data name="FanCalculatedDuty" xml:space="preserve">
+    <value>ファンの計算デューティ比</value>
+  </data>
+  <data name="FanRequestedDuty" xml:space="preserve">
+    <value>ファンの要求デューティ比</value>
+  </data>
+  <data name="ZeroFanMode" xml:space="preserve">
+    <value>ファン停止モード</value>
+  </data>
+  <data name="FanModeCode" xml:space="preserve">
+    <value>ファンモードコード</value>
+  </data>
+  <data name="SafeguardConnectorStatusCode" xml:space="preserve">
+    <value>コネクター {0} の GPU Safeguard+ 状態コード</value>
+  </data>
+  <data name="OvercurrentFaultName" xml:space="preserve">
+    <value>過電流異常（{0}）</value>
+  </data>
+  <data name="FanFailure" xml:space="preserve">
+    <value>ファン故障</value>
+  </data>
+  <data name="ConnectorPinOvercurrent" xml:space="preserve">
+    <value>+12V-2x6 コネクター {0} のピン {1} の過電流</value>
+  </data>
+</root>

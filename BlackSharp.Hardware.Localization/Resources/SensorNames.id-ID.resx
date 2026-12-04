@@ -1,0 +1,1422 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActiveProfile" xml:space="preserve">
+    <value>Profil Aktif</value>
+  </data>
+  <data name="AirVolume" xml:space="preserve">
+    <value>Volume Udara</value>
+  </data>
+  <data name="AlarmBuffer1" xml:space="preserve">
+    <value>Penyangga Alarm 1</value>
+  </data>
+  <data name="AlarmBuffer2" xml:space="preserve">
+    <value>Penyangga Alarm 2</value>
+  </data>
+  <data name="AlarmLevel" xml:space="preserve">
+    <value>Tingkat Alarm</value>
+  </data>
+  <data name="AlarmState1" xml:space="preserve">
+    <value>Status Alarm 1</value>
+  </data>
+  <data name="AlarmState2" xml:space="preserve">
+    <value>Status Alarm 2</value>
+  </data>
+  <data name="AlarmTimer" xml:space="preserve">
+    <value>Pengatur Waktu Alarm</value>
+  </data>
+  <data name="AmbientTemperature" xml:space="preserve">
+    <value>Suhu Sekitar</value>
+  </data>
+  <data name="AtxPowerTotal" xml:space="preserve">
+    <value>Total Daya ATX</value>
+  </data>
+  <data name="AverageActiveCores" xml:space="preserve">
+    <value>Rata-rata Inti Aktif</value>
+  </data>
+  <data name="AverageEffectiveClock" xml:space="preserve">
+    <value>Rata-rata Jam Efektif</value>
+  </data>
+  <data name="AverageInputVoltage" xml:space="preserve">
+    <value>Tegangan Masukan Rata-rata</value>
+  </data>
+  <data name="AveragePinVoltage" xml:space="preserve">
+    <value>Tegangan Pin Rata-rata</value>
+  </data>
+  <data name="BalanceCurrentLimit" xml:space="preserve">
+    <value>Batas Saldo Saat Ini</value>
+  </data>
+  <data name="BalancePowerLimit" xml:space="preserve">
+    <value>Batas Daya Saldo</value>
+  </data>
+  <data name="BatteryTemperature" xml:space="preserve">
+    <value>Suhu Baterai</value>
+  </data>
+  <data name="BusClock" xml:space="preserve">
+    <value>Jam Bus</value>
+  </data>
+  <data name="Channel" xml:space="preserve">
+    <value>Saluran</value>
+  </data>
+  <data name="ChargeCurrent" xml:space="preserve">
+    <value>Mengisi Saat Ini</value>
+  </data>
+  <data name="ChargeDischargeCurrent" xml:space="preserve">
+    <value>Arus Pengisian/Pengosongan</value>
+  </data>
+  <data name="ChargeDischargeRate" xml:space="preserve">
+    <value>Tingkat Pengisian/Pengosongan</value>
+  </data>
+  <data name="ChargeLevel" xml:space="preserve">
+    <value>Tingkat Daya</value>
+  </data>
+  <data name="ChargeLevelEstimated" xml:space="preserve">
+    <value>Tingkat daya (perkiraan)</value>
+  </data>
+  <data name="ChargeRate" xml:space="preserve">
+    <value>Tarif Biaya</value>
+  </data>
+  <data name="DischargeCurrent" xml:space="preserve">
+    <value>Debit Saat Ini</value>
+  </data>
+  <data name="DischargeRate" xml:space="preserve">
+    <value>Tingkat Debit</value>
+  </data>
+  <data name="ChipTemperature" xml:space="preserve">
+    <value>Suhu Chip</value>
+  </data>
+  <data name="Clock" xml:space="preserve">
+    <value>Jam</value>
+  </data>
+  <data name="Conductivity" xml:space="preserve">
+    <value>Konduktivitas</value>
+  </data>
+  <data name="ConfigurationVersion" xml:space="preserve">
+    <value>Versi Konfigurasi</value>
+  </data>
+  <data name="ConnectorInputTemperature" xml:space="preserve">
+    <value>Suhu Masukan Konektor</value>
+  </data>
+  <data name="ConnectorOutputTemperature" xml:space="preserve">
+    <value>Suhu Keluaran Konektor</value>
+  </data>
+  <data name="ControlMode" xml:space="preserve">
+    <value>Modus Kontrol</value>
+  </data>
+  <data name="Core" xml:space="preserve">
+    <value>Inti</value>
+  </data>
+  <data name="CoreC3ResidencyNumber" xml:space="preserve">
+    <value>Inti {0} Residensi C3</value>
+  </data>
+  <data name="CoreC6ResidencyNumber" xml:space="preserve">
+    <value>Inti {0} Residensi C6</value>
+  </data>
+  <data name="CoreC7ResidencyNumber" xml:space="preserve">
+    <value>Inti {0} Residensi C7</value>
+  </data>
+  <data name="CoreClockNumber" xml:space="preserve">
+    <value>Inti {0} Jam</value>
+  </data>
+  <data name="CoreCriticalTemperatureNumber" xml:space="preserve">
+    <value>Inti {0} Suhu Kritis</value>
+  </data>
+  <data name="CoreDistanceToTjMaxNumber" xml:space="preserve">
+    <value>Inti {0} Jarak ke TjMAX</value>
+  </data>
+  <data name="CoreEffectiveClockNumber" xml:space="preserve">
+    <value>Inti {0} Jam Efektif</value>
+  </data>
+  <data name="CoreEnergyNumber" xml:space="preserve">
+    <value>Inti {0} Energi</value>
+  </data>
+  <data name="CoreMax" xml:space="preserve">
+    <value>Inti Maks</value>
+  </data>
+  <data name="CoreNumber" xml:space="preserve">
+    <value>Inti {0}</value>
+  </data>
+  <data name="CorePowerLimitExceededNumber" xml:space="preserve">
+    <value>Batas Daya Inti {0} Terlampaui</value>
+  </data>
+  <data name="CorePowerNumber" xml:space="preserve">
+    <value>Kekuatan Inti {0}</value>
+  </data>
+  <data name="CoreRatioNumber" xml:space="preserve">
+    <value>Rasio Inti {0}</value>
+  </data>
+  <data name="CoreThermalThrottlingNumber" xml:space="preserve">
+    <value>Inti {0} Pelambatan Termal</value>
+  </data>
+  <data name="CoreUsageNumber" xml:space="preserve">
+    <value>Penggunaan Inti {0}</value>
+  </data>
+  <data name="CoreVoltageNumber" xml:space="preserve">
+    <value>Inti {0} Tegangan</value>
+  </data>
+  <data name="Counter" xml:space="preserve">
+    <value>Penghitung</value>
+  </data>
+  <data name="CpuCcd" xml:space="preserve">
+    <value>CCD CPU</value>
+  </data>
+  <data name="CpuCcdTdieNumber" xml:space="preserve">
+    <value>CPU CCD{0} (Tdie)</value>
+  </data>
+  <data name="CpuCoresEnergy" xml:space="preserve">
+    <value>Energi Inti CPU</value>
+  </data>
+  <data name="CpuCoresPower" xml:space="preserve">
+    <value>Kekuatan Inti CPU</value>
+  </data>
+  <data name="CpuDpcUsage" xml:space="preserve">
+    <value>Penggunaan DPC CPU</value>
+  </data>
+  <data name="CpuGraphicsEnergy" xml:space="preserve">
+    <value>Energi Grafis CPU</value>
+  </data>
+  <data name="CpuInterruptUsage" xml:space="preserve">
+    <value>Penggunaan Interupsi CPU</value>
+  </data>
+  <data name="CpuKernelUsage" xml:space="preserve">
+    <value>Penggunaan Kernel CPU</value>
+  </data>
+  <data name="CpuPackage" xml:space="preserve">
+    <value>Paket CPU</value>
+  </data>
+  <data name="CpuPackageDistanceToTemperatureTarget" xml:space="preserve">
+    <value>Jarak Paket CPU ke Target Suhu</value>
+  </data>
+  <data name="CpuPackageEnergy" xml:space="preserve">
+    <value>Energi Paket CPU</value>
+  </data>
+  <data name="CpuPackagePower" xml:space="preserve">
+    <value>Kekuatan Paket CPU</value>
+  </data>
+  <data name="CpuPackagePowerLimit1" xml:space="preserve">
+    <value>Batas Daya Paket CPU 1</value>
+  </data>
+  <data name="CpuPackagePowerLimit2" xml:space="preserve">
+    <value>Batas Daya Paket CPU 2</value>
+  </data>
+  <data name="CpuPower" xml:space="preserve">
+    <value>Kekuatan CPU</value>
+  </data>
+  <data name="CpuTctl" xml:space="preserve">
+    <value>CPU (Tctl)</value>
+  </data>
+  <data name="CpuTctlTdie" xml:space="preserve">
+    <value>CPU (Tctl/Tdie)</value>
+  </data>
+  <data name="CpuTdie" xml:space="preserve">
+    <value>CPU (Tdie)</value>
+  </data>
+  <data name="CpuUserUsage" xml:space="preserve">
+    <value>Penggunaan Pengguna CPU</value>
+  </data>
+  <data name="CriticalTemperature" xml:space="preserve">
+    <value>Suhu Kritis</value>
+  </data>
+  <data name="Current" xml:space="preserve">
+    <value>Saat ini</value>
+  </data>
+  <data name="CurrentDeviation" xml:space="preserve">
+    <value>Deviasi Saat Ini</value>
+  </data>
+  <data name="DataDownloaded" xml:space="preserve">
+    <value>Data Diunduh</value>
+  </data>
+  <data name="DataUploaded" xml:space="preserve">
+    <value>Data Diunggah</value>
+  </data>
+  <data name="DedicatedMemoryUsed" xml:space="preserve">
+    <value>Memori Khusus Digunakan</value>
+  </data>
+  <data name="DegradationLevel" xml:space="preserve">
+    <value>Tingkat Degradasi</value>
+  </data>
+  <data name="DesignedCapacity" xml:space="preserve">
+    <value>Kapasitas yang Dirancang</value>
+  </data>
+  <data name="Dimm" xml:space="preserve">
+    <value>DIMM</value>
+  </data>
+  <data name="DimmNumber" xml:space="preserve">
+    <value>DIMM #{0}</value>
+  </data>
+  <data name="DownloadSpeed" xml:space="preserve">
+    <value>Kecepatan Unduh</value>
+  </data>
+  <data name="DownloadUtilization" xml:space="preserve">
+    <value>Unduh Pemanfaatan</value>
+  </data>
+  <data name="Efficiency" xml:space="preserve">
+    <value>Efisiensi</value>
+  </data>
+  <data name="Energy" xml:space="preserve">
+    <value>Energi</value>
+  </data>
+  <data name="EpsPowerTotal" xml:space="preserve">
+    <value>Total Kekuatan EPS</value>
+  </data>
+  <data name="EstimatedInputPower" xml:space="preserve">
+    <value>Perkiraan Daya Masukan</value>
+  </data>
+  <data name="Ext1" xml:space="preserve">
+    <value>Ekst1</value>
+  </data>
+  <data name="Ext2" xml:space="preserve">
+    <value>Ekst2</value>
+  </data>
+  <data name="ExternalTemperature" xml:space="preserve">
+    <value>Suhu Eksternal</value>
+  </data>
+  <data name="ExternalTemperatureAlarm" xml:space="preserve">
+    <value>Alarm Suhu Eksternal</value>
+  </data>
+  <data name="Fan" xml:space="preserve">
+    <value>Penggemar</value>
+  </data>
+  <data name="FanDuty" xml:space="preserve">
+    <value>Tugas Penggemar</value>
+  </data>
+  <data name="Fans" xml:space="preserve">
+    <value>Penggemar</value>
+  </data>
+  <data name="FlowAlarm" xml:space="preserve">
+    <value>Alarm Aliran</value>
+  </data>
+  <data name="FreeSpace" xml:space="preserve">
+    <value>Ruang Bebas</value>
+  </data>
+  <data name="FullyChargedCapacity" xml:space="preserve">
+    <value>Kapasitas Terisi Penuh</value>
+  </data>
+  <data name="GearMode" xml:space="preserve">
+    <value>Modus Gigi</value>
+  </data>
+  <data name="Gpu12VHPWRConnectorTotalPower" xml:space="preserve">
+    <value>Daya Total Konektor GPU 12VHPWR</value>
+  </data>
+  <data name="Gpu12VHPWRPinCurrentNumber" xml:space="preserve">
+    <value>GPU 12VHPWR Pin {0} Saat ini</value>
+  </data>
+  <data name="Gpu12VHPWRPinPowerNumber" xml:space="preserve">
+    <value>GPU 12VHPWR Pin {0} Daya</value>
+  </data>
+  <data name="Gpu12VHPWRPinVoltageNumber" xml:space="preserve">
+    <value>GPU 12VHPWR Pin {0} Tegangan</value>
+  </data>
+  <data name="Gpu3DLoad" xml:space="preserve">
+    <value>Beban GPU 3D</value>
+  </data>
+  <data name="GpuBoard" xml:space="preserve">
+    <value>Papan GPU</value>
+  </data>
+  <data name="GpuBoardInputCurrent" xml:space="preserve">
+    <value>Arus masukan papan GPU</value>
+  </data>
+  <data name="GpuBoardPowerNumber" xml:space="preserve">
+    <value>Daya papan GPU {0}</value>
+  </data>
+  <data name="GpuComputeLoad" xml:space="preserve">
+    <value>Beban Komputasi GPU</value>
+  </data>
+  <data name="GpuCoolerCoolant" xml:space="preserve">
+    <value>Pendingin Pendingin GPU</value>
+  </data>
+  <data name="GpuCopyLoad" xml:space="preserve">
+    <value>Beban Salinan GPU</value>
+  </data>
+  <data name="GpuCore" xml:space="preserve">
+    <value>Inti GPU</value>
+  </data>
+  <data name="GpuCoreLoad" xml:space="preserve">
+    <value>Beban Inti GPU</value>
+  </data>
+  <data name="GpuCoreVID" xml:space="preserve">
+    <value>VID inti GPU</value>
+  </data>
+  <data name="GpuDispIOTemperature" xml:space="preserve">
+    <value>GPU TS0 (DispIO)</value>
+  </data>
+  <data name="GpuFan" xml:space="preserve">
+    <value>Penggemar GPU</value>
+  </data>
+  <data name="GpuFanDuty" xml:space="preserve">
+    <value>Tugas Penggemar GPU</value>
+  </data>
+  <data name="GpuFanDutyNumber" xml:space="preserve">
+    <value>Kipas GPU {0} Tugas</value>
+  </data>
+  <data name="GpuFanNumber" xml:space="preserve">
+    <value>Kipas GPU {0}</value>
+  </data>
+  <data name="GpuGTUsage" xml:space="preserve">
+    <value>Penggunaan GT GPU</value>
+  </data>
+  <data name="GpuHotSpot" xml:space="preserve">
+    <value>Titik Panas GPU</value>
+  </data>
+  <data name="GpuHotSpotSensorNumber" xml:space="preserve">
+    <value>Sensor Titik Panas GPU {0}</value>
+  </data>
+  <data name="GpuLiquid" xml:space="preserve">
+    <value>Cairan GPU</value>
+  </data>
+  <data name="GpuMediaEngineLoad" xml:space="preserve">
+    <value>Mesin media GPU</value>
+  </data>
+  <data name="GpuMemory" xml:space="preserve">
+    <value>Memori GPU</value>
+  </data>
+  <data name="GpuMemoryJunction" xml:space="preserve">
+    <value>Suhu junction memori GPU</value>
+  </data>
+  <data name="GpuMemoryBandwidth" xml:space="preserve">
+    <value>Bandwidth Memori GPU</value>
+  </data>
+  <data name="GpuMemoryLoad" xml:space="preserve">
+    <value>Beban Memori GPU</value>
+  </data>
+  <data name="GpuMemoryRead" xml:space="preserve">
+    <value>Baca Memori GPU</value>
+  </data>
+  <data name="GpuMemoryWrite" xml:space="preserve">
+    <value>Penulisan Memori GPU</value>
+  </data>
+  <data name="GpuMemoryChipBackTemperature" xml:space="preserve">
+    <value>Suhu Memori GPU {0} (belakang)</value>
+  </data>
+  <data name="GpuMemoryChipTemperature" xml:space="preserve">
+    <value>Suhu Memori GPU {0}</value>
+  </data>
+  <data name="GpuMemoryTemperatureNumber" xml:space="preserve">
+    <value>Suhu Memori GPU Nomor {0}</value>
+  </data>
+  <data name="GpuMeasuredCoreClock" xml:space="preserve">
+    <value>Jam GPU (terukur)</value>
+  </data>
+  <data name="GpuMeasuredCrossbarClock" xml:space="preserve">
+    <value>Jam Crossbar GPU (terukur)</value>
+  </data>
+  <data name="GpuMeasuredMemoryClock" xml:space="preserve">
+    <value>Jam Memori GPU (terukur)</value>
+  </data>
+  <data name="GpuMsvddCurrent" xml:space="preserve">
+    <value>Arus MSVDD GPU</value>
+  </data>
+  <data name="GpuNvvddCurrent" xml:space="preserve">
+    <value>Arus NVVDD GPU</value>
+  </data>
+  <data name="GpuPackage" xml:space="preserve">
+    <value>Paket GPU</value>
+  </data>
+  <data name="GpuPlx" xml:space="preserve">
+    <value>GPUPLX</value>
+  </data>
+  <data name="GpuPowerLimit" xml:space="preserve">
+    <value>Batas daya GPU (aktif)</value>
+  </data>
+  <data name="GpuPowerLimitDefault" xml:space="preserve">
+    <value>Batas daya GPU (bawaan)</value>
+  </data>
+  <data name="GpuPowerLimitMaximum" xml:space="preserve">
+    <value>Batas daya GPU (maksimum yang dapat diatur)</value>
+  </data>
+  <data name="GpuPowerPolicyNumber" xml:space="preserve">
+    <value>Kebijakan daya GPU {0}</value>
+  </data>
+  <data name="GpuPowerRailBoard" xml:space="preserve">
+    <value>Papan {0}</value>
+  </data>
+  <data name="GpuPowerRailChannel" xml:space="preserve">
+    <value>{0} (kanal {1})</value>
+  </data>
+  <data name="GpuPowerRailConnector" xml:space="preserve">
+    <value>Konektor {0} pin #{1}</value>
+  </data>
+  <data name="GpuPowerRailCore" xml:space="preserve">
+    <value>Inti ({0})</value>
+  </data>
+  <data name="GpuPowerRailEstimated" xml:space="preserve">
+    <value>{0} (perkiraan)</value>
+  </data>
+  <data name="GpuPowerRailHighVoltage" xml:space="preserve">
+    <value>Tegangan tinggi {0}</value>
+  </data>
+  <data name="GpuPowerRailInput" xml:space="preserve">
+    <value>GPU {0} – masukan: {1}</value>
+  </data>
+  <data name="GpuPowerRailMemory" xml:space="preserve">
+    <value>Memori ({0})</value>
+  </data>
+  <data name="GpuPowerRailMiscellaneous" xml:space="preserve">
+    <value>Lainnya {0}</value>
+  </data>
+  <data name="GpuPowerRailOutput" xml:space="preserve">
+    <value>GPU {0} – keluaran: {1}</value>
+  </data>
+  <data name="GpuPowerRailQuantity" xml:space="preserve">
+    <value>GPU {0}: {1}</value>
+  </data>
+  <data name="GpuPowerRailSum" xml:space="preserve">
+    <value>{0} (jumlah)</value>
+  </data>
+  <data name="GpuPowerRailTotal" xml:space="preserve">
+    <value>Total</value>
+  </data>
+  <data name="GpuPowerRailUnknown" xml:space="preserve">
+    <value>Jalur daya GPU {0}, kanal {1}: {2}</value>
+  </data>
+  <data name="GpuPowerTotal" xml:space="preserve">
+    <value>Total Daya GPU</value>
+  </data>
+  <data name="GpuPsu" xml:space="preserve">
+    <value>GPU-PSU</value>
+  </data>
+  <data name="GpuPsuFanFault" xml:space="preserve">
+    <value>Kesalahan Kipas GPU PSU</value>
+  </data>
+  <data name="GpuPsuVoltageStatus" xml:space="preserve">
+    <value>Status Tegangan PSU GPU</value>
+  </data>
+  <data name="GpuRepairStatus" xml:space="preserve">
+    <value>Status Perbaikan GPU</value>
+  </data>
+  <data name="GpuResetReasons" xml:space="preserve">
+    <value>Alasan Reset GPU</value>
+  </data>
+  <data name="GpuShader" xml:space="preserve">
+    <value>Pembayang GPU</value>
+  </data>
+  <data name="GpuSoc" xml:space="preserve">
+    <value>GPU SoC</value>
+  </data>
+  <data name="GpuSocVrm" xml:space="preserve">
+    <value>GPU SoC VRM</value>
+  </data>
+  <data name="GpuThermalDiode" xml:space="preserve">
+    <value>Dioda termal GPU</value>
+  </data>
+  <data name="GpuThermalLimit" xml:space="preserve">
+    <value>Batas suhu GPU</value>
+  </data>
+  <data name="GpuVideo" xml:space="preserve">
+    <value>Video GPU</value>
+  </data>
+  <data name="GpuVramVrm" xml:space="preserve">
+    <value>GPU VRAM VRM</value>
+  </data>
+  <data name="GpuVrm" xml:space="preserve">
+    <value>VRM GPU</value>
+  </data>
+  <data name="GridNoise" xml:space="preserve">
+    <value>Kebisingan GRID</value>
+  </data>
+  <data name="GtCoresPower" xml:space="preserve">
+    <value>Kekuatan Inti GT</value>
+  </data>
+  <data name="HotspotTemperature" xml:space="preserve">
+    <value>Suhu Titik Panas</value>
+  </data>
+  <data name="InfinityFabricClock" xml:space="preserve">
+    <value>Jam Kain Infinity (FCLK)</value>
+  </data>
+  <data name="IaCoresPower" xml:space="preserve">
+    <value>Kekuatan Inti IA</value>
+  </data>
+  <data name="InletTemperature" xml:space="preserve">
+    <value>Suhu Masuk</value>
+  </data>
+  <data name="InputCurrent" xml:space="preserve">
+    <value>Masukan Saat Ini</value>
+  </data>
+  <data name="InputPower" xml:space="preserve">
+    <value>Daya Masukan</value>
+  </data>
+  <data name="InputVoltage" xml:space="preserve">
+    <value>Tegangan Masukan</value>
+  </data>
+  <data name="InternalSupplyVoltage" xml:space="preserve">
+    <value>Tegangan Suplai Internal</value>
+  </data>
+  <data name="L3Cache" xml:space="preserve">
+    <value>L3 Tembolok</value>
+  </data>
+  <data name="L3CachePowerNumber" xml:space="preserve">
+    <value>L3 Cache {0} Kekuatan</value>
+  </data>
+  <data name="LeakageIndicator" xml:space="preserve">
+    <value>Indikator Kebocoran</value>
+  </data>
+  <data name="Liquid" xml:space="preserve">
+    <value>Cair</value>
+  </data>
+  <data name="LiquidTemperature" xml:space="preserve">
+    <value>Suhu Cair</value>
+  </data>
+  <data name="Load" xml:space="preserve">
+    <value>Memuat</value>
+  </data>
+  <data name="MaximumHotspotTemperature" xml:space="preserve">
+    <value>Suhu Hotspot Maksimum</value>
+  </data>
+  <data name="MaximumLinkSpeed" xml:space="preserve">
+    <value>Kecepatan Tautan Maksimum</value>
+  </data>
+  <data name="MaximumTotalCurrent" xml:space="preserve">
+    <value>Total Arus Maksimum</value>
+  </data>
+  <data name="MaximumTotalPower" xml:space="preserve">
+    <value>Total Daya Maksimum</value>
+  </data>
+  <data name="MemoryClock" xml:space="preserve">
+    <value>Jam Memori Sistem Saat Ini (MCLK)</value>
+  </data>
+  <data name="MemoryController" xml:space="preserve">
+    <value>Pengontrol Memori</value>
+  </data>
+  <data name="MemoryControllerClock" xml:space="preserve">
+    <value>Jam Pengontrol Memori (UCLK)</value>
+  </data>
+  <data name="MemoryControllerRatio" xml:space="preserve">
+    <value>Rasio UCLK</value>
+  </data>
+  <data name="MemoryControllerReferenceClock" xml:space="preserve">
+    <value>Jam Referensi Pengontrol Memori</value>
+  </data>
+  <data name="MemoryEffectiveClock" xml:space="preserve">
+    <value>Jam Efektif Memori Sistem Saat Ini</value>
+  </data>
+  <data name="MemoryEnergy" xml:space="preserve">
+    <value>Energi Memori</value>
+  </data>
+  <data name="MemoryRatio" xml:space="preserve">
+    <value>Rasio MCLK</value>
+  </data>
+  <data name="MemoryReferenceClock" xml:space="preserve">
+    <value>Jam Referensi Memori Sistem Saat Ini</value>
+  </data>
+  <data name="NetworkUtilization" xml:space="preserve">
+    <value>Pemanfaatan Jaringan</value>
+  </data>
+  <data name="NominalClock" xml:space="preserve">
+    <value>Jam Nominal</value>
+  </data>
+  <data name="OutputPower" xml:space="preserve">
+    <value>Daya Keluaran</value>
+  </data>
+  <data name="OutputQueueLength" xml:space="preserve">
+    <value>Panjang Antrian Keluaran</value>
+  </data>
+  <data name="PackageRingCriticalTemperature" xml:space="preserve">
+    <value>Suhu Kritis Paket/Cincin</value>
+  </data>
+  <data name="PackageRingPowerLimitExceeded" xml:space="preserve">
+    <value>Batas Daya Paket/Dering Terlampaui</value>
+  </data>
+  <data name="PackageRingThermalThrottling" xml:space="preserve">
+    <value>Pembatasan Termal Paket/Cincin</value>
+  </data>
+  <data name="PacketsReceived" xml:space="preserve">
+    <value>Paket Diterima</value>
+  </data>
+  <data name="PacketsSent" xml:space="preserve">
+    <value>Paket Terkirim</value>
+  </data>
+  <data name="Pcb1Temperature" xml:space="preserve">
+    <value>Suhu PCB 1</value>
+  </data>
+  <data name="Pcb2Temperature" xml:space="preserve">
+    <value>Suhu PCB 2</value>
+  </data>
+  <data name="PcbHotspotTemperature" xml:space="preserve">
+    <value>Suhu Hotspot PCB</value>
+  </data>
+  <data name="PcieConnectorPowerTotal" xml:space="preserve">
+    <value>Total Daya Konektor PCIe</value>
+  </data>
+  <data name="PcieLinkBandwidth" xml:space="preserve">
+    <value>Bandwidth Tautan PCIe</value>
+  </data>
+  <data name="PcieLinkStatus" xml:space="preserve">
+    <value>Status Tautan PCIe</value>
+  </data>
+  <data name="PcieLinkWidth" xml:space="preserve">
+    <value>Lebar Tautan PCIe</value>
+  </data>
+  <data name="PcieRx" xml:space="preserve">
+    <value>PCIe RX</value>
+  </data>
+  <data name="PcieSlotPowerTotal" xml:space="preserve">
+    <value>Total Daya Slot PCIe</value>
+  </data>
+  <data name="PcieTx" xml:space="preserve">
+    <value>PCIe TX</value>
+  </data>
+  <data name="PhysicalFree" xml:space="preserve">
+    <value>Memori Fisik Gratis</value>
+  </data>
+  <data name="PhysicalLoad" xml:space="preserve">
+    <value>Beban Memori Fisik</value>
+  </data>
+  <data name="PhysicalTotal" xml:space="preserve">
+    <value>Total Memori Fisik</value>
+  </data>
+  <data name="PhysicalUsed" xml:space="preserve">
+    <value>Memori Fisik Digunakan</value>
+  </data>
+  <data name="Pin" xml:space="preserve">
+    <value>Sematkan</value>
+  </data>
+  <data name="PlatformEnergy" xml:space="preserve">
+    <value>Energi Platform</value>
+  </data>
+  <data name="PositiveVoltage12" xml:space="preserve">
+    <value>+12V</value>
+  </data>
+  <data name="PositiveVoltage3Point3" xml:space="preserve">
+    <value>+3.3V</value>
+  </data>
+  <data name="PositiveVoltage5" xml:space="preserve">
+    <value>+5V</value>
+  </data>
+  <data name="Power" xml:space="preserve">
+    <value>Kekuatan</value>
+  </data>
+  <data name="PowerCapability" xml:space="preserve">
+    <value>Kemampuan Daya</value>
+  </data>
+  <data name="PowerLimitExceeded" xml:space="preserve">
+    <value>Batas Daya Terlampaui</value>
+  </data>
+  <data name="Pressure" xml:space="preserve">
+    <value>Tekanan</value>
+  </data>
+  <data name="PressureLeakRate1" xml:space="preserve">
+    <value>Tingkat Kebocoran Tekanan 1</value>
+  </data>
+  <data name="PressureLeakRate2" xml:space="preserve">
+    <value>Tingkat Kebocoran Tekanan 2</value>
+  </data>
+  <data name="Pump" xml:space="preserve">
+    <value>Pompa</value>
+  </data>
+  <data name="PumpFrequency" xml:space="preserve">
+    <value>Frekuensi Pompa</value>
+  </data>
+  <data name="PumpMaxFrequency" xml:space="preserve">
+    <value>Frekuensi Maks Pompa</value>
+  </data>
+  <data name="PumpPressure" xml:space="preserve">
+    <value>Tekanan Pompa</value>
+  </data>
+  <data name="ReceiveDiscards" xml:space="preserve">
+    <value>Terima Pembuangan</value>
+  </data>
+  <data name="ReceiveErrors" xml:space="preserve">
+    <value>Terima Kesalahan</value>
+  </data>
+  <data name="ReceiveLinkSpeed" xml:space="preserve">
+    <value>Terima Kecepatan Tautan</value>
+  </data>
+  <data name="RemainingCapacity" xml:space="preserve">
+    <value>Kapasitas Tersisa</value>
+  </data>
+  <data name="RemainingLife" xml:space="preserve">
+    <value>Sisa Hidup</value>
+  </data>
+  <data name="RemainingTimeEstimated" xml:space="preserve">
+    <value>Sisa Waktu (Perkiraan)</value>
+  </data>
+  <data name="Runtime" xml:space="preserve">
+    <value>Waktu proses</value>
+  </data>
+  <data name="SensorMode" xml:space="preserve">
+    <value>Modus Sensor</value>
+  </data>
+  <data name="SettingsChanged" xml:space="preserve">
+    <value>Pengaturan Berubah</value>
+  </data>
+  <data name="SharedMemoryUsed" xml:space="preserve">
+    <value>Memori Bersama Digunakan</value>
+  </data>
+  <data name="SupplyVoltage" xml:space="preserve">
+    <value>Tegangan Pasokan</value>
+  </data>
+  <data name="StorageDevice" xml:space="preserve">
+    <value>Perangkat Penyimpanan</value>
+  </data>
+  <data name="SystemPowerTotal" xml:space="preserve">
+    <value>Total Daya Sistem</value>
+  </data>
+  <data name="Temperature" xml:space="preserve">
+    <value>Suhu</value>
+  </data>
+  <data name="TemperatureIn" xml:space="preserve">
+    <value>Suhu Masuk</value>
+  </data>
+  <data name="TemperatureOut" xml:space="preserve">
+    <value>Suhu Keluar</value>
+  </data>
+  <data name="TemperatureSensor1" xml:space="preserve">
+    <value>Sensor Suhu 1</value>
+  </data>
+  <data name="TemperatureSensor2" xml:space="preserve">
+    <value>Sensor Suhu 2</value>
+  </data>
+  <data name="ThermalThrottling" xml:space="preserve">
+    <value>Pelambatan Termal</value>
+  </data>
+  <data name="ThreadDpcUsageNumber" xml:space="preserve">
+    <value>Thread {0} Penggunaan DPC</value>
+  </data>
+  <data name="ThreadInterruptUsageNumber" xml:space="preserve">
+    <value>Thread {0} Penggunaan Interupsi</value>
+  </data>
+  <data name="ThreadKernelUsageNumber" xml:space="preserve">
+    <value>Thread {0} Penggunaan Kernel</value>
+  </data>
+  <data name="ThreadUsageNumber" xml:space="preserve">
+    <value>Thread {0} Penggunaan</value>
+  </data>
+  <data name="ThreadUserUsageNumber" xml:space="preserve">
+    <value>Thread {0} Penggunaan Pengguna</value>
+  </data>
+  <data name="TotalCpuUsage" xml:space="preserve">
+    <value>Total Penggunaan CPU</value>
+  </data>
+  <data name="TotalCurrent" xml:space="preserve">
+    <value>Jumlah Saat Ini</value>
+  </data>
+  <data name="TotalDramPower" xml:space="preserve">
+    <value>Kekuatan DRAM Total</value>
+  </data>
+  <data name="TotalHostReads" xml:space="preserve">
+    <value>Total Pembacaan Host</value>
+  </data>
+  <data name="TotalHostWrites" xml:space="preserve">
+    <value>Total Penulisan Host</value>
+  </data>
+  <data name="TotalPower" xml:space="preserve">
+    <value>Kekuatan Total</value>
+  </data>
+  <data name="TotalPowerLoss" xml:space="preserve">
+    <value>Total Kehilangan Daya</value>
+  </data>
+  <data name="TotalSystemPower" xml:space="preserve">
+    <value>Total Kekuatan Sistem</value>
+  </data>
+  <data name="TotalVolume" xml:space="preserve">
+    <value>Jumlah Volume</value>
+  </data>
+  <data name="TransmitDiscards" xml:space="preserve">
+    <value>Mengirimkan Buang</value>
+  </data>
+  <data name="TransmitErrors" xml:space="preserve">
+    <value>Mengirimkan Kesalahan</value>
+  </data>
+  <data name="TransmitLinkSpeed" xml:space="preserve">
+    <value>Kecepatan Tautan Transmisi</value>
+  </data>
+  <data name="UncoreClock" xml:space="preserve">
+    <value>Buka Inti Jam</value>
+  </data>
+  <data name="UnknownProtocolPackets" xml:space="preserve">
+    <value>Paket Protokol Tidak Dikenal</value>
+  </data>
+  <data name="UploadSpeed" xml:space="preserve">
+    <value>Kecepatan Unggah</value>
+  </data>
+  <data name="UploadUtilization" xml:space="preserve">
+    <value>Unggah Pemanfaatan</value>
+  </data>
+  <data name="VideoDecodeLoad" xml:space="preserve">
+    <value>Beban Dekode Video</value>
+  </data>
+  <data name="VideoEncodeLoad" xml:space="preserve">
+    <value>Beban Enkode Video</value>
+  </data>
+  <data name="VirtualFree" xml:space="preserve">
+    <value>Memori Virtual Gratis</value>
+  </data>
+  <data name="VirtualLoad" xml:space="preserve">
+    <value>Beban Memori Virtual</value>
+  </data>
+  <data name="VirtualTotal" xml:space="preserve">
+    <value>Total Memori Virtual</value>
+  </data>
+  <data name="VirtualUsed" xml:space="preserve">
+    <value>Memori Virtual Digunakan</value>
+  </data>
+  <data name="Voltage" xml:space="preserve">
+    <value>Tegangan</value>
+  </data>
+  <data name="Voltage12Current" xml:space="preserve">
+    <value>Arus 12V</value>
+  </data>
+  <data name="Voltage12Power" xml:space="preserve">
+    <value>Daya 12V</value>
+  </data>
+  <data name="Voltage3Point3Current" xml:space="preserve">
+    <value>Arus 3.3V</value>
+  </data>
+  <data name="Voltage3Point3Power" xml:space="preserve">
+    <value>Daya 3.3V</value>
+  </data>
+  <data name="Voltage5Current" xml:space="preserve">
+    <value>Arus 5V</value>
+  </data>
+  <data name="Voltage5Power" xml:space="preserve">
+    <value>Daya 5V</value>
+  </data>
+  <data name="VolumeChange" xml:space="preserve">
+    <value>Perubahan Volume</value>
+  </data>
+  <data name="WaterFlow" xml:space="preserve">
+    <value>Aliran Air</value>
+  </data>
+  <data name="WaterQuality" xml:space="preserve">
+    <value>Kualitas Air</value>
+  </data>
+  <data name="WaterQualityAlarm" xml:space="preserve">
+    <value>Alarm Kualitas Air</value>
+  </data>
+  <data name="WaterTemperatureAlarm" xml:space="preserve">
+    <value>Alarm Suhu Air</value>
+  </data>
+  <data name="WaterVolume" xml:space="preserve">
+    <value>Volume Air</value>
+  </data>
+  <data name="WiFiSignalQuality" xml:space="preserve">
+    <value>Kualitas Sinyal Wi-Fi</value>
+  </data>
+  <data name="Auxiliary" xml:space="preserve">
+    <value>Tambahan</value>
+  </data>
+  <data name="AuxiliaryController" xml:space="preserve">
+    <value>Pengendali Tambahan</value>
+  </data>
+  <data name="AuxiliaryFan" xml:space="preserve">
+    <value>Kipas Bantu</value>
+  </data>
+  <data name="ChassisFan" xml:space="preserve">
+    <value>Penggemar Sasis</value>
+  </data>
+  <data name="Cpu" xml:space="preserve">
+    <value>CPU</value>
+  </data>
+  <data name="CpuFan" xml:space="preserve">
+    <value>Kipas CPU</value>
+  </data>
+  <data name="CpuPeci" xml:space="preserve">
+    <value>CPU PECI</value>
+  </data>
+  <data name="Motherboard" xml:space="preserve">
+    <value>papan utama</value>
+  </data>
+  <data name="Pch" xml:space="preserve">
+    <value>PCH</value>
+  </data>
+  <data name="PcieX16" xml:space="preserve">
+    <value>PCIe x16</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>Sistem</value>
+  </data>
+  <data name="SystemMemory" xml:space="preserve">
+    <value>Memori Sistem</value>
+  </data>
+  <data name="SystemFan" xml:space="preserve">
+    <value>Kipas Sistem</value>
+  </data>
+  <data name="Temp" xml:space="preserve">
+    <value>Suhu</value>
+  </data>
+  <data name="Vrm" xml:space="preserve">
+    <value>VRM</value>
+  </data>
+  <data name="CpuPackageNumber" xml:space="preserve">
+    <value>Paket CPU {0}</value>
+  </data>
+  <data name="GridFanNumber" xml:space="preserve">
+    <value>Penggemar GRID #{0}</value>
+  </data>
+  <data name="GridFanControlNumber" xml:space="preserve">
+    <value>Kipas GRID #{0} Kontrol</value>
+  </data>
+  <data name="Cta861AmdVendorSpecificDataBlock" xml:space="preserve">
+    <value>Blok Data Khusus Vendor AMD CTA-861</value>
+  </data>
+  <data name="DdcCiMonitorConfigurationApi" xml:space="preserve">
+    <value>API Konfigurasi Monitor DDC/CI</value>
+  </data>
+  <data name="DisplayIDDisplayDeviceDataBlock" xml:space="preserve">
+    <value>DisplayID Menampilkan Blok Data Perangkat</value>
+  </data>
+  <data name="DisplayIDDisplayParametersDataBlock" xml:space="preserve">
+    <value>Blok Data Parameter Tampilan DisplayID</value>
+  </data>
+  <data name="EdidDisplayModel" xml:space="preserve">
+    <value>Model tampilan EDID</value>
+  </data>
+  <data name="ChannelCurrentNumber" xml:space="preserve">
+    <value>Saluran {0} Terkini</value>
+  </data>
+  <data name="ChannelVoltageNumber" xml:space="preserve">
+    <value>Saluran {0} Tegangan</value>
+  </data>
+  <data name="ChannelInputVoltageNumber" xml:space="preserve">
+    <value>Saluran {0} Tegangan Masukan</value>
+  </data>
+  <data name="ChannelMosfetResistanceNumber" xml:space="preserve">
+    <value>Saluran {0} Resistensi MOSFET</value>
+  </data>
+  <data name="ChannelOutputVoltageNumber" xml:space="preserve">
+    <value>Saluran {0} Tegangan Keluaran</value>
+  </data>
+  <data name="ChannelPowerLossNumber" xml:space="preserve">
+    <value>Saluran {0} Mati Listrik</value>
+  </data>
+  <data name="ChannelPowerNumber" xml:space="preserve">
+    <value>Saluran {0} Kekuatan</value>
+  </data>
+  <data name="CombinedName" xml:space="preserve">
+    <value>{0} {1}</value>
+  </data>
+  <data name="LimitFormat" xml:space="preserve">
+    <value>Batas {0}</value>
+  </data>
+  <data name="ControlName" xml:space="preserve">
+    <value>{0} Kontrol</value>
+  </data>
+  <data name="ControllerChannelName" xml:space="preserve">
+    <value>Pengontrol {0} {1}</value>
+  </data>
+  <data name="Coolant" xml:space="preserve">
+    <value>Pendingin</value>
+  </data>
+  <data name="CoolantTemperature" xml:space="preserve">
+    <value>Suhu Pendingin</value>
+  </data>
+  <data name="CounterNumber" xml:space="preserve">
+    <value>Penghitung {0}</value>
+  </data>
+  <data name="CpuCoolerCoolant" xml:space="preserve">
+    <value>Pendingin Pendingin CPU</value>
+  </data>
+  <data name="DissipatedPower" xml:space="preserve">
+    <value>Kekuatan yang Hilang</value>
+  </data>
+  <data name="External" xml:space="preserve">
+    <value>Eksternal</value>
+  </data>
+  <data name="ExternalFan" xml:space="preserve">
+    <value>Kipas Eksternal</value>
+  </data>
+  <data name="ExternalFanControl" xml:space="preserve">
+    <value>Kontrol Kipas Eksternal</value>
+  </data>
+  <data name="ExternalFanVrm" xml:space="preserve">
+    <value>VRM Kipas Eksternal</value>
+  </data>
+  <data name="ExternalSensor" xml:space="preserve">
+    <value>Sensor Eksternal</value>
+  </data>
+  <data name="FanControl" xml:space="preserve">
+    <value>Kontrol Kipas</value>
+  </data>
+  <data name="FanControlNumber" xml:space="preserve">
+    <value>Kipas #{0} Kontrol</value>
+  </data>
+  <data name="FanNumber" xml:space="preserve">
+    <value>Penggemar #{0}</value>
+  </data>
+  <data name="FanPower" xml:space="preserve">
+    <value>Kekuatan Kipas</value>
+  </data>
+  <data name="FansControl" xml:space="preserve">
+    <value>Kontrol Penggemar</value>
+  </data>
+  <data name="FaultsLogName" xml:space="preserve">
+    <value>Kesalahan (Log) - {0}</value>
+  </data>
+  <data name="FaultsStatusName" xml:space="preserve">
+    <value>Kesalahan (Status) - {0}</value>
+  </data>
+  <data name="FillLevel" xml:space="preserve">
+    <value>Tingkat Pengisian</value>
+  </data>
+  <data name="Flow" xml:space="preserve">
+    <value>Mengalir</value>
+  </data>
+  <data name="Input" xml:space="preserve">
+    <value>Masukan</value>
+  </data>
+  <data name="InternalWater" xml:space="preserve">
+    <value>Air Dalam</value>
+  </data>
+  <data name="PinCurrentNumber" xml:space="preserve">
+    <value>Sematkan {0} Saat ini</value>
+  </data>
+  <data name="PinPowerNumber" xml:space="preserve">
+    <value>Sematkan {0} Kekuatan</value>
+  </data>
+  <data name="PinVoltageNumber" xml:space="preserve">
+    <value>Pin {0} Tegangan</value>
+  </data>
+  <data name="PositiveVoltage12Voltage" xml:space="preserve">
+    <value>Tegangan +12V</value>
+  </data>
+  <data name="PositiveVoltage5Voltage" xml:space="preserve">
+    <value>Tegangan +5V</value>
+  </data>
+  <data name="PumpControl" xml:space="preserve">
+    <value>Kontrol Pompa</value>
+  </data>
+  <data name="PumpPower" xml:space="preserve">
+    <value>Kekuatan Pompa</value>
+  </data>
+  <data name="PumpVoltage" xml:space="preserve">
+    <value>Tegangan Pompa</value>
+  </data>
+  <data name="RailCurrent" xml:space="preserve">
+    <value>{0} Saat ini</value>
+  </data>
+  <data name="RailPower" xml:space="preserve">
+    <value>{0} Kekuatan</value>
+  </data>
+  <data name="RailVoltage" xml:space="preserve">
+    <value>{0} Tegangan</value>
+  </data>
+  <data name="TemperatureNumber" xml:space="preserve">
+    <value>Suhu #{0}</value>
+  </data>
+  <data name="Vcc" xml:space="preserve">
+    <value>VCC</value>
+  </data>
+  <data name="VccUsb" xml:space="preserve">
+    <value>USB VCC</value>
+  </data>
+  <data name="VirtualFlow" xml:space="preserve">
+    <value>Aliran Virtual</value>
+  </data>
+  <data name="WaterTemperature" xml:space="preserve">
+    <value>Suhu Air</value>
+  </data>
+  <data name="FanVoltage" xml:space="preserve">
+    <value>Tegangan Kipas</value>
+  </data>
+  <data name="CpuPump" xml:space="preserve">
+    <value>Pompa CPU</value>
+  </data>
+  <data name="FanSpaceNumber" xml:space="preserve">
+    <value>Penggemar {0}</value>
+  </data>
+  <data name="FaultsLog" xml:space="preserve">
+    <value>Kesalahan (Log)</value>
+  </data>
+  <data name="FaultsStatus" xml:space="preserve">
+    <value>Kesalahan (Status)</value>
+  </data>
+  <data name="GpuPump" xml:space="preserve">
+    <value>Pompa GPU</value>
+  </data>
+  <data name="PumpFan" xml:space="preserve">
+    <value>Kipas Pompa</value>
+  </data>
+  <data name="PumpNumber" xml:space="preserve">
+    <value>Pompa{0}</value>
+  </data>
+  <data name="RadiatorFan" xml:space="preserve">
+    <value>Kipas Radiator</value>
+  </data>
+  <data name="TemperatureLimitExceededSensor" xml:space="preserve">
+    <value>Batas Suhu Terlampaui (Sensor)</value>
+  </data>
+  <data name="TemperatureSensor" xml:space="preserve">
+    <value>Sensor Suhu</value>
+  </data>
+  <data name="TemperatureLimitExceeded" xml:space="preserve">
+    <value>Batas Suhu Terlampaui</value>
+  </data>
+  <data name="FanNominalSpeedFormat" xml:space="preserve">
+    <value>Kecepatan nominal: {0}</value>
+  </data>
+  <data name="FanSpeedToleranceRawFormat" xml:space="preserve">
+    <value>Toleransi kecepatan (nilai mentah): {0}</value>
+  </data>
+  <data name="FanNotConnected" xml:space="preserve">
+    <value>Kipas Tidak Terhubung</value>
+  </data>
+  <data name="PumpNotConnected" xml:space="preserve">
+    <value>Pompa Tidak Terhubung</value>
+  </data>
+  <data name="Fan1NotConnected" xml:space="preserve">
+    <value>Fan1 Tidak Terhubung</value>
+  </data>
+  <data name="Fan2NotConnected" xml:space="preserve">
+    <value>Fan2 Tidak Terhubung</value>
+  </data>
+  <data name="Fan3NotConnected" xml:space="preserve">
+    <value>Fan3 Tidak Terhubung</value>
+  </data>
+  <data name="Fan4NotConnected" xml:space="preserve">
+    <value>Fan4 Tidak Terhubung</value>
+  </data>
+  <data name="Pump1NotConnected" xml:space="preserve">
+    <value>Pompa1 Tidak Terhubung</value>
+  </data>
+  <data name="Pump2NotConnected" xml:space="preserve">
+    <value>Pompa2 Tidak Terhubung</value>
+  </data>
+  <data name="Fan1Stalled" xml:space="preserve">
+    <value>Fan1 Terhenti</value>
+  </data>
+  <data name="Fan2Stalled" xml:space="preserve">
+    <value>Fan2 terhenti</value>
+  </data>
+  <data name="Fan3Stalled" xml:space="preserve">
+    <value>Fan3 terhenti</value>
+  </data>
+  <data name="Fan4Stalled" xml:space="preserve">
+    <value>Fan4 terhenti</value>
+  </data>
+  <data name="Pump1Stalled" xml:space="preserve">
+    <value>Pompa1 Terhenti</value>
+  </data>
+  <data name="Pump2Stalled" xml:space="preserve">
+    <value>Pompa2 Terhenti</value>
+  </data>
+  <data name="Display" xml:space="preserve">
+    <value>Tampilan</value>
+  </data>
+  <data name="NetworkInterface" xml:space="preserve">
+    <value>Antarmuka Jaringan</value>
+  </data>
+  <data name="SensorNumber" xml:space="preserve">
+    <value>Sensor {0}</value>
+  </data>
+  <data name="TemperatureLimitExceededChip" xml:space="preserve">
+    <value>Batas Suhu Terlampaui (Chip)</value>
+  </data>
+  <data name="OvercurrentLimitExceededTotal" xml:space="preserve">
+    <value>Batas Arus Berlebih Terlampaui (Total)</value>
+  </data>
+  <data name="OvercurrentLimitExceededWire" xml:space="preserve">
+    <value>Batas Arus Berlebih Terlampaui (Kabel)</value>
+  </data>
+  <data name="CurrentImbalance" xml:space="preserve">
+    <value>Ketidakseimbangan Arus</value>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>Lainnya</value>
+  </data>
+  <data name="Ambient" xml:space="preserve">
+    <value>Lingkungan</value>
+  </data>
+  <data name="CpuInternal" xml:space="preserve">
+    <value>CPU Internal</value>
+  </data>
+  <data name="Chipset" xml:space="preserve">
+    <value>Chipset</value>
+  </data>
+  <data name="Charger" xml:space="preserve">
+    <value>Pengisi Daya</value>
+  </data>
+  <data name="Backlight" xml:space="preserve">
+    <value>Lampu Latar</value>
+  </data>
+  <data name="Memory" xml:space="preserve">
+    <value>Memori</value>
+  </data>
+  <data name="TopFan" xml:space="preserve">
+    <value>Kipas Atas</value>
+  </data>
+  <data name="FrontFan" xml:space="preserve">
+    <value>Kipas Depan</value>
+  </data>
+  <data name="DockingFormat" xml:space="preserve">
+    <value>{0} (Dok)</value>
+  </data>
+  <data name="DiscreteGpuFan" xml:space="preserve">
+    <value>Kipas dGPU</value>
+  </data>
+  <data name="LiquidCoolerPump" xml:space="preserve">
+    <value>Pompa Pendingin Cair</value>
+  </data>
+  <data name="ThermalSolutionFan" xml:space="preserve">
+    <value>Kipas Solusi Termal</value>
+  </data>
+  <data name="InternalAmbient" xml:space="preserve">
+    <value>Lingkungan Internal</value>
+  </data>
+  <data name="CpuVrm" xml:space="preserve">
+    <value>VRM CPU</value>
+  </data>
+  <data name="DiscreteGpuVrm" xml:space="preserve">
+    <value>VRM dGPU</value>
+  </data>
+  <data name="MotherboardAmbientM2" xml:space="preserve">
+    <value>Lingkungan Motherboard (M.2)</value>
+  </data>
+  <data name="MotherboardAmbientM2SlotFormat" xml:space="preserve">
+    <value>Lingkungan Motherboard (Slot M.2 {0})</value>
+  </data>
+  <data name="MotherboardAmbientMemory" xml:space="preserve">
+    <value>Lingkungan Motherboard (Memori)</value>
+  </data>
+  <data name="MotherboardAmbientFanAirVent" xml:space="preserve">
+    <value>Lingkungan Motherboard (Ventilasi Kipas)</value>
+  </data>
+  <data name="BaseboardAmbient" xml:space="preserve">
+    <value>Lingkungan Motherboard</value>
+  </data>
+  <data name="CpuCoreVoltage" xml:space="preserve">
+    <value>Tegangan inti CPU</value>
+  </data>
+  <data name="CpuFanNumber" xml:space="preserve">
+    <value>Kipas CPU {0}</value>
+  </data>
+  <data name="CpuIo" xml:space="preserve">
+    <value>I/O CPU</value>
+  </data>
+  <data name="CpuVccin" xml:space="preserve">
+    <value>CPU VCCIN</value>
+  </data>
+  <data name="DirectCurrentInput" xml:space="preserve">
+    <value>Masukan DC</value>
+  </data>
+  <data name="GpuSystemAgent" xml:space="preserve">
+    <value>Agen sistem GPU</value>
+  </data>
+  <data name="GpuSystemAgentController" xml:space="preserve">
+    <value>Pengontrol agen sistem GPU</value>
+  </data>
+  <data name="IntegratedGpu" xml:space="preserve">
+    <value>iGPU</value>
+  </data>
+  <data name="PositiveVoltage3Point3Standby" xml:space="preserve">
+    <value>+3.3V VSB</value>
+  </data>
+  <data name="PositiveVoltage5Standby" xml:space="preserve">
+    <value>+5V VSB</value>
+  </data>
+  <data name="SystemFanNumber" xml:space="preserve">
+    <value>Kipas sistem {0}</value>
+  </data>
+  <data name="WaterLeak" xml:space="preserve">
+    <value>Kebocoran air</value>
+  </data>
+  <data name="TemperatureSensorResolution" xml:space="preserve">
+    <value>Resolusi sensor suhu</value>
+  </data>
+  <data name="ThermalSensorCriticalHighLimit" xml:space="preserve">
+    <value>Batas atas kritis sensor termal</value>
+  </data>
+  <data name="ThermalSensorCriticalLimit" xml:space="preserve">
+    <value>Batas kritis sensor termal</value>
+  </data>
+  <data name="ThermalSensorCriticalLowLimit" xml:space="preserve">
+    <value>Batas bawah kritis sensor termal</value>
+  </data>
+  <data name="ThermalSensorHighLimit" xml:space="preserve">
+    <value>Batas atas sensor termal</value>
+  </data>
+  <data name="ThermalSensorLowLimit" xml:space="preserve">
+    <value>Batas bawah sensor termal</value>
+  </data>
+  <data name="LastLevelCacheMisses" xml:space="preserve">
+    <value>Kegagalan cache tingkat terakhir</value>
+  </data>
+  <data name="OnBattery" xml:space="preserve">
+    <value>Menggunakan baterai</value>
+  </data>
+  <data name="OutputVoltage" xml:space="preserve">
+    <value>Tegangan keluaran</value>
+  </data>
+  <data name="CpuCurrent" xml:space="preserve">
+    <value>Arus CPU</value>
+  </data>
+  <data name="ChipsetFan" xml:space="preserve">
+    <value>Kipas chipset</value>
+  </data>
+  <data name="CpuOptionalFan" xml:space="preserve">
+    <value>Kipas CPU opsional</value>
+  </data>
+  <data name="VrmHeatSinkFan" xml:space="preserve">
+    <value>Kipas heatsink VRM</value>
+  </data>
+  <data name="WaterBlockInlet" xml:space="preserve">
+    <value>Saluran masuk blok air</value>
+  </data>
+  <data name="WaterInlet" xml:space="preserve">
+    <value>Saluran masuk air</value>
+  </data>
+  <data name="WaterOutlet" xml:space="preserve">
+    <value>Saluran keluar air</value>
+  </data>
+  <data name="WaterPump" xml:space="preserve">
+    <value>Pompa air</value>
+  </data>
+  <data name="CpuLiquidCoolingPumpNumber" xml:space="preserve">
+    <value>Pompa pendingin cair CPU {0}</value>
+  </data>
+  <data name="CpuTemperatureNumber" xml:space="preserve">
+    <value>Suhu CPU {0}</value>
+  </data>
+  <data name="FrontChassisFanNumber" xml:space="preserve">
+    <value>Kipas depan casing {0}</value>
+  </data>
+  <data name="MemoryFanNumber" xml:space="preserve">
+    <value>Kipas memori {0}</value>
+  </data>
+  <data name="RearChassisFanNumber" xml:space="preserve">
+    <value>Kipas belakang casing {0}</value>
+  </data>
+  <data name="SystemAmbientTemperature" xml:space="preserve">
+    <value>Suhu sekitar sistem</value>
+  </data>
+  <data name="SessionRuntime" xml:space="preserve">
+    <value>Durasi operasi sejak dinyalakan</value>
+  </data>
+  <data name="FanActualDuty" xml:space="preserve">
+    <value>Siklus kerja aktual kipas</value>
+  </data>
+  <data name="FanCalculatedDuty" xml:space="preserve">
+    <value>Siklus kerja kipas terhitung</value>
+  </data>
+  <data name="FanRequestedDuty" xml:space="preserve">
+    <value>Siklus kerja kipas yang diminta</value>
+  </data>
+  <data name="ZeroFanMode" xml:space="preserve">
+    <value>Mode penghentian kipas</value>
+  </data>
+  <data name="FanModeCode" xml:space="preserve">
+    <value>Kode mode kipas</value>
+  </data>
+  <data name="SafeguardConnectorStatusCode" xml:space="preserve">
+    <value>Kode status GPU Safeguard+ untuk konektor {0}</value>
+  </data>
+  <data name="OvercurrentFaultName" xml:space="preserve">
+    <value>Gangguan arus berlebih ({0})</value>
+  </data>
+  <data name="FanFailure" xml:space="preserve">
+    <value>Kegagalan kipas</value>
+  </data>
+  <data name="ConnectorPinOvercurrent" xml:space="preserve">
+    <value>Arus berlebih pada pin {1} konektor +12V-2x6 {0}</value>
+  </data>
+</root>

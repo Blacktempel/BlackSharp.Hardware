@@ -1,0 +1,1020 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="FieldAccessMethod" xml:space="preserve">
+    <value>접근 방법</value>
+  </data>
+  <data name="FieldAccessMethodAddress" xml:space="preserve">
+    <value>액세스 방법 주소</value>
+  </data>
+  <data name="FieldAccuracy" xml:space="preserve">
+    <value>정확도</value>
+  </data>
+  <data name="FieldAddress" xml:space="preserve">
+    <value>주소</value>
+  </data>
+  <data name="FieldAddressType" xml:space="preserve">
+    <value>주소 유형</value>
+  </data>
+  <data name="FieldAssetTag" xml:space="preserve">
+    <value>자산 태그</value>
+  </data>
+  <data name="FieldAssetTagNumber" xml:space="preserve">
+    <value>자산 태그 번호</value>
+  </data>
+  <data name="FieldAssociatedMemorySlots" xml:space="preserve">
+    <value>관련 메모리 슬롯</value>
+  </data>
+  <data name="FieldAssociativity" xml:space="preserve">
+    <value>연관성</value>
+  </data>
+  <data name="FieldAttributes" xml:space="preserve">
+    <value>속성</value>
+  </data>
+  <data name="FieldBankConnections" xml:space="preserve">
+    <value>은행 연결</value>
+  </data>
+  <data name="FieldBankLocator" xml:space="preserve">
+    <value>은행 찾기</value>
+  </data>
+  <data name="FieldBaseAddress" xml:space="preserve">
+    <value>기본 주소</value>
+  </data>
+  <data name="FieldBaseAddressModifierInterruptInfo" xml:space="preserve">
+    <value>기본 주소 수정자/인터럽트 정보</value>
+  </data>
+  <data name="FieldBIOSStartingAddressSegment" xml:space="preserve">
+    <value>BIOS 시작 주소 세그먼트</value>
+  </data>
+  <data name="FieldBISEntryPointData" xml:space="preserve">
+    <value>BIS 진입점 데이터</value>
+  </data>
+  <data name="FieldBoardType" xml:space="preserve">
+    <value>보드 유형</value>
+  </data>
+  <data name="FieldBootStatus" xml:space="preserve">
+    <value>부팅 상태</value>
+  </data>
+  <data name="FieldBootupState" xml:space="preserve">
+    <value>시동 상태</value>
+  </data>
+  <data name="FieldBusNumber" xml:space="preserve">
+    <value>버스 번호</value>
+  </data>
+  <data name="FieldButtons" xml:space="preserve">
+    <value>버튼</value>
+  </data>
+  <data name="FieldCacheConfiguration" xml:space="preserve">
+    <value>캐시 구성</value>
+  </data>
+  <data name="FieldCacheSize" xml:space="preserve">
+    <value>캐시 크기</value>
+  </data>
+  <data name="FieldCacheSpeed" xml:space="preserve">
+    <value>캐시 속도</value>
+  </data>
+  <data name="FieldCapabilities" xml:space="preserve">
+    <value>기능</value>
+  </data>
+  <data name="FieldChannelType" xml:space="preserve">
+    <value>채널 유형</value>
+  </data>
+  <data name="FieldCharacteristics" xml:space="preserve">
+    <value>특성</value>
+  </data>
+  <data name="FieldChassisHandle" xml:space="preserve">
+    <value>섀시 핸들</value>
+  </data>
+  <data name="FieldComponentHandle" xml:space="preserve">
+    <value>부품 핸들</value>
+  </data>
+  <data name="FieldConfiguredMemorySpeed" xml:space="preserve">
+    <value>구성된 메모리 속도</value>
+  </data>
+  <data name="FieldConfiguredVoltage" xml:space="preserve">
+    <value>구성된 전압</value>
+  </data>
+  <data name="FieldConnections" xml:space="preserve">
+    <value>연결</value>
+  </data>
+  <data name="FieldContainedElementCount" xml:space="preserve">
+    <value>포함된 요소 수</value>
+  </data>
+  <data name="FieldContainedElementRecordLength" xml:space="preserve">
+    <value>포함된 요소 레코드 길이</value>
+  </data>
+  <data name="FieldCoolingDeviceHandle" xml:space="preserve">
+    <value>냉각 장치 손잡이</value>
+  </data>
+  <data name="FieldCoolingUnitGroup" xml:space="preserve">
+    <value>냉각 장치 그룹</value>
+  </data>
+  <data name="FieldCoreCount" xml:space="preserve">
+    <value>코어 수</value>
+  </data>
+  <data name="FieldCoreCount2" xml:space="preserve">
+    <value>코어 수 2</value>
+  </data>
+  <data name="FieldCoreEnabled" xml:space="preserve">
+    <value>코어 활성화</value>
+  </data>
+  <data name="FieldCoreEnabled2" xml:space="preserve">
+    <value>코어 활성화 2</value>
+  </data>
+  <data name="FieldCurrentInterleave" xml:space="preserve">
+    <value>현재 인터리브</value>
+  </data>
+  <data name="FieldCurrentLanguage" xml:space="preserve">
+    <value>현재 언어</value>
+  </data>
+  <data name="FieldCurrentMemoryType" xml:space="preserve">
+    <value>현재 메모리 유형</value>
+  </data>
+  <data name="FieldCurrentSpeed" xml:space="preserve">
+    <value>현재 속도</value>
+  </data>
+  <data name="FieldCurrentSRAMType" xml:space="preserve">
+    <value>현재 SRAM 유형</value>
+  </data>
+  <data name="FieldCurrentUsage" xml:space="preserve">
+    <value>현재 사용량</value>
+  </data>
+  <data name="FieldDataBusWidth" xml:space="preserve">
+    <value>데이터 버스 폭</value>
+  </data>
+  <data name="FieldDataWidth" xml:space="preserve">
+    <value>데이터 폭</value>
+  </data>
+  <data name="FieldDescription" xml:space="preserve">
+    <value>설명</value>
+  </data>
+  <data name="FieldDesignCapacity" xml:space="preserve">
+    <value>설계능력</value>
+  </data>
+  <data name="FieldDesignCapacityMultiplier" xml:space="preserve">
+    <value>설계 용량 승수</value>
+  </data>
+  <data name="FieldDesignVoltage" xml:space="preserve">
+    <value>설계 전압</value>
+  </data>
+  <data name="FieldDeviceChemistry" xml:space="preserve">
+    <value>장치 화학</value>
+  </data>
+  <data name="FieldDeviceCount" xml:space="preserve">
+    <value>장치 수</value>
+  </data>
+  <data name="FieldDeviceErrorAddress" xml:space="preserve">
+    <value>장치 오류 주소</value>
+  </data>
+  <data name="FieldDeviceLocator" xml:space="preserve">
+    <value>장치 로케이터</value>
+  </data>
+  <data name="FieldDeviceName" xml:space="preserve">
+    <value>장치 이름</value>
+  </data>
+  <data name="FieldDeviceSet" xml:space="preserve">
+    <value>장치 세트</value>
+  </data>
+  <data name="FieldDeviceType" xml:space="preserve">
+    <value>장치 유형</value>
+  </data>
+  <data name="FieldDeviceTypeAndStatus" xml:space="preserve">
+    <value>장치 유형 및 상태</value>
+  </data>
+  <data name="FieldDeviceTypeInstance" xml:space="preserve">
+    <value>장치 유형 인스턴스</value>
+  </data>
+  <data name="FieldDeviceFunctionNumber" xml:space="preserve">
+    <value>장치/기능 번호</value>
+  </data>
+  <data name="FieldEmbeddedControllerFirmwareMajorRelease" xml:space="preserve">
+    <value>임베디드 컨트롤러 펌웨어 주요 릴리스</value>
+  </data>
+  <data name="FieldEmbeddedControllerFirmwareMinorRelease" xml:space="preserve">
+    <value>임베디드 컨트롤러 펌웨어 마이너 릴리스</value>
+  </data>
+  <data name="FieldEnabledSize" xml:space="preserve">
+    <value>활성화된 크기</value>
+  </data>
+  <data name="FieldEndingAddress" xml:space="preserve">
+    <value>종료 주소</value>
+  </data>
+  <data name="FieldErrorCorrectingCapability" xml:space="preserve">
+    <value>오류 수정 기능</value>
+  </data>
+  <data name="FieldErrorCorrectionType" xml:space="preserve">
+    <value>오류 수정 유형</value>
+  </data>
+  <data name="FieldErrorDetectingMethod" xml:space="preserve">
+    <value>오류 감지 방법</value>
+  </data>
+  <data name="FieldErrorGranularity" xml:space="preserve">
+    <value>오류 세분성</value>
+  </data>
+  <data name="FieldErrorOperation" xml:space="preserve">
+    <value>오류 작업</value>
+  </data>
+  <data name="FieldErrorResolution" xml:space="preserve">
+    <value>오류 해결</value>
+  </data>
+  <data name="FieldErrorStatus" xml:space="preserve">
+    <value>오류 상태</value>
+  </data>
+  <data name="FieldErrorType" xml:space="preserve">
+    <value>오류 유형</value>
+  </data>
+  <data name="FieldExtendedConfiguredMemorySpeed" xml:space="preserve">
+    <value>확장된 구성 메모리 속도</value>
+  </data>
+  <data name="FieldExtendedEndingAddress" xml:space="preserve">
+    <value>확장 종료 주소</value>
+  </data>
+  <data name="FieldExtendedFirmwareROMSize" xml:space="preserve">
+    <value>확장된 펌웨어 ROM 크기</value>
+  </data>
+  <data name="FieldExtendedMaximumCapacity" xml:space="preserve">
+    <value>확장된 최대 용량</value>
+  </data>
+  <data name="FieldExtendedSize" xml:space="preserve">
+    <value>확장된 크기</value>
+  </data>
+  <data name="FieldExtendedSpeed" xml:space="preserve">
+    <value>확장된 속도</value>
+  </data>
+  <data name="FieldExtendedStartingAddress" xml:space="preserve">
+    <value>확장된 시작 주소</value>
+  </data>
+  <data name="FieldExternalClock" xml:space="preserve">
+    <value>외부 시계</value>
+  </data>
+  <data name="FieldExternalConnectorType" xml:space="preserve">
+    <value>외부 커넥터 유형</value>
+  </data>
+  <data name="FieldExternalReferenceDesignator" xml:space="preserve">
+    <value>외부 참조 지정자</value>
+  </data>
+  <data name="FieldFamily" xml:space="preserve">
+    <value>가족</value>
+  </data>
+  <data name="FieldFeatureFlags" xml:space="preserve">
+    <value>기능 플래그</value>
+  </data>
+  <data name="FieldFirmwareCharacteristics" xml:space="preserve">
+    <value>펌웨어 특성</value>
+  </data>
+  <data name="FieldFirmwareCharacteristicsExtensionByte1" xml:space="preserve">
+    <value>펌웨어 특성 확장 바이트 1</value>
+  </data>
+  <data name="FieldFirmwareCharacteristicsExtensionByte2" xml:space="preserve">
+    <value>펌웨어 특성 확장 바이트 2</value>
+  </data>
+  <data name="FieldFirmwareComponentName" xml:space="preserve">
+    <value>펌웨어 구성 요소 이름</value>
+  </data>
+  <data name="FieldFirmwareID" xml:space="preserve">
+    <value>펌웨어 ID</value>
+  </data>
+  <data name="FieldFirmwareIDFormat" xml:space="preserve">
+    <value>펌웨어 ID 형식</value>
+  </data>
+  <data name="FieldFirmwareReleaseDate" xml:space="preserve">
+    <value>펌웨어 출시 날짜</value>
+  </data>
+  <data name="FieldFirmwareROMSize" xml:space="preserve">
+    <value>펌웨어 ROM 크기</value>
+  </data>
+  <data name="FieldFirmwareVersion" xml:space="preserve">
+    <value>펌웨어 버전</value>
+  </data>
+  <data name="FieldFirmwareVersion1" xml:space="preserve">
+    <value>펌웨어 버전 1</value>
+  </data>
+  <data name="FieldFirmwareVersion2" xml:space="preserve">
+    <value>펌웨어 버전 2</value>
+  </data>
+  <data name="FieldFlags" xml:space="preserve">
+    <value>플래그</value>
+  </data>
+  <data name="FieldFormFactor" xml:space="preserve">
+    <value>폼 팩터</value>
+  </data>
+  <data name="FieldGroupName" xml:space="preserve">
+    <value>그룹 이름</value>
+  </data>
+  <data name="FieldHandle" xml:space="preserve">
+    <value>손잡이</value>
+  </data>
+  <data name="FieldHardwareSecuritySettings" xml:space="preserve">
+    <value>하드웨어 보안 설정</value>
+  </data>
+  <data name="FieldHeight" xml:space="preserve">
+    <value>신장</value>
+  </data>
+  <data name="FieldHostInterfaceDataLength" xml:space="preserve">
+    <value>호스트 인터페이스 데이터 길이</value>
+  </data>
+  <data name="FieldHostInterfaceType" xml:space="preserve">
+    <value>호스트 인터페이스 유형</value>
+  </data>
+  <data name="FieldI2CSlaveAddress" xml:space="preserve">
+    <value>I2C 슬레이브 주소</value>
+  </data>
+  <data name="FieldImageSize" xml:space="preserve">
+    <value>이미지 크기</value>
+  </data>
+  <data name="FieldInputCurrentProbeHandle" xml:space="preserve">
+    <value>입력 전류 프로브 핸들</value>
+  </data>
+  <data name="FieldInputVoltageProbeHandle" xml:space="preserve">
+    <value>입력 전압 프로브 핸들</value>
+  </data>
+  <data name="FieldInstallableLanguages" xml:space="preserve">
+    <value>설치 가능한 언어</value>
+  </data>
+  <data name="FieldInstalledCacheSize2" xml:space="preserve">
+    <value>설치된 캐시 크기 2</value>
+  </data>
+  <data name="FieldInstalledSize" xml:space="preserve">
+    <value>설치된 크기</value>
+  </data>
+  <data name="FieldInterface" xml:space="preserve">
+    <value>인터페이스</value>
+  </data>
+  <data name="FieldInterfaceType" xml:space="preserve">
+    <value>인터페이스 유형</value>
+  </data>
+  <data name="FieldInterleavePosition" xml:space="preserve">
+    <value>인터리브 위치</value>
+  </data>
+  <data name="FieldInterleavedDataDepth" xml:space="preserve">
+    <value>인터리브된 데이터 깊이</value>
+  </data>
+  <data name="FieldInternalConnectorType" xml:space="preserve">
+    <value>내부 커넥터 유형</value>
+  </data>
+  <data name="FieldInternalReferenceDesignator" xml:space="preserve">
+    <value>내부 참조 지정자</value>
+  </data>
+  <data name="FieldInterruptNumber" xml:space="preserve">
+    <value>인터럽트 번호</value>
+  </data>
+  <data name="FieldL1CacheHandle" xml:space="preserve">
+    <value>L1 캐시 핸들</value>
+  </data>
+  <data name="FieldL2CacheHandle" xml:space="preserve">
+    <value>L2 캐시 핸들</value>
+  </data>
+  <data name="FieldL3CacheHandle" xml:space="preserve">
+    <value>L3 캐시 핸들</value>
+  </data>
+  <data name="FieldLength" xml:space="preserve">
+    <value>길이</value>
+  </data>
+  <data name="FieldLengthOfEachLogTypeDescriptor" xml:space="preserve">
+    <value>각 로그 유형 설명자의 길이</value>
+  </data>
+  <data name="FieldLocation" xml:space="preserve">
+    <value>위치</value>
+  </data>
+  <data name="FieldLocationAndStatus" xml:space="preserve">
+    <value>위치 및 현황</value>
+  </data>
+  <data name="FieldLocationInChassis" xml:space="preserve">
+    <value>섀시 내 위치</value>
+  </data>
+  <data name="FieldLogAreaLength" xml:space="preserve">
+    <value>로그 영역 길이</value>
+  </data>
+  <data name="FieldLogChangeToken" xml:space="preserve">
+    <value>로그 변경 토큰</value>
+  </data>
+  <data name="FieldLogDataStartOffset" xml:space="preserve">
+    <value>로그 데이터 시작 오프셋</value>
+  </data>
+  <data name="FieldLogHeaderFormat" xml:space="preserve">
+    <value>로그 헤더 형식</value>
+  </data>
+  <data name="FieldLogHeaderStartOffset" xml:space="preserve">
+    <value>로그 헤더 시작 오프셋</value>
+  </data>
+  <data name="FieldLogStatus" xml:space="preserve">
+    <value>로그 상태</value>
+  </data>
+  <data name="FieldLogicalSize" xml:space="preserve">
+    <value>논리적 크기</value>
+  </data>
+  <data name="FieldLowerCriticalThreshold" xml:space="preserve">
+    <value>하한 임계값</value>
+  </data>
+  <data name="FieldLowerNoncriticalThreshold" xml:space="preserve">
+    <value>중요하지 않은 낮은 임계값</value>
+  </data>
+  <data name="FieldLowerNonrecoverableThreshold" xml:space="preserve">
+    <value>복구 불능 하한 임계값</value>
+  </data>
+  <data name="FieldLowestSupportedFirmwareVersion" xml:space="preserve">
+    <value>지원되는 최저 펌웨어 버전</value>
+  </data>
+  <data name="FieldMajorSpecificationVersion" xml:space="preserve">
+    <value>주요 사양 버전</value>
+  </data>
+  <data name="FieldManagementDeviceHandle" xml:space="preserve">
+    <value>관리 장치 핸들</value>
+  </data>
+  <data name="FieldManufactureDate" xml:space="preserve">
+    <value>제조일자</value>
+  </data>
+  <data name="FieldManufacturer" xml:space="preserve">
+    <value>제조업체</value>
+  </data>
+  <data name="FieldManufacturerName" xml:space="preserve">
+    <value>제조업체 이름</value>
+  </data>
+  <data name="FieldMaxSpeed" xml:space="preserve">
+    <value>최대 속도</value>
+  </data>
+  <data name="FieldMaximumCacheSize" xml:space="preserve">
+    <value>최대 캐시 크기</value>
+  </data>
+  <data name="FieldMaximumCacheSize2" xml:space="preserve">
+    <value>최대 캐시 크기 2</value>
+  </data>
+  <data name="FieldMaximumCapacity" xml:space="preserve">
+    <value>최대 용량</value>
+  </data>
+  <data name="FieldMaximumChannelLoad" xml:space="preserve">
+    <value>최대 채널 로드</value>
+  </data>
+  <data name="FieldMaximumError" xml:space="preserve">
+    <value>최대 오류</value>
+  </data>
+  <data name="FieldMaximumMemoryModuleSize" xml:space="preserve">
+    <value>최대 메모리 모듈 크기</value>
+  </data>
+  <data name="FieldMaximumPowerCapacity" xml:space="preserve">
+    <value>최대 전력 용량</value>
+  </data>
+  <data name="FieldMaximumValue" xml:space="preserve">
+    <value>최대값</value>
+  </data>
+  <data name="FieldMaximumVoltage" xml:space="preserve">
+    <value>최대 전압</value>
+  </data>
+  <data name="FieldMemoryArrayErrorAddress" xml:space="preserve">
+    <value>메모리 어레이 오류 주소</value>
+  </data>
+  <data name="FieldMemoryArrayHandle" xml:space="preserve">
+    <value>메모리 어레이 핸들</value>
+  </data>
+  <data name="FieldMemoryArrayMappedAddressHandle" xml:space="preserve">
+    <value>메모리 배열 매핑된 주소 핸들</value>
+  </data>
+  <data name="FieldMemoryDeviceCount" xml:space="preserve">
+    <value>메모리 장치 수</value>
+  </data>
+  <data name="FieldMemoryDeviceHandle" xml:space="preserve">
+    <value>메모리 장치 핸들</value>
+  </data>
+  <data name="FieldMemoryErrorCorrection" xml:space="preserve">
+    <value>메모리 오류 수정</value>
+  </data>
+  <data name="FieldMemoryErrorInformationHandle" xml:space="preserve">
+    <value>메모리 오류 정보 핸들</value>
+  </data>
+  <data name="FieldMemoryModuleVoltage" xml:space="preserve">
+    <value>메모리 모듈 전압</value>
+  </data>
+  <data name="FieldMemoryOperatingModeCapability" xml:space="preserve">
+    <value>메모리 작동 모드 기능</value>
+  </data>
+  <data name="FieldMemorySubsystemControllerManufacturerID" xml:space="preserve">
+    <value>메모리 하위 시스템 컨트롤러 제조업체 ID</value>
+  </data>
+  <data name="FieldMemorySubsystemControllerProductID" xml:space="preserve">
+    <value>메모리 하위 시스템 컨트롤러 제품 ID</value>
+  </data>
+  <data name="FieldMemoryTechnology" xml:space="preserve">
+    <value>메모리 기술</value>
+  </data>
+  <data name="FieldMemoryType" xml:space="preserve">
+    <value>메모리 유형</value>
+  </data>
+  <data name="FieldMinimumValue" xml:space="preserve">
+    <value>최소값</value>
+  </data>
+  <data name="FieldMinimumVoltage" xml:space="preserve">
+    <value>최소 전압</value>
+  </data>
+  <data name="FieldMinorSpecificationVersion" xml:space="preserve">
+    <value>마이너 사양 버전</value>
+  </data>
+  <data name="FieldModelPartNumber" xml:space="preserve">
+    <value>모델 부품 번호</value>
+  </data>
+  <data name="FieldModuleManufacturerID" xml:space="preserve">
+    <value>모듈 제조업체 ID</value>
+  </data>
+  <data name="FieldModuleProductID" xml:space="preserve">
+    <value>모듈 제품 ID</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnDayOfMonth" xml:space="preserve">
+    <value>다음 달의 예정된 전원 켜기 날짜</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnHour" xml:space="preserve">
+    <value>다음 예정된 전원 켜기 시간</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnMinute" xml:space="preserve">
+    <value>다음 예약된 전원 켜기 시간(분)</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnMonth" xml:space="preserve">
+    <value>다음 예정된 전원 켜기 달</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnSecond" xml:space="preserve">
+    <value>다음 예약된 전원 켜기 초</value>
+  </data>
+  <data name="FieldNominalSpeed" xml:space="preserve">
+    <value>공칭 속도</value>
+  </data>
+  <data name="FieldNominalValue" xml:space="preserve">
+    <value>공칭 가치</value>
+  </data>
+  <data name="FieldNonvolatileSize" xml:space="preserve">
+    <value>비휘발성 크기</value>
+  </data>
+  <data name="FieldNumberOfAdditionalInformationEntries" xml:space="preserve">
+    <value>추가 정보 항목 수</value>
+  </data>
+  <data name="FieldNumberOfAssociatedComponents" xml:space="preserve">
+    <value>관련 구성 요소 수</value>
+  </data>
+  <data name="FieldNumberOfContainedObjectHandles" xml:space="preserve">
+    <value>포함된 객체 핸들 수</value>
+  </data>
+  <data name="FieldNumberOfMemoryDevices" xml:space="preserve">
+    <value>메모리 장치 수</value>
+  </data>
+  <data name="FieldNumberOfPowerCords" xml:space="preserve">
+    <value>전원 코드 수</value>
+  </data>
+  <data name="FieldNumberOfSupportedLogTypeDescriptors" xml:space="preserve">
+    <value>지원되는 로그 유형 설명자 수</value>
+  </data>
+  <data name="FieldNVStorageDeviceAddress" xml:space="preserve">
+    <value>NV 저장 장치 주소</value>
+  </data>
+  <data name="FieldOEMDefined" xml:space="preserve">
+    <value>OEM 정의</value>
+  </data>
+  <data name="FieldOEMspecific" xml:space="preserve">
+    <value>OEM별</value>
+  </data>
+  <data name="FieldParentHandle" xml:space="preserve">
+    <value>상위 핸들</value>
+  </data>
+  <data name="FieldPartNumber" xml:space="preserve">
+    <value>부품 번호</value>
+  </data>
+  <data name="FieldPartitionRowPosition" xml:space="preserve">
+    <value>파티션 행 위치</value>
+  </data>
+  <data name="FieldPartitionWidth" xml:space="preserve">
+    <value>파티션 너비</value>
+  </data>
+  <data name="FieldPeerGroupingCount" xml:space="preserve">
+    <value>피어 그룹화 수</value>
+  </data>
+  <data name="FieldPhysicalMemoryArrayHandle" xml:space="preserve">
+    <value>물리적 메모리 어레이 핸들</value>
+  </data>
+  <data name="FieldPlatformFirmwareMajorRelease" xml:space="preserve">
+    <value>플랫폼 펌웨어 주요 릴리스</value>
+  </data>
+  <data name="FieldPlatformFirmwareMinorRelease" xml:space="preserve">
+    <value>플랫폼 펌웨어 마이너 릴리스</value>
+  </data>
+  <data name="FieldPMIC0ManufacturerID" xml:space="preserve">
+    <value>PMIC0 제조업체 ID</value>
+  </data>
+  <data name="FieldPMIC0RevisionNumber" xml:space="preserve">
+    <value>PMIC0 개정 번호</value>
+  </data>
+  <data name="FieldPortType" xml:space="preserve">
+    <value>포트 유형</value>
+  </data>
+  <data name="FieldPowerSupplyCharacteristics" xml:space="preserve">
+    <value>전원 공급 장치 특성</value>
+  </data>
+  <data name="FieldPowerSupplyState" xml:space="preserve">
+    <value>전원 공급 상태</value>
+  </data>
+  <data name="FieldPowerUnitGroup" xml:space="preserve">
+    <value>전원 장치 그룹</value>
+  </data>
+  <data name="FieldProcessorCharacteristics" xml:space="preserve">
+    <value>프로세서 특성</value>
+  </data>
+  <data name="FieldProcessorFamily" xml:space="preserve">
+    <value>프로세서 제품군</value>
+  </data>
+  <data name="FieldProcessorFamily2" xml:space="preserve">
+    <value>프로세서 제품군 2</value>
+  </data>
+  <data name="FieldProcessorID" xml:space="preserve">
+    <value>프로세서 ID</value>
+  </data>
+  <data name="FieldProcessorManufacturer" xml:space="preserve">
+    <value>프로세서 제조업체</value>
+  </data>
+  <data name="FieldProcessorSpecificBlockLength" xml:space="preserve">
+    <value>프로세서별 블록 길이</value>
+  </data>
+  <data name="FieldProcessorSpecificBlockType" xml:space="preserve">
+    <value>프로세서별 블록 유형</value>
+  </data>
+  <data name="FieldProcessorType" xml:space="preserve">
+    <value>프로세서 유형</value>
+  </data>
+  <data name="FieldProcessorUpgrade" xml:space="preserve">
+    <value>프로세서 업그레이드</value>
+  </data>
+  <data name="FieldProcessorVersion" xml:space="preserve">
+    <value>프로세서 버전</value>
+  </data>
+  <data name="FieldProduct" xml:space="preserve">
+    <value>제품</value>
+  </data>
+  <data name="FieldProductName" xml:space="preserve">
+    <value>제품명</value>
+  </data>
+  <data name="FieldRCDManufacturerID" xml:space="preserve">
+    <value>RCD 제조업체 ID</value>
+  </data>
+  <data name="FieldRCDRevisionNumber" xml:space="preserve">
+    <value>RCD 개정 번호</value>
+  </data>
+  <data name="FieldReferenceDesignation" xml:space="preserve">
+    <value>참조 지정</value>
+  </data>
+  <data name="FieldReferencedHandle" xml:space="preserve">
+    <value>참조된 핸들</value>
+  </data>
+  <data name="FieldReleaseDate" xml:space="preserve">
+    <value>출시일</value>
+  </data>
+  <data name="FieldReserved" xml:space="preserve">
+    <value>예약됨</value>
+  </data>
+  <data name="FieldResetCount" xml:space="preserve">
+    <value>재설정 횟수</value>
+  </data>
+  <data name="FieldResetLimit" xml:space="preserve">
+    <value>한도 재설정</value>
+  </data>
+  <data name="FieldResolution" xml:space="preserve">
+    <value>해상도</value>
+  </data>
+  <data name="FieldRevisionLevel" xml:space="preserve">
+    <value>개정 수준</value>
+  </data>
+  <data name="FieldSBDSDeviceChemistry" xml:space="preserve">
+    <value>SBDS 장치 화학</value>
+  </data>
+  <data name="FieldSBDSManufactureDate" xml:space="preserve">
+    <value>SBDS 제조일자</value>
+  </data>
+  <data name="FieldSBDSSerialNumber" xml:space="preserve">
+    <value>SBDS 일련번호</value>
+  </data>
+  <data name="FieldSBDSVersionNumber" xml:space="preserve">
+    <value>SBDS 버전 번호</value>
+  </data>
+  <data name="FieldSecurityStatus" xml:space="preserve">
+    <value>보안상태</value>
+  </data>
+  <data name="FieldSegmentGroupNumber" xml:space="preserve">
+    <value>세그먼트 그룹 번호</value>
+  </data>
+  <data name="FieldSerialNumber" xml:space="preserve">
+    <value>일련번호</value>
+  </data>
+  <data name="FieldSize" xml:space="preserve">
+    <value>크기</value>
+  </data>
+  <data name="FieldSKUNumber" xml:space="preserve">
+    <value>SKU 번호</value>
+  </data>
+  <data name="FieldSlotCharacteristics1" xml:space="preserve">
+    <value>슬롯 특성 1</value>
+  </data>
+  <data name="FieldSlotCharacteristics2" xml:space="preserve">
+    <value>슬롯 특성 2</value>
+  </data>
+  <data name="FieldSlotDataBusWidth" xml:space="preserve">
+    <value>슬롯 데이터 버스 폭</value>
+  </data>
+  <data name="FieldSlotDesignation" xml:space="preserve">
+    <value>슬롯 지정</value>
+  </data>
+  <data name="FieldSlotID" xml:space="preserve">
+    <value>슬롯 ID</value>
+  </data>
+  <data name="FieldSlotLength" xml:space="preserve">
+    <value>슬롯 길이</value>
+  </data>
+  <data name="FieldSlotType" xml:space="preserve">
+    <value>슬롯 유형</value>
+  </data>
+  <data name="FieldSocketDesignation" xml:space="preserve">
+    <value>소켓 지정</value>
+  </data>
+  <data name="FieldSpecificationRevision" xml:space="preserve">
+    <value>사양 개정</value>
+  </data>
+  <data name="FieldSpeed" xml:space="preserve">
+    <value>속도</value>
+  </data>
+  <data name="FieldStartingAddress" xml:space="preserve">
+    <value>출발 주소</value>
+  </data>
+  <data name="FieldState" xml:space="preserve">
+    <value>상태</value>
+  </data>
+  <data name="FieldStatus" xml:space="preserve">
+    <value>상태 정보</value>
+  </data>
+  <data name="FieldStringCount" xml:space="preserve">
+    <value>문자열 개수</value>
+  </data>
+  <data name="FieldStringPropertyID" xml:space="preserve">
+    <value>문자열 속성 ID</value>
+  </data>
+  <data name="FieldStringPropertyValue" xml:space="preserve">
+    <value>문자열 속성 값</value>
+  </data>
+  <data name="FieldSupportedInterleave" xml:space="preserve">
+    <value>지원되는 인터리브</value>
+  </data>
+  <data name="FieldSupportedMemoryTypes" xml:space="preserve">
+    <value>지원되는 메모리 유형</value>
+  </data>
+  <data name="FieldSupportedSpeeds" xml:space="preserve">
+    <value>지원되는 속도</value>
+  </data>
+  <data name="FieldSupportedSRAMType" xml:space="preserve">
+    <value>지원되는 SRAM 유형</value>
+  </data>
+  <data name="FieldSystemCacheType" xml:space="preserve">
+    <value>시스템 캐시 유형</value>
+  </data>
+  <data name="FieldTemperatureProbeHandle" xml:space="preserve">
+    <value>온도 프로브 핸들</value>
+  </data>
+  <data name="FieldThermalState" xml:space="preserve">
+    <value>열 상태</value>
+  </data>
+  <data name="FieldThreadCount" xml:space="preserve">
+    <value>스레드 수</value>
+  </data>
+  <data name="FieldThreadCount2" xml:space="preserve">
+    <value>스레드 수 2</value>
+  </data>
+  <data name="FieldThreadEnabled" xml:space="preserve">
+    <value>스레드 활성화</value>
+  </data>
+  <data name="FieldThresholdHandle" xml:space="preserve">
+    <value>임계값 핸들</value>
+  </data>
+  <data name="FieldTimeout" xml:space="preserve">
+    <value>시간 초과</value>
+  </data>
+  <data name="FieldTimerInterval" xml:space="preserve">
+    <value>타이머 간격</value>
+  </data>
+  <data name="FieldTolerance" xml:space="preserve">
+    <value>공차</value>
+  </data>
+  <data name="FieldTotalWidth" xml:space="preserve">
+    <value>총 너비</value>
+  </data>
+  <data name="FieldType" xml:space="preserve">
+    <value>유형</value>
+  </data>
+  <data name="FieldTypeDetail" xml:space="preserve">
+    <value>유형 세부정보</value>
+  </data>
+  <data name="FieldUpperCriticalThreshold" xml:space="preserve">
+    <value>임계 상한값</value>
+  </data>
+  <data name="FieldUpperNoncriticalThreshold" xml:space="preserve">
+    <value>경계 상한 임계값</value>
+  </data>
+  <data name="FieldUpperNonrecoverableThreshold" xml:space="preserve">
+    <value>복구 불능 상한 임계값</value>
+  </data>
+  <data name="FieldUse" xml:space="preserve">
+    <value>사용</value>
+  </data>
+  <data name="FieldUUID" xml:space="preserve">
+    <value>UUID</value>
+  </data>
+  <data name="FieldVendor" xml:space="preserve">
+    <value>공급업체</value>
+  </data>
+  <data name="FieldVendorID" xml:space="preserve">
+    <value>공급업체 ID</value>
+  </data>
+  <data name="FieldVendorSyndrome" xml:space="preserve">
+    <value>판매자 증후군</value>
+  </data>
+  <data name="FieldVersion" xml:space="preserve">
+    <value>버전</value>
+  </data>
+  <data name="FieldVersionFormat" xml:space="preserve">
+    <value>버전 형식</value>
+  </data>
+  <data name="FieldVolatileSize" xml:space="preserve">
+    <value>휘발성 크기</value>
+  </data>
+  <data name="FieldVoltage" xml:space="preserve">
+    <value>전압</value>
+  </data>
+  <data name="FieldWakeupType" xml:space="preserve">
+    <value>웨이크업 유형</value>
+  </data>
+  <data name="FieldStringIndex" xml:space="preserve">
+    <value>문자열[{0}]</value>
+  </data>
+  <data name="FieldFormattedDataOffset" xml:space="preserve">
+    <value>형식화된 데이터[{0}]</value>
+  </data>
+  <data name="FieldDeviceTypeAndStatusIndex" xml:space="preserve">
+    <value>장치[{0}].TypeAndStatus</value>
+  </data>
+  <data name="FieldDeviceDescriptionIndex" xml:space="preserve">
+    <value>장치[{0}].설명</value>
+  </data>
+  <data name="StructureTypePlatformFirmwareInformation" xml:space="preserve">
+    <value>플랫폼 펌웨어 정보</value>
+  </data>
+  <data name="StructureTypeSystemInformation" xml:space="preserve">
+    <value>시스템 정보</value>
+  </data>
+  <data name="StructureTypeBaseboardOrModuleInformation" xml:space="preserve">
+    <value>베이스보드 또는 모듈 정보</value>
+  </data>
+  <data name="StructureTypeSystemEnclosureOrChassis" xml:space="preserve">
+    <value>시스템 인클로저 또는 섀시</value>
+  </data>
+  <data name="StructureTypeProcessorInformation" xml:space="preserve">
+    <value>프로세서 정보</value>
+  </data>
+  <data name="StructureTypeMemoryControllerInformation" xml:space="preserve">
+    <value>메모리 컨트롤러 정보</value>
+  </data>
+  <data name="StructureTypeMemoryModuleInformation" xml:space="preserve">
+    <value>메모리 모듈 정보</value>
+  </data>
+  <data name="StructureTypeCacheInformation" xml:space="preserve">
+    <value>캐시 정보</value>
+  </data>
+  <data name="StructureTypePortConnectorInformation" xml:space="preserve">
+    <value>포트 커넥터 정보</value>
+  </data>
+  <data name="StructureTypeSystemSlots" xml:space="preserve">
+    <value>시스템 슬롯</value>
+  </data>
+  <data name="StructureTypeOnboardDevicesInformation" xml:space="preserve">
+    <value>온보드 장치 정보</value>
+  </data>
+  <data name="StructureTypeOEMStrings" xml:space="preserve">
+    <value>OEM 문자열</value>
+  </data>
+  <data name="StructureTypeSystemConfigurationOptions" xml:space="preserve">
+    <value>시스템 구성 옵션</value>
+  </data>
+  <data name="StructureTypeFirmwareLanguageInformation" xml:space="preserve">
+    <value>펌웨어 언어 정보</value>
+  </data>
+  <data name="StructureTypeGroupAssociations" xml:space="preserve">
+    <value>그룹 협회</value>
+  </data>
+  <data name="StructureTypeSystemEventLog" xml:space="preserve">
+    <value>시스템 이벤트 로그</value>
+  </data>
+  <data name="StructureTypePhysicalMemoryArray" xml:space="preserve">
+    <value>물리적 메모리 어레이</value>
+  </data>
+  <data name="StructureTypeMemoryDevice" xml:space="preserve">
+    <value>기억장치</value>
+  </data>
+  <data name="StructureTypeMemoryErrorInformation32Bit" xml:space="preserve">
+    <value>32비트 메모리 오류 정보</value>
+  </data>
+  <data name="StructureTypeMemoryArrayMappedAddress" xml:space="preserve">
+    <value>메모리 어레이 매핑된 주소</value>
+  </data>
+  <data name="StructureTypeMemoryDeviceMappedAddress" xml:space="preserve">
+    <value>메모리 장치 매핑된 주소</value>
+  </data>
+  <data name="StructureTypeBuiltInPointingDevice" xml:space="preserve">
+    <value>내장 포인팅 장치</value>
+  </data>
+  <data name="StructureTypePortableBattery" xml:space="preserve">
+    <value>휴대용 배터리</value>
+  </data>
+  <data name="StructureTypeSystemReset" xml:space="preserve">
+    <value>시스템 재설정</value>
+  </data>
+  <data name="StructureTypeHardwareSecurity" xml:space="preserve">
+    <value>하드웨어 보안</value>
+  </data>
+  <data name="StructureTypeSystemPowerControls" xml:space="preserve">
+    <value>시스템 전원 제어</value>
+  </data>
+  <data name="StructureTypeVoltageProbe" xml:space="preserve">
+    <value>전압 프로브</value>
+  </data>
+  <data name="StructureTypeCoolingDevice" xml:space="preserve">
+    <value>냉각 장치</value>
+  </data>
+  <data name="StructureTypeTemperatureProbe" xml:space="preserve">
+    <value>온도 프로브</value>
+  </data>
+  <data name="StructureTypeElectricalCurrentProbe" xml:space="preserve">
+    <value>전류 프로브</value>
+  </data>
+  <data name="StructureTypeOutOfBandRemoteAccess" xml:space="preserve">
+    <value>대역 외 원격 액세스</value>
+  </data>
+  <data name="StructureTypeBootIntegrityServicesEntryPoint" xml:space="preserve">
+    <value>부팅 무결성 서비스 진입점</value>
+  </data>
+  <data name="StructureTypeSystemBootInformation" xml:space="preserve">
+    <value>시스템 부팅 정보</value>
+  </data>
+  <data name="StructureTypeMemoryErrorInformation64Bit" xml:space="preserve">
+    <value>64비트 메모리 오류 정보</value>
+  </data>
+  <data name="StructureTypeManagementDevice" xml:space="preserve">
+    <value>관리 장치</value>
+  </data>
+  <data name="StructureTypeManagementDeviceComponent" xml:space="preserve">
+    <value>관리 장치 구성 요소</value>
+  </data>
+  <data name="StructureTypeManagementDeviceThresholdData" xml:space="preserve">
+    <value>관리 장치 임계값 데이터</value>
+  </data>
+  <data name="StructureTypeMemoryChannel" xml:space="preserve">
+    <value>메모리 채널</value>
+  </data>
+  <data name="StructureTypeIPMIDeviceInformation" xml:space="preserve">
+    <value>IPMI 장치 정보</value>
+  </data>
+  <data name="StructureTypeSystemPowerSupply" xml:space="preserve">
+    <value>시스템 전원 공급 장치</value>
+  </data>
+  <data name="StructureTypeAdditionalInformation" xml:space="preserve">
+    <value>추가 정보</value>
+  </data>
+  <data name="StructureTypeOnboardDevicesExtendedInformation" xml:space="preserve">
+    <value>확장된 온보드 장치 정보</value>
+  </data>
+  <data name="StructureTypeManagementControllerHostInterface" xml:space="preserve">
+    <value>관리 컨트롤러 호스트 인터페이스</value>
+  </data>
+  <data name="StructureTypeTPMDevice" xml:space="preserve">
+    <value>TPM 장치</value>
+  </data>
+  <data name="StructureTypeProcessorAdditionalInformation" xml:space="preserve">
+    <value>추가 프로세서 정보</value>
+  </data>
+  <data name="StructureTypeFirmwareInventoryInformation" xml:space="preserve">
+    <value>펌웨어 인벤토리 정보</value>
+  </data>
+  <data name="StructureTypeStringProperty" xml:space="preserve">
+    <value>문자열 속성</value>
+  </data>
+  <data name="StructureTypeInactive" xml:space="preserve">
+    <value>비활성</value>
+  </data>
+  <data name="StructureTypeEndOfTable" xml:space="preserve">
+    <value>테이블 끝</value>
+  </data>
+  <data name="StructureTypeOEMSpecificStart" xml:space="preserve">
+    <value>OEM별 시작</value>
+  </data>
+  <data name="StructureTypeOEMSpecificEnd" xml:space="preserve">
+    <value>OEM별 종료</value>
+  </data>
+</root>

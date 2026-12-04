@@ -1,0 +1,31 @@
+﻿// SPDX-License-Identifier: MPL-2.0
+
+namespace BlackSharp.Hardware.EmbeddedController.BoardProfiles.Asus.Legacy
+{
+    /// <summary>
+    /// Defines the embedded-controller sensor profile for the ASUS A7V333 mainboard.
+    /// </summary>
+    public sealed class AsusA7V333 : AsusAs99127ExactBoardProfileBase
+    {
+        #region Constructor
+
+        /// <summary>
+        /// Initializes a new instance of the <see cref="AsusA7V333"/> class.
+        /// </summary>
+        public AsusA7V333()
+            : base(ProductName)
+        {
+        }
+
+        #endregion
+
+        #region Fields
+
+        /// <summary>
+        /// Defines the mainboard product name matched by this sensor profile.
+        /// </summary>
+        const string ProductName = "A7V333";
+
+        #endregion
+    }
+}

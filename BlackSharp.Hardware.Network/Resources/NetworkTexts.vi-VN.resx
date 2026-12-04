@@ -1,0 +1,258 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CategoryAdapter" xml:space="preserve">
+    <value>Bộ chuyển đổi</value>
+  </data>
+  <data name="CategoryAddressing" xml:space="preserve">
+    <value>Định địa chỉ</value>
+  </data>
+  <data name="CategoryConnection" xml:space="preserve">
+    <value>Kết nối</value>
+  </data>
+  <data name="CategoryWireless" xml:space="preserve">
+    <value>Không dây</value>
+  </data>
+  <data name="AddressSingular" xml:space="preserve">
+    <value>địa chỉ</value>
+  </data>
+  <data name="AddressPlural" xml:space="preserve">
+    <value>địa chỉ</value>
+  </data>
+  <data name="BusAddress" xml:space="preserve">
+    <value>Địa chỉ xe buýt</value>
+  </data>
+  <data name="CurrentReceiveLinkSpeed" xml:space="preserve">
+    <value>Tốc độ liên kết nhận hiện tại</value>
+  </data>
+  <data name="CurrentTransmitLinkSpeed" xml:space="preserve">
+    <value>Tốc độ liên kết truyền hiện tại</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>Mô tả</value>
+  </data>
+  <data name="DescriptorSingular" xml:space="preserve">
+    <value>sự mô tả</value>
+  </data>
+  <data name="DescriptorPlural" xml:space="preserve">
+    <value>sự mô tả</value>
+  </data>
+  <data name="DeviceID" xml:space="preserve">
+    <value>ID thiết bị</value>
+  </data>
+  <data name="DHCPEnabled" xml:space="preserve">
+    <value>Đã bật DHCP</value>
+  </data>
+  <data name="DHCPServerAddresses" xml:space="preserve">
+    <value>Địa chỉ máy chủ DHCP</value>
+  </data>
+  <data name="DNSAddresses" xml:space="preserve">
+    <value>Địa chỉ DNS</value>
+  </data>
+  <data name="DNSEnabled" xml:space="preserve">
+    <value>Đã bật DNS</value>
+  </data>
+  <data name="DNSSuffix" xml:space="preserve">
+    <value>Hậu tố DNS</value>
+  </data>
+  <data name="Driver" xml:space="preserve">
+    <value>Người lái xe</value>
+  </data>
+  <data name="DriverDate" xml:space="preserve">
+    <value>Ngày lái xe</value>
+  </data>
+  <data name="DriverVersion" xml:space="preserve">
+    <value>Phiên bản trình điều khiển</value>
+  </data>
+  <data name="DynamicDNSEnabled" xml:space="preserve">
+    <value>Đã bật DNS động</value>
+  </data>
+  <data name="GatewayAddresses" xml:space="preserve">
+    <value>Địa chỉ cổng</value>
+  </data>
+  <data name="HiddenOrFilterInterface" xml:space="preserve">
+    <value>Giao diện ẩn hoặc bộ lọc</value>
+  </data>
+  <data name="InterfaceID" xml:space="preserve">
+    <value>ID giao diện</value>
+  </data>
+  <data name="InterfaceType" xml:space="preserve">
+    <value>Loại giao diện</value>
+  </data>
+  <data name="IPAddresses" xml:space="preserve">
+    <value>Địa chỉ IP</value>
+  </data>
+  <data name="IPv4Supported" xml:space="preserve">
+    <value>Hỗ trợ IPv4</value>
+  </data>
+  <data name="IPv6Supported" xml:space="preserve">
+    <value>Hỗ trợ IPv6</value>
+  </data>
+  <data name="MACAddresses" xml:space="preserve">
+    <value>Địa chỉ MAC</value>
+  </data>
+  <data name="MaximumLinkSpeed" xml:space="preserve">
+    <value>Tốc độ liên kết tối đa</value>
+  </data>
+  <data name="MTU" xml:space="preserve">
+    <value>MTU</value>
+  </data>
+  <data name="MulticastSupported" xml:space="preserve">
+    <value>Hỗ trợ đa phương tiện</value>
+  </data>
+  <data name="NetworkNameSSID" xml:space="preserve">
+    <value>Tên mạng (SSID)</value>
+  </data>
+  <data name="OperationalStatus" xml:space="preserve">
+    <value>Tình trạng hoạt động</value>
+  </data>
+  <data name="PnPDeviceID" xml:space="preserve">
+    <value>ID thiết bị PnP</value>
+  </data>
+  <data name="ReceiveBufferSize" xml:space="preserve">
+    <value>Nhận kích thước bộ đệm</value>
+  </data>
+  <data name="ReceiveOnly" xml:space="preserve">
+    <value>Chỉ nhận</value>
+  </data>
+  <data name="SignalQuality" xml:space="preserve">
+    <value>Chất lượng tín hiệu</value>
+  </data>
+  <data name="SubsystemDeviceID" xml:space="preserve">
+    <value>ID thiết bị hệ thống con</value>
+  </data>
+  <data name="SubsystemVendorID" xml:space="preserve">
+    <value>ID nhà cung cấp hệ thống con</value>
+  </data>
+  <data name="TransmitBufferSize" xml:space="preserve">
+    <value>Kích thước bộ đệm truyền</value>
+  </data>
+  <data name="Unavailable" xml:space="preserve">
+    <value>Không có sẵn</value>
+  </data>
+  <data name="ValueSingular" xml:space="preserve">
+    <value>giá trị</value>
+  </data>
+  <data name="ValuePlural" xml:space="preserve">
+    <value>giá trị</value>
+  </data>
+  <data name="VendorID" xml:space="preserve">
+    <value>ID nhà cung cấp</value>
+  </data>
+  <data name="VirtualInterface" xml:space="preserve">
+    <value>Giao diện ảo</value>
+  </data>
+  <data name="InterfaceTypeAsymmetricDSL" xml:space="preserve">
+    <value>DSL bất đối xứng</value>
+  </data>
+  <data name="InterfaceTypeATM" xml:space="preserve">
+    <value>máy ATM</value>
+  </data>
+  <data name="InterfaceTypeBasicISDN" xml:space="preserve">
+    <value>ISDN cơ bản</value>
+  </data>
+  <data name="InterfaceTypeEthernet" xml:space="preserve">
+    <value>Ethernet</value>
+  </data>
+  <data name="InterfaceTypeEthernet3Megabit" xml:space="preserve">
+    <value>Ethernet 3 Mbit</value>
+  </data>
+  <data name="InterfaceTypeFastEthernetFX" xml:space="preserve">
+    <value>FX Ethernet nhanh</value>
+  </data>
+  <data name="InterfaceTypeFastEthernetT" xml:space="preserve">
+    <value>Ethernet nhanh T</value>
+  </data>
+  <data name="InterfaceTypeFDDI" xml:space="preserve">
+    <value>FDDI</value>
+  </data>
+  <data name="InterfaceTypeGenericModem" xml:space="preserve">
+    <value>Modem chung</value>
+  </data>
+  <data name="InterfaceTypeGigabitEthernet" xml:space="preserve">
+    <value>Gigabit Ethernet</value>
+  </data>
+  <data name="InterfaceTypeHighPerformanceSerialBus" xml:space="preserve">
+    <value>Bus nối tiếp hiệu suất cao</value>
+  </data>
+  <data name="InterfaceTypeIPOverATM" xml:space="preserve">
+    <value>IP qua ATM</value>
+  </data>
+  <data name="InterfaceTypeISDN" xml:space="preserve">
+    <value>ISDN</value>
+  </data>
+  <data name="InterfaceTypeLoopback" xml:space="preserve">
+    <value>Quay lại</value>
+  </data>
+  <data name="InterfaceTypeMultiRateSymmetricDSL" xml:space="preserve">
+    <value>DSL đối xứng đa tốc độ</value>
+  </data>
+  <data name="InterfaceTypePPP" xml:space="preserve">
+    <value>PPP</value>
+  </data>
+  <data name="InterfaceTypePrimaryISDN" xml:space="preserve">
+    <value>ISDN chính</value>
+  </data>
+  <data name="InterfaceTypeRateAdaptDSL" xml:space="preserve">
+    <value>DSL thích ứng với tốc độ</value>
+  </data>
+  <data name="InterfaceTypeSLIP" xml:space="preserve">
+    <value>TRƯỢT</value>
+  </data>
+  <data name="InterfaceTypeSymmetricDSL" xml:space="preserve">
+    <value>DSL đối xứng</value>
+  </data>
+  <data name="InterfaceTypeTokenRing" xml:space="preserve">
+    <value>Nhẫn mã thông báo</value>
+  </data>
+  <data name="InterfaceTypeTunnel" xml:space="preserve">
+    <value>Đường hầm</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Không xác định</value>
+  </data>
+  <data name="InterfaceTypeVeryHighSpeedDSL" xml:space="preserve">
+    <value>DSL tốc độ rất cao</value>
+  </data>
+  <data name="InterfaceTypeWireless80211" xml:space="preserve">
+    <value>Không dây 802.11</value>
+  </data>
+  <data name="InterfaceTypeWMAN" xml:space="preserve">
+    <value>WMAN</value>
+  </data>
+  <data name="InterfaceTypeWWANPP" xml:space="preserve">
+    <value>WWANPP</value>
+  </data>
+  <data name="InterfaceTypeWWANPP2" xml:space="preserve">
+    <value>WWANPP2</value>
+  </data>
+  <data name="OperationalStatusDormant" xml:space="preserve">
+    <value>không hoạt động</value>
+  </data>
+  <data name="OperationalStatusDown" xml:space="preserve">
+    <value>xuống</value>
+  </data>
+  <data name="OperationalStatusLowerLayerDown" xml:space="preserve">
+    <value>Lớp dưới xuống</value>
+  </data>
+  <data name="OperationalStatusNotPresent" xml:space="preserve">
+    <value>Không có mặt</value>
+  </data>
+  <data name="OperationalStatusTesting" xml:space="preserve">
+    <value>Kiểm tra</value>
+  </data>
+  <data name="OperationalStatusUp" xml:space="preserve">
+    <value>Lên</value>
+  </data>
+</root>

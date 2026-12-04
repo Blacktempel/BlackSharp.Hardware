@@ -1,0 +1,258 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CategoryAdapter" xml:space="preserve">
+    <value>Adaptor</value>
+  </data>
+  <data name="CategoryAddressing" xml:space="preserve">
+    <value>Adresarea</value>
+  </data>
+  <data name="CategoryConnection" xml:space="preserve">
+    <value>Conexiune</value>
+  </data>
+  <data name="CategoryWireless" xml:space="preserve">
+    <value>Wireless</value>
+  </data>
+  <data name="AddressSingular" xml:space="preserve">
+    <value>adresa</value>
+  </data>
+  <data name="AddressPlural" xml:space="preserve">
+    <value>adrese</value>
+  </data>
+  <data name="BusAddress" xml:space="preserve">
+    <value>Adresa autobuzului</value>
+  </data>
+  <data name="CurrentReceiveLinkSpeed" xml:space="preserve">
+    <value>Viteza curentă a legăturii de recepție</value>
+  </data>
+  <data name="CurrentTransmitLinkSpeed" xml:space="preserve">
+    <value>Viteza curentă a legăturii de transmisie</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>Descriere</value>
+  </data>
+  <data name="DescriptorSingular" xml:space="preserve">
+    <value>descriptor</value>
+  </data>
+  <data name="DescriptorPlural" xml:space="preserve">
+    <value>descriptori</value>
+  </data>
+  <data name="DeviceID" xml:space="preserve">
+    <value>ID dispozitiv</value>
+  </data>
+  <data name="DHCPEnabled" xml:space="preserve">
+    <value>DHCP activat</value>
+  </data>
+  <data name="DHCPServerAddresses" xml:space="preserve">
+    <value>Adresele serverului DHCP</value>
+  </data>
+  <data name="DNSAddresses" xml:space="preserve">
+    <value>Adrese DNS</value>
+  </data>
+  <data name="DNSEnabled" xml:space="preserve">
+    <value>DNS activat</value>
+  </data>
+  <data name="DNSSuffix" xml:space="preserve">
+    <value>Sufixul DNS</value>
+  </data>
+  <data name="Driver" xml:space="preserve">
+    <value>Șofer</value>
+  </data>
+  <data name="DriverDate" xml:space="preserve">
+    <value>Data șoferului</value>
+  </data>
+  <data name="DriverVersion" xml:space="preserve">
+    <value>Versiunea driverului</value>
+  </data>
+  <data name="DynamicDNSEnabled" xml:space="preserve">
+    <value>DNS dinamic activat</value>
+  </data>
+  <data name="GatewayAddresses" xml:space="preserve">
+    <value>Adrese Gateway</value>
+  </data>
+  <data name="HiddenOrFilterInterface" xml:space="preserve">
+    <value>Interfață ascunsă sau filtrare</value>
+  </data>
+  <data name="InterfaceID" xml:space="preserve">
+    <value>ID interfață</value>
+  </data>
+  <data name="InterfaceType" xml:space="preserve">
+    <value>Tip de interfață</value>
+  </data>
+  <data name="IPAddresses" xml:space="preserve">
+    <value>Adrese IP</value>
+  </data>
+  <data name="IPv4Supported" xml:space="preserve">
+    <value>IPv4 acceptat</value>
+  </data>
+  <data name="IPv6Supported" xml:space="preserve">
+    <value>IPv6 acceptat</value>
+  </data>
+  <data name="MACAddresses" xml:space="preserve">
+    <value>Adresele MAC</value>
+  </data>
+  <data name="MaximumLinkSpeed" xml:space="preserve">
+    <value>Viteza maximă a conexiunii</value>
+  </data>
+  <data name="MTU" xml:space="preserve">
+    <value>MTU</value>
+  </data>
+  <data name="MulticastSupported" xml:space="preserve">
+    <value>Multicast acceptat</value>
+  </data>
+  <data name="NetworkNameSSID" xml:space="preserve">
+    <value>Numele rețelei (SSID)</value>
+  </data>
+  <data name="OperationalStatus" xml:space="preserve">
+    <value>Stare operațională</value>
+  </data>
+  <data name="PnPDeviceID" xml:space="preserve">
+    <value>ID dispozitiv PnP</value>
+  </data>
+  <data name="ReceiveBufferSize" xml:space="preserve">
+    <value>Dimensiune tampon de primire</value>
+  </data>
+  <data name="ReceiveOnly" xml:space="preserve">
+    <value>Numai primiți</value>
+  </data>
+  <data name="SignalQuality" xml:space="preserve">
+    <value>Calitatea semnalului</value>
+  </data>
+  <data name="SubsystemDeviceID" xml:space="preserve">
+    <value>ID-ul dispozitivului subsistemului</value>
+  </data>
+  <data name="SubsystemVendorID" xml:space="preserve">
+    <value>ID furnizor de subsistem</value>
+  </data>
+  <data name="TransmitBufferSize" xml:space="preserve">
+    <value>Dimensiunea tamponului de transmisie</value>
+  </data>
+  <data name="Unavailable" xml:space="preserve">
+    <value>Indisponibil</value>
+  </data>
+  <data name="ValueSingular" xml:space="preserve">
+    <value>valoare</value>
+  </data>
+  <data name="ValuePlural" xml:space="preserve">
+    <value>valorile</value>
+  </data>
+  <data name="VendorID" xml:space="preserve">
+    <value>ID furnizor</value>
+  </data>
+  <data name="VirtualInterface" xml:space="preserve">
+    <value>Interfață virtuală</value>
+  </data>
+  <data name="InterfaceTypeAsymmetricDSL" xml:space="preserve">
+    <value>DSL asimetric</value>
+  </data>
+  <data name="InterfaceTypeATM" xml:space="preserve">
+    <value>ATM</value>
+  </data>
+  <data name="InterfaceTypeBasicISDN" xml:space="preserve">
+    <value>ISDN de bază</value>
+  </data>
+  <data name="InterfaceTypeEthernet" xml:space="preserve">
+    <value>Ethernet</value>
+  </data>
+  <data name="InterfaceTypeEthernet3Megabit" xml:space="preserve">
+    <value>Ethernet de 3 Mbit</value>
+  </data>
+  <data name="InterfaceTypeFastEthernetFX" xml:space="preserve">
+    <value>Fast Ethernet FX</value>
+  </data>
+  <data name="InterfaceTypeFastEthernetT" xml:space="preserve">
+    <value>Fast Ethernet T</value>
+  </data>
+  <data name="InterfaceTypeFDDI" xml:space="preserve">
+    <value>FDDI</value>
+  </data>
+  <data name="InterfaceTypeGenericModem" xml:space="preserve">
+    <value>Modem generic</value>
+  </data>
+  <data name="InterfaceTypeGigabitEthernet" xml:space="preserve">
+    <value>Gigabit Ethernet</value>
+  </data>
+  <data name="InterfaceTypeHighPerformanceSerialBus" xml:space="preserve">
+    <value>Bus serial de înaltă performanță</value>
+  </data>
+  <data name="InterfaceTypeIPOverATM" xml:space="preserve">
+    <value>IP prin ATM</value>
+  </data>
+  <data name="InterfaceTypeISDN" xml:space="preserve">
+    <value>ISDN</value>
+  </data>
+  <data name="InterfaceTypeLoopback" xml:space="preserve">
+    <value>Loopback</value>
+  </data>
+  <data name="InterfaceTypeMultiRateSymmetricDSL" xml:space="preserve">
+    <value>Multi-Rate DSL simetric</value>
+  </data>
+  <data name="InterfaceTypePPP" xml:space="preserve">
+    <value>PPP</value>
+  </data>
+  <data name="InterfaceTypePrimaryISDN" xml:space="preserve">
+    <value>ISDN primar</value>
+  </data>
+  <data name="InterfaceTypeRateAdaptDSL" xml:space="preserve">
+    <value>Rate-Adaptive DSL</value>
+  </data>
+  <data name="InterfaceTypeSLIP" xml:space="preserve">
+    <value>alunecare</value>
+  </data>
+  <data name="InterfaceTypeSymmetricDSL" xml:space="preserve">
+    <value>DSL simetric</value>
+  </data>
+  <data name="InterfaceTypeTokenRing" xml:space="preserve">
+    <value>Token Ring</value>
+  </data>
+  <data name="InterfaceTypeTunnel" xml:space="preserve">
+    <value>tunel</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Necunoscut</value>
+  </data>
+  <data name="InterfaceTypeVeryHighSpeedDSL" xml:space="preserve">
+    <value>DSL de foarte mare viteză</value>
+  </data>
+  <data name="InterfaceTypeWireless80211" xml:space="preserve">
+    <value>Wireless 802.11</value>
+  </data>
+  <data name="InterfaceTypeWMAN" xml:space="preserve">
+    <value>WMAN</value>
+  </data>
+  <data name="InterfaceTypeWWANPP" xml:space="preserve">
+    <value>WWANPP</value>
+  </data>
+  <data name="InterfaceTypeWWANPP2" xml:space="preserve">
+    <value>WWANPP2</value>
+  </data>
+  <data name="OperationalStatusDormant" xml:space="preserve">
+    <value>Inactiv</value>
+  </data>
+  <data name="OperationalStatusDown" xml:space="preserve">
+    <value>Jos</value>
+  </data>
+  <data name="OperationalStatusLowerLayerDown" xml:space="preserve">
+    <value>Stratul inferior în jos</value>
+  </data>
+  <data name="OperationalStatusNotPresent" xml:space="preserve">
+    <value>Nu Prezent</value>
+  </data>
+  <data name="OperationalStatusTesting" xml:space="preserve">
+    <value>Testare</value>
+  </data>
+  <data name="OperationalStatusUp" xml:space="preserve">
+    <value>Sus</value>
+  </data>
+</root>

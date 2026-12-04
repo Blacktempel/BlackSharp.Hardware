@@ -1,0 +1,471 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Battery" xml:space="preserve">
+    <value>Pin</value>
+  </data>
+  <data name="BatteryTag" xml:space="preserve">
+    <value>Thẻ pin</value>
+  </data>
+  <data name="BooleanFalse" xml:space="preserve">
+    <value>Không</value>
+  </data>
+  <data name="BooleanTrue" xml:space="preserve">
+    <value>Có</value>
+  </data>
+  <data name="Capabilities" xml:space="preserve">
+    <value>Khả năng</value>
+  </data>
+  <data name="Chemistry" xml:space="preserve">
+    <value>Hóa học</value>
+  </data>
+  <data name="ChemistryAlkalineManganese" xml:space="preserve">
+    <value>Alkaline-mangan có thể sạc lại</value>
+  </data>
+  <data name="ChemistryLeadAcid" xml:space="preserve">
+    <value>Axit chì</value>
+  </data>
+  <data name="ChemistryLithiumIon" xml:space="preserve">
+    <value>Liti Ion</value>
+  </data>
+  <data name="ChemistryNickelCadmium" xml:space="preserve">
+    <value>Niken-Cadimi</value>
+  </data>
+  <data name="ChemistryNickelMetalHydride" xml:space="preserve">
+    <value>Hyđrua kim loại niken</value>
+  </data>
+  <data name="ChemistryNickelZinc" xml:space="preserve">
+    <value>Niken-Kẽm</value>
+  </data>
+  <data name="CycleCount" xml:space="preserve">
+    <value>Số chu kỳ</value>
+  </data>
+  <data name="IsRechargeable" xml:space="preserve">
+    <value>Có thể sạc lại</value>
+  </data>
+  <data name="None" xml:space="preserve">
+    <value>không có</value>
+  </data>
+  <data name="RelativeCapacity" xml:space="preserve">
+    <value>Công suất tương đối</value>
+  </data>
+  <data name="ShortTerm" xml:space="preserve">
+    <value>Ngắn hạn</value>
+  </data>
+  <data name="SystemBattery" xml:space="preserve">
+    <value>Pin hệ thống</value>
+  </data>
+  <data name="UniqueID" xml:space="preserve">
+    <value>ID duy nhất</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Không xác định</value>
+  </data>
+  <data name="BaseCRC" xml:space="preserve">
+    <value>CRC cơ sở</value>
+  </data>
+  <data name="Capacity" xml:space="preserve">
+    <value>công suất</value>
+  </data>
+  <data name="CASLatenciesSupported" xml:space="preserve">
+    <value>Độ trễ CAS được hỗ trợ</value>
+  </data>
+  <data name="DRAMManufacturer" xml:space="preserve">
+    <value>Nhà sản xuất DRAM</value>
+  </data>
+  <data name="DRAMStepping" xml:space="preserve">
+    <value>Bước DRAM</value>
+  </data>
+  <data name="FineGranularityRefreshRecoveryTime3DSDifferentLogicalRank" xml:space="preserve">
+    <value>Thời gian phục hồi làm mới độ chi tiết cao (3DS, Xếp hạng logic khác nhau)</value>
+  </data>
+  <data name="FineTimeBase" xml:space="preserve">
+    <value>Cơ sở thời gian tốt đẹp</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>chung</value>
+  </data>
+  <data name="HasThermalSensor" xml:space="preserve">
+    <value>Có cảm biến nhiệt</value>
+  </data>
+  <data name="Manufacturing" xml:space="preserve">
+    <value>Sản xuất</value>
+  </data>
+  <data name="MaximumCycleTime" xml:space="preserve">
+    <value>Thời gian chu kỳ tối đa</value>
+  </data>
+  <data name="MediumTimeBase" xml:space="preserve">
+    <value>Cơ sở thời gian trung bình</value>
+  </data>
+  <data name="MemoryType" xml:space="preserve">
+    <value>Loại bộ nhớ</value>
+  </data>
+  <data name="MinimumActivateToActivateDelayDifferentBankGroup" xml:space="preserve">
+    <value>Độ trễ kích hoạt để kích hoạt tối thiểu (Nhóm ngân hàng khác nhau)</value>
+  </data>
+  <data name="MinimumActivateToActivateDelaySameBankGroup" xml:space="preserve">
+    <value>Độ trễ kích hoạt tối thiểu để kích hoạt (Cùng nhóm ngân hàng)</value>
+  </data>
+  <data name="MinimumActivateToActivateDelayTime" xml:space="preserve">
+    <value>Thời gian trễ kích hoạt để kích hoạt tối thiểu</value>
+  </data>
+  <data name="MinimumActiveToActiveRefreshDelayTime" xml:space="preserve">
+    <value>Thời gian trễ làm mới từ hoạt động sang hoạt động tối thiểu</value>
+  </data>
+  <data name="MinimumActiveToPrechargeDelayTime" xml:space="preserve">
+    <value>Thời gian trễ kích hoạt để nạp trước tối thiểu</value>
+  </data>
+  <data name="MinimumCASLatencyTime" xml:space="preserve">
+    <value>Thời gian trễ CAS tối thiểu</value>
+  </data>
+  <data name="MinimumCASToCASDelaySameBankGroup" xml:space="preserve">
+    <value>Độ trễ CAS-to-CAS tối thiểu (Cùng nhóm ngân hàng)</value>
+  </data>
+  <data name="MinimumCycleTime" xml:space="preserve">
+    <value>Thời gian chu kỳ tối thiểu</value>
+  </data>
+  <data name="MinimumFourActivateWindowTime" xml:space="preserve">
+    <value>Thời gian kích hoạt bốn cửa sổ tối thiểu</value>
+  </data>
+  <data name="MinimumRASToCASDelayTime" xml:space="preserve">
+    <value>Thời gian trễ RAS-to-CAS tối thiểu</value>
+  </data>
+  <data name="MinimumReadToPrechargeTime" xml:space="preserve">
+    <value>Thời gian đọc để nạp tiền tối thiểu</value>
+  </data>
+  <data name="MinimumRefreshRecoveryDelayTime" xml:space="preserve">
+    <value>Thời gian trễ phục hồi làm mới tối thiểu</value>
+  </data>
+  <data name="MinimumRefreshRecoveryDelayTime1" xml:space="preserve">
+    <value>Thời gian trễ phục hồi làm mới tối thiểu 1</value>
+  </data>
+  <data name="MinimumRefreshRecoveryDelayTime2" xml:space="preserve">
+    <value>Thời gian trễ phục hồi làm mới tối thiểu 2</value>
+  </data>
+  <data name="MinimumRefreshRecoveryDelayTime4" xml:space="preserve">
+    <value>Thời gian trễ phục hồi làm mới tối thiểu 4</value>
+  </data>
+  <data name="MinimumRowPrechargeDelayTime" xml:space="preserve">
+    <value>Thời gian trễ nạp trước hàng tối thiểu</value>
+  </data>
+  <data name="MinimumWriteRecoveryTime" xml:space="preserve">
+    <value>Thời gian phục hồi ghi tối thiểu</value>
+  </data>
+  <data name="MinimumWriteToReadTime" xml:space="preserve">
+    <value>Thời gian ghi để đọc tối thiểu</value>
+  </data>
+  <data name="MinimumWriteToReadTimeDifferentBankGroup" xml:space="preserve">
+    <value>Thời gian ghi để đọc tối thiểu (Nhóm ngân hàng khác nhau)</value>
+  </data>
+  <data name="MinimumWriteToReadTimeSameBankGroup" xml:space="preserve">
+    <value>Thời gian ghi để đọc tối thiểu (Cùng nhóm ngân hàng)</value>
+  </data>
+  <data name="Module" xml:space="preserve">
+    <value>mô-đun</value>
+  </data>
+  <data name="ModuleManufacturer" xml:space="preserve">
+    <value>Nhà sản xuất mô-đun</value>
+  </data>
+  <data name="ModuleManufacturingDate" xml:space="preserve">
+    <value>Ngày sản xuất mô-đun</value>
+  </data>
+  <data name="ModuleManufacturingLocation" xml:space="preserve">
+    <value>Địa điểm sản xuất mô-đun</value>
+  </data>
+  <data name="ModuleMemoryBusWidth" xml:space="preserve">
+    <value>Chiều rộng bus bộ nhớ mô-đun</value>
+  </data>
+  <data name="ModuleOrganization" xml:space="preserve">
+    <value>Tổ chức mô-đun</value>
+  </data>
+  <data name="ModulePartNumber" xml:space="preserve">
+    <value>Số phần mô-đun</value>
+  </data>
+  <data name="ModuleRevisionCode" xml:space="preserve">
+    <value>Mã sửa đổi mô-đun</value>
+  </data>
+  <data name="ModuleSerialNumber" xml:space="preserve">
+    <value>Số sê-ri mô-đun</value>
+  </data>
+  <data name="ModuleType" xml:space="preserve">
+    <value>Loại mô-đun</value>
+  </data>
+  <data name="NominalVoltage" xml:space="preserve">
+    <value>Điện áp danh định</value>
+  </data>
+  <data name="NormalRefreshRecoveryTime3DSDifferentLogicalRank" xml:space="preserve">
+    <value>Thời gian khôi phục làm mới thông thường (3DS, Xếp hạng logic khác nhau)</value>
+  </data>
+  <data name="Profile" xml:space="preserve">
+    <value>Hồ sơ</value>
+  </data>
+  <data name="Profiles" xml:space="preserve">
+    <value>Hồ sơ</value>
+  </data>
+  <data name="ProfileVoltages" xml:space="preserve">
+    <value>Điện áp hồ sơ</value>
+  </data>
+  <data name="SameBankRefreshRecoveryTime" xml:space="preserve">
+    <value>Thời gian phục hồi làm mới cùng ngân hàng</value>
+  </data>
+  <data name="SameBankRefreshRecoveryTime3DSDifferentLogicalRank" xml:space="preserve">
+    <value>Thời gian khôi phục làm mới cùng ngân hàng (3DS, Xếp hạng logic khác nhau)</value>
+  </data>
+  <data name="SPD" xml:space="preserve">
+    <value>SPD</value>
+  </data>
+  <data name="SPDLength" xml:space="preserve">
+    <value>Chiều dài SPD</value>
+  </data>
+  <data name="SPDMemoryType" xml:space="preserve">
+    <value>Loại bộ nhớ SPD</value>
+  </data>
+  <data name="SPDRevision" xml:space="preserve">
+    <value>Sửa đổi SPD</value>
+  </data>
+  <data name="Timings" xml:space="preserve">
+    <value>Thời gian</value>
+  </data>
+  <data name="Voltage" xml:space="preserve">
+    <value>Điện áp</value>
+  </data>
+  <data name="Voltages" xml:space="preserve">
+    <value>Điện áp</value>
+  </data>
+  <data name="Endurant" xml:space="preserve">
+    <value>dẻo dai</value>
+  </data>
+  <data name="MemoryController" xml:space="preserve">
+    <value>Bộ điều khiển bộ nhớ</value>
+  </data>
+  <data name="Nominal" xml:space="preserve">
+    <value>danh nghĩa</value>
+  </data>
+  <data name="Operable" xml:space="preserve">
+    <value>Có thể hoạt động</value>
+  </data>
+  <data name="PMICCount" xml:space="preserve">
+    <value>Số lượng PMIC</value>
+  </data>
+  <data name="PMICVoltageStepSize" xml:space="preserve">
+    <value>Kích thước bước điện áp PMIC</value>
+  </data>
+  <data name="Present" xml:space="preserve">
+    <value>hiện tại</value>
+  </data>
+  <data name="ProfileFlags" xml:space="preserve">
+    <value>Cờ hồ sơ</value>
+  </data>
+  <data name="SPDByte" xml:space="preserve">
+    <value>Byte SPD</value>
+  </data>
+  <data name="TimingFlags" xml:space="preserve">
+    <value>Cờ thời gian</value>
+  </data>
+  <data name="VoltageRegulator" xml:space="preserve">
+    <value>Bộ điều chỉnh điện áp</value>
+  </data>
+  <data name="ASCIISignature" xml:space="preserve">
+    <value>Chữ ký ASCII</value>
+  </data>
+  <data name="CriticalTemperature" xml:space="preserve">
+    <value>Nhiệt độ tới hạn</value>
+  </data>
+  <data name="FirmwareVersion" xml:space="preserve">
+    <value>Phiên bản phần mềm</value>
+  </data>
+  <data name="Interface" xml:space="preserve">
+    <value>Giao diện</value>
+  </data>
+  <data name="SerialNumber" xml:space="preserve">
+    <value>Số sê-ri</value>
+  </data>
+  <data name="WarningTemperature" xml:space="preserve">
+    <value>Cảnh báo nhiệt độ</value>
+  </data>
+  <data name="BaseboardCount" xml:space="preserve">
+    <value>Đếm ván chân tường</value>
+  </data>
+  <data name="DMIRevision" xml:space="preserve">
+    <value>Bản sửa đổi DMI</value>
+  </data>
+  <data name="Fields" xml:space="preserve">
+    <value>Trường</value>
+  </data>
+  <data name="Handle" xml:space="preserve">
+    <value>Xử lý</value>
+  </data>
+  <data name="Length" xml:space="preserve">
+    <value>Chiều dài</value>
+  </data>
+  <data name="SMBIOS" xml:space="preserve">
+    <value>SMBIOS</value>
+  </data>
+  <data name="Structure" xml:space="preserve">
+    <value>Cấu trúc</value>
+  </data>
+  <data name="StructureCount" xml:space="preserve">
+    <value>Số lượng cấu trúc</value>
+  </data>
+  <data name="StructureType" xml:space="preserve">
+    <value>Loại cấu trúc</value>
+  </data>
+  <data name="TableLength" xml:space="preserve">
+    <value>Chiều dài bảng</value>
+  </data>
+  <data name="Type" xml:space="preserve">
+    <value>loại</value>
+  </data>
+  <data name="Used20CallingMethod" xml:space="preserve">
+    <value>Phương thức gọi 2.0 đã sử dụng</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Phiên bản</value>
+  </data>
+  <data name="Strings" xml:space="preserve">
+    <value>Dây</value>
+  </data>
+  <data name="GenericSuperIO" xml:space="preserve">
+    <value>SuperIO chung</value>
+  </data>
+  <data name="Bad" xml:space="preserve">
+    <value>Xấu</value>
+  </data>
+  <data name="Caution" xml:space="preserve">
+    <value>Thận trọng</value>
+  </data>
+  <data name="DriveLetter" xml:space="preserve">
+    <value>Ký tự ổ đĩa</value>
+  </data>
+  <data name="FreeSpace" xml:space="preserve">
+    <value>Không gian trống</value>
+  </data>
+  <data name="Good" xml:space="preserve">
+    <value>Tốt</value>
+  </data>
+  <data name="HealthDetails" xml:space="preserve">
+    <value>Chi tiết sức khỏe</value>
+  </data>
+  <data name="HealthStatus" xml:space="preserve">
+    <value>Tình trạng sức khỏe</value>
+  </data>
+  <data name="Partition" xml:space="preserve">
+    <value>Phân vùng</value>
+  </data>
+  <data name="Partitions" xml:space="preserve">
+    <value>Phân vùng</value>
+  </data>
+  <data name="PowerOnTime" xml:space="preserve">
+    <value>Thời gian bật nguồn</value>
+  </data>
+  <data name="SmartAttributes" xml:space="preserve">
+    <value>Thuộc tính SMART</value>
+  </data>
+  <data name="Warning" xml:space="preserve">
+    <value>Cảnh báo</value>
+  </data>
+  <data name="PacketUnit" xml:space="preserve">
+    <value>gói</value>
+  </data>
+  <data name="LaneUnit" xml:space="preserve">
+    <value>làn</value>
+  </data>
+  <data name="RatioUnit" xml:space="preserve">
+    <value>tỷ lệ</value>
+  </data>
+  <data name="BooleanUnit" xml:space="preserve">
+    <value>Có/Không</value>
+  </data>
+  <data name="FanControlWritesUnavailable" xml:space="preserve">
+    <value>Khả năng hỗ trợ điều khiển quạt cho thiết bị này đang ở mức thử nghiệm. Vì vậy, thao tác ghi không khả dụng.</value>
+  </data>
+  <data name="FanControlWritesLimited" xml:space="preserve">
+    <value>Khả năng hỗ trợ điều khiển quạt cho thiết bị này đang ở mức thử nghiệm. Chỉ các thao tác được hỗ trợ hiển thị tại đây mới khả dụng.</value>
+  </data>
+  <data name="DellGlobalFanControlSafetyNote" xml:space="preserve">
+    <value>Chế độ thủ công tắt chức năng điều khiển bằng BIOS cho tất cả quạt. Các quạt khác được phát hiện ban đầu được đặt ở tốc độ tối đa. Chế độ tự động khôi phục chức năng điều khiển bằng BIOS cho tất cả quạt.</value>
+  </data>
+  <data name="SharedFanControlCommand" xml:space="preserve">
+    <value>Kênh này dùng chung lệnh phần sụn với một kênh quạt khác.</value>
+  </data>
+  <data name="FanControlWritesDisabledByOptions" xml:space="preserve">
+    <value>Tính năng ghi điều khiển quạt đã bị tắt trong cài đặt.</value>
+  </data>
+  <data name="FanCurveWritesDisabledByOptions" xml:space="preserve">
+    <value>Tính năng ghi đường cong quạt đã bị tắt trong cài đặt.</value>
+  </data>
+  <data name="FanControlConfigurationWritesDisabledByOptions" xml:space="preserve">
+    <value>Tính năng ghi cấu hình điều khiển quạt đã bị tắt trong cài đặt.</value>
+  </data>
+  <data name="UsageValidation" xml:space="preserve">
+    <value>Kiểm tra mức sử dụng ổ đĩa</value>
+  </data>
+  <data name="UsageValidationBaseline" xml:space="preserve">
+    <value>Số giờ hoạt động tham chiếu</value>
+  </data>
+  <data name="UsageValidationDiscrepancy" xml:space="preserve">
+    <value>Nhật ký ổ đĩa ghi nhận nhiều giờ hoạt động hơn bộ đếm chuẩn.</value>
+  </data>
+  <data name="UsageValidationNoDiscrepancy" xml:space="preserve">
+    <value>Không phát hiện chênh lệch</value>
+  </data>
+  <data name="UsageValidationFarm" xml:space="preserve">
+    <value>Số giờ hoạt động theo Seagate FARM</value>
+  </data>
+  <data name="UsageValidationStatistics" xml:space="preserve">
+    <value>Số giờ hoạt động theo ATA Device Statistics</value>
+  </data>
+  <data name="UsageValidationUnavailable" xml:space="preserve">
+    <value>Không đủ dữ liệu để so sánh</value>
+  </data>
+  <data name="AuthenticityControllerVendor" xml:space="preserve">
+    <value>ID nhà sản xuất bộ điều khiển PCI</value>
+  </data>
+  <data name="AuthenticityExpectedControllerVendor" xml:space="preserve">
+    <value>ID nhà sản xuất PCI dự kiến</value>
+  </data>
+  <data name="AuthenticityFarmFirmware" xml:space="preserve">
+    <value>Phần mềm điều khiển theo FARM</value>
+  </data>
+  <data name="AuthenticityFarmSerial" xml:space="preserve">
+    <value>Số sê-ri theo FARM</value>
+  </data>
+  <data name="AuthenticityReportedFirmware" xml:space="preserve">
+    <value>Phần mềm điều khiển được báo cáo</value>
+  </data>
+  <data name="AuthenticityReportedSerial" xml:space="preserve">
+    <value>Số sê-ri được báo cáo</value>
+  </data>
+  <data name="AuthenticityValidation" xml:space="preserve">
+    <value>Tính xác thực của ổ đĩa</value>
+  </data>
+  <data name="AuthenticityValidationControllerMismatch" xml:space="preserve">
+    <value>Nhà sản xuất bộ điều khiển PCI không khớp với mẫu SSD bán lẻ này.</value>
+  </data>
+  <data name="AuthenticityValidationIdentityMismatch" xml:space="preserve">
+    <value>Thông tin nhận dạng được báo cáo khác với nhật ký FARM.</value>
+  </data>
+  <data name="AuthenticityValidationKnownFirmware" xml:space="preserve">
+    <value>Đã phát hiện tổ hợp mẫu và phần mềm điều khiển này trên ổ đĩa giả.</value>
+  </data>
+  <data name="AuthenticityValidationNoDiscrepancy" xml:space="preserve">
+    <value>Không phát hiện sai lệch thông tin nhận dạng</value>
+  </data>
+  <data name="AuthenticityValidationUnavailable" xml:space="preserve">
+    <value>Không đủ dữ liệu để xác minh tính xác thực</value>
+  </data>
+  <data name="LegionFanControlSafetyNote" xml:space="preserve">
+    <value>Điều khiển quạt thử nghiệm. Tỷ lệ phần trăm được yêu cầu dựa trên RPM tối đa của đường cong ban đầu, không phải chu kỳ hoạt động PWM. Điểm đường cong ban đầu dành cho nhiệt độ cao vẫn hoạt động.</value>
+  </data>
+</root>

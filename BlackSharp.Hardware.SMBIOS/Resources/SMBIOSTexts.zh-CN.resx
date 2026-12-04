@@ -1,0 +1,1020 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="FieldAccessMethod" xml:space="preserve">
+    <value>存取方式</value>
+  </data>
+  <data name="FieldAccessMethodAddress" xml:space="preserve">
+    <value>访问方法地址</value>
+  </data>
+  <data name="FieldAccuracy" xml:space="preserve">
+    <value>准确度</value>
+  </data>
+  <data name="FieldAddress" xml:space="preserve">
+    <value>地址</value>
+  </data>
+  <data name="FieldAddressType" xml:space="preserve">
+    <value>地址类型</value>
+  </data>
+  <data name="FieldAssetTag" xml:space="preserve">
+    <value>资产标签</value>
+  </data>
+  <data name="FieldAssetTagNumber" xml:space="preserve">
+    <value>资产标签号</value>
+  </data>
+  <data name="FieldAssociatedMemorySlots" xml:space="preserve">
+    <value>相关内存插槽</value>
+  </data>
+  <data name="FieldAssociativity" xml:space="preserve">
+    <value>关联性</value>
+  </data>
+  <data name="FieldAttributes" xml:space="preserve">
+    <value>属性</value>
+  </data>
+  <data name="FieldBankConnections" xml:space="preserve">
+    <value>银行联系</value>
+  </data>
+  <data name="FieldBankLocator" xml:space="preserve">
+    <value>银行定位器</value>
+  </data>
+  <data name="FieldBaseAddress" xml:space="preserve">
+    <value>基址</value>
+  </data>
+  <data name="FieldBaseAddressModifierInterruptInfo" xml:space="preserve">
+    <value>基地址修饰符/中断信息</value>
+  </data>
+  <data name="FieldBIOSStartingAddressSegment" xml:space="preserve">
+    <value>BIOS起始地址段</value>
+  </data>
+  <data name="FieldBISEntryPointData" xml:space="preserve">
+    <value>BIS 入口点数据</value>
+  </data>
+  <data name="FieldBoardType" xml:space="preserve">
+    <value>板型</value>
+  </data>
+  <data name="FieldBootStatus" xml:space="preserve">
+    <value>启动状态</value>
+  </data>
+  <data name="FieldBootupState" xml:space="preserve">
+    <value>开机状态</value>
+  </data>
+  <data name="FieldBusNumber" xml:space="preserve">
+    <value>巴士号码</value>
+  </data>
+  <data name="FieldButtons" xml:space="preserve">
+    <value>按钮</value>
+  </data>
+  <data name="FieldCacheConfiguration" xml:space="preserve">
+    <value>缓存配置</value>
+  </data>
+  <data name="FieldCacheSize" xml:space="preserve">
+    <value>缓存大小</value>
+  </data>
+  <data name="FieldCacheSpeed" xml:space="preserve">
+    <value>缓存速度</value>
+  </data>
+  <data name="FieldCapabilities" xml:space="preserve">
+    <value>能力</value>
+  </data>
+  <data name="FieldChannelType" xml:space="preserve">
+    <value>通道类型</value>
+  </data>
+  <data name="FieldCharacteristics" xml:space="preserve">
+    <value>特点</value>
+  </data>
+  <data name="FieldChassisHandle" xml:space="preserve">
+    <value>底盘把手</value>
+  </data>
+  <data name="FieldComponentHandle" xml:space="preserve">
+    <value>组件句柄</value>
+  </data>
+  <data name="FieldConfiguredMemorySpeed" xml:space="preserve">
+    <value>配置的内存速度</value>
+  </data>
+  <data name="FieldConfiguredVoltage" xml:space="preserve">
+    <value>配置电压</value>
+  </data>
+  <data name="FieldConnections" xml:space="preserve">
+    <value>连接</value>
+  </data>
+  <data name="FieldContainedElementCount" xml:space="preserve">
+    <value>包含的元素计数</value>
+  </data>
+  <data name="FieldContainedElementRecordLength" xml:space="preserve">
+    <value>包含的元素记录长度</value>
+  </data>
+  <data name="FieldCoolingDeviceHandle" xml:space="preserve">
+    <value>冷却装置手柄</value>
+  </data>
+  <data name="FieldCoolingUnitGroup" xml:space="preserve">
+    <value>冷却装置组</value>
+  </data>
+  <data name="FieldCoreCount" xml:space="preserve">
+    <value>核心数</value>
+  </data>
+  <data name="FieldCoreCount2" xml:space="preserve">
+    <value>核心数 2</value>
+  </data>
+  <data name="FieldCoreEnabled" xml:space="preserve">
+    <value>核心启用</value>
+  </data>
+  <data name="FieldCoreEnabled2" xml:space="preserve">
+    <value>核心启用2</value>
+  </data>
+  <data name="FieldCurrentInterleave" xml:space="preserve">
+    <value>当前交错</value>
+  </data>
+  <data name="FieldCurrentLanguage" xml:space="preserve">
+    <value>当前语言</value>
+  </data>
+  <data name="FieldCurrentMemoryType" xml:space="preserve">
+    <value>当前内存类型</value>
+  </data>
+  <data name="FieldCurrentSpeed" xml:space="preserve">
+    <value>当前速度</value>
+  </data>
+  <data name="FieldCurrentSRAMType" xml:space="preserve">
+    <value>当前 SRAM 类型</value>
+  </data>
+  <data name="FieldCurrentUsage" xml:space="preserve">
+    <value>当前使用情况</value>
+  </data>
+  <data name="FieldDataBusWidth" xml:space="preserve">
+    <value>数据总线宽度</value>
+  </data>
+  <data name="FieldDataWidth" xml:space="preserve">
+    <value>数据宽度</value>
+  </data>
+  <data name="FieldDescription" xml:space="preserve">
+    <value>描述</value>
+  </data>
+  <data name="FieldDesignCapacity" xml:space="preserve">
+    <value>设计能力</value>
+  </data>
+  <data name="FieldDesignCapacityMultiplier" xml:space="preserve">
+    <value>设计能力倍增器</value>
+  </data>
+  <data name="FieldDesignVoltage" xml:space="preserve">
+    <value>设计电压</value>
+  </data>
+  <data name="FieldDeviceChemistry" xml:space="preserve">
+    <value>器件化学</value>
+  </data>
+  <data name="FieldDeviceCount" xml:space="preserve">
+    <value>设备数量</value>
+  </data>
+  <data name="FieldDeviceErrorAddress" xml:space="preserve">
+    <value>设备错误地址</value>
+  </data>
+  <data name="FieldDeviceLocator" xml:space="preserve">
+    <value>设备定位器</value>
+  </data>
+  <data name="FieldDeviceName" xml:space="preserve">
+    <value>设备名称</value>
+  </data>
+  <data name="FieldDeviceSet" xml:space="preserve">
+    <value>设备组</value>
+  </data>
+  <data name="FieldDeviceType" xml:space="preserve">
+    <value>设备类型</value>
+  </data>
+  <data name="FieldDeviceTypeAndStatus" xml:space="preserve">
+    <value>设备类型和状态</value>
+  </data>
+  <data name="FieldDeviceTypeInstance" xml:space="preserve">
+    <value>设备类型实例</value>
+  </data>
+  <data name="FieldDeviceFunctionNumber" xml:space="preserve">
+    <value>设备/功能编号</value>
+  </data>
+  <data name="FieldEmbeddedControllerFirmwareMajorRelease" xml:space="preserve">
+    <value>嵌入式控制器固件主要版本</value>
+  </data>
+  <data name="FieldEmbeddedControllerFirmwareMinorRelease" xml:space="preserve">
+    <value>嵌入式控制器固件次要版本</value>
+  </data>
+  <data name="FieldEnabledSize" xml:space="preserve">
+    <value>启用尺寸</value>
+  </data>
+  <data name="FieldEndingAddress" xml:space="preserve">
+    <value>结束地址</value>
+  </data>
+  <data name="FieldErrorCorrectingCapability" xml:space="preserve">
+    <value>纠错能力</value>
+  </data>
+  <data name="FieldErrorCorrectionType" xml:space="preserve">
+    <value>纠错类型</value>
+  </data>
+  <data name="FieldErrorDetectingMethod" xml:space="preserve">
+    <value>错误检测方法</value>
+  </data>
+  <data name="FieldErrorGranularity" xml:space="preserve">
+    <value>错误粒度</value>
+  </data>
+  <data name="FieldErrorOperation" xml:space="preserve">
+    <value>错误操作</value>
+  </data>
+  <data name="FieldErrorResolution" xml:space="preserve">
+    <value>错误解决方法</value>
+  </data>
+  <data name="FieldErrorStatus" xml:space="preserve">
+    <value>错误状态</value>
+  </data>
+  <data name="FieldErrorType" xml:space="preserve">
+    <value>错误类型</value>
+  </data>
+  <data name="FieldExtendedConfiguredMemorySpeed" xml:space="preserve">
+    <value>扩展配置内存速度</value>
+  </data>
+  <data name="FieldExtendedEndingAddress" xml:space="preserve">
+    <value>扩展结束地址</value>
+  </data>
+  <data name="FieldExtendedFirmwareROMSize" xml:space="preserve">
+    <value>扩展固件 ROM 大小</value>
+  </data>
+  <data name="FieldExtendedMaximumCapacity" xml:space="preserve">
+    <value>扩展最大容量</value>
+  </data>
+  <data name="FieldExtendedSize" xml:space="preserve">
+    <value>加长尺寸</value>
+  </data>
+  <data name="FieldExtendedSpeed" xml:space="preserve">
+    <value>扩展速度</value>
+  </data>
+  <data name="FieldExtendedStartingAddress" xml:space="preserve">
+    <value>扩展起始地址</value>
+  </data>
+  <data name="FieldExternalClock" xml:space="preserve">
+    <value>外部时钟</value>
+  </data>
+  <data name="FieldExternalConnectorType" xml:space="preserve">
+    <value>外部连接器类型</value>
+  </data>
+  <data name="FieldExternalReferenceDesignator" xml:space="preserve">
+    <value>外部参考标志</value>
+  </data>
+  <data name="FieldFamily" xml:space="preserve">
+    <value>家庭</value>
+  </data>
+  <data name="FieldFeatureFlags" xml:space="preserve">
+    <value>功能标志</value>
+  </data>
+  <data name="FieldFirmwareCharacteristics" xml:space="preserve">
+    <value>固件特性</value>
+  </data>
+  <data name="FieldFirmwareCharacteristicsExtensionByte1" xml:space="preserve">
+    <value>固件特性扩展字节 1</value>
+  </data>
+  <data name="FieldFirmwareCharacteristicsExtensionByte2" xml:space="preserve">
+    <value>固件特性扩展字节 2</value>
+  </data>
+  <data name="FieldFirmwareComponentName" xml:space="preserve">
+    <value>固件组件名称</value>
+  </data>
+  <data name="FieldFirmwareID" xml:space="preserve">
+    <value>固件ID</value>
+  </data>
+  <data name="FieldFirmwareIDFormat" xml:space="preserve">
+    <value>固件 ID 格式</value>
+  </data>
+  <data name="FieldFirmwareReleaseDate" xml:space="preserve">
+    <value>固件发布日期</value>
+  </data>
+  <data name="FieldFirmwareROMSize" xml:space="preserve">
+    <value>固件 ROM 大小</value>
+  </data>
+  <data name="FieldFirmwareVersion" xml:space="preserve">
+    <value>固件版本</value>
+  </data>
+  <data name="FieldFirmwareVersion1" xml:space="preserve">
+    <value>固件版本 1</value>
+  </data>
+  <data name="FieldFirmwareVersion2" xml:space="preserve">
+    <value>固件版本 2</value>
+  </data>
+  <data name="FieldFlags" xml:space="preserve">
+    <value>旗帜</value>
+  </data>
+  <data name="FieldFormFactor" xml:space="preserve">
+    <value>外形尺寸</value>
+  </data>
+  <data name="FieldGroupName" xml:space="preserve">
+    <value>群组名称</value>
+  </data>
+  <data name="FieldHandle" xml:space="preserve">
+    <value>手柄</value>
+  </data>
+  <data name="FieldHardwareSecuritySettings" xml:space="preserve">
+    <value>硬件安全设置</value>
+  </data>
+  <data name="FieldHeight" xml:space="preserve">
+    <value>身高</value>
+  </data>
+  <data name="FieldHostInterfaceDataLength" xml:space="preserve">
+    <value>主机接口数据长度</value>
+  </data>
+  <data name="FieldHostInterfaceType" xml:space="preserve">
+    <value>主机接口类型</value>
+  </data>
+  <data name="FieldI2CSlaveAddress" xml:space="preserve">
+    <value>I2C 从机地址</value>
+  </data>
+  <data name="FieldImageSize" xml:space="preserve">
+    <value>图像尺寸</value>
+  </data>
+  <data name="FieldInputCurrentProbeHandle" xml:space="preserve">
+    <value>输入电流探头手柄</value>
+  </data>
+  <data name="FieldInputVoltageProbeHandle" xml:space="preserve">
+    <value>输入电压探头手柄</value>
+  </data>
+  <data name="FieldInstallableLanguages" xml:space="preserve">
+    <value>可安装语言</value>
+  </data>
+  <data name="FieldInstalledCacheSize2" xml:space="preserve">
+    <value>已安装的缓存大小 2</value>
+  </data>
+  <data name="FieldInstalledSize" xml:space="preserve">
+    <value>安装尺寸</value>
+  </data>
+  <data name="FieldInterface" xml:space="preserve">
+    <value>接口</value>
+  </data>
+  <data name="FieldInterfaceType" xml:space="preserve">
+    <value>接口类型</value>
+  </data>
+  <data name="FieldInterleavePosition" xml:space="preserve">
+    <value>交错位置</value>
+  </data>
+  <data name="FieldInterleavedDataDepth" xml:space="preserve">
+    <value>交错数据深度</value>
+  </data>
+  <data name="FieldInternalConnectorType" xml:space="preserve">
+    <value>内部连接器类型</value>
+  </data>
+  <data name="FieldInternalReferenceDesignator" xml:space="preserve">
+    <value>内部参考指示符</value>
+  </data>
+  <data name="FieldInterruptNumber" xml:space="preserve">
+    <value>中断号</value>
+  </data>
+  <data name="FieldL1CacheHandle" xml:space="preserve">
+    <value>L1 缓存句柄</value>
+  </data>
+  <data name="FieldL2CacheHandle" xml:space="preserve">
+    <value>二级缓存句柄</value>
+  </data>
+  <data name="FieldL3CacheHandle" xml:space="preserve">
+    <value>L3 缓存句柄</value>
+  </data>
+  <data name="FieldLength" xml:space="preserve">
+    <value>长度</value>
+  </data>
+  <data name="FieldLengthOfEachLogTypeDescriptor" xml:space="preserve">
+    <value>每个日志类型描述符的长度</value>
+  </data>
+  <data name="FieldLocation" xml:space="preserve">
+    <value>地点</value>
+  </data>
+  <data name="FieldLocationAndStatus" xml:space="preserve">
+    <value>位置和状态</value>
+  </data>
+  <data name="FieldLocationInChassis" xml:space="preserve">
+    <value>机箱中的位置</value>
+  </data>
+  <data name="FieldLogAreaLength" xml:space="preserve">
+    <value>原木面积长度</value>
+  </data>
+  <data name="FieldLogChangeToken" xml:space="preserve">
+    <value>记录更改令牌</value>
+  </data>
+  <data name="FieldLogDataStartOffset" xml:space="preserve">
+    <value>记录数据开始偏移</value>
+  </data>
+  <data name="FieldLogHeaderFormat" xml:space="preserve">
+    <value>日志头格式</value>
+  </data>
+  <data name="FieldLogHeaderStartOffset" xml:space="preserve">
+    <value>日志头起始偏移量</value>
+  </data>
+  <data name="FieldLogStatus" xml:space="preserve">
+    <value>日志状态</value>
+  </data>
+  <data name="FieldLogicalSize" xml:space="preserve">
+    <value>逻辑大小</value>
+  </data>
+  <data name="FieldLowerCriticalThreshold" xml:space="preserve">
+    <value>下临界阈值</value>
+  </data>
+  <data name="FieldLowerNoncriticalThreshold" xml:space="preserve">
+    <value>降低非关键阈值</value>
+  </data>
+  <data name="FieldLowerNonrecoverableThreshold" xml:space="preserve">
+    <value>降低不可恢复阈值</value>
+  </data>
+  <data name="FieldLowestSupportedFirmwareVersion" xml:space="preserve">
+    <value>支持的最低固件版本</value>
+  </data>
+  <data name="FieldMajorSpecificationVersion" xml:space="preserve">
+    <value>主要规格版本</value>
+  </data>
+  <data name="FieldManagementDeviceHandle" xml:space="preserve">
+    <value>管理设备句柄</value>
+  </data>
+  <data name="FieldManufactureDate" xml:space="preserve">
+    <value>生产日期</value>
+  </data>
+  <data name="FieldManufacturer" xml:space="preserve">
+    <value>制造商</value>
+  </data>
+  <data name="FieldManufacturerName" xml:space="preserve">
+    <value>制造商名称</value>
+  </data>
+  <data name="FieldMaxSpeed" xml:space="preserve">
+    <value>最大速度</value>
+  </data>
+  <data name="FieldMaximumCacheSize" xml:space="preserve">
+    <value>最大缓存大小</value>
+  </data>
+  <data name="FieldMaximumCacheSize2" xml:space="preserve">
+    <value>最大缓存大小 2</value>
+  </data>
+  <data name="FieldMaximumCapacity" xml:space="preserve">
+    <value>最大容量</value>
+  </data>
+  <data name="FieldMaximumChannelLoad" xml:space="preserve">
+    <value>最大通道负载</value>
+  </data>
+  <data name="FieldMaximumError" xml:space="preserve">
+    <value>最大误差</value>
+  </data>
+  <data name="FieldMaximumMemoryModuleSize" xml:space="preserve">
+    <value>最大内存模块大小</value>
+  </data>
+  <data name="FieldMaximumPowerCapacity" xml:space="preserve">
+    <value>最大功率容量</value>
+  </data>
+  <data name="FieldMaximumValue" xml:space="preserve">
+    <value>最大值</value>
+  </data>
+  <data name="FieldMaximumVoltage" xml:space="preserve">
+    <value>最大电压</value>
+  </data>
+  <data name="FieldMemoryArrayErrorAddress" xml:space="preserve">
+    <value>内存阵列错误地址</value>
+  </data>
+  <data name="FieldMemoryArrayHandle" xml:space="preserve">
+    <value>内存阵列句柄</value>
+  </data>
+  <data name="FieldMemoryArrayMappedAddressHandle" xml:space="preserve">
+    <value>内存阵列映射地址句柄</value>
+  </data>
+  <data name="FieldMemoryDeviceCount" xml:space="preserve">
+    <value>存储设备数量</value>
+  </data>
+  <data name="FieldMemoryDeviceHandle" xml:space="preserve">
+    <value>存储设备句柄</value>
+  </data>
+  <data name="FieldMemoryErrorCorrection" xml:space="preserve">
+    <value>内存纠错</value>
+  </data>
+  <data name="FieldMemoryErrorInformationHandle" xml:space="preserve">
+    <value>内存错误信息句柄</value>
+  </data>
+  <data name="FieldMemoryModuleVoltage" xml:space="preserve">
+    <value>内存模块电压</value>
+  </data>
+  <data name="FieldMemoryOperatingModeCapability" xml:space="preserve">
+    <value>内存操作模式能力</value>
+  </data>
+  <data name="FieldMemorySubsystemControllerManufacturerID" xml:space="preserve">
+    <value>内存子系统控制器制造商 ID</value>
+  </data>
+  <data name="FieldMemorySubsystemControllerProductID" xml:space="preserve">
+    <value>内存子系统控制器产品 ID</value>
+  </data>
+  <data name="FieldMemoryTechnology" xml:space="preserve">
+    <value>内存技术</value>
+  </data>
+  <data name="FieldMemoryType" xml:space="preserve">
+    <value>内存类型</value>
+  </data>
+  <data name="FieldMinimumValue" xml:space="preserve">
+    <value>最小值</value>
+  </data>
+  <data name="FieldMinimumVoltage" xml:space="preserve">
+    <value>最低电压</value>
+  </data>
+  <data name="FieldMinorSpecificationVersion" xml:space="preserve">
+    <value>次要规格版本</value>
+  </data>
+  <data name="FieldModelPartNumber" xml:space="preserve">
+    <value>型号 零件号</value>
+  </data>
+  <data name="FieldModuleManufacturerID" xml:space="preserve">
+    <value>模块制造商 ID</value>
+  </data>
+  <data name="FieldModuleProductID" xml:space="preserve">
+    <value>模块产品 ID</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnDayOfMonth" xml:space="preserve">
+    <value>下一个预定的每月开机日</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnHour" xml:space="preserve">
+    <value>下一个预定的开机时间</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnMinute" xml:space="preserve">
+    <value>下一预定开机分钟</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnMonth" xml:space="preserve">
+    <value>下一个预定的开机月份</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnSecond" xml:space="preserve">
+    <value>下一个预定的第二次开机</value>
+  </data>
+  <data name="FieldNominalSpeed" xml:space="preserve">
+    <value>标称速度</value>
+  </data>
+  <data name="FieldNominalValue" xml:space="preserve">
+    <value>名义值</value>
+  </data>
+  <data name="FieldNonvolatileSize" xml:space="preserve">
+    <value>非易失性大小</value>
+  </data>
+  <data name="FieldNumberOfAdditionalInformationEntries" xml:space="preserve">
+    <value>附加信息条目的数量</value>
+  </data>
+  <data name="FieldNumberOfAssociatedComponents" xml:space="preserve">
+    <value>相关组件的数量</value>
+  </data>
+  <data name="FieldNumberOfContainedObjectHandles" xml:space="preserve">
+    <value>包含的对象句柄数</value>
+  </data>
+  <data name="FieldNumberOfMemoryDevices" xml:space="preserve">
+    <value>存储设备数量</value>
+  </data>
+  <data name="FieldNumberOfPowerCords" xml:space="preserve">
+    <value>电源线数量</value>
+  </data>
+  <data name="FieldNumberOfSupportedLogTypeDescriptors" xml:space="preserve">
+    <value>支持的日志类型描述符数量</value>
+  </data>
+  <data name="FieldNVStorageDeviceAddress" xml:space="preserve">
+    <value>NV存储设备地址</value>
+  </data>
+  <data name="FieldOEMDefined" xml:space="preserve">
+    <value>OEM 定义</value>
+  </data>
+  <data name="FieldOEMspecific" xml:space="preserve">
+    <value>OEM 专用</value>
+  </data>
+  <data name="FieldParentHandle" xml:space="preserve">
+    <value>父句柄</value>
+  </data>
+  <data name="FieldPartNumber" xml:space="preserve">
+    <value>零件编号</value>
+  </data>
+  <data name="FieldPartitionRowPosition" xml:space="preserve">
+    <value>分区行位置</value>
+  </data>
+  <data name="FieldPartitionWidth" xml:space="preserve">
+    <value>隔板宽度</value>
+  </data>
+  <data name="FieldPeerGroupingCount" xml:space="preserve">
+    <value>对等分组计数</value>
+  </data>
+  <data name="FieldPhysicalMemoryArrayHandle" xml:space="preserve">
+    <value>物理内存阵列句柄</value>
+  </data>
+  <data name="FieldPlatformFirmwareMajorRelease" xml:space="preserve">
+    <value>平台固件主要版本</value>
+  </data>
+  <data name="FieldPlatformFirmwareMinorRelease" xml:space="preserve">
+    <value>平台固件次要版本</value>
+  </data>
+  <data name="FieldPMIC0ManufacturerID" xml:space="preserve">
+    <value>PMIC0 制造商 ID</value>
+  </data>
+  <data name="FieldPMIC0RevisionNumber" xml:space="preserve">
+    <value>PMIC0 修订号</value>
+  </data>
+  <data name="FieldPortType" xml:space="preserve">
+    <value>端口类型</value>
+  </data>
+  <data name="FieldPowerSupplyCharacteristics" xml:space="preserve">
+    <value>电源特性</value>
+  </data>
+  <data name="FieldPowerSupplyState" xml:space="preserve">
+    <value>电源状态</value>
+  </data>
+  <data name="FieldPowerUnitGroup" xml:space="preserve">
+    <value>动力单元组</value>
+  </data>
+  <data name="FieldProcessorCharacteristics" xml:space="preserve">
+    <value>处理器特性</value>
+  </data>
+  <data name="FieldProcessorFamily" xml:space="preserve">
+    <value>处理器系列</value>
+  </data>
+  <data name="FieldProcessorFamily2" xml:space="preserve">
+    <value>处理器系列 2</value>
+  </data>
+  <data name="FieldProcessorID" xml:space="preserve">
+    <value>处理器ID</value>
+  </data>
+  <data name="FieldProcessorManufacturer" xml:space="preserve">
+    <value>处理器制造商</value>
+  </data>
+  <data name="FieldProcessorSpecificBlockLength" xml:space="preserve">
+    <value>处理器特定的块长度</value>
+  </data>
+  <data name="FieldProcessorSpecificBlockType" xml:space="preserve">
+    <value>处理器特定块类型</value>
+  </data>
+  <data name="FieldProcessorType" xml:space="preserve">
+    <value>处理器类型</value>
+  </data>
+  <data name="FieldProcessorUpgrade" xml:space="preserve">
+    <value>处理器升级</value>
+  </data>
+  <data name="FieldProcessorVersion" xml:space="preserve">
+    <value>处理器版本</value>
+  </data>
+  <data name="FieldProduct" xml:space="preserve">
+    <value>产品展示</value>
+  </data>
+  <data name="FieldProductName" xml:space="preserve">
+    <value>产品名称</value>
+  </data>
+  <data name="FieldRCDManufacturerID" xml:space="preserve">
+    <value>RCD 制造商 ID</value>
+  </data>
+  <data name="FieldRCDRevisionNumber" xml:space="preserve">
+    <value>RCD 修订号</value>
+  </data>
+  <data name="FieldReferenceDesignation" xml:space="preserve">
+    <value>参考名称</value>
+  </data>
+  <data name="FieldReferencedHandle" xml:space="preserve">
+    <value>参考句柄</value>
+  </data>
+  <data name="FieldReleaseDate" xml:space="preserve">
+    <value>发布日期</value>
+  </data>
+  <data name="FieldReserved" xml:space="preserve">
+    <value>保留</value>
+  </data>
+  <data name="FieldResetCount" xml:space="preserve">
+    <value>重置计数</value>
+  </data>
+  <data name="FieldResetLimit" xml:space="preserve">
+    <value>重置限制</value>
+  </data>
+  <data name="FieldResolution" xml:space="preserve">
+    <value>分辨率</value>
+  </data>
+  <data name="FieldRevisionLevel" xml:space="preserve">
+    <value>修订级别</value>
+  </data>
+  <data name="FieldSBDSDeviceChemistry" xml:space="preserve">
+    <value>SBDS 器件化学</value>
+  </data>
+  <data name="FieldSBDSManufactureDate" xml:space="preserve">
+    <value>SBDS 生产日期</value>
+  </data>
+  <data name="FieldSBDSSerialNumber" xml:space="preserve">
+    <value>SBDS 序列号</value>
+  </data>
+  <data name="FieldSBDSVersionNumber" xml:space="preserve">
+    <value>SBDS 版本号</value>
+  </data>
+  <data name="FieldSecurityStatus" xml:space="preserve">
+    <value>安全状态</value>
+  </data>
+  <data name="FieldSegmentGroupNumber" xml:space="preserve">
+    <value>段组编号</value>
+  </data>
+  <data name="FieldSerialNumber" xml:space="preserve">
+    <value>序列号</value>
+  </data>
+  <data name="FieldSize" xml:space="preserve">
+    <value>尺寸</value>
+  </data>
+  <data name="FieldSKUNumber" xml:space="preserve">
+    <value>SKU 编号</value>
+  </data>
+  <data name="FieldSlotCharacteristics1" xml:space="preserve">
+    <value>插槽特性1</value>
+  </data>
+  <data name="FieldSlotCharacteristics2" xml:space="preserve">
+    <value>插槽特性2</value>
+  </data>
+  <data name="FieldSlotDataBusWidth" xml:space="preserve">
+    <value>时隙数据总线宽度</value>
+  </data>
+  <data name="FieldSlotDesignation" xml:space="preserve">
+    <value>插槽名称</value>
+  </data>
+  <data name="FieldSlotID" xml:space="preserve">
+    <value>槽位号</value>
+  </data>
+  <data name="FieldSlotLength" xml:space="preserve">
+    <value>槽长</value>
+  </data>
+  <data name="FieldSlotType" xml:space="preserve">
+    <value>插槽类型</value>
+  </data>
+  <data name="FieldSocketDesignation" xml:space="preserve">
+    <value>插座名称</value>
+  </data>
+  <data name="FieldSpecificationRevision" xml:space="preserve">
+    <value>规格修订</value>
+  </data>
+  <data name="FieldSpeed" xml:space="preserve">
+    <value>速度</value>
+  </data>
+  <data name="FieldStartingAddress" xml:space="preserve">
+    <value>起始地址</value>
+  </data>
+  <data name="FieldState" xml:space="preserve">
+    <value>状态</value>
+  </data>
+  <data name="FieldStatus" xml:space="preserve">
+    <value>状态信息</value>
+  </data>
+  <data name="FieldStringCount" xml:space="preserve">
+    <value>字符串计数</value>
+  </data>
+  <data name="FieldStringPropertyID" xml:space="preserve">
+    <value>字符串属性 ID</value>
+  </data>
+  <data name="FieldStringPropertyValue" xml:space="preserve">
+    <value>字符串属性值</value>
+  </data>
+  <data name="FieldSupportedInterleave" xml:space="preserve">
+    <value>支持交错</value>
+  </data>
+  <data name="FieldSupportedMemoryTypes" xml:space="preserve">
+    <value>支持的内存类型</value>
+  </data>
+  <data name="FieldSupportedSpeeds" xml:space="preserve">
+    <value>支持的速度</value>
+  </data>
+  <data name="FieldSupportedSRAMType" xml:space="preserve">
+    <value>支持的 SRAM 类型</value>
+  </data>
+  <data name="FieldSystemCacheType" xml:space="preserve">
+    <value>系统缓存类型</value>
+  </data>
+  <data name="FieldTemperatureProbeHandle" xml:space="preserve">
+    <value>温度探头手柄</value>
+  </data>
+  <data name="FieldThermalState" xml:space="preserve">
+    <value>热状态</value>
+  </data>
+  <data name="FieldThreadCount" xml:space="preserve">
+    <value>线程数</value>
+  </data>
+  <data name="FieldThreadCount2" xml:space="preserve">
+    <value>线程数 2</value>
+  </data>
+  <data name="FieldThreadEnabled" xml:space="preserve">
+    <value>线程启用</value>
+  </data>
+  <data name="FieldThresholdHandle" xml:space="preserve">
+    <value>阈值手柄</value>
+  </data>
+  <data name="FieldTimeout" xml:space="preserve">
+    <value>超时</value>
+  </data>
+  <data name="FieldTimerInterval" xml:space="preserve">
+    <value>定时器间隔</value>
+  </data>
+  <data name="FieldTolerance" xml:space="preserve">
+    <value>公差</value>
+  </data>
+  <data name="FieldTotalWidth" xml:space="preserve">
+    <value>总宽度</value>
+  </data>
+  <data name="FieldType" xml:space="preserve">
+    <value>类型</value>
+  </data>
+  <data name="FieldTypeDetail" xml:space="preserve">
+    <value>类型详细信息</value>
+  </data>
+  <data name="FieldUpperCriticalThreshold" xml:space="preserve">
+    <value>上临界阈值</value>
+  </data>
+  <data name="FieldUpperNoncriticalThreshold" xml:space="preserve">
+    <value>非关键阈值上限</value>
+  </data>
+  <data name="FieldUpperNonrecoverableThreshold" xml:space="preserve">
+    <value>不可恢复阈值上限</value>
+  </data>
+  <data name="FieldUse" xml:space="preserve">
+    <value>使用</value>
+  </data>
+  <data name="FieldUUID" xml:space="preserve">
+    <value>通用唯一标识符</value>
+  </data>
+  <data name="FieldVendor" xml:space="preserve">
+    <value>供应商</value>
+  </data>
+  <data name="FieldVendorID" xml:space="preserve">
+    <value>供应商ID</value>
+  </data>
+  <data name="FieldVendorSyndrome" xml:space="preserve">
+    <value>供应商综合症</value>
+  </data>
+  <data name="FieldVersion" xml:space="preserve">
+    <value>版本</value>
+  </data>
+  <data name="FieldVersionFormat" xml:space="preserve">
+    <value>版本格式</value>
+  </data>
+  <data name="FieldVolatileSize" xml:space="preserve">
+    <value>挥发性尺寸</value>
+  </data>
+  <data name="FieldVoltage" xml:space="preserve">
+    <value>电压</value>
+  </data>
+  <data name="FieldWakeupType" xml:space="preserve">
+    <value>唤醒类型</value>
+  </data>
+  <data name="FieldStringIndex" xml:space="preserve">
+    <value>字符串[{0}]</value>
+  </data>
+  <data name="FieldFormattedDataOffset" xml:space="preserve">
+    <value>格式化数据[{0}]</value>
+  </data>
+  <data name="FieldDeviceTypeAndStatusIndex" xml:space="preserve">
+    <value>设备[{0}].TypeAndStatus</value>
+  </data>
+  <data name="FieldDeviceDescriptionIndex" xml:space="preserve">
+    <value>设备[{0}].描述</value>
+  </data>
+  <data name="StructureTypePlatformFirmwareInformation" xml:space="preserve">
+    <value>平台固件信息</value>
+  </data>
+  <data name="StructureTypeSystemInformation" xml:space="preserve">
+    <value>系统信息</value>
+  </data>
+  <data name="StructureTypeBaseboardOrModuleInformation" xml:space="preserve">
+    <value>底板或模块信息</value>
+  </data>
+  <data name="StructureTypeSystemEnclosureOrChassis" xml:space="preserve">
+    <value>系统外壳或机箱</value>
+  </data>
+  <data name="StructureTypeProcessorInformation" xml:space="preserve">
+    <value>处理器信息</value>
+  </data>
+  <data name="StructureTypeMemoryControllerInformation" xml:space="preserve">
+    <value>内存控制器信息</value>
+  </data>
+  <data name="StructureTypeMemoryModuleInformation" xml:space="preserve">
+    <value>内存模块信息</value>
+  </data>
+  <data name="StructureTypeCacheInformation" xml:space="preserve">
+    <value>缓存信息</value>
+  </data>
+  <data name="StructureTypePortConnectorInformation" xml:space="preserve">
+    <value>端口连接器信息</value>
+  </data>
+  <data name="StructureTypeSystemSlots" xml:space="preserve">
+    <value>系统插槽</value>
+  </data>
+  <data name="StructureTypeOnboardDevicesInformation" xml:space="preserve">
+    <value>板载设备信息</value>
+  </data>
+  <data name="StructureTypeOEMStrings" xml:space="preserve">
+    <value>OEM琴弦</value>
+  </data>
+  <data name="StructureTypeSystemConfigurationOptions" xml:space="preserve">
+    <value>系统配置选项</value>
+  </data>
+  <data name="StructureTypeFirmwareLanguageInformation" xml:space="preserve">
+    <value>固件语言信息</value>
+  </data>
+  <data name="StructureTypeGroupAssociations" xml:space="preserve">
+    <value>团体协会</value>
+  </data>
+  <data name="StructureTypeSystemEventLog" xml:space="preserve">
+    <value>系统事件日志</value>
+  </data>
+  <data name="StructureTypePhysicalMemoryArray" xml:space="preserve">
+    <value>物理内存阵列</value>
+  </data>
+  <data name="StructureTypeMemoryDevice" xml:space="preserve">
+    <value>存储设备</value>
+  </data>
+  <data name="StructureTypeMemoryErrorInformation32Bit" xml:space="preserve">
+    <value>32 位内存错误信息</value>
+  </data>
+  <data name="StructureTypeMemoryArrayMappedAddress" xml:space="preserve">
+    <value>内存阵列映射地址</value>
+  </data>
+  <data name="StructureTypeMemoryDeviceMappedAddress" xml:space="preserve">
+    <value>内存设备映射地址</value>
+  </data>
+  <data name="StructureTypeBuiltInPointingDevice" xml:space="preserve">
+    <value>内置指点设备</value>
+  </data>
+  <data name="StructureTypePortableBattery" xml:space="preserve">
+    <value>便携式电池</value>
+  </data>
+  <data name="StructureTypeSystemReset" xml:space="preserve">
+    <value>系统重置</value>
+  </data>
+  <data name="StructureTypeHardwareSecurity" xml:space="preserve">
+    <value>硬件安全</value>
+  </data>
+  <data name="StructureTypeSystemPowerControls" xml:space="preserve">
+    <value>系统电源控制</value>
+  </data>
+  <data name="StructureTypeVoltageProbe" xml:space="preserve">
+    <value>电压探头</value>
+  </data>
+  <data name="StructureTypeCoolingDevice" xml:space="preserve">
+    <value>冷却装置</value>
+  </data>
+  <data name="StructureTypeTemperatureProbe" xml:space="preserve">
+    <value>温度探头</value>
+  </data>
+  <data name="StructureTypeElectricalCurrentProbe" xml:space="preserve">
+    <value>电流探头</value>
+  </data>
+  <data name="StructureTypeOutOfBandRemoteAccess" xml:space="preserve">
+    <value>带外远程访问</value>
+  </data>
+  <data name="StructureTypeBootIntegrityServicesEntryPoint" xml:space="preserve">
+    <value>启动完整性服务入口点</value>
+  </data>
+  <data name="StructureTypeSystemBootInformation" xml:space="preserve">
+    <value>系统启动信息</value>
+  </data>
+  <data name="StructureTypeMemoryErrorInformation64Bit" xml:space="preserve">
+    <value>64 位内存错误信息</value>
+  </data>
+  <data name="StructureTypeManagementDevice" xml:space="preserve">
+    <value>管理设备</value>
+  </data>
+  <data name="StructureTypeManagementDeviceComponent" xml:space="preserve">
+    <value>管理设备组件</value>
+  </data>
+  <data name="StructureTypeManagementDeviceThresholdData" xml:space="preserve">
+    <value>管理设备阈值数据</value>
+  </data>
+  <data name="StructureTypeMemoryChannel" xml:space="preserve">
+    <value>记忆频道</value>
+  </data>
+  <data name="StructureTypeIPMIDeviceInformation" xml:space="preserve">
+    <value>IPMI 设备信息</value>
+  </data>
+  <data name="StructureTypeSystemPowerSupply" xml:space="preserve">
+    <value>系统电源</value>
+  </data>
+  <data name="StructureTypeAdditionalInformation" xml:space="preserve">
+    <value>附加信息</value>
+  </data>
+  <data name="StructureTypeOnboardDevicesExtendedInformation" xml:space="preserve">
+    <value>扩展板载设备信息</value>
+  </data>
+  <data name="StructureTypeManagementControllerHostInterface" xml:space="preserve">
+    <value>管理控制器主机接口</value>
+  </data>
+  <data name="StructureTypeTPMDevice" xml:space="preserve">
+    <value>TPM设备</value>
+  </data>
+  <data name="StructureTypeProcessorAdditionalInformation" xml:space="preserve">
+    <value>附加处理器信息</value>
+  </data>
+  <data name="StructureTypeFirmwareInventoryInformation" xml:space="preserve">
+    <value>固件库存信息</value>
+  </data>
+  <data name="StructureTypeStringProperty" xml:space="preserve">
+    <value>字符串属性</value>
+  </data>
+  <data name="StructureTypeInactive" xml:space="preserve">
+    <value>不活跃</value>
+  </data>
+  <data name="StructureTypeEndOfTable" xml:space="preserve">
+    <value>表尾</value>
+  </data>
+  <data name="StructureTypeOEMSpecificStart" xml:space="preserve">
+    <value>OEM 特定启动</value>
+  </data>
+  <data name="StructureTypeOEMSpecificEnd" xml:space="preserve">
+    <value>OEM 特定端</value>
+  </data>
+</root>

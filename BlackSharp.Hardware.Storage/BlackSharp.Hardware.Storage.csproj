@@ -1,0 +1,157 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net472;net481;netstandard2.0;net8.0;net9.0;net10.0;net11.0</TargetFrameworks>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <BuildInParallel>false</BuildInParallel>
+    <UseMultiToolTask>false</UseMultiToolTask>
+    <DisableBuildMultiProc>true</DisableBuildMultiProc>
+    <Description>Cross-platform storage device discovery and telemetry.</Description>
+    <Copyright>Florian K.</Copyright>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <PackageProjectUrl>https://github.com/Blacktempel/BlackSharp.Hardware</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/Blacktempel/BlackSharp.Hardware</RepositoryUrl>
+    <PackageTags>blacksharp;hardware;storage;disk;ssd;hdd;nvme;smart;ata;scsi;health;temperature;monitoring;windows;linux</PackageTags>
+    <PackageLicenseExpression>MPL-2.0</PackageLicenseExpression>
+    <PackageIcon>BlackSharpHardwareLogo.png</PackageIcon>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <NoWarn>$(NoWarn);1701;1702;1591;9191</NoWarn>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(TargetFramework)'=='net11.0'">
+    <Features>$(Features);runtime-async=on</Features>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="BlackSharp.Hardware.Tests" />
+    <InternalsVisibleTo Include="$(AssemblyName).Tests" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <CompressedResourcesDirectory>$(BaseIntermediateOutputPath)CompressedResources\</CompressedResourcesDirectory>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <GeneratedCompressedResource Include="$(CompressedResourcesDirectory)pci.ids.gz">
+      <SourceFile>$(MSBuildProjectDirectory)\Resources\pci.ids</SourceFile>
+      <LogicalName>$(RootNamespace).Resources.pci.ids.gz</LogicalName>
+    </GeneratedCompressedResource>
+    <GeneratedCompressedResource Include="$(CompressedResourcesDirectory)usb.ids.gz">
+      <SourceFile>$(MSBuildProjectDirectory)\Resources\usb.ids</SourceFile>
+      <LogicalName>$(RootNamespace).Resources.usb.ids.gz</LogicalName>
+    </GeneratedCompressedResource>
+
+    <EmbeddedResource Include="$(CompressedResourcesDirectory)pci.ids.gz">
+      <LogicalName>$(RootNamespace).Resources.pci.ids.gz</LogicalName>
+      <Visible>false</Visible>
+    </EmbeddedResource>
+    <EmbeddedResource Include="$(CompressedResourcesDirectory)usb.ids.gz">
+      <LogicalName>$(RootNamespace).Resources.usb.ids.gz</LogicalName>
+      <Visible>false</Visible>
+    </EmbeddedResource>
+  </ItemGroup>
+
+  <Target Name="GenerateCompressedStorageResources" BeforeTargets="DispatchToInnerBuild;PrepareForBuild" Inputs="@(GeneratedCompressedResource->'%(SourceFile)');$(MSBuildProjectFullPath)" Outputs="@(GeneratedCompressedResource)" Condition="'$(DesignTimeBuild)' != 'true'">
+    <CompressStorageResource SourceFile="%(GeneratedCompressedResource.SourceFile)" DestinationFile="%(GeneratedCompressedResource.Identity)" />
+  </Target>
+
+  <UsingTask TaskName="CompressStorageResource" TaskFactory="RoslynCodeTaskFactory" AssemblyFile="$(MSBuildToolsPath)\Microsoft.Build.Tasks.Core.dll">
+    <ParameterGroup>
+      <SourceFile ParameterType="System.String" Required="true" />
+      <DestinationFile ParameterType="System.String" Required="true" />
+    </ParameterGroup>
+    <Task>
+      <Using Namespace="System.IO" />
+      <Using Namespace="System.IO.Compression" />
+      <Code Type="Fragment" Language="cs">
+        <![CDATA[
+          if (!File.Exists(SourceFile))
+          {
+              Log.LogError($"Storage resource source file is missing: {SourceFile}");
+              return false;
+          }
+
+          var destinationDirectory = Path.GetDirectoryName(DestinationFile);
+
+          if (!string.IsNullOrEmpty(destinationDirectory))
+          {
+              Directory.CreateDirectory(destinationDirectory);
+          }
+
+          using (var mutex = new System.Threading.Mutex(false, @"Local\BlackSharpHardwareStorage_CompressResources"))
+          {
+              var hasMutex = false;
+
+              try
+              {
+                  try
+                  {
+                      hasMutex = mutex.WaitOne();
+                  }
+                  catch (System.Threading.AbandonedMutexException)
+                  {
+                      hasMutex = true;
+                  }
+
+                  var sourceTimestamp = File.GetLastWriteTimeUtc(SourceFile);
+
+                  if (File.Exists(DestinationFile) && File.GetLastWriteTimeUtc(DestinationFile) >= sourceTimestamp)
+                  {
+                      Log.LogMessage(MessageImportance.Low, $"Storage resource compression skipped; resource is up to date: {DestinationFile}");
+                      return true;
+                  }
+
+                  var temporaryFile = DestinationFile + "." + System.Diagnostics.Process.GetCurrentProcess().Id.ToString(System.Globalization.CultureInfo.InvariantCulture) + ".tmp";
+
+                  using (var sourceStream = new FileStream(SourceFile, FileMode.Open, FileAccess.Read, FileShare.Read))
+                  using (var destinationStream = new FileStream(temporaryFile, FileMode.Create, FileAccess.Write, FileShare.None))
+                  using (var gzipStream = new GZipStream(destinationStream, CompressionLevel.Optimal))
+                  {
+                      sourceStream.CopyTo(gzipStream);
+                  }
+
+                  if (File.Exists(DestinationFile))
+                  {
+                      File.Delete(DestinationFile);
+                  }
+
+                  File.Move(temporaryFile, DestinationFile);
+                  File.SetLastWriteTimeUtc(DestinationFile, sourceTimestamp);
+
+                  Log.LogMessage(MessageImportance.High, $"Storage resource compressed: {DestinationFile}");
+              }
+              finally
+              {
+                  if (hasMutex)
+                  {
+                      mutex.ReleaseMutex();
+                  }
+              }
+          }
+        ]]>
+      </Code>
+    </Task>
+  </UsingTask>
+
+  <ItemGroup>
+    <PackageReference Include="BlackSharp.Driver" Version="1.0.0" Condition="'$(BlackSharpUseLocalProjects)' != 'true' Or !Exists('..\..\BlackSharp.Driver\BlackSharp.Driver\BlackSharp.Driver.csproj')" />
+    <ProjectReference Include="..\..\BlackSharp.Driver\BlackSharp.Driver\BlackSharp.Driver.csproj" Condition="'$(BlackSharpUseLocalProjects)' == 'true' And Exists('..\..\BlackSharp.Driver\BlackSharp.Driver\BlackSharp.Driver.csproj')" />
+    <ProjectReference Include="..\BlackSharp.Hardware.Abstractions\BlackSharp.Hardware.Abstractions.csproj" />
+    <ProjectReference Include="..\BlackSharp.Hardware.Localization\BlackSharp.Hardware.Localization.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="BlackSharp.Core" Version="1.3.3" />
+    <PackageReference Include="System.Memory" Version="4.6.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\Assets\BlackSharpHardwareLogo.png" Pack="true" PackagePath="\" />
+    <None Include="README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+</Project>

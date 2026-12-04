@@ -1,0 +1,186 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CategoryBase" xml:space="preserve">
+    <value>ฐาน</value>
+  </data>
+  <data name="CategoryConnector" xml:space="preserve">
+    <value>ตัวเชื่อมต่อ</value>
+  </data>
+  <data name="CategoryExtended" xml:space="preserve">
+    <value>ขยาย</value>
+  </data>
+  <data name="BaseModuleTypeSection" xml:space="preserve">
+    <value>ส่วนประเภทโมดูลฐาน</value>
+  </data>
+  <data name="CommonModuleParameters" xml:space="preserve">
+    <value>พารามิเตอร์โมดูลทั่วไป</value>
+  </data>
+  <data name="ConnectorToSDRAMBitMapping" xml:space="preserve">
+    <value>ตัวเชื่อมต่อการแมปบิต SDRAM</value>
+  </data>
+  <data name="CRC" xml:space="preserve">
+    <value>ซีอาร์ซี</value>
+  </data>
+  <data name="CRCForBaseConfigurationSection" xml:space="preserve">
+    <value>CRC สำหรับส่วนการกำหนดค่าฐาน</value>
+  </data>
+  <data name="CRCForSPDBytes0To509" xml:space="preserve">
+    <value>CRC สำหรับ SPD ไบต์ 0 ~ 509</value>
+  </data>
+  <data name="DRAMDeviceType" xml:space="preserve">
+    <value>ประเภทอุปกรณ์ DRAM</value>
+  </data>
+  <data name="DRAMManufacturerID" xml:space="preserve">
+    <value>รหัสผู้ผลิต DRAM</value>
+  </data>
+  <data name="ExtendedFunctionParameterBlock" xml:space="preserve">
+    <value>บล็อกพารามิเตอร์ฟังก์ชันขยาย</value>
+  </data>
+  <data name="ExtendedModuleType" xml:space="preserve">
+    <value>ประเภทโมดูลขยาย</value>
+  </data>
+  <data name="FineTimebaseDividendDivisor" xml:space="preserve">
+    <value>Fine Timebase Dividend / ตัวหาร</value>
+  </data>
+  <data name="FineTimingOffsets" xml:space="preserve">
+    <value>การชดเชยเวลาแบบละเอียด</value>
+  </data>
+  <data name="FirstSDRAMAddressing" xml:space="preserve">
+    <value>ที่อยู่ SDRAM แรก</value>
+  </data>
+  <data name="FirstSDRAMBankGroupsAndBanksPerBankGroup" xml:space="preserve">
+    <value>กลุ่มธนาคาร SDRAM แรกและธนาคารต่อกลุ่มธนาคาร</value>
+  </data>
+  <data name="FirstSDRAMDensityAndPackage" xml:space="preserve">
+    <value>ความหนาแน่นและแพ็คเกจ SDRAM แรก</value>
+  </data>
+  <data name="FirstSDRAMIOWidth" xml:space="preserve">
+    <value>ความกว้าง SDRAM I/O แรก</value>
+  </data>
+  <data name="KeyByteHostBusCommandProtocolType" xml:space="preserve">
+    <value>ประเภทโปรโตคอลคำสั่งไบต์ / โฮสต์บัส</value>
+  </data>
+  <data name="KeyByteModuleType" xml:space="preserve">
+    <value>คีย์ไบต์ / ประเภทโมดูล</value>
+  </data>
+  <data name="MediumTimebaseDividend" xml:space="preserve">
+    <value>การจ่ายเงินปันผลฐานเวลาปานกลาง</value>
+  </data>
+  <data name="MediumTimebaseDivisor" xml:space="preserve">
+    <value>ตัวหารฐานเวลาปานกลาง</value>
+  </data>
+  <data name="ModuleManufacturerID" xml:space="preserve">
+    <value>รหัสผู้ผลิตโมดูล</value>
+  </data>
+  <data name="ModuleNominalVoltage" xml:space="preserve">
+    <value>แรงดันไฟฟ้าที่กำหนดของโมดูล</value>
+  </data>
+  <data name="ModuleThermalSensor" xml:space="preserve">
+    <value>โมดูลเซ็นเซอร์ความร้อน</value>
+  </data>
+  <data name="ModuleTypeSpecificSection" xml:space="preserve">
+    <value>ส่วนเฉพาะประเภทโมดูล</value>
+  </data>
+  <data name="NumberOfBytesInSPDDeviceAndBetaLevel" xml:space="preserve">
+    <value>จำนวนไบต์ในอุปกรณ์ SPD และระดับเบต้า</value>
+  </data>
+  <data name="NumberOfSPDBytesUsedAndSPDDeviceSize" xml:space="preserve">
+    <value>จำนวนไบต์ SPD ที่ใช้ / ขนาดอุปกรณ์ SPD</value>
+  </data>
+  <data name="NumberOfSPDBytesWrittenDeviceSizeAndCRCCoverage" xml:space="preserve">
+    <value>จำนวนไบต์ SPD ที่เขียน / ขนาดอุปกรณ์ SPD / ความครอบคลุมของ CRC</value>
+  </data>
+  <data name="OtherSDRAMOptionalFeatures" xml:space="preserve">
+    <value>คุณสมบัติเสริม SDRAM อื่น ๆ</value>
+  </data>
+  <data name="RefreshManagementAndAdaptiveRefreshManagement" xml:space="preserve">
+    <value>การจัดการการรีเฟรชและการจัดการการรีเฟรชแบบอะแดปทีฟ</value>
+  </data>
+  <data name="SDRAMActivationCountingFaultHandlingAndTemperatureSense" xml:space="preserve">
+    <value>การนับการเปิดใช้งาน SDRAM การจัดการข้อผิดพลาด และการตรวจจับอุณหภูมิ</value>
+  </data>
+  <data name="SDRAMAddressing" xml:space="preserve">
+    <value>ที่อยู่ SDRAM</value>
+  </data>
+  <data name="SDRAMBL32AndPostPackageRepair" xml:space="preserve">
+    <value>SDRAM BL32 และการซ่อมแซมหลังแพ็คเกจ</value>
+  </data>
+  <data name="SDRAMDensityAndBanks" xml:space="preserve">
+    <value>SDRAM ความหนาแน่นและธนาคาร</value>
+  </data>
+  <data name="SDRAMDeviceType" xml:space="preserve">
+    <value>ประเภทอุปกรณ์ SDRAM</value>
+  </data>
+  <data name="SDRAMDutyCycleAdjusterAndPartialArraySelfRefresh" xml:space="preserve">
+    <value>SDRAM Duty Cycle Adjuster และการรีเฟรชตัวเองแบบอาร์เรย์บางส่วน</value>
+  </data>
+  <data name="SDRAMMaximumActivateCount" xml:space="preserve">
+    <value>SDRAM ค่าจำนวนการเปิดใช้งานสูงสุด (MAC)</value>
+  </data>
+  <data name="SDRAMNominalVoltageVDD" xml:space="preserve">
+    <value>SDRAM แรงดันไฟฟ้าที่กำหนด, VDD</value>
+  </data>
+  <data name="SDRAMNominalVoltageVDDQ" xml:space="preserve">
+    <value>SDRAM แรงดันไฟฟ้าที่กำหนด, VDDQ</value>
+  </data>
+  <data name="SDRAMNominalVoltageVPP" xml:space="preserve">
+    <value>SDRAM แรงดันไฟฟ้าที่กำหนด, VPP</value>
+  </data>
+  <data name="SDRAMOptionalFeatures" xml:space="preserve">
+    <value>คุณสมบัติเสริม SDRAM</value>
+  </data>
+  <data name="SDRAMPackageType" xml:space="preserve">
+    <value>ประเภทแพ็คเกจ SDRAM</value>
+  </data>
+  <data name="SDRAMThermalAndRefreshOptions" xml:space="preserve">
+    <value>ตัวเลือกการระบายความร้อนและการรีเฟรช SDRAM</value>
+  </data>
+  <data name="SDRAMTiming" xml:space="preserve">
+    <value>SDRAM ไทม์มิ่ง</value>
+  </data>
+  <data name="SecondSDRAMAddressing" xml:space="preserve">
+    <value>ที่อยู่ SDRAM ที่สอง</value>
+  </data>
+  <data name="SecondSDRAMBankGroupsAndBanksPerBankGroup" xml:space="preserve">
+    <value>กลุ่มธนาคาร SDRAM ที่สองและธนาคารต่อกลุ่มธนาคาร</value>
+  </data>
+  <data name="SecondSDRAMDensityAndPackage" xml:space="preserve">
+    <value>ความหนาแน่นและแพ็คเกจ SDRAM ที่สอง</value>
+  </data>
+  <data name="SecondSDRAMIOWidth" xml:space="preserve">
+    <value>ความกว้าง SDRAM I/O ที่สอง</value>
+  </data>
+  <data name="SecondarySDRAMPackageType" xml:space="preserve">
+    <value>ประเภทแพ็คเกจ SDRAM รอง</value>
+  </data>
+  <data name="SecondaryTimingParameters" xml:space="preserve">
+    <value>พารามิเตอร์ไทม์มิ่งรอง</value>
+  </data>
+  <data name="SPDRevisionForBaseConfigurationParameters" xml:space="preserve">
+    <value>การแก้ไข SPD สำหรับพารามิเตอร์การกำหนดค่าพื้นฐาน</value>
+  </data>
+  <data name="SPDRevisionForStandardModuleParameters" xml:space="preserve">
+    <value>การแก้ไข SPD สำหรับพารามิเตอร์โมดูลมาตรฐาน</value>
+  </data>
+  <data name="StandardModuleParameters" xml:space="preserve">
+    <value>พารามิเตอร์โมดูลมาตรฐาน</value>
+  </data>
+  <data name="Timebases" xml:space="preserve">
+    <value>ฐานเวลา</value>
+  </data>
+  <data name="TRASminAndTRCmin" xml:space="preserve">
+    <value>tRASmin และ tRCmin</value>
+  </data>
+</root>

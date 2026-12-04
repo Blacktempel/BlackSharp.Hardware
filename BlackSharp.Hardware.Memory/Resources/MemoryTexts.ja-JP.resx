@@ -1,0 +1,186 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CategoryBase" xml:space="preserve">
+    <value>ベース</value>
+  </data>
+  <data name="CategoryConnector" xml:space="preserve">
+    <value>コネクタ</value>
+  </data>
+  <data name="CategoryExtended" xml:space="preserve">
+    <value>拡張された</value>
+  </data>
+  <data name="BaseModuleTypeSection" xml:space="preserve">
+    <value>基本モジュールタイプセクション</value>
+  </data>
+  <data name="CommonModuleParameters" xml:space="preserve">
+    <value>共通モジュールパラメータ</value>
+  </data>
+  <data name="ConnectorToSDRAMBitMapping" xml:space="preserve">
+    <value>コネクタと SDRAM のビット マッピング</value>
+  </data>
+  <data name="CRC" xml:space="preserve">
+    <value>CRC</value>
+  </data>
+  <data name="CRCForBaseConfigurationSection" xml:space="preserve">
+    <value>基本構成セクションの CRC</value>
+  </data>
+  <data name="CRCForSPDBytes0To509" xml:space="preserve">
+    <value>SPD バイト 0 ～ 509 の CRC</value>
+  </data>
+  <data name="DRAMDeviceType" xml:space="preserve">
+    <value>DRAM デバイスの種類</value>
+  </data>
+  <data name="DRAMManufacturerID" xml:space="preserve">
+    <value>DRAM メーカー ID</value>
+  </data>
+  <data name="ExtendedFunctionParameterBlock" xml:space="preserve">
+    <value>拡張機能パラメータブロック</value>
+  </data>
+  <data name="ExtendedModuleType" xml:space="preserve">
+    <value>拡張モジュールタイプ</value>
+  </data>
+  <data name="FineTimebaseDividendDivisor" xml:space="preserve">
+    <value>ファインタイムベースの配当/除数</value>
+  </data>
+  <data name="FineTimingOffsets" xml:space="preserve">
+    <value>ファインタイミングオフセット</value>
+  </data>
+  <data name="FirstSDRAMAddressing" xml:space="preserve">
+    <value>最初の SDRAM アドレス指定</value>
+  </data>
+  <data name="FirstSDRAMBankGroupsAndBanksPerBankGroup" xml:space="preserve">
+    <value>最初の SDRAM バンク グループとバンク グループごとのバンク</value>
+  </data>
+  <data name="FirstSDRAMDensityAndPackage" xml:space="preserve">
+    <value>初の SDRAM 密度とパッケージ</value>
+  </data>
+  <data name="FirstSDRAMIOWidth" xml:space="preserve">
+    <value>最初の SDRAM I/O 幅</value>
+  </data>
+  <data name="KeyByteHostBusCommandProtocolType" xml:space="preserve">
+    <value>キーバイト/ホストバスコマンドプロトコルタイプ</value>
+  </data>
+  <data name="KeyByteModuleType" xml:space="preserve">
+    <value>キーバイト/モジュールタイプ</value>
+  </data>
+  <data name="MediumTimebaseDividend" xml:space="preserve">
+    <value>中期ベース配当</value>
+  </data>
+  <data name="MediumTimebaseDivisor" xml:space="preserve">
+    <value>中タイムベース除数</value>
+  </data>
+  <data name="ModuleManufacturerID" xml:space="preserve">
+    <value>モジュールメーカーID</value>
+  </data>
+  <data name="ModuleNominalVoltage" xml:space="preserve">
+    <value>モジュールの公称電圧</value>
+  </data>
+  <data name="ModuleThermalSensor" xml:space="preserve">
+    <value>モジュール温度センサー</value>
+  </data>
+  <data name="ModuleTypeSpecificSection" xml:space="preserve">
+    <value>モジュールタイプ固有のセクション</value>
+  </data>
+  <data name="NumberOfBytesInSPDDeviceAndBetaLevel" xml:space="preserve">
+    <value>SPD デバイスのバイト数とベータ レベル</value>
+  </data>
+  <data name="NumberOfSPDBytesUsedAndSPDDeviceSize" xml:space="preserve">
+    <value>使用される SPD バイト数 / SPD デバイス サイズ</value>
+  </data>
+  <data name="NumberOfSPDBytesWrittenDeviceSizeAndCRCCoverage" xml:space="preserve">
+    <value>書き込まれた SPD バイト数 / SPD デバイス サイズ / CRC カバレッジ</value>
+  </data>
+  <data name="OtherSDRAMOptionalFeatures" xml:space="preserve">
+    <value>その他の SDRAM オプション機能</value>
+  </data>
+  <data name="RefreshManagementAndAdaptiveRefreshManagement" xml:space="preserve">
+    <value>リフレッシュ管理とアダプティブリフレッシュ管理</value>
+  </data>
+  <data name="SDRAMActivationCountingFaultHandlingAndTemperatureSense" xml:space="preserve">
+    <value>SDRAM アクティベーション カウント、障害処理、および温度検知</value>
+  </data>
+  <data name="SDRAMAddressing" xml:space="preserve">
+    <value>SDRAM アドレス指定</value>
+  </data>
+  <data name="SDRAMBL32AndPostPackageRepair" xml:space="preserve">
+    <value>SDRAM BL32 およびパッケージ後の修理</value>
+  </data>
+  <data name="SDRAMDensityAndBanks" xml:space="preserve">
+    <value>SDRAM 密度とバンク</value>
+  </data>
+  <data name="SDRAMDeviceType" xml:space="preserve">
+    <value>SDRAM デバイスの種類</value>
+  </data>
+  <data name="SDRAMDutyCycleAdjusterAndPartialArraySelfRefresh" xml:space="preserve">
+    <value>SDRAM デューティ サイクル調整機能と部分アレイ セルフ リフレッシュ</value>
+  </data>
+  <data name="SDRAMMaximumActivateCount" xml:space="preserve">
+    <value>SDRAM 最大アクティブ化カウント (MAC) 値</value>
+  </data>
+  <data name="SDRAMNominalVoltageVDD" xml:space="preserve">
+    <value>SDRAM 公称電圧、VDD</value>
+  </data>
+  <data name="SDRAMNominalVoltageVDDQ" xml:space="preserve">
+    <value>SDRAM 公称電圧、VDDQ</value>
+  </data>
+  <data name="SDRAMNominalVoltageVPP" xml:space="preserve">
+    <value>SDRAM 公称電圧、VPP</value>
+  </data>
+  <data name="SDRAMOptionalFeatures" xml:space="preserve">
+    <value>SDRAMのオプション機能</value>
+  </data>
+  <data name="SDRAMPackageType" xml:space="preserve">
+    <value>SDRAM パッケージの種類</value>
+  </data>
+  <data name="SDRAMThermalAndRefreshOptions" xml:space="preserve">
+    <value>SDRAM のサーマルおよびリフレッシュ オプション</value>
+  </data>
+  <data name="SDRAMTiming" xml:space="preserve">
+    <value>SDRAMのタイミング</value>
+  </data>
+  <data name="SecondSDRAMAddressing" xml:space="preserve">
+    <value>2 番目の SDRAM アドレス指定</value>
+  </data>
+  <data name="SecondSDRAMBankGroupsAndBanksPerBankGroup" xml:space="preserve">
+    <value>2 番目の SDRAM バンク グループとバンク グループごとのバンク</value>
+  </data>
+  <data name="SecondSDRAMDensityAndPackage" xml:space="preserve">
+    <value>2 番目の SDRAM 密度とパッケージ</value>
+  </data>
+  <data name="SecondSDRAMIOWidth" xml:space="preserve">
+    <value>2 番目の SDRAM I/O 幅</value>
+  </data>
+  <data name="SecondarySDRAMPackageType" xml:space="preserve">
+    <value>セカンダリ SDRAM パッケージのタイプ</value>
+  </data>
+  <data name="SecondaryTimingParameters" xml:space="preserve">
+    <value>二次タイミングパラメータ</value>
+  </data>
+  <data name="SPDRevisionForBaseConfigurationParameters" xml:space="preserve">
+    <value>基本構成パラメータの SPD リビジョン</value>
+  </data>
+  <data name="SPDRevisionForStandardModuleParameters" xml:space="preserve">
+    <value>標準モジュールパラメータの SPD リビジョン</value>
+  </data>
+  <data name="StandardModuleParameters" xml:space="preserve">
+    <value>標準モジュールパラメータ</value>
+  </data>
+  <data name="Timebases" xml:space="preserve">
+    <value>タイムベース</value>
+  </data>
+  <data name="TRASminAndTRCmin" xml:space="preserve">
+    <value>tRASminとtRCmin</value>
+  </data>
+</root>

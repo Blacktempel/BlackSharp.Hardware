@@ -1,0 +1,258 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CategoryAdapter" xml:space="preserve">
+    <value>Adapter</value>
+  </data>
+  <data name="CategoryAddressing" xml:space="preserve">
+    <value>Adressering</value>
+  </data>
+  <data name="CategoryConnection" xml:space="preserve">
+    <value>Anslutning</value>
+  </data>
+  <data name="CategoryWireless" xml:space="preserve">
+    <value>Trådlös</value>
+  </data>
+  <data name="AddressSingular" xml:space="preserve">
+    <value>adress</value>
+  </data>
+  <data name="AddressPlural" xml:space="preserve">
+    <value>adresser</value>
+  </data>
+  <data name="BusAddress" xml:space="preserve">
+    <value>Buss adress</value>
+  </data>
+  <data name="CurrentReceiveLinkSpeed" xml:space="preserve">
+    <value>Aktuell mottagningslänkhastighet</value>
+  </data>
+  <data name="CurrentTransmitLinkSpeed" xml:space="preserve">
+    <value>Aktuell sändningslänkhastighet</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>Beskrivning</value>
+  </data>
+  <data name="DescriptorSingular" xml:space="preserve">
+    <value>deskriptor</value>
+  </data>
+  <data name="DescriptorPlural" xml:space="preserve">
+    <value>beskrivningar</value>
+  </data>
+  <data name="DeviceID" xml:space="preserve">
+    <value>Enhets-ID</value>
+  </data>
+  <data name="DHCPEnabled" xml:space="preserve">
+    <value>DHCP aktiverad</value>
+  </data>
+  <data name="DHCPServerAddresses" xml:space="preserve">
+    <value>DHCP-serveradresser</value>
+  </data>
+  <data name="DNSAddresses" xml:space="preserve">
+    <value>DNS-adresser</value>
+  </data>
+  <data name="DNSEnabled" xml:space="preserve">
+    <value>DNS aktiverad</value>
+  </data>
+  <data name="DNSSuffix" xml:space="preserve">
+    <value>DNS-suffix</value>
+  </data>
+  <data name="Driver" xml:space="preserve">
+    <value>Förare</value>
+  </data>
+  <data name="DriverDate" xml:space="preserve">
+    <value>Förarens datum</value>
+  </data>
+  <data name="DriverVersion" xml:space="preserve">
+    <value>Drivrutinsversion</value>
+  </data>
+  <data name="DynamicDNSEnabled" xml:space="preserve">
+    <value>Dynamisk DNS aktiverad</value>
+  </data>
+  <data name="GatewayAddresses" xml:space="preserve">
+    <value>Gateway-adresser</value>
+  </data>
+  <data name="HiddenOrFilterInterface" xml:space="preserve">
+    <value>Dolt eller filtergränssnitt</value>
+  </data>
+  <data name="InterfaceID" xml:space="preserve">
+    <value>Gränssnitts-ID</value>
+  </data>
+  <data name="InterfaceType" xml:space="preserve">
+    <value>Gränssnittstyp</value>
+  </data>
+  <data name="IPAddresses" xml:space="preserve">
+    <value>IP-adresser</value>
+  </data>
+  <data name="IPv4Supported" xml:space="preserve">
+    <value>IPv4 stöds</value>
+  </data>
+  <data name="IPv6Supported" xml:space="preserve">
+    <value>IPv6 stöds</value>
+  </data>
+  <data name="MACAddresses" xml:space="preserve">
+    <value>MAC-adresser</value>
+  </data>
+  <data name="MaximumLinkSpeed" xml:space="preserve">
+    <value>Maximal länkhastighet</value>
+  </data>
+  <data name="MTU" xml:space="preserve">
+    <value>MTU</value>
+  </data>
+  <data name="MulticastSupported" xml:space="preserve">
+    <value>Multicast stöds</value>
+  </data>
+  <data name="NetworkNameSSID" xml:space="preserve">
+    <value>Nätverksnamn (SSID)</value>
+  </data>
+  <data name="OperationalStatus" xml:space="preserve">
+    <value>Driftstatus</value>
+  </data>
+  <data name="PnPDeviceID" xml:space="preserve">
+    <value>PnP-enhets-ID</value>
+  </data>
+  <data name="ReceiveBufferSize" xml:space="preserve">
+    <value>Ta emot buffertstorlek</value>
+  </data>
+  <data name="ReceiveOnly" xml:space="preserve">
+    <value>Endast ta emot</value>
+  </data>
+  <data name="SignalQuality" xml:space="preserve">
+    <value>Signalkvalitet</value>
+  </data>
+  <data name="SubsystemDeviceID" xml:space="preserve">
+    <value>Delsystems enhets-ID</value>
+  </data>
+  <data name="SubsystemVendorID" xml:space="preserve">
+    <value>Delsystems leverantörs-ID</value>
+  </data>
+  <data name="TransmitBufferSize" xml:space="preserve">
+    <value>Sändningsbuffertstorlek</value>
+  </data>
+  <data name="Unavailable" xml:space="preserve">
+    <value>Ej tillgänglig</value>
+  </data>
+  <data name="ValueSingular" xml:space="preserve">
+    <value>värde</value>
+  </data>
+  <data name="ValuePlural" xml:space="preserve">
+    <value>värden</value>
+  </data>
+  <data name="VendorID" xml:space="preserve">
+    <value>Leverantörs-ID</value>
+  </data>
+  <data name="VirtualInterface" xml:space="preserve">
+    <value>Virtuellt gränssnitt</value>
+  </data>
+  <data name="InterfaceTypeAsymmetricDSL" xml:space="preserve">
+    <value>Asymmetrisk DSL</value>
+  </data>
+  <data name="InterfaceTypeATM" xml:space="preserve">
+    <value>bankomat</value>
+  </data>
+  <data name="InterfaceTypeBasicISDN" xml:space="preserve">
+    <value>Grundläggande ISDN</value>
+  </data>
+  <data name="InterfaceTypeEthernet" xml:space="preserve">
+    <value>Ethernet</value>
+  </data>
+  <data name="InterfaceTypeEthernet3Megabit" xml:space="preserve">
+    <value>3 Mbit Ethernet</value>
+  </data>
+  <data name="InterfaceTypeFastEthernetFX" xml:space="preserve">
+    <value>Snabb Ethernet FX</value>
+  </data>
+  <data name="InterfaceTypeFastEthernetT" xml:space="preserve">
+    <value>Fast Ethernet T</value>
+  </data>
+  <data name="InterfaceTypeFDDI" xml:space="preserve">
+    <value>FDDI</value>
+  </data>
+  <data name="InterfaceTypeGenericModem" xml:space="preserve">
+    <value>Generiskt modem</value>
+  </data>
+  <data name="InterfaceTypeGigabitEthernet" xml:space="preserve">
+    <value>Gigabit Ethernet</value>
+  </data>
+  <data name="InterfaceTypeHighPerformanceSerialBus" xml:space="preserve">
+    <value>Högpresterande seriell buss</value>
+  </data>
+  <data name="InterfaceTypeIPOverATM" xml:space="preserve">
+    <value>IP över ATM</value>
+  </data>
+  <data name="InterfaceTypeISDN" xml:space="preserve">
+    <value>ISDN</value>
+  </data>
+  <data name="InterfaceTypeLoopback" xml:space="preserve">
+    <value>Loopback</value>
+  </data>
+  <data name="InterfaceTypeMultiRateSymmetricDSL" xml:space="preserve">
+    <value>Multi-Rate Symmetrisk DSL</value>
+  </data>
+  <data name="InterfaceTypePPP" xml:space="preserve">
+    <value>PPP</value>
+  </data>
+  <data name="InterfaceTypePrimaryISDN" xml:space="preserve">
+    <value>Primär ISDN</value>
+  </data>
+  <data name="InterfaceTypeRateAdaptDSL" xml:space="preserve">
+    <value>Prisanpassad DSL</value>
+  </data>
+  <data name="InterfaceTypeSLIP" xml:space="preserve">
+    <value>SLIP</value>
+  </data>
+  <data name="InterfaceTypeSymmetricDSL" xml:space="preserve">
+    <value>Symmetrisk DSL</value>
+  </data>
+  <data name="InterfaceTypeTokenRing" xml:space="preserve">
+    <value>Token Ring</value>
+  </data>
+  <data name="InterfaceTypeTunnel" xml:space="preserve">
+    <value>Tunnel</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Okänd</value>
+  </data>
+  <data name="InterfaceTypeVeryHighSpeedDSL" xml:space="preserve">
+    <value>Mycket höghastighets DSL</value>
+  </data>
+  <data name="InterfaceTypeWireless80211" xml:space="preserve">
+    <value>Trådlös 802.11</value>
+  </data>
+  <data name="InterfaceTypeWMAN" xml:space="preserve">
+    <value>WMAN</value>
+  </data>
+  <data name="InterfaceTypeWWANPP" xml:space="preserve">
+    <value>WWANPP</value>
+  </data>
+  <data name="InterfaceTypeWWANPP2" xml:space="preserve">
+    <value>WWANPP2</value>
+  </data>
+  <data name="OperationalStatusDormant" xml:space="preserve">
+    <value>Vilande</value>
+  </data>
+  <data name="OperationalStatusDown" xml:space="preserve">
+    <value>Ner</value>
+  </data>
+  <data name="OperationalStatusLowerLayerDown" xml:space="preserve">
+    <value>Nedre lager ner</value>
+  </data>
+  <data name="OperationalStatusNotPresent" xml:space="preserve">
+    <value>Inte närvarande</value>
+  </data>
+  <data name="OperationalStatusTesting" xml:space="preserve">
+    <value>Testning</value>
+  </data>
+  <data name="OperationalStatusUp" xml:space="preserve">
+    <value>Upp</value>
+  </data>
+</root>

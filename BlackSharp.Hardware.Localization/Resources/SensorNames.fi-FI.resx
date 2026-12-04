@@ -1,0 +1,1422 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActiveProfile" xml:space="preserve">
+    <value>Aktiivinen profiili</value>
+  </data>
+  <data name="AirVolume" xml:space="preserve">
+    <value>Ilman määrä</value>
+  </data>
+  <data name="AlarmBuffer1" xml:space="preserve">
+    <value>Hälytyspuskuri 1</value>
+  </data>
+  <data name="AlarmBuffer2" xml:space="preserve">
+    <value>Hälytyspuskuri 2</value>
+  </data>
+  <data name="AlarmLevel" xml:space="preserve">
+    <value>Hälytystaso</value>
+  </data>
+  <data name="AlarmState1" xml:space="preserve">
+    <value>Hälytystila 1</value>
+  </data>
+  <data name="AlarmState2" xml:space="preserve">
+    <value>Hälytystila 2</value>
+  </data>
+  <data name="AlarmTimer" xml:space="preserve">
+    <value>Hälytysajastin</value>
+  </data>
+  <data name="AmbientTemperature" xml:space="preserve">
+    <value>Ympäristön lämpötila</value>
+  </data>
+  <data name="AtxPowerTotal" xml:space="preserve">
+    <value>ATX teho yhteensä</value>
+  </data>
+  <data name="AverageActiveCores" xml:space="preserve">
+    <value>Keskimääräiset aktiiviset ytimet</value>
+  </data>
+  <data name="AverageEffectiveClock" xml:space="preserve">
+    <value>Keskimääräinen tehokas kello</value>
+  </data>
+  <data name="AverageInputVoltage" xml:space="preserve">
+    <value>Keskimääräinen tulojännite</value>
+  </data>
+  <data name="AveragePinVoltage" xml:space="preserve">
+    <value>Keskimääräinen nastajännite</value>
+  </data>
+  <data name="BalanceCurrentLimit" xml:space="preserve">
+    <value>Tasapainon nykyinen raja</value>
+  </data>
+  <data name="BalancePowerLimit" xml:space="preserve">
+    <value>Tasapainon tehoraja</value>
+  </data>
+  <data name="BatteryTemperature" xml:space="preserve">
+    <value>Akun lämpötila</value>
+  </data>
+  <data name="BusClock" xml:space="preserve">
+    <value>Bussi Kello</value>
+  </data>
+  <data name="Channel" xml:space="preserve">
+    <value>kanava</value>
+  </data>
+  <data name="ChargeCurrent" xml:space="preserve">
+    <value>Latausvirta</value>
+  </data>
+  <data name="ChargeDischargeCurrent" xml:space="preserve">
+    <value>Lataus/purkausvirta</value>
+  </data>
+  <data name="ChargeDischargeRate" xml:space="preserve">
+    <value>Lataus/purkausnopeus</value>
+  </data>
+  <data name="ChargeLevel" xml:space="preserve">
+    <value>Lataustaso</value>
+  </data>
+  <data name="ChargeLevelEstimated" xml:space="preserve">
+    <value>Varaustaso (arvio)</value>
+  </data>
+  <data name="ChargeRate" xml:space="preserve">
+    <value>Maksuprosentti</value>
+  </data>
+  <data name="DischargeCurrent" xml:space="preserve">
+    <value>Purkausvirta</value>
+  </data>
+  <data name="DischargeRate" xml:space="preserve">
+    <value>Purkausnopeus</value>
+  </data>
+  <data name="ChipTemperature" xml:space="preserve">
+    <value>Sirun lämpötila</value>
+  </data>
+  <data name="Clock" xml:space="preserve">
+    <value>Kello</value>
+  </data>
+  <data name="Conductivity" xml:space="preserve">
+    <value>Johtavuus</value>
+  </data>
+  <data name="ConfigurationVersion" xml:space="preserve">
+    <value>Asetusversio</value>
+  </data>
+  <data name="ConnectorInputTemperature" xml:space="preserve">
+    <value>Liittimen tulolämpötila</value>
+  </data>
+  <data name="ConnectorOutputTemperature" xml:space="preserve">
+    <value>Liittimen lähtölämpötila</value>
+  </data>
+  <data name="ControlMode" xml:space="preserve">
+    <value>Ohjaustila</value>
+  </data>
+  <data name="Core" xml:space="preserve">
+    <value>Core</value>
+  </data>
+  <data name="CoreC3ResidencyNumber" xml:space="preserve">
+    <value>Core {0} C3 -residenssi</value>
+  </data>
+  <data name="CoreC6ResidencyNumber" xml:space="preserve">
+    <value>Core {0} C6 -residenssi</value>
+  </data>
+  <data name="CoreC7ResidencyNumber" xml:space="preserve">
+    <value>Core {0} C7 -residenssi</value>
+  </data>
+  <data name="CoreClockNumber" xml:space="preserve">
+    <value>Ydinkello {0}</value>
+  </data>
+  <data name="CoreCriticalTemperatureNumber" xml:space="preserve">
+    <value>Ytimen {0} kriittinen lämpötila</value>
+  </data>
+  <data name="CoreDistanceToTjMaxNumber" xml:space="preserve">
+    <value>Ydin {0} Etäisyys TjMAXiin</value>
+  </data>
+  <data name="CoreEffectiveClockNumber" xml:space="preserve">
+    <value>Ydin {0} Tehokas kello</value>
+  </data>
+  <data name="CoreEnergyNumber" xml:space="preserve">
+    <value>Ydinenergia {0}</value>
+  </data>
+  <data name="CoreMax" xml:space="preserve">
+    <value>Core Max</value>
+  </data>
+  <data name="CoreNumber" xml:space="preserve">
+    <value>Ydin {0}</value>
+  </data>
+  <data name="CorePowerLimitExceededNumber" xml:space="preserve">
+    <value>Ytimen {0} tehoraja ylitetty</value>
+  </data>
+  <data name="CorePowerNumber" xml:space="preserve">
+    <value>Ydin {0} Teho</value>
+  </data>
+  <data name="CoreRatioNumber" xml:space="preserve">
+    <value>Ytimen {0}-suhde</value>
+  </data>
+  <data name="CoreThermalThrottlingNumber" xml:space="preserve">
+    <value>Ytimen {0} lämpökuristin</value>
+  </data>
+  <data name="CoreUsageNumber" xml:space="preserve">
+    <value>Ydin {0} käyttö</value>
+  </data>
+  <data name="CoreVoltageNumber" xml:space="preserve">
+    <value>Ydin {0} Jännite</value>
+  </data>
+  <data name="Counter" xml:space="preserve">
+    <value>Laskuri</value>
+  </data>
+  <data name="CpuCcd" xml:space="preserve">
+    <value>CPU CCD</value>
+  </data>
+  <data name="CpuCcdTdieNumber" xml:space="preserve">
+    <value>CPU CCD{0} (Tdie)</value>
+  </data>
+  <data name="CpuCoresEnergy" xml:space="preserve">
+    <value>Prosessoriytimien energia</value>
+  </data>
+  <data name="CpuCoresPower" xml:space="preserve">
+    <value>Prosessoriytimien teho</value>
+  </data>
+  <data name="CpuDpcUsage" xml:space="preserve">
+    <value>CPU DPC:n käyttö</value>
+  </data>
+  <data name="CpuGraphicsEnergy" xml:space="preserve">
+    <value>CPU Graphics Energy</value>
+  </data>
+  <data name="CpuInterruptUsage" xml:space="preserve">
+    <value>CPU-keskeytyksen käyttö</value>
+  </data>
+  <data name="CpuKernelUsage" xml:space="preserve">
+    <value>CPU-ytimen käyttö</value>
+  </data>
+  <data name="CpuPackage" xml:space="preserve">
+    <value>CPU-paketti</value>
+  </data>
+  <data name="CpuPackageDistanceToTemperatureTarget" xml:space="preserve">
+    <value>CPU-paketin etäisyys lämpötilatavoitteeseen</value>
+  </data>
+  <data name="CpuPackageEnergy" xml:space="preserve">
+    <value>Prosessoripaketin energia</value>
+  </data>
+  <data name="CpuPackagePower" xml:space="preserve">
+    <value>CPU-paketin teho</value>
+  </data>
+  <data name="CpuPackagePowerLimit1" xml:space="preserve">
+    <value>CPU-paketin tehoraja 1</value>
+  </data>
+  <data name="CpuPackagePowerLimit2" xml:space="preserve">
+    <value>CPU-paketin tehoraja 2</value>
+  </data>
+  <data name="CpuPower" xml:space="preserve">
+    <value>CPU teho</value>
+  </data>
+  <data name="CpuTctl" xml:space="preserve">
+    <value>CPU (Tctl)</value>
+  </data>
+  <data name="CpuTctlTdie" xml:space="preserve">
+    <value>CPU (Tctl/Tdie)</value>
+  </data>
+  <data name="CpuTdie" xml:space="preserve">
+    <value>CPU (Tdie)</value>
+  </data>
+  <data name="CpuUserUsage" xml:space="preserve">
+    <value>CPU-käyttäjän käyttö</value>
+  </data>
+  <data name="CriticalTemperature" xml:space="preserve">
+    <value>Kriittinen lämpötila</value>
+  </data>
+  <data name="Current" xml:space="preserve">
+    <value>Nykyinen</value>
+  </data>
+  <data name="CurrentDeviation" xml:space="preserve">
+    <value>Nykyinen poikkeama</value>
+  </data>
+  <data name="DataDownloaded" xml:space="preserve">
+    <value>Ladatut tiedot</value>
+  </data>
+  <data name="DataUploaded" xml:space="preserve">
+    <value>Lähetetyt tiedot</value>
+  </data>
+  <data name="DedicatedMemoryUsed" xml:space="preserve">
+    <value>Dedikoitu muisti käytetty</value>
+  </data>
+  <data name="DegradationLevel" xml:space="preserve">
+    <value>Hajoamistaso</value>
+  </data>
+  <data name="DesignedCapacity" xml:space="preserve">
+    <value>Suunniteltu kapasiteetti</value>
+  </data>
+  <data name="Dimm" xml:space="preserve">
+    <value>DIMM</value>
+  </data>
+  <data name="DimmNumber" xml:space="preserve">
+    <value>DIMM #{0}</value>
+  </data>
+  <data name="DownloadSpeed" xml:space="preserve">
+    <value>Latausnopeus</value>
+  </data>
+  <data name="DownloadUtilization" xml:space="preserve">
+    <value>Latauksen käyttöaste</value>
+  </data>
+  <data name="Efficiency" xml:space="preserve">
+    <value>Tehokkuus</value>
+  </data>
+  <data name="Energy" xml:space="preserve">
+    <value>Energiaa</value>
+  </data>
+  <data name="EpsPowerTotal" xml:space="preserve">
+    <value>EPS teho yhteensä</value>
+  </data>
+  <data name="EstimatedInputPower" xml:space="preserve">
+    <value>Arvioitu syöttöteho</value>
+  </data>
+  <data name="Ext1" xml:space="preserve">
+    <value>Ext1</value>
+  </data>
+  <data name="Ext2" xml:space="preserve">
+    <value>Ext2</value>
+  </data>
+  <data name="ExternalTemperature" xml:space="preserve">
+    <value>Ulkoinen lämpötila</value>
+  </data>
+  <data name="ExternalTemperatureAlarm" xml:space="preserve">
+    <value>Ulkoinen lämpötilahälytys</value>
+  </data>
+  <data name="Fan" xml:space="preserve">
+    <value>Tuuletin</value>
+  </data>
+  <data name="FanDuty" xml:space="preserve">
+    <value>Fanivelvollisuus</value>
+  </data>
+  <data name="Fans" xml:space="preserve">
+    <value>Fanit</value>
+  </data>
+  <data name="FlowAlarm" xml:space="preserve">
+    <value>Virtaushälytys</value>
+  </data>
+  <data name="FreeSpace" xml:space="preserve">
+    <value>Vapaa tila</value>
+  </data>
+  <data name="FullyChargedCapacity" xml:space="preserve">
+    <value>Täysin ladattu kapasiteetti</value>
+  </data>
+  <data name="GearMode" xml:space="preserve">
+    <value>Vaihteistotila</value>
+  </data>
+  <data name="Gpu12VHPWRConnectorTotalPower" xml:space="preserve">
+    <value>GPU 12VHPWR -liitin Kokonaisteho</value>
+  </data>
+  <data name="Gpu12VHPWRPinCurrentNumber" xml:space="preserve">
+    <value>GPU 12VHPWR Pin {0} Nykyinen</value>
+  </data>
+  <data name="Gpu12VHPWRPinPowerNumber" xml:space="preserve">
+    <value>GPU 12VHPWR Pin {0} Teho</value>
+  </data>
+  <data name="Gpu12VHPWRPinVoltageNumber" xml:space="preserve">
+    <value>GPU 12VHPWR Pin {0} Jännite</value>
+  </data>
+  <data name="Gpu3DLoad" xml:space="preserve">
+    <value>GPU 3D -lataus</value>
+  </data>
+  <data name="GpuBoard" xml:space="preserve">
+    <value>GPU-levy</value>
+  </data>
+  <data name="GpuBoardInputCurrent" xml:space="preserve">
+    <value>GPU-kortin tulovirta</value>
+  </data>
+  <data name="GpuBoardPowerNumber" xml:space="preserve">
+    <value>GPU-kortin teho {0}</value>
+  </data>
+  <data name="GpuComputeLoad" xml:space="preserve">
+    <value>GPU:n laskentakuorma</value>
+  </data>
+  <data name="GpuCoolerCoolant" xml:space="preserve">
+    <value>GPU-jäähdyttimen jäähdytysneste</value>
+  </data>
+  <data name="GpuCopyLoad" xml:space="preserve">
+    <value>GPU:n kopiointilataus</value>
+  </data>
+  <data name="GpuCore" xml:space="preserve">
+    <value>GPU ydin</value>
+  </data>
+  <data name="GpuCoreLoad" xml:space="preserve">
+    <value>GPU:n ytimen kuormitus</value>
+  </data>
+  <data name="GpuCoreVID" xml:space="preserve">
+    <value>GPU-ytimen VID</value>
+  </data>
+  <data name="GpuDispIOTemperature" xml:space="preserve">
+    <value>GPU TS0 (DispIO)</value>
+  </data>
+  <data name="GpuFan" xml:space="preserve">
+    <value>GPU tuuletin</value>
+  </data>
+  <data name="GpuFanDuty" xml:space="preserve">
+    <value>GPU Fan Duty</value>
+  </data>
+  <data name="GpuFanDutyNumber" xml:space="preserve">
+    <value>GPU-tuuletin {0} Tehtävä</value>
+  </data>
+  <data name="GpuFanNumber" xml:space="preserve">
+    <value>GPU-tuuletin {0}</value>
+  </data>
+  <data name="GpuGTUsage" xml:space="preserve">
+    <value>GPU:n GT-käyttöaste</value>
+  </data>
+  <data name="GpuHotSpot" xml:space="preserve">
+    <value>GPU Hot Spot</value>
+  </data>
+  <data name="GpuHotSpotSensorNumber" xml:space="preserve">
+    <value>GPU Hot Spot -sensori {0}</value>
+  </data>
+  <data name="GpuLiquid" xml:space="preserve">
+    <value>GPU neste</value>
+  </data>
+  <data name="GpuMediaEngineLoad" xml:space="preserve">
+    <value>Grafiikkasuorittimen mediayksikkö</value>
+  </data>
+  <data name="GpuMemory" xml:space="preserve">
+    <value>GPU-muisti</value>
+  </data>
+  <data name="GpuMemoryJunction" xml:space="preserve">
+    <value>GPU-muistin liitoslämpötila</value>
+  </data>
+  <data name="GpuMemoryBandwidth" xml:space="preserve">
+    <value>GPU-muistin kaistanleveys</value>
+  </data>
+  <data name="GpuMemoryLoad" xml:space="preserve">
+    <value>GPU-muistin kuormitus</value>
+  </data>
+  <data name="GpuMemoryRead" xml:space="preserve">
+    <value>GPU-muistin luku</value>
+  </data>
+  <data name="GpuMemoryWrite" xml:space="preserve">
+    <value>GPU-muistin kirjoitus</value>
+  </data>
+  <data name="GpuMemoryChipBackTemperature" xml:space="preserve">
+    <value>GPU-muistin {0} lämpötila (taustapuoli)</value>
+  </data>
+  <data name="GpuMemoryChipTemperature" xml:space="preserve">
+    <value>GPU-muistin {0} lämpötila</value>
+  </data>
+  <data name="GpuMemoryTemperatureNumber" xml:space="preserve">
+    <value>GPU-muistin lämpötila {0}</value>
+  </data>
+  <data name="GpuMeasuredCoreClock" xml:space="preserve">
+    <value>GPU-kello (mitattu)</value>
+  </data>
+  <data name="GpuMeasuredCrossbarClock" xml:space="preserve">
+    <value>GPU Crossbar -kello (mitattu)</value>
+  </data>
+  <data name="GpuMeasuredMemoryClock" xml:space="preserve">
+    <value>GPU-muistikello (mitattu)</value>
+  </data>
+  <data name="GpuMsvddCurrent" xml:space="preserve">
+    <value>GPU:n MSVDD-virta</value>
+  </data>
+  <data name="GpuNvvddCurrent" xml:space="preserve">
+    <value>GPU:n NVVDD-virta</value>
+  </data>
+  <data name="GpuPackage" xml:space="preserve">
+    <value>GPU-paketti</value>
+  </data>
+  <data name="GpuPlx" xml:space="preserve">
+    <value>GPU PLX</value>
+  </data>
+  <data name="GpuPowerLimit" xml:space="preserve">
+    <value>GPU:n tehoraja (aktiivinen)</value>
+  </data>
+  <data name="GpuPowerLimitDefault" xml:space="preserve">
+    <value>GPU:n tehoraja (oletus)</value>
+  </data>
+  <data name="GpuPowerLimitMaximum" xml:space="preserve">
+    <value>GPU:n tehoraja (suurin asetettavissa oleva)</value>
+  </data>
+  <data name="GpuPowerPolicyNumber" xml:space="preserve">
+    <value>GPU:n tehopolitiikka {0}</value>
+  </data>
+  <data name="GpuPowerRailBoard" xml:space="preserve">
+    <value>Piirilevy {0}</value>
+  </data>
+  <data name="GpuPowerRailChannel" xml:space="preserve">
+    <value>{0} (kanava {1})</value>
+  </data>
+  <data name="GpuPowerRailConnector" xml:space="preserve">
+    <value>{0}-nastainen liitin #{1}</value>
+  </data>
+  <data name="GpuPowerRailCore" xml:space="preserve">
+    <value>Ydin ({0})</value>
+  </data>
+  <data name="GpuPowerRailEstimated" xml:space="preserve">
+    <value>{0} (arvio)</value>
+  </data>
+  <data name="GpuPowerRailHighVoltage" xml:space="preserve">
+    <value>Korkea jännite {0}</value>
+  </data>
+  <data name="GpuPowerRailInput" xml:space="preserve">
+    <value>GPU {0}, tulo: {1}</value>
+  </data>
+  <data name="GpuPowerRailMemory" xml:space="preserve">
+    <value>Muisti ({0})</value>
+  </data>
+  <data name="GpuPowerRailMiscellaneous" xml:space="preserve">
+    <value>Muut {0}</value>
+  </data>
+  <data name="GpuPowerRailOutput" xml:space="preserve">
+    <value>GPU {0}, lähtö: {1}</value>
+  </data>
+  <data name="GpuPowerRailQuantity" xml:space="preserve">
+    <value>GPU {0}: {1}</value>
+  </data>
+  <data name="GpuPowerRailSum" xml:space="preserve">
+    <value>{0} (summa)</value>
+  </data>
+  <data name="GpuPowerRailTotal" xml:space="preserve">
+    <value>Yhteensä</value>
+  </data>
+  <data name="GpuPowerRailUnknown" xml:space="preserve">
+    <value>GPU:n syöttölinja {0}, kanava {1}: {2}</value>
+  </data>
+  <data name="GpuPowerTotal" xml:space="preserve">
+    <value>GPU:n kokonaisteho</value>
+  </data>
+  <data name="GpuPsu" xml:space="preserve">
+    <value>GPU PSU</value>
+  </data>
+  <data name="GpuPsuFanFault" xml:space="preserve">
+    <value>GPU PSU tuulettimen vika</value>
+  </data>
+  <data name="GpuPsuVoltageStatus" xml:space="preserve">
+    <value>GPU-virtalähteen jännitteen tila</value>
+  </data>
+  <data name="GpuRepairStatus" xml:space="preserve">
+    <value>GPU:n korjaustila</value>
+  </data>
+  <data name="GpuResetReasons" xml:space="preserve">
+    <value>GPU-nollauksen syyt</value>
+  </data>
+  <data name="GpuShader" xml:space="preserve">
+    <value>GPU Shader</value>
+  </data>
+  <data name="GpuSoc" xml:space="preserve">
+    <value>GPU SoC</value>
+  </data>
+  <data name="GpuSocVrm" xml:space="preserve">
+    <value>GPU SoC VRM</value>
+  </data>
+  <data name="GpuThermalDiode" xml:space="preserve">
+    <value>GPU:n lämpödiodi</value>
+  </data>
+  <data name="GpuThermalLimit" xml:space="preserve">
+    <value>Grafiikkasuorittimen lämpötilaraja</value>
+  </data>
+  <data name="GpuVideo" xml:space="preserve">
+    <value>GPU video</value>
+  </data>
+  <data name="GpuVramVrm" xml:space="preserve">
+    <value>GPU VRAM VRM</value>
+  </data>
+  <data name="GpuVrm" xml:space="preserve">
+    <value>GPU VRM</value>
+  </data>
+  <data name="GridNoise" xml:space="preserve">
+    <value>GRID Melu</value>
+  </data>
+  <data name="GtCoresPower" xml:space="preserve">
+    <value>GT Cores Power</value>
+  </data>
+  <data name="HotspotTemperature" xml:space="preserve">
+    <value>Hotspotin lämpötila</value>
+  </data>
+  <data name="InfinityFabricClock" xml:space="preserve">
+    <value>Infinity Fabric Clock (FCLK)</value>
+  </data>
+  <data name="IaCoresPower" xml:space="preserve">
+    <value>IA Cores Power</value>
+  </data>
+  <data name="InletTemperature" xml:space="preserve">
+    <value>Tulolämpötila</value>
+  </data>
+  <data name="InputCurrent" xml:space="preserve">
+    <value>Tulovirta</value>
+  </data>
+  <data name="InputPower" xml:space="preserve">
+    <value>Tuloteho</value>
+  </data>
+  <data name="InputVoltage" xml:space="preserve">
+    <value>Tulojännite</value>
+  </data>
+  <data name="InternalSupplyVoltage" xml:space="preserve">
+    <value>Sisäinen syöttöjännite</value>
+  </data>
+  <data name="L3Cache" xml:space="preserve">
+    <value>L3 välimuisti</value>
+  </data>
+  <data name="L3CachePowerNumber" xml:space="preserve">
+    <value>L3-välimuisti {0} Virta</value>
+  </data>
+  <data name="LeakageIndicator" xml:space="preserve">
+    <value>Vuotoilmaisin</value>
+  </data>
+  <data name="Liquid" xml:space="preserve">
+    <value>Nestemäinen</value>
+  </data>
+  <data name="LiquidTemperature" xml:space="preserve">
+    <value>Nesteen lämpötila</value>
+  </data>
+  <data name="Load" xml:space="preserve">
+    <value>Lataa</value>
+  </data>
+  <data name="MaximumHotspotTemperature" xml:space="preserve">
+    <value>Hotspotin enimmäislämpötila</value>
+  </data>
+  <data name="MaximumLinkSpeed" xml:space="preserve">
+    <value>Linkin maksiminopeus</value>
+  </data>
+  <data name="MaximumTotalCurrent" xml:space="preserve">
+    <value>Suurin kokonaisvirta</value>
+  </data>
+  <data name="MaximumTotalPower" xml:space="preserve">
+    <value>Suurin kokonaisteho</value>
+  </data>
+  <data name="MemoryClock" xml:space="preserve">
+    <value>Nykyinen järjestelmän muistikello (MCLK)</value>
+  </data>
+  <data name="MemoryController" xml:space="preserve">
+    <value>Muistin ohjain</value>
+  </data>
+  <data name="MemoryControllerClock" xml:space="preserve">
+    <value>Muistiohjainkello (UCLK)</value>
+  </data>
+  <data name="MemoryControllerRatio" xml:space="preserve">
+    <value>UCLK-suhde</value>
+  </data>
+  <data name="MemoryControllerReferenceClock" xml:space="preserve">
+    <value>Muistiohjaimen viitekello</value>
+  </data>
+  <data name="MemoryEffectiveClock" xml:space="preserve">
+    <value>Nykyinen järjestelmämuistin tehollinen kello</value>
+  </data>
+  <data name="MemoryEnergy" xml:space="preserve">
+    <value>Muistin energia</value>
+  </data>
+  <data name="MemoryRatio" xml:space="preserve">
+    <value>MCLK-suhde</value>
+  </data>
+  <data name="MemoryReferenceClock" xml:space="preserve">
+    <value>Nykyinen järjestelmämuistin viitekello</value>
+  </data>
+  <data name="NetworkUtilization" xml:space="preserve">
+    <value>Verkon käyttö</value>
+  </data>
+  <data name="NominalClock" xml:space="preserve">
+    <value>Nimellinen kello</value>
+  </data>
+  <data name="OutputPower" xml:space="preserve">
+    <value>Lähtöteho</value>
+  </data>
+  <data name="OutputQueueLength" xml:space="preserve">
+    <value>Lähtöjonon pituus</value>
+  </data>
+  <data name="PackageRingCriticalTemperature" xml:space="preserve">
+    <value>Pakkauksen/renkaan kriittinen lämpötila</value>
+  </data>
+  <data name="PackageRingPowerLimitExceeded" xml:space="preserve">
+    <value>Paketin/renkaan tehoraja ylitetty</value>
+  </data>
+  <data name="PackageRingThermalThrottling" xml:space="preserve">
+    <value>Paketin/renkaan lämpökuristus</value>
+  </data>
+  <data name="PacketsReceived" xml:space="preserve">
+    <value>Paketit vastaanotettu</value>
+  </data>
+  <data name="PacketsSent" xml:space="preserve">
+    <value>Paketit lähetetty</value>
+  </data>
+  <data name="Pcb1Temperature" xml:space="preserve">
+    <value>PCB 1 lämpötila</value>
+  </data>
+  <data name="Pcb2Temperature" xml:space="preserve">
+    <value>PCB 2 lämpötila</value>
+  </data>
+  <data name="PcbHotspotTemperature" xml:space="preserve">
+    <value>PCB Hotspot -lämpötila</value>
+  </data>
+  <data name="PcieConnectorPowerTotal" xml:space="preserve">
+    <value>PCIe-liittimen teho yhteensä</value>
+  </data>
+  <data name="PcieLinkBandwidth" xml:space="preserve">
+    <value>PCIe-linkin kaistanleveys</value>
+  </data>
+  <data name="PcieLinkStatus" xml:space="preserve">
+    <value>PCIe-linkin tila</value>
+  </data>
+  <data name="PcieLinkWidth" xml:space="preserve">
+    <value>PCIe-linkin leveys</value>
+  </data>
+  <data name="PcieRx" xml:space="preserve">
+    <value>PCIe RX</value>
+  </data>
+  <data name="PcieSlotPowerTotal" xml:space="preserve">
+    <value>PCIe-paikan teho yhteensä</value>
+  </data>
+  <data name="PcieTx" xml:space="preserve">
+    <value>PCIe TX</value>
+  </data>
+  <data name="PhysicalFree" xml:space="preserve">
+    <value>Fyysinen muisti ilmainen</value>
+  </data>
+  <data name="PhysicalLoad" xml:space="preserve">
+    <value>Fyysinen muistin kuormitus</value>
+  </data>
+  <data name="PhysicalTotal" xml:space="preserve">
+    <value>Fyysinen muisti yhteensä</value>
+  </data>
+  <data name="PhysicalUsed" xml:space="preserve">
+    <value>Fyysinen muisti käytetty</value>
+  </data>
+  <data name="Pin" xml:space="preserve">
+    <value>Pin</value>
+  </data>
+  <data name="PlatformEnergy" xml:space="preserve">
+    <value>Alustan energia</value>
+  </data>
+  <data name="PositiveVoltage12" xml:space="preserve">
+    <value>+12V</value>
+  </data>
+  <data name="PositiveVoltage3Point3" xml:space="preserve">
+    <value>+3,3V</value>
+  </data>
+  <data name="PositiveVoltage5" xml:space="preserve">
+    <value>+5V</value>
+  </data>
+  <data name="Power" xml:space="preserve">
+    <value>Tehoa</value>
+  </data>
+  <data name="PowerCapability" xml:space="preserve">
+    <value>Tehokyky</value>
+  </data>
+  <data name="PowerLimitExceeded" xml:space="preserve">
+    <value>Tehoraja ylitetty</value>
+  </data>
+  <data name="Pressure" xml:space="preserve">
+    <value>Paine</value>
+  </data>
+  <data name="PressureLeakRate1" xml:space="preserve">
+    <value>Paineen vuotonopeus 1</value>
+  </data>
+  <data name="PressureLeakRate2" xml:space="preserve">
+    <value>Paineen vuotonopeus 2</value>
+  </data>
+  <data name="Pump" xml:space="preserve">
+    <value>Pumppu</value>
+  </data>
+  <data name="PumpFrequency" xml:space="preserve">
+    <value>Pumpun taajuus</value>
+  </data>
+  <data name="PumpMaxFrequency" xml:space="preserve">
+    <value>Pumpun maksimitaajuus</value>
+  </data>
+  <data name="PumpPressure" xml:space="preserve">
+    <value>Pumpun paine</value>
+  </data>
+  <data name="ReceiveDiscards" xml:space="preserve">
+    <value>Vastaanota hylkäyksiä</value>
+  </data>
+  <data name="ReceiveErrors" xml:space="preserve">
+    <value>Vastaanota virheet</value>
+  </data>
+  <data name="ReceiveLinkSpeed" xml:space="preserve">
+    <value>Vastaanota linkin nopeus</value>
+  </data>
+  <data name="RemainingCapacity" xml:space="preserve">
+    <value>Jäljellä oleva kapasiteetti</value>
+  </data>
+  <data name="RemainingLife" xml:space="preserve">
+    <value>Jäljellä oleva elämä</value>
+  </data>
+  <data name="RemainingTimeEstimated" xml:space="preserve">
+    <value>Jäljellä oleva aika (arvioitu)</value>
+  </data>
+  <data name="Runtime" xml:space="preserve">
+    <value>Suoritusaika</value>
+  </data>
+  <data name="SensorMode" xml:space="preserve">
+    <value>Anturitila</value>
+  </data>
+  <data name="SettingsChanged" xml:space="preserve">
+    <value>Asetukset muutettu</value>
+  </data>
+  <data name="SharedMemoryUsed" xml:space="preserve">
+    <value>Jaettu muisti käytetty</value>
+  </data>
+  <data name="SupplyVoltage" xml:space="preserve">
+    <value>Syöttöjännite</value>
+  </data>
+  <data name="StorageDevice" xml:space="preserve">
+    <value>Tallennuslaite</value>
+  </data>
+  <data name="SystemPowerTotal" xml:space="preserve">
+    <value>Järjestelmän kokonaisteho</value>
+  </data>
+  <data name="Temperature" xml:space="preserve">
+    <value>Lämpötila</value>
+  </data>
+  <data name="TemperatureIn" xml:space="preserve">
+    <value>Lämpötila sisään</value>
+  </data>
+  <data name="TemperatureOut" xml:space="preserve">
+    <value>Lämpötila ulos</value>
+  </data>
+  <data name="TemperatureSensor1" xml:space="preserve">
+    <value>Lämpötila-anturi 1</value>
+  </data>
+  <data name="TemperatureSensor2" xml:space="preserve">
+    <value>Lämpötila-anturi 2</value>
+  </data>
+  <data name="ThermalThrottling" xml:space="preserve">
+    <value>Terminen kuristus</value>
+  </data>
+  <data name="ThreadDpcUsageNumber" xml:space="preserve">
+    <value>Säike {0} DPC:n käyttö</value>
+  </data>
+  <data name="ThreadInterruptUsageNumber" xml:space="preserve">
+    <value>Säie {0} Keskeytä käyttö</value>
+  </data>
+  <data name="ThreadKernelUsageNumber" xml:space="preserve">
+    <value>Säie {0} Ytimen käyttö</value>
+  </data>
+  <data name="ThreadUsageNumber" xml:space="preserve">
+    <value>Säie {0} Käyttö</value>
+  </data>
+  <data name="ThreadUserUsageNumber" xml:space="preserve">
+    <value>Säie {0} Käyttäjän käyttö</value>
+  </data>
+  <data name="TotalCpuUsage" xml:space="preserve">
+    <value>Prosessorin kokonaiskäyttö</value>
+  </data>
+  <data name="TotalCurrent" xml:space="preserve">
+    <value>Kokonaisvirta</value>
+  </data>
+  <data name="TotalDramPower" xml:space="preserve">
+    <value>DRAM-teho yhteensä</value>
+  </data>
+  <data name="TotalHostReads" xml:space="preserve">
+    <value>Isäntälukemat yhteensä</value>
+  </data>
+  <data name="TotalHostWrites" xml:space="preserve">
+    <value>Isäntäkirjoituksia yhteensä</value>
+  </data>
+  <data name="TotalPower" xml:space="preserve">
+    <value>Kokonaisteho</value>
+  </data>
+  <data name="TotalPowerLoss" xml:space="preserve">
+    <value>Täydellinen tehon menetys</value>
+  </data>
+  <data name="TotalSystemPower" xml:space="preserve">
+    <value>Järjestelmän kokonaisteho</value>
+  </data>
+  <data name="TotalVolume" xml:space="preserve">
+    <value>Kokonaismäärä</value>
+  </data>
+  <data name="TransmitDiscards" xml:space="preserve">
+    <value>Siirrä poisheitot</value>
+  </data>
+  <data name="TransmitErrors" xml:space="preserve">
+    <value>Lähetysvirheet</value>
+  </data>
+  <data name="TransmitLinkSpeed" xml:space="preserve">
+    <value>Lähetyslinkin nopeus</value>
+  </data>
+  <data name="UncoreClock" xml:space="preserve">
+    <value>Uncore kello</value>
+  </data>
+  <data name="UnknownProtocolPackets" xml:space="preserve">
+    <value>Tuntemattomat protokollapaketit</value>
+  </data>
+  <data name="UploadSpeed" xml:space="preserve">
+    <value>Lähetysnopeus</value>
+  </data>
+  <data name="UploadUtilization" xml:space="preserve">
+    <value>Lähetyksen käyttöaste</value>
+  </data>
+  <data name="VideoDecodeLoad" xml:space="preserve">
+    <value>Videon dekoodauslataus</value>
+  </data>
+  <data name="VideoEncodeLoad" xml:space="preserve">
+    <value>Videon koodauslataus</value>
+  </data>
+  <data name="VirtualFree" xml:space="preserve">
+    <value>Ilmainen virtuaalinen muisti</value>
+  </data>
+  <data name="VirtualLoad" xml:space="preserve">
+    <value>Virtuaalimuistin lataus</value>
+  </data>
+  <data name="VirtualTotal" xml:space="preserve">
+    <value>Virtuaalimuisti yhteensä</value>
+  </data>
+  <data name="VirtualUsed" xml:space="preserve">
+    <value>Virtuaalimuisti käytetty</value>
+  </data>
+  <data name="Voltage" xml:space="preserve">
+    <value>Jännite</value>
+  </data>
+  <data name="Voltage12Current" xml:space="preserve">
+    <value>12V virta</value>
+  </data>
+  <data name="Voltage12Power" xml:space="preserve">
+    <value>12V teho</value>
+  </data>
+  <data name="Voltage3Point3Current" xml:space="preserve">
+    <value>3,3V virta</value>
+  </data>
+  <data name="Voltage3Point3Power" xml:space="preserve">
+    <value>3,3V virtalähde</value>
+  </data>
+  <data name="Voltage5Current" xml:space="preserve">
+    <value>5V virta</value>
+  </data>
+  <data name="Voltage5Power" xml:space="preserve">
+    <value>5V teho</value>
+  </data>
+  <data name="VolumeChange" xml:space="preserve">
+    <value>Äänenvoimakkuuden muutos</value>
+  </data>
+  <data name="WaterFlow" xml:space="preserve">
+    <value>Veden virtaus</value>
+  </data>
+  <data name="WaterQuality" xml:space="preserve">
+    <value>Veden laatu</value>
+  </data>
+  <data name="WaterQualityAlarm" xml:space="preserve">
+    <value>Veden laadun hälytys</value>
+  </data>
+  <data name="WaterTemperatureAlarm" xml:space="preserve">
+    <value>Veden lämpötilan hälytys</value>
+  </data>
+  <data name="WaterVolume" xml:space="preserve">
+    <value>Veden määrä</value>
+  </data>
+  <data name="WiFiSignalQuality" xml:space="preserve">
+    <value>Wi-Fi-signaalin laatu</value>
+  </data>
+  <data name="Auxiliary" xml:space="preserve">
+    <value>Ylimääräinen</value>
+  </data>
+  <data name="AuxiliaryController" xml:space="preserve">
+    <value>Apuohjain</value>
+  </data>
+  <data name="AuxiliaryFan" xml:space="preserve">
+    <value>Aputuuletin</value>
+  </data>
+  <data name="ChassisFan" xml:space="preserve">
+    <value>Alustan tuuletin</value>
+  </data>
+  <data name="Cpu" xml:space="preserve">
+    <value>CPU</value>
+  </data>
+  <data name="CpuFan" xml:space="preserve">
+    <value>CPU tuuletin</value>
+  </data>
+  <data name="CpuPeci" xml:space="preserve">
+    <value>CPU PECI</value>
+  </data>
+  <data name="Motherboard" xml:space="preserve">
+    <value>Emolevy</value>
+  </data>
+  <data name="Pch" xml:space="preserve">
+    <value>PCH</value>
+  </data>
+  <data name="PcieX16" xml:space="preserve">
+    <value>PCIe x16</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>Järjestelmä</value>
+  </data>
+  <data name="SystemMemory" xml:space="preserve">
+    <value>Järjestelmän muisti</value>
+  </data>
+  <data name="SystemFan" xml:space="preserve">
+    <value>Järjestelmän tuuletin</value>
+  </data>
+  <data name="Temp" xml:space="preserve">
+    <value>Temp</value>
+  </data>
+  <data name="Vrm" xml:space="preserve">
+    <value>VRM</value>
+  </data>
+  <data name="CpuPackageNumber" xml:space="preserve">
+    <value>CPU-paketti {0}</value>
+  </data>
+  <data name="GridFanNumber" xml:space="preserve">
+    <value>GRID-tuuletin #{0}</value>
+  </data>
+  <data name="GridFanControlNumber" xml:space="preserve">
+    <value>GRID Fan #{0} Ohjaus</value>
+  </data>
+  <data name="Cta861AmdVendorSpecificDataBlock" xml:space="preserve">
+    <value>CTA-861 AMD:n toimittajakohtainen tietolohko</value>
+  </data>
+  <data name="DdcCiMonitorConfigurationApi" xml:space="preserve">
+    <value>DDC/CI Monitor Configuration API</value>
+  </data>
+  <data name="DisplayIDDisplayDeviceDataBlock" xml:space="preserve">
+    <value>DisplayID Display Device Data Block</value>
+  </data>
+  <data name="DisplayIDDisplayParametersDataBlock" xml:space="preserve">
+    <value>DisplayID Display Parameters Data Block</value>
+  </data>
+  <data name="EdidDisplayModel" xml:space="preserve">
+    <value>EDID näyttömalli</value>
+  </data>
+  <data name="ChannelCurrentNumber" xml:space="preserve">
+    <value>Kanava {0} Nykyinen</value>
+  </data>
+  <data name="ChannelVoltageNumber" xml:space="preserve">
+    <value>Kanavan {0} Jännite</value>
+  </data>
+  <data name="ChannelInputVoltageNumber" xml:space="preserve">
+    <value>Kanava {0} Tulojännite</value>
+  </data>
+  <data name="ChannelMosfetResistanceNumber" xml:space="preserve">
+    <value>Kanavan {0} MOSFET-vastus</value>
+  </data>
+  <data name="ChannelOutputVoltageNumber" xml:space="preserve">
+    <value>Kanava {0} Lähtöjännite</value>
+  </data>
+  <data name="ChannelPowerLossNumber" xml:space="preserve">
+    <value>Kanava {0} Virtakatkos</value>
+  </data>
+  <data name="ChannelPowerNumber" xml:space="preserve">
+    <value>Kanava {0} Virta</value>
+  </data>
+  <data name="CombinedName" xml:space="preserve">
+    <value>{0} {1}</value>
+  </data>
+  <data name="LimitFormat" xml:space="preserve">
+    <value>Raja-arvo: {0}</value>
+  </data>
+  <data name="ControlName" xml:space="preserve">
+    <value>{0} Ohjaus</value>
+  </data>
+  <data name="ControllerChannelName" xml:space="preserve">
+    <value>Ohjain {0} {1}</value>
+  </data>
+  <data name="Coolant" xml:space="preserve">
+    <value>Jäähdytysneste</value>
+  </data>
+  <data name="CoolantTemperature" xml:space="preserve">
+    <value>Jäähdytysnesteen lämpötila</value>
+  </data>
+  <data name="CounterNumber" xml:space="preserve">
+    <value>Laskuri {0}</value>
+  </data>
+  <data name="CpuCoolerCoolant" xml:space="preserve">
+    <value>Prosessorin jäähdyttimen jäähdytysneste</value>
+  </data>
+  <data name="DissipatedPower" xml:space="preserve">
+    <value>Hajautunut teho</value>
+  </data>
+  <data name="External" xml:space="preserve">
+    <value>Ulkoinen</value>
+  </data>
+  <data name="ExternalFan" xml:space="preserve">
+    <value>Ulkoinen tuuletin</value>
+  </data>
+  <data name="ExternalFanControl" xml:space="preserve">
+    <value>Ulkoinen tuulettimen ohjaus</value>
+  </data>
+  <data name="ExternalFanVrm" xml:space="preserve">
+    <value>Ulkoinen tuuletin VRM</value>
+  </data>
+  <data name="ExternalSensor" xml:space="preserve">
+    <value>Ulkoinen anturi</value>
+  </data>
+  <data name="FanControl" xml:space="preserve">
+    <value>Tuulettimen ohjaus</value>
+  </data>
+  <data name="FanControlNumber" xml:space="preserve">
+    <value>Tuuletin #{0} Ohjaus</value>
+  </data>
+  <data name="FanNumber" xml:space="preserve">
+    <value>Tuuletin #{0}</value>
+  </data>
+  <data name="FanPower" xml:space="preserve">
+    <value>Tuulettimen teho</value>
+  </data>
+  <data name="FansControl" xml:space="preserve">
+    <value>Tuulettimien ohjaus</value>
+  </data>
+  <data name="FaultsLogName" xml:space="preserve">
+    <value>Viat (loki) - {0}</value>
+  </data>
+  <data name="FaultsStatusName" xml:space="preserve">
+    <value>Viat (tila) - {0}</value>
+  </data>
+  <data name="FillLevel" xml:space="preserve">
+    <value>Täyttötaso</value>
+  </data>
+  <data name="Flow" xml:space="preserve">
+    <value>Virtaus</value>
+  </data>
+  <data name="Input" xml:space="preserve">
+    <value>Syöte</value>
+  </data>
+  <data name="InternalWater" xml:space="preserve">
+    <value>Sisäinen vesi</value>
+  </data>
+  <data name="PinCurrentNumber" xml:space="preserve">
+    <value>Pin {0} Nykyinen</value>
+  </data>
+  <data name="PinPowerNumber" xml:space="preserve">
+    <value>Pin {0} Virta</value>
+  </data>
+  <data name="PinVoltageNumber" xml:space="preserve">
+    <value>Pin {0} Jännite</value>
+  </data>
+  <data name="PositiveVoltage12Voltage" xml:space="preserve">
+    <value>+12V jännite</value>
+  </data>
+  <data name="PositiveVoltage5Voltage" xml:space="preserve">
+    <value>+5V jännite</value>
+  </data>
+  <data name="PumpControl" xml:space="preserve">
+    <value>Pumpun ohjaus</value>
+  </data>
+  <data name="PumpPower" xml:space="preserve">
+    <value>Pumpun teho</value>
+  </data>
+  <data name="PumpVoltage" xml:space="preserve">
+    <value>Pumpun jännite</value>
+  </data>
+  <data name="RailCurrent" xml:space="preserve">
+    <value>{0} Nykyinen</value>
+  </data>
+  <data name="RailPower" xml:space="preserve">
+    <value>{0} Teho</value>
+  </data>
+  <data name="RailVoltage" xml:space="preserve">
+    <value>{0} Jännite</value>
+  </data>
+  <data name="TemperatureNumber" xml:space="preserve">
+    <value>Lämpötila #{0}</value>
+  </data>
+  <data name="Vcc" xml:space="preserve">
+    <value>VCC</value>
+  </data>
+  <data name="VccUsb" xml:space="preserve">
+    <value>VCC USB</value>
+  </data>
+  <data name="VirtualFlow" xml:space="preserve">
+    <value>Virtuaalinen virtaus</value>
+  </data>
+  <data name="WaterTemperature" xml:space="preserve">
+    <value>Veden lämpötila</value>
+  </data>
+  <data name="FanVoltage" xml:space="preserve">
+    <value>Tuulettimen jännite</value>
+  </data>
+  <data name="CpuPump" xml:space="preserve">
+    <value>CPU pumppu</value>
+  </data>
+  <data name="FanSpaceNumber" xml:space="preserve">
+    <value>Tuuletin {0}</value>
+  </data>
+  <data name="FaultsLog" xml:space="preserve">
+    <value>Viat (loki)</value>
+  </data>
+  <data name="FaultsStatus" xml:space="preserve">
+    <value>Viat (tila)</value>
+  </data>
+  <data name="GpuPump" xml:space="preserve">
+    <value>GPU-pumppu</value>
+  </data>
+  <data name="PumpFan" xml:space="preserve">
+    <value>Pumpun tuuletin</value>
+  </data>
+  <data name="PumpNumber" xml:space="preserve">
+    <value>Pumppu{0}</value>
+  </data>
+  <data name="RadiatorFan" xml:space="preserve">
+    <value>Jäähdyttimen tuuletin</value>
+  </data>
+  <data name="TemperatureLimitExceededSensor" xml:space="preserve">
+    <value>Lämpötilaraja ylitetty (anturi)</value>
+  </data>
+  <data name="TemperatureSensor" xml:space="preserve">
+    <value>Lämpötila-anturi</value>
+  </data>
+  <data name="TemperatureLimitExceeded" xml:space="preserve">
+    <value>Lämpötilaraja ylitetty</value>
+  </data>
+  <data name="FanNominalSpeedFormat" xml:space="preserve">
+    <value>Nimellisnopeus: {0}</value>
+  </data>
+  <data name="FanSpeedToleranceRawFormat" xml:space="preserve">
+    <value>Nopeustoleranssi (raaka-arvo): {0}</value>
+  </data>
+  <data name="FanNotConnected" xml:space="preserve">
+    <value>Tuuletinta ei ole kytketty</value>
+  </data>
+  <data name="PumpNotConnected" xml:space="preserve">
+    <value>Pumppua ei ole kytketty</value>
+  </data>
+  <data name="Fan1NotConnected" xml:space="preserve">
+    <value>Fan1 Ei yhdistetty</value>
+  </data>
+  <data name="Fan2NotConnected" xml:space="preserve">
+    <value>Fan2 ei yhdistetty</value>
+  </data>
+  <data name="Fan3NotConnected" xml:space="preserve">
+    <value>Fan3 ei kytketty</value>
+  </data>
+  <data name="Fan4NotConnected" xml:space="preserve">
+    <value>Fan4 ei kytketty</value>
+  </data>
+  <data name="Pump1NotConnected" xml:space="preserve">
+    <value>Pumppu1 Ei kytketty</value>
+  </data>
+  <data name="Pump2NotConnected" xml:space="preserve">
+    <value>Pumppu2 ei kytketty</value>
+  </data>
+  <data name="Fan1Stalled" xml:space="preserve">
+    <value>Fan1 jumissa</value>
+  </data>
+  <data name="Fan2Stalled" xml:space="preserve">
+    <value>Fan2 jumissa</value>
+  </data>
+  <data name="Fan3Stalled" xml:space="preserve">
+    <value>Fan3 jumissa</value>
+  </data>
+  <data name="Fan4Stalled" xml:space="preserve">
+    <value>Fan4 jumissa</value>
+  </data>
+  <data name="Pump1Stalled" xml:space="preserve">
+    <value>Pumppu 1 jumissa</value>
+  </data>
+  <data name="Pump2Stalled" xml:space="preserve">
+    <value>Pumppu2 jumissa</value>
+  </data>
+  <data name="Display" xml:space="preserve">
+    <value>Näyttö</value>
+  </data>
+  <data name="NetworkInterface" xml:space="preserve">
+    <value>Verkkoliitäntä</value>
+  </data>
+  <data name="SensorNumber" xml:space="preserve">
+    <value>Anturi {0}</value>
+  </data>
+  <data name="TemperatureLimitExceededChip" xml:space="preserve">
+    <value>Lämpötilaraja ylitetty (siru)</value>
+  </data>
+  <data name="OvercurrentLimitExceededTotal" xml:space="preserve">
+    <value>Ylivirtaraja ylitetty (yhteensä)</value>
+  </data>
+  <data name="OvercurrentLimitExceededWire" xml:space="preserve">
+    <value>Ylivirtaraja ylitetty (johdin)</value>
+  </data>
+  <data name="CurrentImbalance" xml:space="preserve">
+    <value>Virran epätasapaino</value>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>Muu</value>
+  </data>
+  <data name="Ambient" xml:space="preserve">
+    <value>Ympäristö</value>
+  </data>
+  <data name="CpuInternal" xml:space="preserve">
+    <value>Sisäinen CPU</value>
+  </data>
+  <data name="Chipset" xml:space="preserve">
+    <value>Piirisarja</value>
+  </data>
+  <data name="Charger" xml:space="preserve">
+    <value>Laturi</value>
+  </data>
+  <data name="Backlight" xml:space="preserve">
+    <value>Taustavalo</value>
+  </data>
+  <data name="Memory" xml:space="preserve">
+    <value>Muisti</value>
+  </data>
+  <data name="TopFan" xml:space="preserve">
+    <value>Ylätuuletin</value>
+  </data>
+  <data name="FrontFan" xml:space="preserve">
+    <value>Etutuuletin</value>
+  </data>
+  <data name="DockingFormat" xml:space="preserve">
+    <value>{0} (telakointi)</value>
+  </data>
+  <data name="DiscreteGpuFan" xml:space="preserve">
+    <value>dGPU-tuuletin</value>
+  </data>
+  <data name="LiquidCoolerPump" xml:space="preserve">
+    <value>Nestejäähdytyspumppu</value>
+  </data>
+  <data name="ThermalSolutionFan" xml:space="preserve">
+    <value>Jäähdytysratkaisun tuuletin</value>
+  </data>
+  <data name="InternalAmbient" xml:space="preserve">
+    <value>Sisäinen ympäristö</value>
+  </data>
+  <data name="CpuVrm" xml:space="preserve">
+    <value>CPU VRM</value>
+  </data>
+  <data name="DiscreteGpuVrm" xml:space="preserve">
+    <value>dGPU VRM</value>
+  </data>
+  <data name="MotherboardAmbientM2" xml:space="preserve">
+    <value>Emolevyn ympäristö (M.2)</value>
+  </data>
+  <data name="MotherboardAmbientM2SlotFormat" xml:space="preserve">
+    <value>Emolevyn ympäristö (M.2-paikka {0})</value>
+  </data>
+  <data name="MotherboardAmbientMemory" xml:space="preserve">
+    <value>Emolevyn ympäristö (muisti)</value>
+  </data>
+  <data name="MotherboardAmbientFanAirVent" xml:space="preserve">
+    <value>Emolevyn ympäristö (tuuletusaukko)</value>
+  </data>
+  <data name="BaseboardAmbient" xml:space="preserve">
+    <value>Emolevyn ympäristö</value>
+  </data>
+  <data name="CpuCoreVoltage" xml:space="preserve">
+    <value>Suorittimen ydinjännite</value>
+  </data>
+  <data name="CpuFanNumber" xml:space="preserve">
+    <value>Suorittimen tuuletin {0}</value>
+  </data>
+  <data name="CpuIo" xml:space="preserve">
+    <value>Suorittimen I/O</value>
+  </data>
+  <data name="CpuVccin" xml:space="preserve">
+    <value>CPU VCCIN</value>
+  </data>
+  <data name="DirectCurrentInput" xml:space="preserve">
+    <value>Tasavirtatulo</value>
+  </data>
+  <data name="GpuSystemAgent" xml:space="preserve">
+    <value>Näytönohjaimen järjestelmäagentti</value>
+  </data>
+  <data name="GpuSystemAgentController" xml:space="preserve">
+    <value>Näytönohjaimen järjestelmäagentin ohjain</value>
+  </data>
+  <data name="IntegratedGpu" xml:space="preserve">
+    <value>iGPU</value>
+  </data>
+  <data name="PositiveVoltage3Point3Standby" xml:space="preserve">
+    <value>+3.3V VSB</value>
+  </data>
+  <data name="PositiveVoltage5Standby" xml:space="preserve">
+    <value>+5V VSB</value>
+  </data>
+  <data name="SystemFanNumber" xml:space="preserve">
+    <value>Järjestelmätuuletin {0}</value>
+  </data>
+  <data name="WaterLeak" xml:space="preserve">
+    <value>Vesivuoto</value>
+  </data>
+  <data name="TemperatureSensorResolution" xml:space="preserve">
+    <value>Lämpötila-anturin tarkkuus</value>
+  </data>
+  <data name="ThermalSensorCriticalHighLimit" xml:space="preserve">
+    <value>Lämpötila-anturin kriittinen yläraja</value>
+  </data>
+  <data name="ThermalSensorCriticalLimit" xml:space="preserve">
+    <value>Lämpötila-anturin kriittinen raja</value>
+  </data>
+  <data name="ThermalSensorCriticalLowLimit" xml:space="preserve">
+    <value>Lämpötila-anturin kriittinen alaraja</value>
+  </data>
+  <data name="ThermalSensorHighLimit" xml:space="preserve">
+    <value>Lämpötila-anturin yläraja</value>
+  </data>
+  <data name="ThermalSensorLowLimit" xml:space="preserve">
+    <value>Lämpötila-anturin alaraja</value>
+  </data>
+  <data name="LastLevelCacheMisses" xml:space="preserve">
+    <value>Viimeisen tason välimuistin hudit</value>
+  </data>
+  <data name="OnBattery" xml:space="preserve">
+    <value>Akkukäyttö</value>
+  </data>
+  <data name="OutputVoltage" xml:space="preserve">
+    <value>Lähtöjännite</value>
+  </data>
+  <data name="CpuCurrent" xml:space="preserve">
+    <value>Suorittimen virta</value>
+  </data>
+  <data name="ChipsetFan" xml:space="preserve">
+    <value>Piirisarjan tuuletin</value>
+  </data>
+  <data name="CpuOptionalFan" xml:space="preserve">
+    <value>Valinnainen suorittimen tuuletin</value>
+  </data>
+  <data name="VrmHeatSinkFan" xml:space="preserve">
+    <value>VRM-jäähdytyselementin tuuletin</value>
+  </data>
+  <data name="WaterBlockInlet" xml:space="preserve">
+    <value>Vesiblokin tuloliitäntä</value>
+  </data>
+  <data name="WaterInlet" xml:space="preserve">
+    <value>Veden sisääntulo</value>
+  </data>
+  <data name="WaterOutlet" xml:space="preserve">
+    <value>Veden ulostulo</value>
+  </data>
+  <data name="WaterPump" xml:space="preserve">
+    <value>Vesipumppu</value>
+  </data>
+  <data name="CpuLiquidCoolingPumpNumber" xml:space="preserve">
+    <value>CPU {0}:n nestejäähdytyspumppu</value>
+  </data>
+  <data name="CpuTemperatureNumber" xml:space="preserve">
+    <value>CPU {0}:n lämpötila</value>
+  </data>
+  <data name="FrontChassisFanNumber" xml:space="preserve">
+    <value>Kotelon etutuuletin {0}</value>
+  </data>
+  <data name="MemoryFanNumber" xml:space="preserve">
+    <value>Muistituuletin {0}</value>
+  </data>
+  <data name="RearChassisFanNumber" xml:space="preserve">
+    <value>Kotelon takatuuletin {0}</value>
+  </data>
+  <data name="SystemAmbientTemperature" xml:space="preserve">
+    <value>Järjestelmän ympäristön lämpötila</value>
+  </data>
+  <data name="SessionRuntime" xml:space="preserve">
+    <value>Käyttöaika käynnistyksestä</value>
+  </data>
+  <data name="FanActualDuty" xml:space="preserve">
+    <value>Tuulettimen todellinen pulssisuhde</value>
+  </data>
+  <data name="FanCalculatedDuty" xml:space="preserve">
+    <value>Tuulettimen laskettu pulssisuhde</value>
+  </data>
+  <data name="FanRequestedDuty" xml:space="preserve">
+    <value>Tuulettimen pyydetty pulssisuhde</value>
+  </data>
+  <data name="ZeroFanMode" xml:space="preserve">
+    <value>Tuulettimen pysäytystila</value>
+  </data>
+  <data name="FanModeCode" xml:space="preserve">
+    <value>Tuulettimen tilakoodi</value>
+  </data>
+  <data name="SafeguardConnectorStatusCode" xml:space="preserve">
+    <value>GPU Safeguard+ -tilakoodi liittimelle {0}</value>
+  </data>
+  <data name="OvercurrentFaultName" xml:space="preserve">
+    <value>Ylivirtavika ({0})</value>
+  </data>
+  <data name="FanFailure" xml:space="preserve">
+    <value>Tuuletinvika</value>
+  </data>
+  <data name="ConnectorPinOvercurrent" xml:space="preserve">
+    <value>Ylivirta +12V-2x6-liittimen {0} koskettimessa {1}</value>
+  </data>
+</root>

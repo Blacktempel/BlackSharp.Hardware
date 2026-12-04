@@ -1,0 +1,45 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net472;net481;netstandard2.0;net8.0;net9.0;net10.0;net11.0</TargetFrameworks>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+    <Description>SuperIO sensor and fan-control support.</Description>
+    <Copyright>Florian K.</Copyright>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <PackageProjectUrl>https://github.com/Blacktempel/BlackSharp.Hardware</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/Blacktempel/BlackSharp.Hardware</RepositoryUrl>
+    <PackageTags>blacksharp;hardware;superio;motherboard;fan-control;temperature;voltage;ite;nuvoton;winbond;fintek;monitoring;sensors</PackageTags>
+    <PackageLicenseExpression>MPL-2.0</PackageLicenseExpression>
+    <PackageIcon>BlackSharpHardwareLogo.png</PackageIcon>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(TargetFramework)'=='net11.0'">
+    <Features>$(Features);runtime-async=on</Features>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="$(AssemblyName).Tests" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="BlackSharp.Core" Version="1.3.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="BlackSharp.Driver" Version="1.0.0" Condition="'$(BlackSharpUseLocalProjects)' != 'true' Or !Exists('..\..\BlackSharp.Driver\BlackSharp.Driver\BlackSharp.Driver.csproj')" />
+    <ProjectReference Include="..\..\BlackSharp.Driver\BlackSharp.Driver\BlackSharp.Driver.csproj" Condition="'$(BlackSharpUseLocalProjects)' == 'true' And Exists('..\..\BlackSharp.Driver\BlackSharp.Driver\BlackSharp.Driver.csproj')" />
+    <ProjectReference Include="..\BlackSharp.Hardware.Abstractions\BlackSharp.Hardware.Abstractions.csproj" />
+    <ProjectReference Include="..\BlackSharp.Hardware.Localization\BlackSharp.Hardware.Localization.csproj" />
+    <ProjectReference Include="..\BlackSharp.Hardware.SMBIOS\BlackSharp.Hardware.SMBIOS.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\Assets\BlackSharpHardwareLogo.png" Pack="true" PackagePath="\" />
+    <None Include="README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+</Project>

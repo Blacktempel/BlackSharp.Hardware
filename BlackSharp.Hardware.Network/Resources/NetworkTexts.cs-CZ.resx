@@ -1,0 +1,258 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CategoryAdapter" xml:space="preserve">
+    <value>Adaptér</value>
+  </data>
+  <data name="CategoryAddressing" xml:space="preserve">
+    <value>Adresování</value>
+  </data>
+  <data name="CategoryConnection" xml:space="preserve">
+    <value>Připojení</value>
+  </data>
+  <data name="CategoryWireless" xml:space="preserve">
+    <value>Bezdrátové</value>
+  </data>
+  <data name="AddressSingular" xml:space="preserve">
+    <value>adresu</value>
+  </data>
+  <data name="AddressPlural" xml:space="preserve">
+    <value>adresy</value>
+  </data>
+  <data name="BusAddress" xml:space="preserve">
+    <value>Adresa autobusu</value>
+  </data>
+  <data name="CurrentReceiveLinkSpeed" xml:space="preserve">
+    <value>Aktuální rychlost přijímaného spojení</value>
+  </data>
+  <data name="CurrentTransmitLinkSpeed" xml:space="preserve">
+    <value>Aktuální rychlost přenosu</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>Popis</value>
+  </data>
+  <data name="DescriptorSingular" xml:space="preserve">
+    <value>deskriptor</value>
+  </data>
+  <data name="DescriptorPlural" xml:space="preserve">
+    <value>deskriptory</value>
+  </data>
+  <data name="DeviceID" xml:space="preserve">
+    <value>ID zařízení</value>
+  </data>
+  <data name="DHCPEnabled" xml:space="preserve">
+    <value>DHCP povoleno</value>
+  </data>
+  <data name="DHCPServerAddresses" xml:space="preserve">
+    <value>Adresy serveru DHCP</value>
+  </data>
+  <data name="DNSAddresses" xml:space="preserve">
+    <value>DNS adresy</value>
+  </data>
+  <data name="DNSEnabled" xml:space="preserve">
+    <value>DNS povoleno</value>
+  </data>
+  <data name="DNSSuffix" xml:space="preserve">
+    <value>Přípona DNS</value>
+  </data>
+  <data name="Driver" xml:space="preserve">
+    <value>Řidič</value>
+  </data>
+  <data name="DriverDate" xml:space="preserve">
+    <value>Datum řidiče</value>
+  </data>
+  <data name="DriverVersion" xml:space="preserve">
+    <value>Verze ovladače</value>
+  </data>
+  <data name="DynamicDNSEnabled" xml:space="preserve">
+    <value>Dynamický DNS povolen</value>
+  </data>
+  <data name="GatewayAddresses" xml:space="preserve">
+    <value>Adresy bran</value>
+  </data>
+  <data name="HiddenOrFilterInterface" xml:space="preserve">
+    <value>Skryté nebo filtrovací rozhraní</value>
+  </data>
+  <data name="InterfaceID" xml:space="preserve">
+    <value>ID rozhraní</value>
+  </data>
+  <data name="InterfaceType" xml:space="preserve">
+    <value>Typ rozhraní</value>
+  </data>
+  <data name="IPAddresses" xml:space="preserve">
+    <value>IP adresy</value>
+  </data>
+  <data name="IPv4Supported" xml:space="preserve">
+    <value>Podporováno IPv4</value>
+  </data>
+  <data name="IPv6Supported" xml:space="preserve">
+    <value>Podporováno IPv6</value>
+  </data>
+  <data name="MACAddresses" xml:space="preserve">
+    <value>MAC adresy</value>
+  </data>
+  <data name="MaximumLinkSpeed" xml:space="preserve">
+    <value>Maximální rychlost připojení</value>
+  </data>
+  <data name="MTU" xml:space="preserve">
+    <value>MTU</value>
+  </data>
+  <data name="MulticastSupported" xml:space="preserve">
+    <value>Multicast podporováno</value>
+  </data>
+  <data name="NetworkNameSSID" xml:space="preserve">
+    <value>Název sítě (SSID)</value>
+  </data>
+  <data name="OperationalStatus" xml:space="preserve">
+    <value>Provozní stav</value>
+  </data>
+  <data name="PnPDeviceID" xml:space="preserve">
+    <value>ID zařízení PnP</value>
+  </data>
+  <data name="ReceiveBufferSize" xml:space="preserve">
+    <value>Velikost vyrovnávací paměti příjmu</value>
+  </data>
+  <data name="ReceiveOnly" xml:space="preserve">
+    <value>Pouze příjem</value>
+  </data>
+  <data name="SignalQuality" xml:space="preserve">
+    <value>Kvalita signálu</value>
+  </data>
+  <data name="SubsystemDeviceID" xml:space="preserve">
+    <value>ID zařízení podsystému</value>
+  </data>
+  <data name="SubsystemVendorID" xml:space="preserve">
+    <value>ID dodavatele subsystému</value>
+  </data>
+  <data name="TransmitBufferSize" xml:space="preserve">
+    <value>Velikost přenosové vyrovnávací paměti</value>
+  </data>
+  <data name="Unavailable" xml:space="preserve">
+    <value>Není k dispozici</value>
+  </data>
+  <data name="ValueSingular" xml:space="preserve">
+    <value>hodnotu</value>
+  </data>
+  <data name="ValuePlural" xml:space="preserve">
+    <value>hodnoty</value>
+  </data>
+  <data name="VendorID" xml:space="preserve">
+    <value>ID dodavatele</value>
+  </data>
+  <data name="VirtualInterface" xml:space="preserve">
+    <value>Virtuální rozhraní</value>
+  </data>
+  <data name="InterfaceTypeAsymmetricDSL" xml:space="preserve">
+    <value>Asymetrické DSL</value>
+  </data>
+  <data name="InterfaceTypeATM" xml:space="preserve">
+    <value>bankomat</value>
+  </data>
+  <data name="InterfaceTypeBasicISDN" xml:space="preserve">
+    <value>Základní ISDN</value>
+  </data>
+  <data name="InterfaceTypeEthernet" xml:space="preserve">
+    <value>Ethernet</value>
+  </data>
+  <data name="InterfaceTypeEthernet3Megabit" xml:space="preserve">
+    <value>3 Mbit Ethernet</value>
+  </data>
+  <data name="InterfaceTypeFastEthernetFX" xml:space="preserve">
+    <value>Fast Ethernet FX</value>
+  </data>
+  <data name="InterfaceTypeFastEthernetT" xml:space="preserve">
+    <value>Fast Ethernet T</value>
+  </data>
+  <data name="InterfaceTypeFDDI" xml:space="preserve">
+    <value>FDDI</value>
+  </data>
+  <data name="InterfaceTypeGenericModem" xml:space="preserve">
+    <value>Generický modem</value>
+  </data>
+  <data name="InterfaceTypeGigabitEthernet" xml:space="preserve">
+    <value>Gigabit Ethernet</value>
+  </data>
+  <data name="InterfaceTypeHighPerformanceSerialBus" xml:space="preserve">
+    <value>Vysoce výkonná sériová sběrnice</value>
+  </data>
+  <data name="InterfaceTypeIPOverATM" xml:space="preserve">
+    <value>IP přes ATM</value>
+  </data>
+  <data name="InterfaceTypeISDN" xml:space="preserve">
+    <value>ISDN</value>
+  </data>
+  <data name="InterfaceTypeLoopback" xml:space="preserve">
+    <value>Loopback</value>
+  </data>
+  <data name="InterfaceTypeMultiRateSymmetricDSL" xml:space="preserve">
+    <value>Vícerychlostní symetrické DSL</value>
+  </data>
+  <data name="InterfaceTypePPP" xml:space="preserve">
+    <value>PPP</value>
+  </data>
+  <data name="InterfaceTypePrimaryISDN" xml:space="preserve">
+    <value>Primární ISDN</value>
+  </data>
+  <data name="InterfaceTypeRateAdaptDSL" xml:space="preserve">
+    <value>DSL s adaptivní rychlostí</value>
+  </data>
+  <data name="InterfaceTypeSLIP" xml:space="preserve">
+    <value>SLIP</value>
+  </data>
+  <data name="InterfaceTypeSymmetricDSL" xml:space="preserve">
+    <value>Symetrické DSL</value>
+  </data>
+  <data name="InterfaceTypeTokenRing" xml:space="preserve">
+    <value>Token Ring</value>
+  </data>
+  <data name="InterfaceTypeTunnel" xml:space="preserve">
+    <value>Tunel</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Neznámý</value>
+  </data>
+  <data name="InterfaceTypeVeryHighSpeedDSL" xml:space="preserve">
+    <value>Velmi vysokorychlostní DSL</value>
+  </data>
+  <data name="InterfaceTypeWireless80211" xml:space="preserve">
+    <value>Bezdrátové 802.11</value>
+  </data>
+  <data name="InterfaceTypeWMAN" xml:space="preserve">
+    <value>WMAN</value>
+  </data>
+  <data name="InterfaceTypeWWANPP" xml:space="preserve">
+    <value>WWANPP</value>
+  </data>
+  <data name="InterfaceTypeWWANPP2" xml:space="preserve">
+    <value>WWANPP2</value>
+  </data>
+  <data name="OperationalStatusDormant" xml:space="preserve">
+    <value>Spící</value>
+  </data>
+  <data name="OperationalStatusDown" xml:space="preserve">
+    <value>Dolů</value>
+  </data>
+  <data name="OperationalStatusLowerLayerDown" xml:space="preserve">
+    <value>Dolní vrstva dolů</value>
+  </data>
+  <data name="OperationalStatusNotPresent" xml:space="preserve">
+    <value>Není přítomen</value>
+  </data>
+  <data name="OperationalStatusTesting" xml:space="preserve">
+    <value>Testování</value>
+  </data>
+  <data name="OperationalStatusUp" xml:space="preserve">
+    <value>Nahoru</value>
+  </data>
+</root>

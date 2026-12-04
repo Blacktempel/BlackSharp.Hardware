@@ -1,0 +1,186 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CategoryBase" xml:space="preserve">
+    <value>基地</value>
+  </data>
+  <data name="CategoryConnector" xml:space="preserve">
+    <value>连接器</value>
+  </data>
+  <data name="CategoryExtended" xml:space="preserve">
+    <value>扩展</value>
+  </data>
+  <data name="BaseModuleTypeSection" xml:space="preserve">
+    <value>基本模块类型部分</value>
+  </data>
+  <data name="CommonModuleParameters" xml:space="preserve">
+    <value>常用模块参数</value>
+  </data>
+  <data name="ConnectorToSDRAMBitMapping" xml:space="preserve">
+    <value>SDRAM 位映射连接器</value>
+  </data>
+  <data name="CRC" xml:space="preserve">
+    <value>CRC</value>
+  </data>
+  <data name="CRCForBaseConfigurationSection" xml:space="preserve">
+    <value>基本配置部分的 CRC</value>
+  </data>
+  <data name="CRCForSPDBytes0To509" xml:space="preserve">
+    <value>SPD 字节 0~509 的 CRC</value>
+  </data>
+  <data name="DRAMDeviceType" xml:space="preserve">
+    <value>DRAM 设备类型</value>
+  </data>
+  <data name="DRAMManufacturerID" xml:space="preserve">
+    <value>DRAM 制造商 ID</value>
+  </data>
+  <data name="ExtendedFunctionParameterBlock" xml:space="preserve">
+    <value>扩展功能参数块</value>
+  </data>
+  <data name="ExtendedModuleType" xml:space="preserve">
+    <value>扩展模块类型</value>
+  </data>
+  <data name="FineTimebaseDividendDivisor" xml:space="preserve">
+    <value>精细时基红利/除数</value>
+  </data>
+  <data name="FineTimingOffsets" xml:space="preserve">
+    <value>精细定时偏移</value>
+  </data>
+  <data name="FirstSDRAMAddressing" xml:space="preserve">
+    <value>第一个 SDRAM 寻址</value>
+  </data>
+  <data name="FirstSDRAMBankGroupsAndBanksPerBankGroup" xml:space="preserve">
+    <value>第一个 SDRAM Bank 组和每个 Bank Group 的 Bank</value>
+  </data>
+  <data name="FirstSDRAMDensityAndPackage" xml:space="preserve">
+    <value>第一个 SDRAM 密度和封装</value>
+  </data>
+  <data name="FirstSDRAMIOWidth" xml:space="preserve">
+    <value>第一个 SDRAM I/O 宽度</value>
+  </data>
+  <data name="KeyByteHostBusCommandProtocolType" xml:space="preserve">
+    <value>密钥字节/主机总线命令协议类型</value>
+  </data>
+  <data name="KeyByteModuleType" xml:space="preserve">
+    <value>关键字节/模块类型</value>
+  </data>
+  <data name="MediumTimebaseDividend" xml:space="preserve">
+    <value>中等时基红利</value>
+  </data>
+  <data name="MediumTimebaseDivisor" xml:space="preserve">
+    <value>中时基除数</value>
+  </data>
+  <data name="ModuleManufacturerID" xml:space="preserve">
+    <value>模块制造商 ID</value>
+  </data>
+  <data name="ModuleNominalVoltage" xml:space="preserve">
+    <value>模块标称电压</value>
+  </data>
+  <data name="ModuleThermalSensor" xml:space="preserve">
+    <value>模块热传感器</value>
+  </data>
+  <data name="ModuleTypeSpecificSection" xml:space="preserve">
+    <value>模块类型特定部分</value>
+  </data>
+  <data name="NumberOfBytesInSPDDeviceAndBetaLevel" xml:space="preserve">
+    <value>SPD 设备和 Beta 级别的字节数</value>
+  </data>
+  <data name="NumberOfSPDBytesUsedAndSPDDeviceSize" xml:space="preserve">
+    <value>使用的 SPD 字节数/SPD 设备大小</value>
+  </data>
+  <data name="NumberOfSPDBytesWrittenDeviceSizeAndCRCCoverage" xml:space="preserve">
+    <value>写入的 SPD 字节数/SPD 设备大小/CRC 覆盖率</value>
+  </data>
+  <data name="OtherSDRAMOptionalFeatures" xml:space="preserve">
+    <value>其他 SDRAM 可选功能</value>
+  </data>
+  <data name="RefreshManagementAndAdaptiveRefreshManagement" xml:space="preserve">
+    <value>刷新管理和自适应刷新管理</value>
+  </data>
+  <data name="SDRAMActivationCountingFaultHandlingAndTemperatureSense" xml:space="preserve">
+    <value>SDRAM 激活计数、故障处理和温度检测</value>
+  </data>
+  <data name="SDRAMAddressing" xml:space="preserve">
+    <value>SDRAM 寻址</value>
+  </data>
+  <data name="SDRAMBL32AndPostPackageRepair" xml:space="preserve">
+    <value>SDRAM BL32 和封装后修复</value>
+  </data>
+  <data name="SDRAMDensityAndBanks" xml:space="preserve">
+    <value>SDRAM 密度和存储体</value>
+  </data>
+  <data name="SDRAMDeviceType" xml:space="preserve">
+    <value>SDRAM 设备类型</value>
+  </data>
+  <data name="SDRAMDutyCycleAdjusterAndPartialArraySelfRefresh" xml:space="preserve">
+    <value>SDRAM 占空比调节器和部分阵列自刷新</value>
+  </data>
+  <data name="SDRAMMaximumActivateCount" xml:space="preserve">
+    <value>SDRAM 最大激活计数 (MAC) 值</value>
+  </data>
+  <data name="SDRAMNominalVoltageVDD" xml:space="preserve">
+    <value>SDRAM 标称电压，VDD</value>
+  </data>
+  <data name="SDRAMNominalVoltageVDDQ" xml:space="preserve">
+    <value>SDRAM 标称电压，VDDQ</value>
+  </data>
+  <data name="SDRAMNominalVoltageVPP" xml:space="preserve">
+    <value>SDRAM 标称电压，VPP</value>
+  </data>
+  <data name="SDRAMOptionalFeatures" xml:space="preserve">
+    <value>SDRAM 可选功能</value>
+  </data>
+  <data name="SDRAMPackageType" xml:space="preserve">
+    <value>SDRAM封装类型</value>
+  </data>
+  <data name="SDRAMThermalAndRefreshOptions" xml:space="preserve">
+    <value>SDRAM 散热和刷新选项</value>
+  </data>
+  <data name="SDRAMTiming" xml:space="preserve">
+    <value>SDRAM时序</value>
+  </data>
+  <data name="SecondSDRAMAddressing" xml:space="preserve">
+    <value>第二个 SDRAM 寻址</value>
+  </data>
+  <data name="SecondSDRAMBankGroupsAndBanksPerBankGroup" xml:space="preserve">
+    <value>第二个 SDRAM Bank 组和每个 Bank Group 的 Bank</value>
+  </data>
+  <data name="SecondSDRAMDensityAndPackage" xml:space="preserve">
+    <value>第二 SDRAM 密度和封装</value>
+  </data>
+  <data name="SecondSDRAMIOWidth" xml:space="preserve">
+    <value>第二个 SDRAM I/O 宽度</value>
+  </data>
+  <data name="SecondarySDRAMPackageType" xml:space="preserve">
+    <value>辅助 SDRAM 封装类型</value>
+  </data>
+  <data name="SecondaryTimingParameters" xml:space="preserve">
+    <value>辅助时序参数</value>
+  </data>
+  <data name="SPDRevisionForBaseConfigurationParameters" xml:space="preserve">
+    <value>基本配置参数的 SPD 修订</value>
+  </data>
+  <data name="SPDRevisionForStandardModuleParameters" xml:space="preserve">
+    <value>标准模块参数的 SPD 修订</value>
+  </data>
+  <data name="StandardModuleParameters" xml:space="preserve">
+    <value>标准模块参数</value>
+  </data>
+  <data name="Timebases" xml:space="preserve">
+    <value>时基</value>
+  </data>
+  <data name="TRASminAndTRCmin" xml:space="preserve">
+    <value>tRASmin 和 tRCmin</value>
+  </data>
+</root>

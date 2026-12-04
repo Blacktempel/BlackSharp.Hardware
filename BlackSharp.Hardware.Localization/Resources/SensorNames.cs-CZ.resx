@@ -1,0 +1,1422 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActiveProfile" xml:space="preserve">
+    <value>Aktivní profil</value>
+  </data>
+  <data name="AirVolume" xml:space="preserve">
+    <value>Objem vzduchu</value>
+  </data>
+  <data name="AlarmBuffer1" xml:space="preserve">
+    <value>Vyrovnávací paměť alarmu 1</value>
+  </data>
+  <data name="AlarmBuffer2" xml:space="preserve">
+    <value>Vyrovnávací paměť alarmu 2</value>
+  </data>
+  <data name="AlarmLevel" xml:space="preserve">
+    <value>Úroveň alarmu</value>
+  </data>
+  <data name="AlarmState1" xml:space="preserve">
+    <value>Stav alarmu 1</value>
+  </data>
+  <data name="AlarmState2" xml:space="preserve">
+    <value>Stav alarmu 2</value>
+  </data>
+  <data name="AlarmTimer" xml:space="preserve">
+    <value>Časovač budíku</value>
+  </data>
+  <data name="AmbientTemperature" xml:space="preserve">
+    <value>Okolní teplota</value>
+  </data>
+  <data name="AtxPowerTotal" xml:space="preserve">
+    <value>Celkový výkon ATX</value>
+  </data>
+  <data name="AverageActiveCores" xml:space="preserve">
+    <value>Průměrná aktivní jádra</value>
+  </data>
+  <data name="AverageEffectiveClock" xml:space="preserve">
+    <value>Průměrně efektivní hodiny</value>
+  </data>
+  <data name="AverageInputVoltage" xml:space="preserve">
+    <value>Průměrné vstupní napětí</value>
+  </data>
+  <data name="AveragePinVoltage" xml:space="preserve">
+    <value>Průměrné napětí kolíku</value>
+  </data>
+  <data name="BalanceCurrentLimit" xml:space="preserve">
+    <value>Limit proudu zůstatku</value>
+  </data>
+  <data name="BalancePowerLimit" xml:space="preserve">
+    <value>Balance Power Limit</value>
+  </data>
+  <data name="BatteryTemperature" xml:space="preserve">
+    <value>Teplota baterie</value>
+  </data>
+  <data name="BusClock" xml:space="preserve">
+    <value>Autobusové hodiny</value>
+  </data>
+  <data name="Channel" xml:space="preserve">
+    <value>kanál</value>
+  </data>
+  <data name="ChargeCurrent" xml:space="preserve">
+    <value>Nabíjecí proud</value>
+  </data>
+  <data name="ChargeDischargeCurrent" xml:space="preserve">
+    <value>Nabíjecí/vybíjecí proud</value>
+  </data>
+  <data name="ChargeDischargeRate" xml:space="preserve">
+    <value>Rychlost nabíjení/vybíjení</value>
+  </data>
+  <data name="ChargeLevel" xml:space="preserve">
+    <value>Úroveň nabití</value>
+  </data>
+  <data name="ChargeLevelEstimated" xml:space="preserve">
+    <value>Úroveň nabití (odhad)</value>
+  </data>
+  <data name="ChargeRate" xml:space="preserve">
+    <value>Sazba poplatků</value>
+  </data>
+  <data name="DischargeCurrent" xml:space="preserve">
+    <value>Vybíjecí proud</value>
+  </data>
+  <data name="DischargeRate" xml:space="preserve">
+    <value>Rychlost vybíjení</value>
+  </data>
+  <data name="ChipTemperature" xml:space="preserve">
+    <value>Teplota čipu</value>
+  </data>
+  <data name="Clock" xml:space="preserve">
+    <value>Hodiny</value>
+  </data>
+  <data name="Conductivity" xml:space="preserve">
+    <value>Vodivost</value>
+  </data>
+  <data name="ConfigurationVersion" xml:space="preserve">
+    <value>Verze konfigurace</value>
+  </data>
+  <data name="ConnectorInputTemperature" xml:space="preserve">
+    <value>Vstupní teplota konektoru</value>
+  </data>
+  <data name="ConnectorOutputTemperature" xml:space="preserve">
+    <value>Výstupní teplota konektoru</value>
+  </data>
+  <data name="ControlMode" xml:space="preserve">
+    <value>Režim ovládání</value>
+  </data>
+  <data name="Core" xml:space="preserve">
+    <value>Jádro</value>
+  </data>
+  <data name="CoreC3ResidencyNumber" xml:space="preserve">
+    <value>Core {0} C3 Rezidence</value>
+  </data>
+  <data name="CoreC6ResidencyNumber" xml:space="preserve">
+    <value>Core {0} C6 Rezidence</value>
+  </data>
+  <data name="CoreC7ResidencyNumber" xml:space="preserve">
+    <value>Core {0} C7 Rezidence</value>
+  </data>
+  <data name="CoreClockNumber" xml:space="preserve">
+    <value>Jádro {0} Hodiny</value>
+  </data>
+  <data name="CoreCriticalTemperatureNumber" xml:space="preserve">
+    <value>Jádro {0} Kritická teplota</value>
+  </data>
+  <data name="CoreDistanceToTjMaxNumber" xml:space="preserve">
+    <value>Jádro {0} Vzdálenost k TjMAX</value>
+  </data>
+  <data name="CoreEffectiveClockNumber" xml:space="preserve">
+    <value>Jádro {0} Efektivní hodiny</value>
+  </data>
+  <data name="CoreEnergyNumber" xml:space="preserve">
+    <value>Jádro {0} Energie</value>
+  </data>
+  <data name="CoreMax" xml:space="preserve">
+    <value>Jádro Max</value>
+  </data>
+  <data name="CoreNumber" xml:space="preserve">
+    <value>Jádro {0}</value>
+  </data>
+  <data name="CorePowerLimitExceededNumber" xml:space="preserve">
+    <value>Jádro {0} Limit výkonu překročen</value>
+  </data>
+  <data name="CorePowerNumber" xml:space="preserve">
+    <value>Jádro {0} Napájení</value>
+  </data>
+  <data name="CoreRatioNumber" xml:space="preserve">
+    <value>Poměr jádra {0}</value>
+  </data>
+  <data name="CoreThermalThrottlingNumber" xml:space="preserve">
+    <value>Jádro {0} Tepelné škrcení</value>
+  </data>
+  <data name="CoreUsageNumber" xml:space="preserve">
+    <value>Jádro {0} Použití</value>
+  </data>
+  <data name="CoreVoltageNumber" xml:space="preserve">
+    <value>Jádro {0} Napětí</value>
+  </data>
+  <data name="Counter" xml:space="preserve">
+    <value>Počítadlo</value>
+  </data>
+  <data name="CpuCcd" xml:space="preserve">
+    <value>CPU CCD</value>
+  </data>
+  <data name="CpuCcdTdieNumber" xml:space="preserve">
+    <value>CPU CCD{0} (Tdie)</value>
+  </data>
+  <data name="CpuCoresEnergy" xml:space="preserve">
+    <value>Energie procesorových jader</value>
+  </data>
+  <data name="CpuCoresPower" xml:space="preserve">
+    <value>Výkon jader CPU</value>
+  </data>
+  <data name="CpuDpcUsage" xml:space="preserve">
+    <value>Využití CPU DPC</value>
+  </data>
+  <data name="CpuGraphicsEnergy" xml:space="preserve">
+    <value>Grafická energie CPU</value>
+  </data>
+  <data name="CpuInterruptUsage" xml:space="preserve">
+    <value>Využití přerušení CPU</value>
+  </data>
+  <data name="CpuKernelUsage" xml:space="preserve">
+    <value>Využití jádra CPU</value>
+  </data>
+  <data name="CpuPackage" xml:space="preserve">
+    <value>CPU balíček</value>
+  </data>
+  <data name="CpuPackageDistanceToTemperatureTarget" xml:space="preserve">
+    <value>Vzdálenost balíčku CPU k cílové teplotě</value>
+  </data>
+  <data name="CpuPackageEnergy" xml:space="preserve">
+    <value>Energie balíčku CPU</value>
+  </data>
+  <data name="CpuPackagePower" xml:space="preserve">
+    <value>Výkon balíčku CPU</value>
+  </data>
+  <data name="CpuPackagePowerLimit1" xml:space="preserve">
+    <value>Limit výkonu CPU balíčku 1</value>
+  </data>
+  <data name="CpuPackagePowerLimit2" xml:space="preserve">
+    <value>Limit výkonu CPU balíčku 2</value>
+  </data>
+  <data name="CpuPower" xml:space="preserve">
+    <value>Výkon CPU</value>
+  </data>
+  <data name="CpuTctl" xml:space="preserve">
+    <value>CPU (Tctl)</value>
+  </data>
+  <data name="CpuTctlTdie" xml:space="preserve">
+    <value>CPU (Tctl/Tdie)</value>
+  </data>
+  <data name="CpuTdie" xml:space="preserve">
+    <value>CPU (Tdie)</value>
+  </data>
+  <data name="CpuUserUsage" xml:space="preserve">
+    <value>Využití CPU uživatelem</value>
+  </data>
+  <data name="CriticalTemperature" xml:space="preserve">
+    <value>Kritická teplota</value>
+  </data>
+  <data name="Current" xml:space="preserve">
+    <value>Aktuální</value>
+  </data>
+  <data name="CurrentDeviation" xml:space="preserve">
+    <value>Aktuální odchylka</value>
+  </data>
+  <data name="DataDownloaded" xml:space="preserve">
+    <value>Data stažena</value>
+  </data>
+  <data name="DataUploaded" xml:space="preserve">
+    <value>Data nahrána</value>
+  </data>
+  <data name="DedicatedMemoryUsed" xml:space="preserve">
+    <value>Použitá vyhrazená paměť</value>
+  </data>
+  <data name="DegradationLevel" xml:space="preserve">
+    <value>Úroveň degradace</value>
+  </data>
+  <data name="DesignedCapacity" xml:space="preserve">
+    <value>Navržená kapacita</value>
+  </data>
+  <data name="Dimm" xml:space="preserve">
+    <value>DIMM</value>
+  </data>
+  <data name="DimmNumber" xml:space="preserve">
+    <value>DIMM #{0}</value>
+  </data>
+  <data name="DownloadSpeed" xml:space="preserve">
+    <value>Rychlost stahování</value>
+  </data>
+  <data name="DownloadUtilization" xml:space="preserve">
+    <value>Využití ke stažení</value>
+  </data>
+  <data name="Efficiency" xml:space="preserve">
+    <value>Účinnost</value>
+  </data>
+  <data name="Energy" xml:space="preserve">
+    <value>Energie</value>
+  </data>
+  <data name="EpsPowerTotal" xml:space="preserve">
+    <value>Výkon EPS celkem</value>
+  </data>
+  <data name="EstimatedInputPower" xml:space="preserve">
+    <value>Odhadovaný vstupní výkon</value>
+  </data>
+  <data name="Ext1" xml:space="preserve">
+    <value>Ext1</value>
+  </data>
+  <data name="Ext2" xml:space="preserve">
+    <value>Ext2</value>
+  </data>
+  <data name="ExternalTemperature" xml:space="preserve">
+    <value>Vnější teplota</value>
+  </data>
+  <data name="ExternalTemperatureAlarm" xml:space="preserve">
+    <value>Alarm externí teploty</value>
+  </data>
+  <data name="Fan" xml:space="preserve">
+    <value>Fan</value>
+  </data>
+  <data name="FanDuty" xml:space="preserve">
+    <value>Povinnost fanoušků</value>
+  </data>
+  <data name="Fans" xml:space="preserve">
+    <value>Fanoušci</value>
+  </data>
+  <data name="FlowAlarm" xml:space="preserve">
+    <value>Průtokový alarm</value>
+  </data>
+  <data name="FreeSpace" xml:space="preserve">
+    <value>Volný prostor</value>
+  </data>
+  <data name="FullyChargedCapacity" xml:space="preserve">
+    <value>Plně nabitá kapacita</value>
+  </data>
+  <data name="GearMode" xml:space="preserve">
+    <value>Režim ozubeného kola</value>
+  </data>
+  <data name="Gpu12VHPWRConnectorTotalPower" xml:space="preserve">
+    <value>Celkový výkon konektoru GPU 12VHPWR</value>
+  </data>
+  <data name="Gpu12VHPWRPinCurrentNumber" xml:space="preserve">
+    <value>GPU 12VHPWR Pin {0} proud</value>
+  </data>
+  <data name="Gpu12VHPWRPinPowerNumber" xml:space="preserve">
+    <value>GPU 12VHPWR Pin {0} Napájení</value>
+  </data>
+  <data name="Gpu12VHPWRPinVoltageNumber" xml:space="preserve">
+    <value>GPU 12VHPWR Pin {0} Napětí</value>
+  </data>
+  <data name="Gpu3DLoad" xml:space="preserve">
+    <value>3D zatížení GPU</value>
+  </data>
+  <data name="GpuBoard" xml:space="preserve">
+    <value>Deska GPU</value>
+  </data>
+  <data name="GpuBoardInputCurrent" xml:space="preserve">
+    <value>Vstupní proud desky GPU</value>
+  </data>
+  <data name="GpuBoardPowerNumber" xml:space="preserve">
+    <value>Příkon desky GPU {0}</value>
+  </data>
+  <data name="GpuComputeLoad" xml:space="preserve">
+    <value>Výpočetní zatížení GPU</value>
+  </data>
+  <data name="GpuCoolerCoolant" xml:space="preserve">
+    <value>Chladicí kapalina GPU</value>
+  </data>
+  <data name="GpuCopyLoad" xml:space="preserve">
+    <value>Zatížení kopírování GPU</value>
+  </data>
+  <data name="GpuCore" xml:space="preserve">
+    <value>GPU jádro</value>
+  </data>
+  <data name="GpuCoreLoad" xml:space="preserve">
+    <value>Zatížení jádra GPU</value>
+  </data>
+  <data name="GpuCoreVID" xml:space="preserve">
+    <value>VID jádra GPU</value>
+  </data>
+  <data name="GpuDispIOTemperature" xml:space="preserve">
+    <value>GPU TS0 (DispIO)</value>
+  </data>
+  <data name="GpuFan" xml:space="preserve">
+    <value>Ventilátor GPU</value>
+  </data>
+  <data name="GpuFanDuty" xml:space="preserve">
+    <value>Povinnost ventilátoru GPU</value>
+  </data>
+  <data name="GpuFanDutyNumber" xml:space="preserve">
+    <value>Ventilátor GPU {0} Zátěž</value>
+  </data>
+  <data name="GpuFanNumber" xml:space="preserve">
+    <value>Ventilátor GPU {0}</value>
+  </data>
+  <data name="GpuGTUsage" xml:space="preserve">
+    <value>Využití GT (GPU)</value>
+  </data>
+  <data name="GpuHotSpot" xml:space="preserve">
+    <value>GPU Hot Spot</value>
+  </data>
+  <data name="GpuHotSpotSensorNumber" xml:space="preserve">
+    <value>GPU Hot Spot Sensor {0}</value>
+  </data>
+  <data name="GpuLiquid" xml:space="preserve">
+    <value>Kapalina GPU</value>
+  </data>
+  <data name="GpuMediaEngineLoad" xml:space="preserve">
+    <value>Multimediální jednotka GPU</value>
+  </data>
+  <data name="GpuMemory" xml:space="preserve">
+    <value>Paměť GPU</value>
+  </data>
+  <data name="GpuMemoryJunction" xml:space="preserve">
+    <value>Teplota přechodu paměti GPU</value>
+  </data>
+  <data name="GpuMemoryBandwidth" xml:space="preserve">
+    <value>Šířka pásma paměti GPU</value>
+  </data>
+  <data name="GpuMemoryLoad" xml:space="preserve">
+    <value>Zatížení paměti GPU</value>
+  </data>
+  <data name="GpuMemoryRead" xml:space="preserve">
+    <value>Čtení paměti GPU</value>
+  </data>
+  <data name="GpuMemoryWrite" xml:space="preserve">
+    <value>Zápis do paměti GPU</value>
+  </data>
+  <data name="GpuMemoryChipBackTemperature" xml:space="preserve">
+    <value>Teplota paměti GPU {0} (zadní strana)</value>
+  </data>
+  <data name="GpuMemoryChipTemperature" xml:space="preserve">
+    <value>Teplota paměti GPU {0}</value>
+  </data>
+  <data name="GpuMemoryTemperatureNumber" xml:space="preserve">
+    <value>Teplota paměti GPU č. {0}</value>
+  </data>
+  <data name="GpuMeasuredCoreClock" xml:space="preserve">
+    <value>Takt GPU (měřený)</value>
+  </data>
+  <data name="GpuMeasuredCrossbarClock" xml:space="preserve">
+    <value>Takt GPU Crossbar (měřený)</value>
+  </data>
+  <data name="GpuMeasuredMemoryClock" xml:space="preserve">
+    <value>Takt paměti GPU (měřený)</value>
+  </data>
+  <data name="GpuMsvddCurrent" xml:space="preserve">
+    <value>Proud GPU MSVDD</value>
+  </data>
+  <data name="GpuNvvddCurrent" xml:space="preserve">
+    <value>Proud GPU NVVDD</value>
+  </data>
+  <data name="GpuPackage" xml:space="preserve">
+    <value>GPU balíček</value>
+  </data>
+  <data name="GpuPlx" xml:space="preserve">
+    <value>GPU PLX</value>
+  </data>
+  <data name="GpuPowerLimit" xml:space="preserve">
+    <value>Limit příkonu GPU (aktivní)</value>
+  </data>
+  <data name="GpuPowerLimitDefault" xml:space="preserve">
+    <value>Limit příkonu GPU (výchozí)</value>
+  </data>
+  <data name="GpuPowerLimitMaximum" xml:space="preserve">
+    <value>Limit příkonu GPU (nejvyšší nastavitelný)</value>
+  </data>
+  <data name="GpuPowerPolicyNumber" xml:space="preserve">
+    <value>Napájecí politika GPU {0}</value>
+  </data>
+  <data name="GpuPowerRailBoard" xml:space="preserve">
+    <value>Deska {0}</value>
+  </data>
+  <data name="GpuPowerRailChannel" xml:space="preserve">
+    <value>{0} (kanál {1})</value>
+  </data>
+  <data name="GpuPowerRailConnector" xml:space="preserve">
+    <value>{0}pinový konektor #{1}</value>
+  </data>
+  <data name="GpuPowerRailCore" xml:space="preserve">
+    <value>Jádro ({0})</value>
+  </data>
+  <data name="GpuPowerRailEstimated" xml:space="preserve">
+    <value>{0} (odhad)</value>
+  </data>
+  <data name="GpuPowerRailHighVoltage" xml:space="preserve">
+    <value>Vysoké napětí {0}</value>
+  </data>
+  <data name="GpuPowerRailInput" xml:space="preserve">
+    <value>GPU {0} – vstup: {1}</value>
+  </data>
+  <data name="GpuPowerRailMemory" xml:space="preserve">
+    <value>Paměť ({0})</value>
+  </data>
+  <data name="GpuPowerRailMiscellaneous" xml:space="preserve">
+    <value>Ostatní {0}</value>
+  </data>
+  <data name="GpuPowerRailOutput" xml:space="preserve">
+    <value>GPU {0} – výstup: {1}</value>
+  </data>
+  <data name="GpuPowerRailQuantity" xml:space="preserve">
+    <value>GPU {0}: {1}</value>
+  </data>
+  <data name="GpuPowerRailSum" xml:space="preserve">
+    <value>{0} (součet)</value>
+  </data>
+  <data name="GpuPowerRailTotal" xml:space="preserve">
+    <value>Celkem</value>
+  </data>
+  <data name="GpuPowerRailUnknown" xml:space="preserve">
+    <value>GPU napájecí větev {0}, kanál {1}: {2}</value>
+  </data>
+  <data name="GpuPowerTotal" xml:space="preserve">
+    <value>Celkový výkon GPU</value>
+  </data>
+  <data name="GpuPsu" xml:space="preserve">
+    <value>GPU PSU</value>
+  </data>
+  <data name="GpuPsuFanFault" xml:space="preserve">
+    <value>Chyba ventilátoru GPU PSU</value>
+  </data>
+  <data name="GpuPsuVoltageStatus" xml:space="preserve">
+    <value>Stav napětí GPU PSU</value>
+  </data>
+  <data name="GpuRepairStatus" xml:space="preserve">
+    <value>Stav opravy GPU</value>
+  </data>
+  <data name="GpuResetReasons" xml:space="preserve">
+    <value>Důvody resetování GPU</value>
+  </data>
+  <data name="GpuShader" xml:space="preserve">
+    <value>GPU Shader</value>
+  </data>
+  <data name="GpuSoc" xml:space="preserve">
+    <value>GPU SoC</value>
+  </data>
+  <data name="GpuSocVrm" xml:space="preserve">
+    <value>GPU SoC VRM</value>
+  </data>
+  <data name="GpuThermalDiode" xml:space="preserve">
+    <value>Tepelná dioda GPU</value>
+  </data>
+  <data name="GpuThermalLimit" xml:space="preserve">
+    <value>Teplotní limit GPU</value>
+  </data>
+  <data name="GpuVideo" xml:space="preserve">
+    <value>Video GPU</value>
+  </data>
+  <data name="GpuVramVrm" xml:space="preserve">
+    <value>GPU VRAM VRM</value>
+  </data>
+  <data name="GpuVrm" xml:space="preserve">
+    <value>GPU VRM</value>
+  </data>
+  <data name="GridNoise" xml:space="preserve">
+    <value>MŘÍŽKA Hluk</value>
+  </data>
+  <data name="GtCoresPower" xml:space="preserve">
+    <value>Výkon jádra GT</value>
+  </data>
+  <data name="HotspotTemperature" xml:space="preserve">
+    <value>Teplota hotspotu</value>
+  </data>
+  <data name="InfinityFabricClock" xml:space="preserve">
+    <value>Infinity Fabric Clock (FCLK)</value>
+  </data>
+  <data name="IaCoresPower" xml:space="preserve">
+    <value>IA Cores Power</value>
+  </data>
+  <data name="InletTemperature" xml:space="preserve">
+    <value>Vstupní teplota</value>
+  </data>
+  <data name="InputCurrent" xml:space="preserve">
+    <value>Vstupní proud</value>
+  </data>
+  <data name="InputPower" xml:space="preserve">
+    <value>Vstupní výkon</value>
+  </data>
+  <data name="InputVoltage" xml:space="preserve">
+    <value>Vstupní napětí</value>
+  </data>
+  <data name="InternalSupplyVoltage" xml:space="preserve">
+    <value>Vnitřní napájecí napětí</value>
+  </data>
+  <data name="L3Cache" xml:space="preserve">
+    <value>Mezipaměť L3</value>
+  </data>
+  <data name="L3CachePowerNumber" xml:space="preserve">
+    <value>L3 Cache {0} Napájení</value>
+  </data>
+  <data name="LeakageIndicator" xml:space="preserve">
+    <value>Indikátor úniku</value>
+  </data>
+  <data name="Liquid" xml:space="preserve">
+    <value>Tekutý</value>
+  </data>
+  <data name="LiquidTemperature" xml:space="preserve">
+    <value>Teplota kapaliny</value>
+  </data>
+  <data name="Load" xml:space="preserve">
+    <value>Načíst</value>
+  </data>
+  <data name="MaximumHotspotTemperature" xml:space="preserve">
+    <value>Maximální teplota hotspotu</value>
+  </data>
+  <data name="MaximumLinkSpeed" xml:space="preserve">
+    <value>Maximální rychlost připojení</value>
+  </data>
+  <data name="MaximumTotalCurrent" xml:space="preserve">
+    <value>Maximální celkový proud</value>
+  </data>
+  <data name="MaximumTotalPower" xml:space="preserve">
+    <value>Maximální celkový výkon</value>
+  </data>
+  <data name="MemoryClock" xml:space="preserve">
+    <value>Aktuální hodiny systémové paměti (MCLK)</value>
+  </data>
+  <data name="MemoryController" xml:space="preserve">
+    <value>řadič paměti</value>
+  </data>
+  <data name="MemoryControllerClock" xml:space="preserve">
+    <value>Hodiny řadiče paměti (UCLK)</value>
+  </data>
+  <data name="MemoryControllerRatio" xml:space="preserve">
+    <value>Poměr UCLK</value>
+  </data>
+  <data name="MemoryControllerReferenceClock" xml:space="preserve">
+    <value>Referenční hodiny paměťového řadiče</value>
+  </data>
+  <data name="MemoryEffectiveClock" xml:space="preserve">
+    <value>Aktuální efektivní hodiny systémové paměti</value>
+  </data>
+  <data name="MemoryEnergy" xml:space="preserve">
+    <value>Energie paměti</value>
+  </data>
+  <data name="MemoryRatio" xml:space="preserve">
+    <value>Poměr MCLK</value>
+  </data>
+  <data name="MemoryReferenceClock" xml:space="preserve">
+    <value>Aktuální referenční hodiny systémové paměti</value>
+  </data>
+  <data name="NetworkUtilization" xml:space="preserve">
+    <value>Využití sítě</value>
+  </data>
+  <data name="NominalClock" xml:space="preserve">
+    <value>Nominální hodiny</value>
+  </data>
+  <data name="OutputPower" xml:space="preserve">
+    <value>Výstupní výkon</value>
+  </data>
+  <data name="OutputQueueLength" xml:space="preserve">
+    <value>Délka výstupní fronty</value>
+  </data>
+  <data name="PackageRingCriticalTemperature" xml:space="preserve">
+    <value>Kritická teplota balení/kroužku</value>
+  </data>
+  <data name="PackageRingPowerLimitExceeded" xml:space="preserve">
+    <value>Překročen limit výkonu balíčku/kroužku</value>
+  </data>
+  <data name="PackageRingThermalThrottling" xml:space="preserve">
+    <value>Package/Ring Thermal Throttling</value>
+  </data>
+  <data name="PacketsReceived" xml:space="preserve">
+    <value>Přijaté pakety</value>
+  </data>
+  <data name="PacketsSent" xml:space="preserve">
+    <value>Pakety odeslány</value>
+  </data>
+  <data name="Pcb1Temperature" xml:space="preserve">
+    <value>Teplota PCB 1</value>
+  </data>
+  <data name="Pcb2Temperature" xml:space="preserve">
+    <value>Teplota PCB 2</value>
+  </data>
+  <data name="PcbHotspotTemperature" xml:space="preserve">
+    <value>Teplota hotspotu PCB</value>
+  </data>
+  <data name="PcieConnectorPowerTotal" xml:space="preserve">
+    <value>Celkový výkon konektoru PCIe</value>
+  </data>
+  <data name="PcieLinkBandwidth" xml:space="preserve">
+    <value>Šířka pásma PCIe Link</value>
+  </data>
+  <data name="PcieLinkStatus" xml:space="preserve">
+    <value>Stav připojení PCIe</value>
+  </data>
+  <data name="PcieLinkWidth" xml:space="preserve">
+    <value>Šířka připojení PCIe</value>
+  </data>
+  <data name="PcieRx" xml:space="preserve">
+    <value>PCIe RX</value>
+  </data>
+  <data name="PcieSlotPowerTotal" xml:space="preserve">
+    <value>Celkový výkon slotu PCIe</value>
+  </data>
+  <data name="PcieTx" xml:space="preserve">
+    <value>PCIe TX</value>
+  </data>
+  <data name="PhysicalFree" xml:space="preserve">
+    <value>Fyzická paměť volná</value>
+  </data>
+  <data name="PhysicalLoad" xml:space="preserve">
+    <value>Zatížení fyzické paměti</value>
+  </data>
+  <data name="PhysicalTotal" xml:space="preserve">
+    <value>Celková fyzická paměť</value>
+  </data>
+  <data name="PhysicalUsed" xml:space="preserve">
+    <value>Použitá fyzická paměť</value>
+  </data>
+  <data name="Pin" xml:space="preserve">
+    <value>Pin</value>
+  </data>
+  <data name="PlatformEnergy" xml:space="preserve">
+    <value>Energie platformy</value>
+  </data>
+  <data name="PositiveVoltage12" xml:space="preserve">
+    <value>+12V</value>
+  </data>
+  <data name="PositiveVoltage3Point3" xml:space="preserve">
+    <value>+3,3V</value>
+  </data>
+  <data name="PositiveVoltage5" xml:space="preserve">
+    <value>+5V</value>
+  </data>
+  <data name="Power" xml:space="preserve">
+    <value>Moc</value>
+  </data>
+  <data name="PowerCapability" xml:space="preserve">
+    <value>Schopnost napájení</value>
+  </data>
+  <data name="PowerLimitExceeded" xml:space="preserve">
+    <value>Překročen limit výkonu</value>
+  </data>
+  <data name="Pressure" xml:space="preserve">
+    <value>Tlak</value>
+  </data>
+  <data name="PressureLeakRate1" xml:space="preserve">
+    <value>Míra úniku tlaku 1</value>
+  </data>
+  <data name="PressureLeakRate2" xml:space="preserve">
+    <value>Míra úniku tlaku 2</value>
+  </data>
+  <data name="Pump" xml:space="preserve">
+    <value>Pumpa</value>
+  </data>
+  <data name="PumpFrequency" xml:space="preserve">
+    <value>Frekvence čerpadla</value>
+  </data>
+  <data name="PumpMaxFrequency" xml:space="preserve">
+    <value>Maximální frekvence čerpadla</value>
+  </data>
+  <data name="PumpPressure" xml:space="preserve">
+    <value>Tlak čerpadla</value>
+  </data>
+  <data name="ReceiveDiscards" xml:space="preserve">
+    <value>Příjem vyřazení</value>
+  </data>
+  <data name="ReceiveErrors" xml:space="preserve">
+    <value>Chyby příjmu</value>
+  </data>
+  <data name="ReceiveLinkSpeed" xml:space="preserve">
+    <value>Rychlost připojení</value>
+  </data>
+  <data name="RemainingCapacity" xml:space="preserve">
+    <value>Zbývající kapacita</value>
+  </data>
+  <data name="RemainingLife" xml:space="preserve">
+    <value>Zbývající život</value>
+  </data>
+  <data name="RemainingTimeEstimated" xml:space="preserve">
+    <value>Zbývající čas (odhad)</value>
+  </data>
+  <data name="Runtime" xml:space="preserve">
+    <value>Doba běhu</value>
+  </data>
+  <data name="SensorMode" xml:space="preserve">
+    <value>Režim senzoru</value>
+  </data>
+  <data name="SettingsChanged" xml:space="preserve">
+    <value>Nastavení změněno</value>
+  </data>
+  <data name="SharedMemoryUsed" xml:space="preserve">
+    <value>Použitá sdílená paměť</value>
+  </data>
+  <data name="SupplyVoltage" xml:space="preserve">
+    <value>Napájecí napětí</value>
+  </data>
+  <data name="StorageDevice" xml:space="preserve">
+    <value>Úložné zařízení</value>
+  </data>
+  <data name="SystemPowerTotal" xml:space="preserve">
+    <value>Celkový výkon systému</value>
+  </data>
+  <data name="Temperature" xml:space="preserve">
+    <value>Teplota</value>
+  </data>
+  <data name="TemperatureIn" xml:space="preserve">
+    <value>Teplota In</value>
+  </data>
+  <data name="TemperatureOut" xml:space="preserve">
+    <value>Teplota Out</value>
+  </data>
+  <data name="TemperatureSensor1" xml:space="preserve">
+    <value>Snímač teploty 1</value>
+  </data>
+  <data name="TemperatureSensor2" xml:space="preserve">
+    <value>Snímač teploty 2</value>
+  </data>
+  <data name="ThermalThrottling" xml:space="preserve">
+    <value>Tepelné škrcení</value>
+  </data>
+  <data name="ThreadDpcUsageNumber" xml:space="preserve">
+    <value>Vlákno {0} Použití DPC</value>
+  </data>
+  <data name="ThreadInterruptUsageNumber" xml:space="preserve">
+    <value>Vlákno {0} Použití přerušení</value>
+  </data>
+  <data name="ThreadKernelUsageNumber" xml:space="preserve">
+    <value>Vlákno {0} Použití jádra</value>
+  </data>
+  <data name="ThreadUsageNumber" xml:space="preserve">
+    <value>Vlákno {0} Použití</value>
+  </data>
+  <data name="ThreadUserUsageNumber" xml:space="preserve">
+    <value>Vlákno {0} Uživatelské použití</value>
+  </data>
+  <data name="TotalCpuUsage" xml:space="preserve">
+    <value>Celkové využití CPU</value>
+  </data>
+  <data name="TotalCurrent" xml:space="preserve">
+    <value>Celkový proud</value>
+  </data>
+  <data name="TotalDramPower" xml:space="preserve">
+    <value>Celkový výkon DRAM</value>
+  </data>
+  <data name="TotalHostReads" xml:space="preserve">
+    <value>Celkový počet přečtení hostitele</value>
+  </data>
+  <data name="TotalHostWrites" xml:space="preserve">
+    <value>Celkový počet zápisů hostitele</value>
+  </data>
+  <data name="TotalPower" xml:space="preserve">
+    <value>Celkový výkon</value>
+  </data>
+  <data name="TotalPowerLoss" xml:space="preserve">
+    <value>Celková ztráta energie</value>
+  </data>
+  <data name="TotalSystemPower" xml:space="preserve">
+    <value>Celkový výkon systému</value>
+  </data>
+  <data name="TotalVolume" xml:space="preserve">
+    <value>Celkový objem</value>
+  </data>
+  <data name="TransmitDiscards" xml:space="preserve">
+    <value>Přenést výměty</value>
+  </data>
+  <data name="TransmitErrors" xml:space="preserve">
+    <value>Chyby přenosu</value>
+  </data>
+  <data name="TransmitLinkSpeed" xml:space="preserve">
+    <value>Rychlost přenosu</value>
+  </data>
+  <data name="UncoreClock" xml:space="preserve">
+    <value>Uncore Clock</value>
+  </data>
+  <data name="UnknownProtocolPackets" xml:space="preserve">
+    <value>Neznámé protokolové pakety</value>
+  </data>
+  <data name="UploadSpeed" xml:space="preserve">
+    <value>Rychlost nahrávání</value>
+  </data>
+  <data name="UploadUtilization" xml:space="preserve">
+    <value>Využití nahrávání</value>
+  </data>
+  <data name="VideoDecodeLoad" xml:space="preserve">
+    <value>Načtení dekódování videa</value>
+  </data>
+  <data name="VideoEncodeLoad" xml:space="preserve">
+    <value>Načtení kódování videa</value>
+  </data>
+  <data name="VirtualFree" xml:space="preserve">
+    <value>Volná virtuální paměť</value>
+  </data>
+  <data name="VirtualLoad" xml:space="preserve">
+    <value>Zatížení virtuální paměti</value>
+  </data>
+  <data name="VirtualTotal" xml:space="preserve">
+    <value>Celková virtuální paměť</value>
+  </data>
+  <data name="VirtualUsed" xml:space="preserve">
+    <value>Použitá virtuální paměť</value>
+  </data>
+  <data name="Voltage" xml:space="preserve">
+    <value>Napětí</value>
+  </data>
+  <data name="Voltage12Current" xml:space="preserve">
+    <value>Proud 12V</value>
+  </data>
+  <data name="Voltage12Power" xml:space="preserve">
+    <value>Napájení 12V</value>
+  </data>
+  <data name="Voltage3Point3Current" xml:space="preserve">
+    <value>Proud 3,3V</value>
+  </data>
+  <data name="Voltage3Point3Power" xml:space="preserve">
+    <value>Napájení 3,3V</value>
+  </data>
+  <data name="Voltage5Current" xml:space="preserve">
+    <value>Proud 5V</value>
+  </data>
+  <data name="Voltage5Power" xml:space="preserve">
+    <value>Napájení 5V</value>
+  </data>
+  <data name="VolumeChange" xml:space="preserve">
+    <value>Změna hlasitosti</value>
+  </data>
+  <data name="WaterFlow" xml:space="preserve">
+    <value>Průtok vody</value>
+  </data>
+  <data name="WaterQuality" xml:space="preserve">
+    <value>Kvalita vody</value>
+  </data>
+  <data name="WaterQualityAlarm" xml:space="preserve">
+    <value>Alarm kvality vody</value>
+  </data>
+  <data name="WaterTemperatureAlarm" xml:space="preserve">
+    <value>Alarm teploty vody</value>
+  </data>
+  <data name="WaterVolume" xml:space="preserve">
+    <value>Objem vody</value>
+  </data>
+  <data name="WiFiSignalQuality" xml:space="preserve">
+    <value>Kvalita signálu Wi-Fi</value>
+  </data>
+  <data name="Auxiliary" xml:space="preserve">
+    <value>Pomocný</value>
+  </data>
+  <data name="AuxiliaryController" xml:space="preserve">
+    <value>Pomocný ovladač</value>
+  </data>
+  <data name="AuxiliaryFan" xml:space="preserve">
+    <value>Pomocný ventilátor</value>
+  </data>
+  <data name="ChassisFan" xml:space="preserve">
+    <value>Ventilátor podvozku</value>
+  </data>
+  <data name="Cpu" xml:space="preserve">
+    <value>CPU</value>
+  </data>
+  <data name="CpuFan" xml:space="preserve">
+    <value>Ventilátor CPU</value>
+  </data>
+  <data name="CpuPeci" xml:space="preserve">
+    <value>CPU PECI</value>
+  </data>
+  <data name="Motherboard" xml:space="preserve">
+    <value>Základní deska</value>
+  </data>
+  <data name="Pch" xml:space="preserve">
+    <value>PCH</value>
+  </data>
+  <data name="PcieX16" xml:space="preserve">
+    <value>PCIe x16</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>Systém</value>
+  </data>
+  <data name="SystemMemory" xml:space="preserve">
+    <value>Systémová paměť</value>
+  </data>
+  <data name="SystemFan" xml:space="preserve">
+    <value>Systémový ventilátor</value>
+  </data>
+  <data name="Temp" xml:space="preserve">
+    <value>Temp</value>
+  </data>
+  <data name="Vrm" xml:space="preserve">
+    <value>VRM</value>
+  </data>
+  <data name="CpuPackageNumber" xml:space="preserve">
+    <value>CPU balíček {0}</value>
+  </data>
+  <data name="GridFanNumber" xml:space="preserve">
+    <value>GRID ventilátor #{0}</value>
+  </data>
+  <data name="GridFanControlNumber" xml:space="preserve">
+    <value>GRID Ventilátor #{0} Ovládání</value>
+  </data>
+  <data name="Cta861AmdVendorSpecificDataBlock" xml:space="preserve">
+    <value>CTA-861 AMD Datový blok specifický pro dodavatele</value>
+  </data>
+  <data name="DdcCiMonitorConfigurationApi" xml:space="preserve">
+    <value>DDC/CI Monitor Configuration API</value>
+  </data>
+  <data name="DisplayIDDisplayDeviceDataBlock" xml:space="preserve">
+    <value>DisplayID Datový blok zobrazovacího zařízení</value>
+  </data>
+  <data name="DisplayIDDisplayParametersDataBlock" xml:space="preserve">
+    <value>DisplayID Datový blok parametrů zobrazení</value>
+  </data>
+  <data name="EdidDisplayModel" xml:space="preserve">
+    <value>Model displeje EDID</value>
+  </data>
+  <data name="ChannelCurrentNumber" xml:space="preserve">
+    <value>Kanál {0} Aktuální</value>
+  </data>
+  <data name="ChannelVoltageNumber" xml:space="preserve">
+    <value>Kanál {0} Napětí</value>
+  </data>
+  <data name="ChannelInputVoltageNumber" xml:space="preserve">
+    <value>Vstupní napětí kanálu {0}</value>
+  </data>
+  <data name="ChannelMosfetResistanceNumber" xml:space="preserve">
+    <value>Kanál {0} Odpor MOSFET</value>
+  </data>
+  <data name="ChannelOutputVoltageNumber" xml:space="preserve">
+    <value>Kanál {0} Výstupní napětí</value>
+  </data>
+  <data name="ChannelPowerLossNumber" xml:space="preserve">
+    <value>Kanál {0} Ztráta napájení</value>
+  </data>
+  <data name="ChannelPowerNumber" xml:space="preserve">
+    <value>Kanál {0} Napájení</value>
+  </data>
+  <data name="CombinedName" xml:space="preserve">
+    <value>{0} {1}</value>
+  </data>
+  <data name="LimitFormat" xml:space="preserve">
+    <value>Limit: {0}</value>
+  </data>
+  <data name="ControlName" xml:space="preserve">
+    <value>{0} Kontrola</value>
+  </data>
+  <data name="ControllerChannelName" xml:space="preserve">
+    <value>Ovladač {0} {1}</value>
+  </data>
+  <data name="Coolant" xml:space="preserve">
+    <value>Chladicí kapalina</value>
+  </data>
+  <data name="CoolantTemperature" xml:space="preserve">
+    <value>Teplota chladicí kapaliny</value>
+  </data>
+  <data name="CounterNumber" xml:space="preserve">
+    <value>Počítadlo {0}</value>
+  </data>
+  <data name="CpuCoolerCoolant" xml:space="preserve">
+    <value>Chladič CPU</value>
+  </data>
+  <data name="DissipatedPower" xml:space="preserve">
+    <value>Rozptýlený výkon</value>
+  </data>
+  <data name="External" xml:space="preserve">
+    <value>Externí</value>
+  </data>
+  <data name="ExternalFan" xml:space="preserve">
+    <value>Externí ventilátor</value>
+  </data>
+  <data name="ExternalFanControl" xml:space="preserve">
+    <value>Ovládání externího ventilátoru</value>
+  </data>
+  <data name="ExternalFanVrm" xml:space="preserve">
+    <value>Externí ventilátor VRM</value>
+  </data>
+  <data name="ExternalSensor" xml:space="preserve">
+    <value>Externí senzor</value>
+  </data>
+  <data name="FanControl" xml:space="preserve">
+    <value>Ovládání ventilátoru</value>
+  </data>
+  <data name="FanControlNumber" xml:space="preserve">
+    <value>Ventilátor #{0} Ovládání</value>
+  </data>
+  <data name="FanNumber" xml:space="preserve">
+    <value>Fan #{0}</value>
+  </data>
+  <data name="FanPower" xml:space="preserve">
+    <value>Výkon ventilátoru</value>
+  </data>
+  <data name="FansControl" xml:space="preserve">
+    <value>Ovládání ventilátorů</value>
+  </data>
+  <data name="FaultsLogName" xml:space="preserve">
+    <value>Chyby (protokol) - {0}</value>
+  </data>
+  <data name="FaultsStatusName" xml:space="preserve">
+    <value>Chyby (stav) – {0}</value>
+  </data>
+  <data name="FillLevel" xml:space="preserve">
+    <value>Úroveň naplnění</value>
+  </data>
+  <data name="Flow" xml:space="preserve">
+    <value>Průtok</value>
+  </data>
+  <data name="Input" xml:space="preserve">
+    <value>Vstup</value>
+  </data>
+  <data name="InternalWater" xml:space="preserve">
+    <value>Vnitřní voda</value>
+  </data>
+  <data name="PinCurrentNumber" xml:space="preserve">
+    <value>Pin {0} Aktuální</value>
+  </data>
+  <data name="PinPowerNumber" xml:space="preserve">
+    <value>Pin {0} Napájení</value>
+  </data>
+  <data name="PinVoltageNumber" xml:space="preserve">
+    <value>Pin {0} Napětí</value>
+  </data>
+  <data name="PositiveVoltage12Voltage" xml:space="preserve">
+    <value>Napětí +12V</value>
+  </data>
+  <data name="PositiveVoltage5Voltage" xml:space="preserve">
+    <value>+5V napětí</value>
+  </data>
+  <data name="PumpControl" xml:space="preserve">
+    <value>Ovládání čerpadla</value>
+  </data>
+  <data name="PumpPower" xml:space="preserve">
+    <value>Výkon čerpadla</value>
+  </data>
+  <data name="PumpVoltage" xml:space="preserve">
+    <value>Napětí čerpadla</value>
+  </data>
+  <data name="RailCurrent" xml:space="preserve">
+    <value>{0} Aktuální</value>
+  </data>
+  <data name="RailPower" xml:space="preserve">
+    <value>{0} Napájení</value>
+  </data>
+  <data name="RailVoltage" xml:space="preserve">
+    <value>{0} Napětí</value>
+  </data>
+  <data name="TemperatureNumber" xml:space="preserve">
+    <value>Teplota #{0}</value>
+  </data>
+  <data name="Vcc" xml:space="preserve">
+    <value>VCC</value>
+  </data>
+  <data name="VccUsb" xml:space="preserve">
+    <value>VCC USB</value>
+  </data>
+  <data name="VirtualFlow" xml:space="preserve">
+    <value>Virtuální tok</value>
+  </data>
+  <data name="WaterTemperature" xml:space="preserve">
+    <value>Teplota vody</value>
+  </data>
+  <data name="FanVoltage" xml:space="preserve">
+    <value>Napětí ventilátoru</value>
+  </data>
+  <data name="CpuPump" xml:space="preserve">
+    <value>CPU čerpadlo</value>
+  </data>
+  <data name="FanSpaceNumber" xml:space="preserve">
+    <value>Ventilátor {0}</value>
+  </data>
+  <data name="FaultsLog" xml:space="preserve">
+    <value>Chyby (protokol)</value>
+  </data>
+  <data name="FaultsStatus" xml:space="preserve">
+    <value>Chyby (stav)</value>
+  </data>
+  <data name="GpuPump" xml:space="preserve">
+    <value>Pumpa GPU</value>
+  </data>
+  <data name="PumpFan" xml:space="preserve">
+    <value>Ventilátor čerpadla</value>
+  </data>
+  <data name="PumpNumber" xml:space="preserve">
+    <value>Pumpa{0}</value>
+  </data>
+  <data name="RadiatorFan" xml:space="preserve">
+    <value>Ventilátor chladiče</value>
+  </data>
+  <data name="TemperatureLimitExceededSensor" xml:space="preserve">
+    <value>Teplotní limit překročen (senzor)</value>
+  </data>
+  <data name="TemperatureSensor" xml:space="preserve">
+    <value>Snímač teploty</value>
+  </data>
+  <data name="TemperatureLimitExceeded" xml:space="preserve">
+    <value>Teplotní limit překročen</value>
+  </data>
+  <data name="FanNominalSpeedFormat" xml:space="preserve">
+    <value>Jmenovité otáčky: {0}</value>
+  </data>
+  <data name="FanSpeedToleranceRawFormat" xml:space="preserve">
+    <value>Tolerance otáček (surová hodnota): {0}</value>
+  </data>
+  <data name="FanNotConnected" xml:space="preserve">
+    <value>Ventilátor není připojen</value>
+  </data>
+  <data name="PumpNotConnected" xml:space="preserve">
+    <value>Čerpadlo není připojeno</value>
+  </data>
+  <data name="Fan1NotConnected" xml:space="preserve">
+    <value>Fan1 Not Connected</value>
+  </data>
+  <data name="Fan2NotConnected" xml:space="preserve">
+    <value>Fan2 Not Connected</value>
+  </data>
+  <data name="Fan3NotConnected" xml:space="preserve">
+    <value>Fan3 Not Connected</value>
+  </data>
+  <data name="Fan4NotConnected" xml:space="preserve">
+    <value>Fan4 Nepřipojen</value>
+  </data>
+  <data name="Pump1NotConnected" xml:space="preserve">
+    <value>Pump1 Not Connected</value>
+  </data>
+  <data name="Pump2NotConnected" xml:space="preserve">
+    <value>Pump2 Not Connected</value>
+  </data>
+  <data name="Fan1Stalled" xml:space="preserve">
+    <value>Ventilátor 1 se zastavil</value>
+  </data>
+  <data name="Fan2Stalled" xml:space="preserve">
+    <value>Ventilátor 2 se zastavil</value>
+  </data>
+  <data name="Fan3Stalled" xml:space="preserve">
+    <value>Ventilátor 3 se zastavil</value>
+  </data>
+  <data name="Fan4Stalled" xml:space="preserve">
+    <value>Ventilátor 4 se zastavil</value>
+  </data>
+  <data name="Pump1Stalled" xml:space="preserve">
+    <value>Čerpadlo 1 se zablokovalo</value>
+  </data>
+  <data name="Pump2Stalled" xml:space="preserve">
+    <value>Čerpadlo 2 se zablokovalo</value>
+  </data>
+  <data name="Display" xml:space="preserve">
+    <value>Displej</value>
+  </data>
+  <data name="NetworkInterface" xml:space="preserve">
+    <value>Síťové rozhraní</value>
+  </data>
+  <data name="SensorNumber" xml:space="preserve">
+    <value>Senzor {0}</value>
+  </data>
+  <data name="TemperatureLimitExceededChip" xml:space="preserve">
+    <value>Teplotní limit překročen (čip)</value>
+  </data>
+  <data name="OvercurrentLimitExceededTotal" xml:space="preserve">
+    <value>Překročen limit nadproudu (celkem)</value>
+  </data>
+  <data name="OvercurrentLimitExceededWire" xml:space="preserve">
+    <value>Překročen limit nadproudu (vodič)</value>
+  </data>
+  <data name="CurrentImbalance" xml:space="preserve">
+    <value>Nerovnováha proudu</value>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>Jiné</value>
+  </data>
+  <data name="Ambient" xml:space="preserve">
+    <value>Okolí</value>
+  </data>
+  <data name="CpuInternal" xml:space="preserve">
+    <value>Vnitřní CPU</value>
+  </data>
+  <data name="Chipset" xml:space="preserve">
+    <value>Čipová sada</value>
+  </data>
+  <data name="Charger" xml:space="preserve">
+    <value>Nabíječka</value>
+  </data>
+  <data name="Backlight" xml:space="preserve">
+    <value>Podsvícení</value>
+  </data>
+  <data name="Memory" xml:space="preserve">
+    <value>Paměť</value>
+  </data>
+  <data name="TopFan" xml:space="preserve">
+    <value>Horní ventilátor</value>
+  </data>
+  <data name="FrontFan" xml:space="preserve">
+    <value>Přední ventilátor</value>
+  </data>
+  <data name="DockingFormat" xml:space="preserve">
+    <value>{0} (dokování)</value>
+  </data>
+  <data name="DiscreteGpuFan" xml:space="preserve">
+    <value>Ventilátor dGPU</value>
+  </data>
+  <data name="LiquidCoolerPump" xml:space="preserve">
+    <value>Čerpadlo kapalinového chlazení</value>
+  </data>
+  <data name="ThermalSolutionFan" xml:space="preserve">
+    <value>Ventilátor chladicího systému</value>
+  </data>
+  <data name="InternalAmbient" xml:space="preserve">
+    <value>Vnitřní prostředí</value>
+  </data>
+  <data name="CpuVrm" xml:space="preserve">
+    <value>CPU VRM</value>
+  </data>
+  <data name="DiscreteGpuVrm" xml:space="preserve">
+    <value>dGPU VRM</value>
+  </data>
+  <data name="MotherboardAmbientM2" xml:space="preserve">
+    <value>Okolí základní desky (M.2)</value>
+  </data>
+  <data name="MotherboardAmbientM2SlotFormat" xml:space="preserve">
+    <value>Okolí základní desky (slot M.2 {0})</value>
+  </data>
+  <data name="MotherboardAmbientMemory" xml:space="preserve">
+    <value>Okolí základní desky (paměť)</value>
+  </data>
+  <data name="MotherboardAmbientFanAirVent" xml:space="preserve">
+    <value>Okolí základní desky (výdech ventilátoru)</value>
+  </data>
+  <data name="BaseboardAmbient" xml:space="preserve">
+    <value>Okolí základní desky</value>
+  </data>
+  <data name="CpuCoreVoltage" xml:space="preserve">
+    <value>Napětí jádra CPU</value>
+  </data>
+  <data name="CpuFanNumber" xml:space="preserve">
+    <value>Ventilátor CPU č. {0}</value>
+  </data>
+  <data name="CpuIo" xml:space="preserve">
+    <value>CPU I/O</value>
+  </data>
+  <data name="CpuVccin" xml:space="preserve">
+    <value>CPU VCCIN</value>
+  </data>
+  <data name="DirectCurrentInput" xml:space="preserve">
+    <value>Vstup DC</value>
+  </data>
+  <data name="GpuSystemAgent" xml:space="preserve">
+    <value>Systémový agent GPU</value>
+  </data>
+  <data name="GpuSystemAgentController" xml:space="preserve">
+    <value>Řadič systémového agenta GPU</value>
+  </data>
+  <data name="IntegratedGpu" xml:space="preserve">
+    <value>iGPU</value>
+  </data>
+  <data name="PositiveVoltage3Point3Standby" xml:space="preserve">
+    <value>+3.3V VSB</value>
+  </data>
+  <data name="PositiveVoltage5Standby" xml:space="preserve">
+    <value>+5V VSB</value>
+  </data>
+  <data name="SystemFanNumber" xml:space="preserve">
+    <value>Systémový ventilátor č. {0}</value>
+  </data>
+  <data name="WaterLeak" xml:space="preserve">
+    <value>Únik vody</value>
+  </data>
+  <data name="TemperatureSensorResolution" xml:space="preserve">
+    <value>Rozlišení snímače teploty</value>
+  </data>
+  <data name="ThermalSensorCriticalHighLimit" xml:space="preserve">
+    <value>Kritický horní limit snímače teploty</value>
+  </data>
+  <data name="ThermalSensorCriticalLimit" xml:space="preserve">
+    <value>Kritický limit snímače teploty</value>
+  </data>
+  <data name="ThermalSensorCriticalLowLimit" xml:space="preserve">
+    <value>Kritický dolní limit snímače teploty</value>
+  </data>
+  <data name="ThermalSensorHighLimit" xml:space="preserve">
+    <value>Horní limit snímače teploty</value>
+  </data>
+  <data name="ThermalSensorLowLimit" xml:space="preserve">
+    <value>Dolní limit snímače teploty</value>
+  </data>
+  <data name="LastLevelCacheMisses" xml:space="preserve">
+    <value>Chyby mezipaměti poslední úrovně</value>
+  </data>
+  <data name="OnBattery" xml:space="preserve">
+    <value>Napájení z baterie</value>
+  </data>
+  <data name="OutputVoltage" xml:space="preserve">
+    <value>Výstupní napětí</value>
+  </data>
+  <data name="CpuCurrent" xml:space="preserve">
+    <value>Proud procesoru</value>
+  </data>
+  <data name="ChipsetFan" xml:space="preserve">
+    <value>Ventilátor čipové sady</value>
+  </data>
+  <data name="CpuOptionalFan" xml:space="preserve">
+    <value>Volitelný ventilátor CPU</value>
+  </data>
+  <data name="VrmHeatSinkFan" xml:space="preserve">
+    <value>Ventilátor chladiče VRM</value>
+  </data>
+  <data name="WaterBlockInlet" xml:space="preserve">
+    <value>Vstup vody do vodního bloku</value>
+  </data>
+  <data name="WaterInlet" xml:space="preserve">
+    <value>Vstup vody</value>
+  </data>
+  <data name="WaterOutlet" xml:space="preserve">
+    <value>Výstup vody</value>
+  </data>
+  <data name="WaterPump" xml:space="preserve">
+    <value>Vodní čerpadlo</value>
+  </data>
+  <data name="CpuLiquidCoolingPumpNumber" xml:space="preserve">
+    <value>Čerpadlo kapalinového chlazení CPU {0}</value>
+  </data>
+  <data name="CpuTemperatureNumber" xml:space="preserve">
+    <value>Teplota CPU {0}</value>
+  </data>
+  <data name="FrontChassisFanNumber" xml:space="preserve">
+    <value>Přední ventilátor skříně {0}</value>
+  </data>
+  <data name="MemoryFanNumber" xml:space="preserve">
+    <value>Ventilátor paměti {0}</value>
+  </data>
+  <data name="RearChassisFanNumber" xml:space="preserve">
+    <value>Zadní ventilátor skříně {0}</value>
+  </data>
+  <data name="SystemAmbientTemperature" xml:space="preserve">
+    <value>Teplota okolí systému</value>
+  </data>
+  <data name="SessionRuntime" xml:space="preserve">
+    <value>Doba provozu od zapnutí</value>
+  </data>
+  <data name="FanActualDuty" xml:space="preserve">
+    <value>Skutečná střída ventilátoru</value>
+  </data>
+  <data name="FanCalculatedDuty" xml:space="preserve">
+    <value>Vypočtená střída ventilátoru</value>
+  </data>
+  <data name="FanRequestedDuty" xml:space="preserve">
+    <value>Požadovaná střída ventilátoru</value>
+  </data>
+  <data name="ZeroFanMode" xml:space="preserve">
+    <value>Režim zastavení ventilátoru</value>
+  </data>
+  <data name="FanModeCode" xml:space="preserve">
+    <value>Kód režimu ventilátoru</value>
+  </data>
+  <data name="SafeguardConnectorStatusCode" xml:space="preserve">
+    <value>Stavový kód GPU Safeguard+ pro konektor {0}</value>
+  </data>
+  <data name="OvercurrentFaultName" xml:space="preserve">
+    <value>Porucha způsobená nadproudem ({0})</value>
+  </data>
+  <data name="FanFailure" xml:space="preserve">
+    <value>Porucha ventilátoru</value>
+  </data>
+  <data name="ConnectorPinOvercurrent" xml:space="preserve">
+    <value>Nadproud na pinu {1} konektoru +12V-2x6 č. {0}</value>
+  </data>
+</root>

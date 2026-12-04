@@ -1,0 +1,1020 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="FieldAccessMethod" xml:space="preserve">
+    <value>วิธีการเข้าถึง</value>
+  </data>
+  <data name="FieldAccessMethodAddress" xml:space="preserve">
+    <value>ที่อยู่วิธีการเข้าถึง</value>
+  </data>
+  <data name="FieldAccuracy" xml:space="preserve">
+    <value>ความแม่นยำ</value>
+  </data>
+  <data name="FieldAddress" xml:space="preserve">
+    <value>ที่อยู่</value>
+  </data>
+  <data name="FieldAddressType" xml:space="preserve">
+    <value>ประเภทที่อยู่</value>
+  </data>
+  <data name="FieldAssetTag" xml:space="preserve">
+    <value>แท็กสินทรัพย์</value>
+  </data>
+  <data name="FieldAssetTagNumber" xml:space="preserve">
+    <value>หมายเลขแท็กสินทรัพย์</value>
+  </data>
+  <data name="FieldAssociatedMemorySlots" xml:space="preserve">
+    <value>สล็อตหน่วยความจำที่เกี่ยวข้อง</value>
+  </data>
+  <data name="FieldAssociativity" xml:space="preserve">
+    <value>การเชื่อมโยง</value>
+  </data>
+  <data name="FieldAttributes" xml:space="preserve">
+    <value>คุณสมบัติ</value>
+  </data>
+  <data name="FieldBankConnections" xml:space="preserve">
+    <value>การเชื่อมต่อธนาคาร</value>
+  </data>
+  <data name="FieldBankLocator" xml:space="preserve">
+    <value>สธนาคาร</value>
+  </data>
+  <data name="FieldBaseAddress" xml:space="preserve">
+    <value>ที่อยู่ฐาน</value>
+  </data>
+  <data name="FieldBaseAddressModifierInterruptInfo" xml:space="preserve">
+    <value>ข้อมูลตัวแก้ไขที่อยู่ฐาน/ข้อมูลขัดจังหวะ</value>
+  </data>
+  <data name="FieldBIOSStartingAddressSegment" xml:space="preserve">
+    <value>ส่วนที่อยู่เริ่มต้นของ BIOS</value>
+  </data>
+  <data name="FieldBISEntryPointData" xml:space="preserve">
+    <value>ข้อมูลจุดเริ่มต้น BIS</value>
+  </data>
+  <data name="FieldBoardType" xml:space="preserve">
+    <value>ประเภทบอร์ด</value>
+  </data>
+  <data name="FieldBootStatus" xml:space="preserve">
+    <value>สถานะการบูต</value>
+  </data>
+  <data name="FieldBootupState" xml:space="preserve">
+    <value>สถานะการบูตเครื่อง</value>
+  </data>
+  <data name="FieldBusNumber" xml:space="preserve">
+    <value>หมายเลขรถโดยสาร</value>
+  </data>
+  <data name="FieldButtons" xml:space="preserve">
+    <value>ปุ่ม</value>
+  </data>
+  <data name="FieldCacheConfiguration" xml:space="preserve">
+    <value>การกำหนดค่าแคช</value>
+  </data>
+  <data name="FieldCacheSize" xml:space="preserve">
+    <value>ขนาดแคช</value>
+  </data>
+  <data name="FieldCacheSpeed" xml:space="preserve">
+    <value>ความเร็วแคช</value>
+  </data>
+  <data name="FieldCapabilities" xml:space="preserve">
+    <value>ความสามารถ</value>
+  </data>
+  <data name="FieldChannelType" xml:space="preserve">
+    <value>ประเภทช่อง</value>
+  </data>
+  <data name="FieldCharacteristics" xml:space="preserve">
+    <value>ลักษณะ</value>
+  </data>
+  <data name="FieldChassisHandle" xml:space="preserve">
+    <value>ที่จับแชสซี</value>
+  </data>
+  <data name="FieldComponentHandle" xml:space="preserve">
+    <value>ที่จับส่วนประกอบ</value>
+  </data>
+  <data name="FieldConfiguredMemorySpeed" xml:space="preserve">
+    <value>ความเร็วหน่วยความจำที่กำหนดค่าไว้</value>
+  </data>
+  <data name="FieldConfiguredVoltage" xml:space="preserve">
+    <value>แรงดันไฟฟ้าที่กำหนดค่าไว้</value>
+  </data>
+  <data name="FieldConnections" xml:space="preserve">
+    <value>การเชื่อมต่อ</value>
+  </data>
+  <data name="FieldContainedElementCount" xml:space="preserve">
+    <value>จำนวนองค์ประกอบที่มีอยู่</value>
+  </data>
+  <data name="FieldContainedElementRecordLength" xml:space="preserve">
+    <value>ความยาวบันทึกองค์ประกอบที่มีอยู่</value>
+  </data>
+  <data name="FieldCoolingDeviceHandle" xml:space="preserve">
+    <value>ที่จับอุปกรณ์ทำความเย็น</value>
+  </data>
+  <data name="FieldCoolingUnitGroup" xml:space="preserve">
+    <value>กลุ่มหน่วยทำความเย็น</value>
+  </data>
+  <data name="FieldCoreCount" xml:space="preserve">
+    <value>จำนวนคอร์</value>
+  </data>
+  <data name="FieldCoreCount2" xml:space="preserve">
+    <value>จำนวนคอร์ 2</value>
+  </data>
+  <data name="FieldCoreEnabled" xml:space="preserve">
+    <value>เปิดใช้งานคอร์แล้ว</value>
+  </data>
+  <data name="FieldCoreEnabled2" xml:space="preserve">
+    <value>เปิดใช้งานคอร์ 2</value>
+  </data>
+  <data name="FieldCurrentInterleave" xml:space="preserve">
+    <value>การแทรกแซงปัจจุบัน</value>
+  </data>
+  <data name="FieldCurrentLanguage" xml:space="preserve">
+    <value>ภาษาปัจจุบัน</value>
+  </data>
+  <data name="FieldCurrentMemoryType" xml:space="preserve">
+    <value>ประเภทหน่วยความจำปัจจุบัน</value>
+  </data>
+  <data name="FieldCurrentSpeed" xml:space="preserve">
+    <value>ความเร็วปัจจุบัน</value>
+  </data>
+  <data name="FieldCurrentSRAMType" xml:space="preserve">
+    <value>ประเภท SRAM ปัจจุบัน</value>
+  </data>
+  <data name="FieldCurrentUsage" xml:space="preserve">
+    <value>การใช้งานปัจจุบัน</value>
+  </data>
+  <data name="FieldDataBusWidth" xml:space="preserve">
+    <value>ความกว้างบัสข้อมูล</value>
+  </data>
+  <data name="FieldDataWidth" xml:space="preserve">
+    <value>ความกว้างของข้อมูล</value>
+  </data>
+  <data name="FieldDescription" xml:space="preserve">
+    <value>คำอธิบาย</value>
+  </data>
+  <data name="FieldDesignCapacity" xml:space="preserve">
+    <value>ความจุการออกแบบ</value>
+  </data>
+  <data name="FieldDesignCapacityMultiplier" xml:space="preserve">
+    <value>ตัวคูณความจุการออกแบบ</value>
+  </data>
+  <data name="FieldDesignVoltage" xml:space="preserve">
+    <value>แรงดันการออกแบบ</value>
+  </data>
+  <data name="FieldDeviceChemistry" xml:space="preserve">
+    <value>เคมีของอุปกรณ์</value>
+  </data>
+  <data name="FieldDeviceCount" xml:space="preserve">
+    <value>จำนวนอุปกรณ์</value>
+  </data>
+  <data name="FieldDeviceErrorAddress" xml:space="preserve">
+    <value>ที่อยู่ข้อผิดพลาดของอุปกรณ์</value>
+  </data>
+  <data name="FieldDeviceLocator" xml:space="preserve">
+    <value>ตัวระบุตำแหน่งอุปกรณ์</value>
+  </data>
+  <data name="FieldDeviceName" xml:space="preserve">
+    <value>ชื่ออุปกรณ์</value>
+  </data>
+  <data name="FieldDeviceSet" xml:space="preserve">
+    <value>ชุดอุปกรณ์</value>
+  </data>
+  <data name="FieldDeviceType" xml:space="preserve">
+    <value>ประเภทอุปกรณ์</value>
+  </data>
+  <data name="FieldDeviceTypeAndStatus" xml:space="preserve">
+    <value>ประเภทอุปกรณ์และสถานะ</value>
+  </data>
+  <data name="FieldDeviceTypeInstance" xml:space="preserve">
+    <value>อินสแตนซ์ประเภทอุปกรณ์</value>
+  </data>
+  <data name="FieldDeviceFunctionNumber" xml:space="preserve">
+    <value>หมายเลขอุปกรณ์/ฟังก์ชัน</value>
+  </data>
+  <data name="FieldEmbeddedControllerFirmwareMajorRelease" xml:space="preserve">
+    <value>เฟิร์มแวร์คอนโทรลเลอร์แบบฝังตัวรุ่นใหญ่</value>
+  </data>
+  <data name="FieldEmbeddedControllerFirmwareMinorRelease" xml:space="preserve">
+    <value>เฟิร์มแวร์คอนโทรลเลอร์แบบฝังตัวรุ่นรอง</value>
+  </data>
+  <data name="FieldEnabledSize" xml:space="preserve">
+    <value>ขนาดที่เปิดใช้งาน</value>
+  </data>
+  <data name="FieldEndingAddress" xml:space="preserve">
+    <value>ที่อยู่สิ้นสุด</value>
+  </data>
+  <data name="FieldErrorCorrectingCapability" xml:space="preserve">
+    <value>ข้อผิดพลาดในการแก้ไขความสามารถ</value>
+  </data>
+  <data name="FieldErrorCorrectionType" xml:space="preserve">
+    <value>ประเภทการแก้ไขข้อผิดพลาด</value>
+  </data>
+  <data name="FieldErrorDetectingMethod" xml:space="preserve">
+    <value>วิธีการตรวจจับข้อผิดพลาด</value>
+  </data>
+  <data name="FieldErrorGranularity" xml:space="preserve">
+    <value>รายละเอียดข้อผิดพลาด</value>
+  </data>
+  <data name="FieldErrorOperation" xml:space="preserve">
+    <value>การดำเนินการผิดพลาด</value>
+  </data>
+  <data name="FieldErrorResolution" xml:space="preserve">
+    <value>การแก้ไขข้อผิดพลาด</value>
+  </data>
+  <data name="FieldErrorStatus" xml:space="preserve">
+    <value>สถานะข้อผิดพลาด</value>
+  </data>
+  <data name="FieldErrorType" xml:space="preserve">
+    <value>ประเภทข้อผิดพลาด</value>
+  </data>
+  <data name="FieldExtendedConfiguredMemorySpeed" xml:space="preserve">
+    <value>ความเร็วหน่วยความจำที่กำหนดค่าเพิ่มเติม</value>
+  </data>
+  <data name="FieldExtendedEndingAddress" xml:space="preserve">
+    <value>ที่อยู่สิ้นสุดแบบขยาย</value>
+  </data>
+  <data name="FieldExtendedFirmwareROMSize" xml:space="preserve">
+    <value>ขนาด ROM เฟิร์มแวร์เพิ่มเติม</value>
+  </data>
+  <data name="FieldExtendedMaximumCapacity" xml:space="preserve">
+    <value>ขยายความจุสูงสุด</value>
+  </data>
+  <data name="FieldExtendedSize" xml:space="preserve">
+    <value>ขนาดขยาย</value>
+  </data>
+  <data name="FieldExtendedSpeed" xml:space="preserve">
+    <value>ขยายความเร็ว</value>
+  </data>
+  <data name="FieldExtendedStartingAddress" xml:space="preserve">
+    <value>ที่อยู่เริ่มต้นเพิ่มเติม</value>
+  </data>
+  <data name="FieldExternalClock" xml:space="preserve">
+    <value>นาฬิกาภายนอก</value>
+  </data>
+  <data name="FieldExternalConnectorType" xml:space="preserve">
+    <value>ประเภทขั้วต่อภายนอก</value>
+  </data>
+  <data name="FieldExternalReferenceDesignator" xml:space="preserve">
+    <value>ตัวกำหนดการอ้างอิงภายนอก</value>
+  </data>
+  <data name="FieldFamily" xml:space="preserve">
+    <value>ครอบครัว</value>
+  </data>
+  <data name="FieldFeatureFlags" xml:space="preserve">
+    <value>คุณลักษณะธง</value>
+  </data>
+  <data name="FieldFirmwareCharacteristics" xml:space="preserve">
+    <value>ลักษณะของเฟิร์มแวร์</value>
+  </data>
+  <data name="FieldFirmwareCharacteristicsExtensionByte1" xml:space="preserve">
+    <value>ลักษณะของเฟิร์มแวร์ส่วนขยายไบต์ 1</value>
+  </data>
+  <data name="FieldFirmwareCharacteristicsExtensionByte2" xml:space="preserve">
+    <value>ลักษณะเฟิร์มแวร์ส่วนขยายไบต์ 2</value>
+  </data>
+  <data name="FieldFirmwareComponentName" xml:space="preserve">
+    <value>ชื่อส่วนประกอบเฟิร์มแวร์</value>
+  </data>
+  <data name="FieldFirmwareID" xml:space="preserve">
+    <value>รหัสเฟิร์มแวร์</value>
+  </data>
+  <data name="FieldFirmwareIDFormat" xml:space="preserve">
+    <value>รูปแบบรหัสเฟิร์มแวร์</value>
+  </data>
+  <data name="FieldFirmwareReleaseDate" xml:space="preserve">
+    <value>วันที่เผยแพร่เฟิร์มแวร์</value>
+  </data>
+  <data name="FieldFirmwareROMSize" xml:space="preserve">
+    <value>ขนาดเฟิร์มแวร์ ROM</value>
+  </data>
+  <data name="FieldFirmwareVersion" xml:space="preserve">
+    <value>เวอร์ชั่นเฟิร์มแวร์</value>
+  </data>
+  <data name="FieldFirmwareVersion1" xml:space="preserve">
+    <value>เฟิร์มแวร์เวอร์ชัน 1</value>
+  </data>
+  <data name="FieldFirmwareVersion2" xml:space="preserve">
+    <value>เฟิร์มแวร์เวอร์ชัน 2</value>
+  </data>
+  <data name="FieldFlags" xml:space="preserve">
+    <value>ธง</value>
+  </data>
+  <data name="FieldFormFactor" xml:space="preserve">
+    <value>ฟอร์มแฟกเตอร์</value>
+  </data>
+  <data name="FieldGroupName" xml:space="preserve">
+    <value>ชื่อกลุ่ม</value>
+  </data>
+  <data name="FieldHandle" xml:space="preserve">
+    <value>มือจับ</value>
+  </data>
+  <data name="FieldHardwareSecuritySettings" xml:space="preserve">
+    <value>การตั้งค่าความปลอดภัยของฮาร์ดแวร์</value>
+  </data>
+  <data name="FieldHeight" xml:space="preserve">
+    <value>ส่วนสูง</value>
+  </data>
+  <data name="FieldHostInterfaceDataLength" xml:space="preserve">
+    <value>ความยาวข้อมูลอินเทอร์เฟซโฮสต์</value>
+  </data>
+  <data name="FieldHostInterfaceType" xml:space="preserve">
+    <value>ประเภทอินเทอร์เฟซโฮสต์</value>
+  </data>
+  <data name="FieldI2CSlaveAddress" xml:space="preserve">
+    <value>ที่อยู่ทาส I2C</value>
+  </data>
+  <data name="FieldImageSize" xml:space="preserve">
+    <value>ขนาดภาพ</value>
+  </data>
+  <data name="FieldInputCurrentProbeHandle" xml:space="preserve">
+    <value>อินพุตที่จับโพรบปัจจุบัน</value>
+  </data>
+  <data name="FieldInputVoltageProbeHandle" xml:space="preserve">
+    <value>ที่จับโพรบแรงดันไฟฟ้าขาเข้า</value>
+  </data>
+  <data name="FieldInstallableLanguages" xml:space="preserve">
+    <value>ภาษาที่สามารถติดตั้งได้</value>
+  </data>
+  <data name="FieldInstalledCacheSize2" xml:space="preserve">
+    <value>ติดตั้งแคชขนาด 2</value>
+  </data>
+  <data name="FieldInstalledSize" xml:space="preserve">
+    <value>ขนาดติดตั้ง</value>
+  </data>
+  <data name="FieldInterface" xml:space="preserve">
+    <value>อินเทอร์เฟซ</value>
+  </data>
+  <data name="FieldInterfaceType" xml:space="preserve">
+    <value>ประเภทอินเทอร์เฟซ</value>
+  </data>
+  <data name="FieldInterleavePosition" xml:space="preserve">
+    <value>ตำแหน่งแทรกแซง</value>
+  </data>
+  <data name="FieldInterleavedDataDepth" xml:space="preserve">
+    <value>ความลึกของข้อมูลแบบแทรกสลับ</value>
+  </data>
+  <data name="FieldInternalConnectorType" xml:space="preserve">
+    <value>ประเภทตัวเชื่อมต่อภายใน</value>
+  </data>
+  <data name="FieldInternalReferenceDesignator" xml:space="preserve">
+    <value>ผู้กำหนดการอ้างอิงภายใน</value>
+  </data>
+  <data name="FieldInterruptNumber" xml:space="preserve">
+    <value>หมายเลขขัดจังหวะ</value>
+  </data>
+  <data name="FieldL1CacheHandle" xml:space="preserve">
+    <value>ตัวจัดการแคช L1</value>
+  </data>
+  <data name="FieldL2CacheHandle" xml:space="preserve">
+    <value>ตัวจัดการแคช L2</value>
+  </data>
+  <data name="FieldL3CacheHandle" xml:space="preserve">
+    <value>ตัวจัดการแคช L3</value>
+  </data>
+  <data name="FieldLength" xml:space="preserve">
+    <value>ความยาว</value>
+  </data>
+  <data name="FieldLengthOfEachLogTypeDescriptor" xml:space="preserve">
+    <value>ความยาวของตัวอธิบายประเภทบันทึกแต่ละประเภท</value>
+  </data>
+  <data name="FieldLocation" xml:space="preserve">
+    <value>ที่ตั้ง</value>
+  </data>
+  <data name="FieldLocationAndStatus" xml:space="preserve">
+    <value>ที่ตั้งและสถานะ</value>
+  </data>
+  <data name="FieldLocationInChassis" xml:space="preserve">
+    <value>ตำแหน่งในแชสซี</value>
+  </data>
+  <data name="FieldLogAreaLength" xml:space="preserve">
+    <value>ความยาวพื้นที่บันทึก</value>
+  </data>
+  <data name="FieldLogChangeToken" xml:space="preserve">
+    <value>บันทึกการเปลี่ยนแปลงโทเค็น</value>
+  </data>
+  <data name="FieldLogDataStartOffset" xml:space="preserve">
+    <value>บันทึกข้อมูลเริ่มออฟเซ็ต</value>
+  </data>
+  <data name="FieldLogHeaderFormat" xml:space="preserve">
+    <value>รูปแบบส่วนหัวของบันทึก</value>
+  </data>
+  <data name="FieldLogHeaderStartOffset" xml:space="preserve">
+    <value>ออฟเซ็ตการเริ่มต้นของส่วนหัวของบันทึก</value>
+  </data>
+  <data name="FieldLogStatus" xml:space="preserve">
+    <value>สถานะบันทึก</value>
+  </data>
+  <data name="FieldLogicalSize" xml:space="preserve">
+    <value>ขนาดลอจิคัล</value>
+  </data>
+  <data name="FieldLowerCriticalThreshold" xml:space="preserve">
+    <value>เกณฑ์วิกฤตที่ต่ำกว่า</value>
+  </data>
+  <data name="FieldLowerNoncriticalThreshold" xml:space="preserve">
+    <value>เกณฑ์ที่ไม่สำคัญที่ต่ำกว่า</value>
+  </data>
+  <data name="FieldLowerNonrecoverableThreshold" xml:space="preserve">
+    <value>เกณฑ์ที่ไม่สามารถกู้คืนได้ต่ำกว่า</value>
+  </data>
+  <data name="FieldLowestSupportedFirmwareVersion" xml:space="preserve">
+    <value>เวอร์ชันเฟิร์มแวร์ที่รองรับต่ำสุด</value>
+  </data>
+  <data name="FieldMajorSpecificationVersion" xml:space="preserve">
+    <value>เวอร์ชันข้อกำหนดหลัก</value>
+  </data>
+  <data name="FieldManagementDeviceHandle" xml:space="preserve">
+    <value>ที่จับอุปกรณ์การจัดการ</value>
+  </data>
+  <data name="FieldManufactureDate" xml:space="preserve">
+    <value>วันที่ผลิต</value>
+  </data>
+  <data name="FieldManufacturer" xml:space="preserve">
+    <value>ผู้ผลิต</value>
+  </data>
+  <data name="FieldManufacturerName" xml:space="preserve">
+    <value>ชื่อผู้ผลิต</value>
+  </data>
+  <data name="FieldMaxSpeed" xml:space="preserve">
+    <value>ความเร็วสูงสุด</value>
+  </data>
+  <data name="FieldMaximumCacheSize" xml:space="preserve">
+    <value>ขนาดแคชสูงสุด</value>
+  </data>
+  <data name="FieldMaximumCacheSize2" xml:space="preserve">
+    <value>ขนาดแคชสูงสุด 2</value>
+  </data>
+  <data name="FieldMaximumCapacity" xml:space="preserve">
+    <value>ความจุสูงสุด</value>
+  </data>
+  <data name="FieldMaximumChannelLoad" xml:space="preserve">
+    <value>โหลดช่องสูงสุด</value>
+  </data>
+  <data name="FieldMaximumError" xml:space="preserve">
+    <value>ข้อผิดพลาดสูงสุด</value>
+  </data>
+  <data name="FieldMaximumMemoryModuleSize" xml:space="preserve">
+    <value>ขนาดโมดูลหน่วยความจำสูงสุด</value>
+  </data>
+  <data name="FieldMaximumPowerCapacity" xml:space="preserve">
+    <value>ความจุไฟฟ้าสูงสุด</value>
+  </data>
+  <data name="FieldMaximumValue" xml:space="preserve">
+    <value>มูลค่าสูงสุด</value>
+  </data>
+  <data name="FieldMaximumVoltage" xml:space="preserve">
+    <value>แรงดันไฟฟ้าสูงสุด</value>
+  </data>
+  <data name="FieldMemoryArrayErrorAddress" xml:space="preserve">
+    <value>ที่อยู่ข้อผิดพลาดอาร์เรย์หน่วยความจำ</value>
+  </data>
+  <data name="FieldMemoryArrayHandle" xml:space="preserve">
+    <value>ที่จับอาร์เรย์หน่วยความจำ</value>
+  </data>
+  <data name="FieldMemoryArrayMappedAddressHandle" xml:space="preserve">
+    <value>ตัวจัดการที่อยู่แมปอาร์เรย์หน่วยความจำ</value>
+  </data>
+  <data name="FieldMemoryDeviceCount" xml:space="preserve">
+    <value>จำนวนอุปกรณ์หน่วยความจำ</value>
+  </data>
+  <data name="FieldMemoryDeviceHandle" xml:space="preserve">
+    <value>ที่จับอุปกรณ์หน่วยความจำ</value>
+  </data>
+  <data name="FieldMemoryErrorCorrection" xml:space="preserve">
+    <value>การแก้ไขข้อผิดพลาดของหน่วยความจำ</value>
+  </data>
+  <data name="FieldMemoryErrorInformationHandle" xml:space="preserve">
+    <value>การจัดการข้อมูลข้อผิดพลาดของหน่วยความจำ</value>
+  </data>
+  <data name="FieldMemoryModuleVoltage" xml:space="preserve">
+    <value>แรงดันไฟฟ้าของโมดูลหน่วยความจำ</value>
+  </data>
+  <data name="FieldMemoryOperatingModeCapability" xml:space="preserve">
+    <value>ความสามารถของโหมดการทำงานของหน่วยความจำ</value>
+  </data>
+  <data name="FieldMemorySubsystemControllerManufacturerID" xml:space="preserve">
+    <value>ID ผู้ผลิตตัวควบคุมระบบย่อยหน่วยความจำ</value>
+  </data>
+  <data name="FieldMemorySubsystemControllerProductID" xml:space="preserve">
+    <value>รหัสผลิตภัณฑ์ตัวควบคุมระบบย่อยหน่วยความจำ</value>
+  </data>
+  <data name="FieldMemoryTechnology" xml:space="preserve">
+    <value>เทคโนโลยีหน่วยความจำ</value>
+  </data>
+  <data name="FieldMemoryType" xml:space="preserve">
+    <value>ประเภทหน่วยความจำ</value>
+  </data>
+  <data name="FieldMinimumValue" xml:space="preserve">
+    <value>ค่าขั้นต่ำ</value>
+  </data>
+  <data name="FieldMinimumVoltage" xml:space="preserve">
+    <value>แรงดันไฟฟ้าขั้นต่ำ</value>
+  </data>
+  <data name="FieldMinorSpecificationVersion" xml:space="preserve">
+    <value>เวอร์ชันข้อกำหนดรอง</value>
+  </data>
+  <data name="FieldModelPartNumber" xml:space="preserve">
+    <value>หมายเลขชิ้นส่วนของรุ่น</value>
+  </data>
+  <data name="FieldModuleManufacturerID" xml:space="preserve">
+    <value>รหัสผู้ผลิตโมดูล</value>
+  </data>
+  <data name="FieldModuleProductID" xml:space="preserve">
+    <value>รหัสผลิตภัณฑ์โมดูล</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnDayOfMonth" xml:space="preserve">
+    <value>วันเปิดเครื่องตามกำหนดการถัดไปของเดือน</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnHour" xml:space="preserve">
+    <value>ชั่วโมงเปิดเครื่องตามกำหนดการถัดไป</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnMinute" xml:space="preserve">
+    <value>นาทีการเปิดเครื่องตามกำหนดการครั้งถัดไป</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnMonth" xml:space="preserve">
+    <value>เดือนเปิดเครื่องตามกำหนดการถัดไป</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnSecond" xml:space="preserve">
+    <value>การเปิดเครื่องตามกำหนดเวลาถัดไป</value>
+  </data>
+  <data name="FieldNominalSpeed" xml:space="preserve">
+    <value>ความเร็วที่กำหนด</value>
+  </data>
+  <data name="FieldNominalValue" xml:space="preserve">
+    <value>ค่าที่กำหนด</value>
+  </data>
+  <data name="FieldNonvolatileSize" xml:space="preserve">
+    <value>ขนาดไม่ระเหย</value>
+  </data>
+  <data name="FieldNumberOfAdditionalInformationEntries" xml:space="preserve">
+    <value>จำนวนรายการข้อมูลเพิ่มเติม</value>
+  </data>
+  <data name="FieldNumberOfAssociatedComponents" xml:space="preserve">
+    <value>จำนวนส่วนประกอบที่เกี่ยวข้อง</value>
+  </data>
+  <data name="FieldNumberOfContainedObjectHandles" xml:space="preserve">
+    <value>จำนวนการจัดการวัตถุที่มีอยู่</value>
+  </data>
+  <data name="FieldNumberOfMemoryDevices" xml:space="preserve">
+    <value>จำนวนอุปกรณ์หน่วยความจำ</value>
+  </data>
+  <data name="FieldNumberOfPowerCords" xml:space="preserve">
+    <value>จำนวนสายไฟ</value>
+  </data>
+  <data name="FieldNumberOfSupportedLogTypeDescriptors" xml:space="preserve">
+    <value>จำนวนตัวอธิบายประเภทบันทึกที่รองรับ</value>
+  </data>
+  <data name="FieldNVStorageDeviceAddress" xml:space="preserve">
+    <value>ที่อยู่อุปกรณ์จัดเก็บข้อมูล NV</value>
+  </data>
+  <data name="FieldOEMDefined" xml:space="preserve">
+    <value>OEM กำหนด</value>
+  </data>
+  <data name="FieldOEMspecific" xml:space="preserve">
+    <value>เฉพาะ OEM</value>
+  </data>
+  <data name="FieldParentHandle" xml:space="preserve">
+    <value>จัดการผู้ปกครอง</value>
+  </data>
+  <data name="FieldPartNumber" xml:space="preserve">
+    <value>หมายเลขชิ้นส่วน</value>
+  </data>
+  <data name="FieldPartitionRowPosition" xml:space="preserve">
+    <value>ตำแหน่งแถวพาร์ติชั่น</value>
+  </data>
+  <data name="FieldPartitionWidth" xml:space="preserve">
+    <value>ความกว้างของพาร์ติชัน</value>
+  </data>
+  <data name="FieldPeerGroupingCount" xml:space="preserve">
+    <value>จำนวนการจัดกลุ่มเพียร์</value>
+  </data>
+  <data name="FieldPhysicalMemoryArrayHandle" xml:space="preserve">
+    <value>ตัวจัดการอาร์เรย์หน่วยความจำกายภาพ</value>
+  </data>
+  <data name="FieldPlatformFirmwareMajorRelease" xml:space="preserve">
+    <value>แพลตฟอร์มเฟิร์มแวร์รุ่นใหญ่</value>
+  </data>
+  <data name="FieldPlatformFirmwareMinorRelease" xml:space="preserve">
+    <value>แพลตฟอร์มเฟิร์มแวร์รุ่นรอง</value>
+  </data>
+  <data name="FieldPMIC0ManufacturerID" xml:space="preserve">
+    <value>รหัสผู้ผลิต PMIC0</value>
+  </data>
+  <data name="FieldPMIC0RevisionNumber" xml:space="preserve">
+    <value>PMIC0 หมายเลขการแก้ไข</value>
+  </data>
+  <data name="FieldPortType" xml:space="preserve">
+    <value>ประเภทพอร์ต</value>
+  </data>
+  <data name="FieldPowerSupplyCharacteristics" xml:space="preserve">
+    <value>ลักษณะของพาวเวอร์ซัพพลาย</value>
+  </data>
+  <data name="FieldPowerSupplyState" xml:space="preserve">
+    <value>สถานะพาวเวอร์ซัพพลาย</value>
+  </data>
+  <data name="FieldPowerUnitGroup" xml:space="preserve">
+    <value>กลุ่มหน่วยไฟฟ้า</value>
+  </data>
+  <data name="FieldProcessorCharacteristics" xml:space="preserve">
+    <value>ลักษณะโปรเซสเซอร์</value>
+  </data>
+  <data name="FieldProcessorFamily" xml:space="preserve">
+    <value>ตระกูลโปรเซสเซอร์</value>
+  </data>
+  <data name="FieldProcessorFamily2" xml:space="preserve">
+    <value>ตระกูลโปรเซสเซอร์ 2</value>
+  </data>
+  <data name="FieldProcessorID" xml:space="preserve">
+    <value>รหัสโปรเซสเซอร์</value>
+  </data>
+  <data name="FieldProcessorManufacturer" xml:space="preserve">
+    <value>ผู้ผลิตโปรเซสเซอร์</value>
+  </data>
+  <data name="FieldProcessorSpecificBlockLength" xml:space="preserve">
+    <value>ความยาวบล็อกเฉพาะของโปรเซสเซอร์</value>
+  </data>
+  <data name="FieldProcessorSpecificBlockType" xml:space="preserve">
+    <value>ประเภทบล็อกเฉพาะของโปรเซสเซอร์</value>
+  </data>
+  <data name="FieldProcessorType" xml:space="preserve">
+    <value>ประเภทโปรเซสเซอร์</value>
+  </data>
+  <data name="FieldProcessorUpgrade" xml:space="preserve">
+    <value>อัพเกรดโปรเซสเซอร์</value>
+  </data>
+  <data name="FieldProcessorVersion" xml:space="preserve">
+    <value>เวอร์ชันโปรเซสเซอร์</value>
+  </data>
+  <data name="FieldProduct" xml:space="preserve">
+    <value>สินค้า</value>
+  </data>
+  <data name="FieldProductName" xml:space="preserve">
+    <value>ชื่อสินค้า</value>
+  </data>
+  <data name="FieldRCDManufacturerID" xml:space="preserve">
+    <value>รหัสผู้ผลิต RCD</value>
+  </data>
+  <data name="FieldRCDRevisionNumber" xml:space="preserve">
+    <value>หมายเลขการแก้ไข RCD</value>
+  </data>
+  <data name="FieldReferenceDesignation" xml:space="preserve">
+    <value>การกำหนดอ้างอิง</value>
+  </data>
+  <data name="FieldReferencedHandle" xml:space="preserve">
+    <value>หมายเลขอ้างอิงอ้างอิง</value>
+  </data>
+  <data name="FieldReleaseDate" xml:space="preserve">
+    <value>วันที่วางจำหน่าย</value>
+  </data>
+  <data name="FieldReserved" xml:space="preserve">
+    <value>สงวนไว้</value>
+  </data>
+  <data name="FieldResetCount" xml:space="preserve">
+    <value>รีเซ็ตจำนวน</value>
+  </data>
+  <data name="FieldResetLimit" xml:space="preserve">
+    <value>รีเซ็ตขีดจำกัด</value>
+  </data>
+  <data name="FieldResolution" xml:space="preserve">
+    <value>ความละเอียด</value>
+  </data>
+  <data name="FieldRevisionLevel" xml:space="preserve">
+    <value>ระดับการแก้ไข</value>
+  </data>
+  <data name="FieldSBDSDeviceChemistry" xml:space="preserve">
+    <value>เคมีอุปกรณ์ SBDS</value>
+  </data>
+  <data name="FieldSBDSManufactureDate" xml:space="preserve">
+    <value>วันที่ผลิต SBDS</value>
+  </data>
+  <data name="FieldSBDSSerialNumber" xml:space="preserve">
+    <value>หมายเลขประจำเครื่อง SBDS</value>
+  </data>
+  <data name="FieldSBDSVersionNumber" xml:space="preserve">
+    <value>หมายเลขเวอร์ชัน SBDS</value>
+  </data>
+  <data name="FieldSecurityStatus" xml:space="preserve">
+    <value>สถานะความปลอดภัย</value>
+  </data>
+  <data name="FieldSegmentGroupNumber" xml:space="preserve">
+    <value>หมายเลขกลุ่มเซ็กเมนต์</value>
+  </data>
+  <data name="FieldSerialNumber" xml:space="preserve">
+    <value>หมายเลขซีเรียล</value>
+  </data>
+  <data name="FieldSize" xml:space="preserve">
+    <value>ขนาด</value>
+  </data>
+  <data name="FieldSKUNumber" xml:space="preserve">
+    <value>หมายเลข SKU</value>
+  </data>
+  <data name="FieldSlotCharacteristics1" xml:space="preserve">
+    <value>ลักษณะสล็อต 1</value>
+  </data>
+  <data name="FieldSlotCharacteristics2" xml:space="preserve">
+    <value>ลักษณะสล็อต 2</value>
+  </data>
+  <data name="FieldSlotDataBusWidth" xml:space="preserve">
+    <value>ความกว้างบัสข้อมูลสล็อต</value>
+  </data>
+  <data name="FieldSlotDesignation" xml:space="preserve">
+    <value>การกำหนดสล็อต</value>
+  </data>
+  <data name="FieldSlotID" xml:space="preserve">
+    <value>รหัสสล็อต</value>
+  </data>
+  <data name="FieldSlotLength" xml:space="preserve">
+    <value>ความยาวสล็อต</value>
+  </data>
+  <data name="FieldSlotType" xml:space="preserve">
+    <value>ประเภทสล็อต</value>
+  </data>
+  <data name="FieldSocketDesignation" xml:space="preserve">
+    <value>การกำหนดซ็อกเก็ต</value>
+  </data>
+  <data name="FieldSpecificationRevision" xml:space="preserve">
+    <value>การแก้ไขข้อกำหนด</value>
+  </data>
+  <data name="FieldSpeed" xml:space="preserve">
+    <value>ความเร็ว</value>
+  </data>
+  <data name="FieldStartingAddress" xml:space="preserve">
+    <value>ที่อยู่เริ่มต้น</value>
+  </data>
+  <data name="FieldState" xml:space="preserve">
+    <value>รัฐ</value>
+  </data>
+  <data name="FieldStatus" xml:space="preserve">
+    <value>สถานะ</value>
+  </data>
+  <data name="FieldStringCount" xml:space="preserve">
+    <value>จำนวนสตริง</value>
+  </data>
+  <data name="FieldStringPropertyID" xml:space="preserve">
+    <value>รหัสคุณสมบัติสตริง</value>
+  </data>
+  <data name="FieldStringPropertyValue" xml:space="preserve">
+    <value>ค่าคุณสมบัติสตริง</value>
+  </data>
+  <data name="FieldSupportedInterleave" xml:space="preserve">
+    <value>รองรับการแทรกแซง</value>
+  </data>
+  <data name="FieldSupportedMemoryTypes" xml:space="preserve">
+    <value>ประเภทหน่วยความจำที่รองรับ</value>
+  </data>
+  <data name="FieldSupportedSpeeds" xml:space="preserve">
+    <value>ความเร็วที่รองรับ</value>
+  </data>
+  <data name="FieldSupportedSRAMType" xml:space="preserve">
+    <value>ประเภท SRAM ที่รองรับ</value>
+  </data>
+  <data name="FieldSystemCacheType" xml:space="preserve">
+    <value>ประเภทแคชของระบบ</value>
+  </data>
+  <data name="FieldTemperatureProbeHandle" xml:space="preserve">
+    <value>ด้ามจับวัดอุณหภูมิ</value>
+  </data>
+  <data name="FieldThermalState" xml:space="preserve">
+    <value>สถานะความร้อน</value>
+  </data>
+  <data name="FieldThreadCount" xml:space="preserve">
+    <value>จำนวนเธรด</value>
+  </data>
+  <data name="FieldThreadCount2" xml:space="preserve">
+    <value>จำนวนเธรด 2</value>
+  </data>
+  <data name="FieldThreadEnabled" xml:space="preserve">
+    <value>เปิดใช้งานเธรดแล้ว</value>
+  </data>
+  <data name="FieldThresholdHandle" xml:space="preserve">
+    <value>เกณฑ์การจัดการ</value>
+  </data>
+  <data name="FieldTimeout" xml:space="preserve">
+    <value>หมดเวลา</value>
+  </data>
+  <data name="FieldTimerInterval" xml:space="preserve">
+    <value>ช่วงเวลาของตัวจับเวลา</value>
+  </data>
+  <data name="FieldTolerance" xml:space="preserve">
+    <value>ความอดทน</value>
+  </data>
+  <data name="FieldTotalWidth" xml:space="preserve">
+    <value>ความกว้างรวม</value>
+  </data>
+  <data name="FieldType" xml:space="preserve">
+    <value>ประเภท</value>
+  </data>
+  <data name="FieldTypeDetail" xml:space="preserve">
+    <value>ประเภทรายละเอียด</value>
+  </data>
+  <data name="FieldUpperCriticalThreshold" xml:space="preserve">
+    <value>เกณฑ์วิกฤตบน</value>
+  </data>
+  <data name="FieldUpperNoncriticalThreshold" xml:space="preserve">
+    <value>เกณฑ์ที่ไม่สำคัญด้านบน</value>
+  </data>
+  <data name="FieldUpperNonrecoverableThreshold" xml:space="preserve">
+    <value>เกณฑ์บนที่ไม่สามารถกู้คืนได้</value>
+  </data>
+  <data name="FieldUse" xml:space="preserve">
+    <value>ใช้</value>
+  </data>
+  <data name="FieldUUID" xml:space="preserve">
+    <value>UUID</value>
+  </data>
+  <data name="FieldVendor" xml:space="preserve">
+    <value>ผู้ขาย</value>
+  </data>
+  <data name="FieldVendorID" xml:space="preserve">
+    <value>รหัสผู้ขาย</value>
+  </data>
+  <data name="FieldVendorSyndrome" xml:space="preserve">
+    <value>ผู้ขายซินโดรม</value>
+  </data>
+  <data name="FieldVersion" xml:space="preserve">
+    <value>เวอร์ชัน</value>
+  </data>
+  <data name="FieldVersionFormat" xml:space="preserve">
+    <value>รูปแบบเวอร์ชัน</value>
+  </data>
+  <data name="FieldVolatileSize" xml:space="preserve">
+    <value>ขนาดระเหย</value>
+  </data>
+  <data name="FieldVoltage" xml:space="preserve">
+    <value>แรงดันไฟฟ้า</value>
+  </data>
+  <data name="FieldWakeupType" xml:space="preserve">
+    <value>ประเภทการปลุก</value>
+  </data>
+  <data name="FieldStringIndex" xml:space="preserve">
+    <value>สตริง[{0}]</value>
+  </data>
+  <data name="FieldFormattedDataOffset" xml:space="preserve">
+    <value>ข้อมูลที่ถูกจัดรูปแบบ [{0}]</value>
+  </data>
+  <data name="FieldDeviceTypeAndStatusIndex" xml:space="preserve">
+    <value>อุปกรณ์[{0}].ประเภทและสถานะ</value>
+  </data>
+  <data name="FieldDeviceDescriptionIndex" xml:space="preserve">
+    <value>อุปกรณ์[{0}]คำอธิบาย</value>
+  </data>
+  <data name="StructureTypePlatformFirmwareInformation" xml:space="preserve">
+    <value>ข้อมูลเฟิร์มแวร์แพลตฟอร์ม</value>
+  </data>
+  <data name="StructureTypeSystemInformation" xml:space="preserve">
+    <value>ข้อมูลระบบ</value>
+  </data>
+  <data name="StructureTypeBaseboardOrModuleInformation" xml:space="preserve">
+    <value>ข้อมูลกระดานข้างก้นหรือโมดูล</value>
+  </data>
+  <data name="StructureTypeSystemEnclosureOrChassis" xml:space="preserve">
+    <value>สิ่งที่แนบมากับระบบหรือแชสซี</value>
+  </data>
+  <data name="StructureTypeProcessorInformation" xml:space="preserve">
+    <value>ข้อมูลโปรเซสเซอร์</value>
+  </data>
+  <data name="StructureTypeMemoryControllerInformation" xml:space="preserve">
+    <value>ข้อมูลตัวควบคุมหน่วยความจำ</value>
+  </data>
+  <data name="StructureTypeMemoryModuleInformation" xml:space="preserve">
+    <value>ข้อมูลโมดูลหน่วยความจำ</value>
+  </data>
+  <data name="StructureTypeCacheInformation" xml:space="preserve">
+    <value>ข้อมูลแคช</value>
+  </data>
+  <data name="StructureTypePortConnectorInformation" xml:space="preserve">
+    <value>ข้อมูลตัวเชื่อมต่อพอร์ต</value>
+  </data>
+  <data name="StructureTypeSystemSlots" xml:space="preserve">
+    <value>สล็อตระบบ</value>
+  </data>
+  <data name="StructureTypeOnboardDevicesInformation" xml:space="preserve">
+    <value>ข้อมูลอุปกรณ์ออนบอร์ด</value>
+  </data>
+  <data name="StructureTypeOEMStrings" xml:space="preserve">
+    <value>สาย OEM</value>
+  </data>
+  <data name="StructureTypeSystemConfigurationOptions" xml:space="preserve">
+    <value>ตัวเลือกการกำหนดค่าระบบ</value>
+  </data>
+  <data name="StructureTypeFirmwareLanguageInformation" xml:space="preserve">
+    <value>ข้อมูลภาษาเฟิร์มแวร์</value>
+  </data>
+  <data name="StructureTypeGroupAssociations" xml:space="preserve">
+    <value>สมาคมกลุ่ม</value>
+  </data>
+  <data name="StructureTypeSystemEventLog" xml:space="preserve">
+    <value>บันทึกเหตุการณ์ของระบบ</value>
+  </data>
+  <data name="StructureTypePhysicalMemoryArray" xml:space="preserve">
+    <value>อาร์เรย์หน่วยความจำกายภาพ</value>
+  </data>
+  <data name="StructureTypeMemoryDevice" xml:space="preserve">
+    <value>อุปกรณ์หน่วยความจำ</value>
+  </data>
+  <data name="StructureTypeMemoryErrorInformation32Bit" xml:space="preserve">
+    <value>ข้อมูลข้อผิดพลาดของหน่วยความจำ 32 บิต</value>
+  </data>
+  <data name="StructureTypeMemoryArrayMappedAddress" xml:space="preserve">
+    <value>ที่อยู่แมปอาร์เรย์หน่วยความจำ</value>
+  </data>
+  <data name="StructureTypeMemoryDeviceMappedAddress" xml:space="preserve">
+    <value>ที่อยู่ที่แมปอุปกรณ์หน่วยความจำ</value>
+  </data>
+  <data name="StructureTypeBuiltInPointingDevice" xml:space="preserve">
+    <value>อุปกรณ์ชี้ตำแหน่งในตัว</value>
+  </data>
+  <data name="StructureTypePortableBattery" xml:space="preserve">
+    <value>แบตเตอรี่แบบพกพา</value>
+  </data>
+  <data name="StructureTypeSystemReset" xml:space="preserve">
+    <value>รีเซ็ตระบบ</value>
+  </data>
+  <data name="StructureTypeHardwareSecurity" xml:space="preserve">
+    <value>ความปลอดภัยของฮาร์ดแวร์</value>
+  </data>
+  <data name="StructureTypeSystemPowerControls" xml:space="preserve">
+    <value>การควบคุมพลังงานของระบบ</value>
+  </data>
+  <data name="StructureTypeVoltageProbe" xml:space="preserve">
+    <value>โพรบแรงดันไฟฟ้า</value>
+  </data>
+  <data name="StructureTypeCoolingDevice" xml:space="preserve">
+    <value>อุปกรณ์ทำความเย็น</value>
+  </data>
+  <data name="StructureTypeTemperatureProbe" xml:space="preserve">
+    <value>หัววัดอุณหภูมิ</value>
+  </data>
+  <data name="StructureTypeElectricalCurrentProbe" xml:space="preserve">
+    <value>หัววัดกระแสไฟฟ้า</value>
+  </data>
+  <data name="StructureTypeOutOfBandRemoteAccess" xml:space="preserve">
+    <value>การเข้าถึงระยะไกลนอกแบนด์</value>
+  </data>
+  <data name="StructureTypeBootIntegrityServicesEntryPoint" xml:space="preserve">
+    <value>จุดเข้าใช้งาน Boot Integrity Services</value>
+  </data>
+  <data name="StructureTypeSystemBootInformation" xml:space="preserve">
+    <value>ข้อมูลการบูตระบบ</value>
+  </data>
+  <data name="StructureTypeMemoryErrorInformation64Bit" xml:space="preserve">
+    <value>ข้อมูลข้อผิดพลาดของหน่วยความจำ 64 บิต</value>
+  </data>
+  <data name="StructureTypeManagementDevice" xml:space="preserve">
+    <value>อุปกรณ์การจัดการ</value>
+  </data>
+  <data name="StructureTypeManagementDeviceComponent" xml:space="preserve">
+    <value>ส่วนประกอบอุปกรณ์การจัดการ</value>
+  </data>
+  <data name="StructureTypeManagementDeviceThresholdData" xml:space="preserve">
+    <value>ข้อมูลเกณฑ์อุปกรณ์การจัดการ</value>
+  </data>
+  <data name="StructureTypeMemoryChannel" xml:space="preserve">
+    <value>ช่องหน่วยความจำ</value>
+  </data>
+  <data name="StructureTypeIPMIDeviceInformation" xml:space="preserve">
+    <value>ข้อมูลอุปกรณ์ IPMI</value>
+  </data>
+  <data name="StructureTypeSystemPowerSupply" xml:space="preserve">
+    <value>แหล่งจ่ายไฟของระบบ</value>
+  </data>
+  <data name="StructureTypeAdditionalInformation" xml:space="preserve">
+    <value>ข้อมูลเพิ่มเติม</value>
+  </data>
+  <data name="StructureTypeOnboardDevicesExtendedInformation" xml:space="preserve">
+    <value>ข้อมูลอุปกรณ์ออนบอร์ดเพิ่มเติม</value>
+  </data>
+  <data name="StructureTypeManagementControllerHostInterface" xml:space="preserve">
+    <value>อินเทอร์เฟซโฮสต์ตัวควบคุมการจัดการ</value>
+  </data>
+  <data name="StructureTypeTPMDevice" xml:space="preserve">
+    <value>อุปกรณ์ทีพีเอ็ม</value>
+  </data>
+  <data name="StructureTypeProcessorAdditionalInformation" xml:space="preserve">
+    <value>ข้อมูลโปรเซสเซอร์เพิ่มเติม</value>
+  </data>
+  <data name="StructureTypeFirmwareInventoryInformation" xml:space="preserve">
+    <value>ข้อมูลสินค้าคงคลังเฟิร์มแวร์</value>
+  </data>
+  <data name="StructureTypeStringProperty" xml:space="preserve">
+    <value>คุณสมบัติสตริง</value>
+  </data>
+  <data name="StructureTypeInactive" xml:space="preserve">
+    <value>ไม่ได้ใช้งาน</value>
+  </data>
+  <data name="StructureTypeEndOfTable" xml:space="preserve">
+    <value>ท้ายตาราง</value>
+  </data>
+  <data name="StructureTypeOEMSpecificStart" xml:space="preserve">
+    <value>การสตาร์ทแบบเฉพาะของ OEM</value>
+  </data>
+  <data name="StructureTypeOEMSpecificEnd" xml:space="preserve">
+    <value>ปลายเฉพาะของ OEM</value>
+  </data>
+</root>

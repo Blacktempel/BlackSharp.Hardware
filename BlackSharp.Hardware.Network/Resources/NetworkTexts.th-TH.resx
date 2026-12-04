@@ -1,0 +1,258 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CategoryAdapter" xml:space="preserve">
+    <value>อะแดปเตอร์</value>
+  </data>
+  <data name="CategoryAddressing" xml:space="preserve">
+    <value>การกำหนดที่อยู่</value>
+  </data>
+  <data name="CategoryConnection" xml:space="preserve">
+    <value>การเชื่อมต่อ</value>
+  </data>
+  <data name="CategoryWireless" xml:space="preserve">
+    <value>ไร้สาย</value>
+  </data>
+  <data name="AddressSingular" xml:space="preserve">
+    <value>ที่อยู่</value>
+  </data>
+  <data name="AddressPlural" xml:space="preserve">
+    <value>ที่อยู่</value>
+  </data>
+  <data name="BusAddress" xml:space="preserve">
+    <value>ที่อยู่รถบัส</value>
+  </data>
+  <data name="CurrentReceiveLinkSpeed" xml:space="preserve">
+    <value>ความเร็วลิงค์รับปัจจุบัน</value>
+  </data>
+  <data name="CurrentTransmitLinkSpeed" xml:space="preserve">
+    <value>ความเร็วลิงค์ส่งปัจจุบัน</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>คำอธิบาย</value>
+  </data>
+  <data name="DescriptorSingular" xml:space="preserve">
+    <value>ตัวบรรยาย</value>
+  </data>
+  <data name="DescriptorPlural" xml:space="preserve">
+    <value>ตัวบรรยาย</value>
+  </data>
+  <data name="DeviceID" xml:space="preserve">
+    <value>รหัสอุปกรณ์</value>
+  </data>
+  <data name="DHCPEnabled" xml:space="preserve">
+    <value>เปิดใช้งาน DHCP แล้ว</value>
+  </data>
+  <data name="DHCPServerAddresses" xml:space="preserve">
+    <value>ที่อยู่เซิร์ฟเวอร์ DHCP</value>
+  </data>
+  <data name="DNSAddresses" xml:space="preserve">
+    <value>ที่อยู่ DNS</value>
+  </data>
+  <data name="DNSEnabled" xml:space="preserve">
+    <value>เปิดใช้งาน DNS แล้ว</value>
+  </data>
+  <data name="DNSSuffix" xml:space="preserve">
+    <value>ส่วนต่อท้าย DNS</value>
+  </data>
+  <data name="Driver" xml:space="preserve">
+    <value>คนขับ</value>
+  </data>
+  <data name="DriverDate" xml:space="preserve">
+    <value>วันที่คนขับ</value>
+  </data>
+  <data name="DriverVersion" xml:space="preserve">
+    <value>เวอร์ชั่นไดร์เวอร์</value>
+  </data>
+  <data name="DynamicDNSEnabled" xml:space="preserve">
+    <value>เปิดใช้งาน DNS แบบไดนามิก</value>
+  </data>
+  <data name="GatewayAddresses" xml:space="preserve">
+    <value>ที่อยู่เกตเวย์</value>
+  </data>
+  <data name="HiddenOrFilterInterface" xml:space="preserve">
+    <value>อินเทอร์เฟซที่ซ่อนอยู่หรือตัวกรอง</value>
+  </data>
+  <data name="InterfaceID" xml:space="preserve">
+    <value>รหัสอินเทอร์เฟซ</value>
+  </data>
+  <data name="InterfaceType" xml:space="preserve">
+    <value>ประเภทอินเทอร์เฟซ</value>
+  </data>
+  <data name="IPAddresses" xml:space="preserve">
+    <value>ที่อยู่ IP</value>
+  </data>
+  <data name="IPv4Supported" xml:space="preserve">
+    <value>รองรับ IPv4</value>
+  </data>
+  <data name="IPv6Supported" xml:space="preserve">
+    <value>รองรับ IPv6</value>
+  </data>
+  <data name="MACAddresses" xml:space="preserve">
+    <value>ที่อยู่ MAC</value>
+  </data>
+  <data name="MaximumLinkSpeed" xml:space="preserve">
+    <value>ความเร็วลิงค์สูงสุด</value>
+  </data>
+  <data name="MTU" xml:space="preserve">
+    <value>มธ</value>
+  </data>
+  <data name="MulticastSupported" xml:space="preserve">
+    <value>รองรับมัลติคาสต์</value>
+  </data>
+  <data name="NetworkNameSSID" xml:space="preserve">
+    <value>ชื่อเครือข่าย (SSID)</value>
+  </data>
+  <data name="OperationalStatus" xml:space="preserve">
+    <value>สถานะการดำเนินงาน</value>
+  </data>
+  <data name="PnPDeviceID" xml:space="preserve">
+    <value>รหัสอุปกรณ์ PnP</value>
+  </data>
+  <data name="ReceiveBufferSize" xml:space="preserve">
+    <value>รับขนาดบัฟเฟอร์</value>
+  </data>
+  <data name="ReceiveOnly" xml:space="preserve">
+    <value>รับเท่านั้น</value>
+  </data>
+  <data name="SignalQuality" xml:space="preserve">
+    <value>คุณภาพสัญญาณ</value>
+  </data>
+  <data name="SubsystemDeviceID" xml:space="preserve">
+    <value>ID อุปกรณ์ระบบย่อย</value>
+  </data>
+  <data name="SubsystemVendorID" xml:space="preserve">
+    <value>ID ผู้จำหน่ายระบบย่อย</value>
+  </data>
+  <data name="TransmitBufferSize" xml:space="preserve">
+    <value>ส่งขนาดบัฟเฟอร์</value>
+  </data>
+  <data name="Unavailable" xml:space="preserve">
+    <value>ไม่พร้อมใช้งาน</value>
+  </data>
+  <data name="ValueSingular" xml:space="preserve">
+    <value>ค่า</value>
+  </data>
+  <data name="ValuePlural" xml:space="preserve">
+    <value>ค่านิยม</value>
+  </data>
+  <data name="VendorID" xml:space="preserve">
+    <value>รหัสผู้ขาย</value>
+  </data>
+  <data name="VirtualInterface" xml:space="preserve">
+    <value>อินเทอร์เฟซเสมือน</value>
+  </data>
+  <data name="InterfaceTypeAsymmetricDSL" xml:space="preserve">
+    <value>DSL แบบอสมมาตร</value>
+  </data>
+  <data name="InterfaceTypeATM" xml:space="preserve">
+    <value>ตู้เอทีเอ็ม</value>
+  </data>
+  <data name="InterfaceTypeBasicISDN" xml:space="preserve">
+    <value>ISDN พื้นฐาน</value>
+  </data>
+  <data name="InterfaceTypeEthernet" xml:space="preserve">
+    <value>อีเทอร์เน็ต</value>
+  </data>
+  <data name="InterfaceTypeEthernet3Megabit" xml:space="preserve">
+    <value>อีเธอร์เน็ต 3 เมกะบิต</value>
+  </data>
+  <data name="InterfaceTypeFastEthernetFX" xml:space="preserve">
+    <value>ฟาสต์อีเธอร์เน็ต FX</value>
+  </data>
+  <data name="InterfaceTypeFastEthernetT" xml:space="preserve">
+    <value>Fast Ethernet T</value>
+  </data>
+  <data name="InterfaceTypeFDDI" xml:space="preserve">
+    <value>เอฟดีไอ</value>
+  </data>
+  <data name="InterfaceTypeGenericModem" xml:space="preserve">
+    <value>โมเด็มทั่วไป</value>
+  </data>
+  <data name="InterfaceTypeGigabitEthernet" xml:space="preserve">
+    <value>กิกะบิตอีเทอร์เน็ต</value>
+  </data>
+  <data name="InterfaceTypeHighPerformanceSerialBus" xml:space="preserve">
+    <value>บัสอนุกรมประสิทธิภาพสูง</value>
+  </data>
+  <data name="InterfaceTypeIPOverATM" xml:space="preserve">
+    <value>ไอพีผ่านเอทีเอ็ม</value>
+  </data>
+  <data name="InterfaceTypeISDN" xml:space="preserve">
+    <value>ไอเอสดีเอ็น</value>
+  </data>
+  <data name="InterfaceTypeLoopback" xml:space="preserve">
+    <value>ย้อนกลับ</value>
+  </data>
+  <data name="InterfaceTypeMultiRateSymmetricDSL" xml:space="preserve">
+    <value>DSL สมมาตรหลายอัตรา</value>
+  </data>
+  <data name="InterfaceTypePPP" xml:space="preserve">
+    <value>พรรคพลังประชาชน</value>
+  </data>
+  <data name="InterfaceTypePrimaryISDN" xml:space="preserve">
+    <value>ISDN หลัก</value>
+  </data>
+  <data name="InterfaceTypeRateAdaptDSL" xml:space="preserve">
+    <value>อัตราการปรับ DSL</value>
+  </data>
+  <data name="InterfaceTypeSLIP" xml:space="preserve">
+    <value>สลิป</value>
+  </data>
+  <data name="InterfaceTypeSymmetricDSL" xml:space="preserve">
+    <value>DSL แบบสมมาตร</value>
+  </data>
+  <data name="InterfaceTypeTokenRing" xml:space="preserve">
+    <value>แหวนโทเค็น</value>
+  </data>
+  <data name="InterfaceTypeTunnel" xml:space="preserve">
+    <value>อุโมงค์</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>ไม่ทราบ</value>
+  </data>
+  <data name="InterfaceTypeVeryHighSpeedDSL" xml:space="preserve">
+    <value>DSL ความเร็วสูงมาก</value>
+  </data>
+  <data name="InterfaceTypeWireless80211" xml:space="preserve">
+    <value>ไร้สาย 802.11</value>
+  </data>
+  <data name="InterfaceTypeWMAN" xml:space="preserve">
+    <value>WMAN</value>
+  </data>
+  <data name="InterfaceTypeWWANPP" xml:space="preserve">
+    <value>WWANPP</value>
+  </data>
+  <data name="InterfaceTypeWWANPP2" xml:space="preserve">
+    <value>WWANPP2</value>
+  </data>
+  <data name="OperationalStatusDormant" xml:space="preserve">
+    <value>เฉยๆ</value>
+  </data>
+  <data name="OperationalStatusDown" xml:space="preserve">
+    <value>ลง</value>
+  </data>
+  <data name="OperationalStatusLowerLayerDown" xml:space="preserve">
+    <value>ชั้นล่างลง</value>
+  </data>
+  <data name="OperationalStatusNotPresent" xml:space="preserve">
+    <value>ไม่ปัจจุบัน</value>
+  </data>
+  <data name="OperationalStatusTesting" xml:space="preserve">
+    <value>การทดสอบ</value>
+  </data>
+  <data name="OperationalStatusUp" xml:space="preserve">
+    <value>ขึ้น</value>
+  </data>
+</root>

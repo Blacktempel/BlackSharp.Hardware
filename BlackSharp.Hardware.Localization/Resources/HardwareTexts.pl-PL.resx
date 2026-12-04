@@ -1,0 +1,471 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Battery" xml:space="preserve">
+    <value>Bateria</value>
+  </data>
+  <data name="BatteryTag" xml:space="preserve">
+    <value>Etykieta baterii</value>
+  </data>
+  <data name="BooleanFalse" xml:space="preserve">
+    <value>Nie</value>
+  </data>
+  <data name="BooleanTrue" xml:space="preserve">
+    <value>Tak</value>
+  </data>
+  <data name="Capabilities" xml:space="preserve">
+    <value>Możliwości</value>
+  </data>
+  <data name="Chemistry" xml:space="preserve">
+    <value>Chemia</value>
+  </data>
+  <data name="ChemistryAlkalineManganese" xml:space="preserve">
+    <value>Akumulator alkaliczno-manganowy</value>
+  </data>
+  <data name="ChemistryLeadAcid" xml:space="preserve">
+    <value>Kwas ołowiowy</value>
+  </data>
+  <data name="ChemistryLithiumIon" xml:space="preserve">
+    <value>Litowo-jonowy</value>
+  </data>
+  <data name="ChemistryNickelCadmium" xml:space="preserve">
+    <value>Niklowo-kadmowy</value>
+  </data>
+  <data name="ChemistryNickelMetalHydride" xml:space="preserve">
+    <value>Wodorek niklu i metalu</value>
+  </data>
+  <data name="ChemistryNickelZinc" xml:space="preserve">
+    <value>Nikiel-Cynk</value>
+  </data>
+  <data name="CycleCount" xml:space="preserve">
+    <value>Liczba cykli</value>
+  </data>
+  <data name="IsRechargeable" xml:space="preserve">
+    <value>Można ładować</value>
+  </data>
+  <data name="None" xml:space="preserve">
+    <value>Żadne</value>
+  </data>
+  <data name="RelativeCapacity" xml:space="preserve">
+    <value>Pojemność względna</value>
+  </data>
+  <data name="ShortTerm" xml:space="preserve">
+    <value>Krótkoterminowe</value>
+  </data>
+  <data name="SystemBattery" xml:space="preserve">
+    <value>Bateria systemowa</value>
+  </data>
+  <data name="UniqueID" xml:space="preserve">
+    <value>Unikalny identyfikator</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Nieznany</value>
+  </data>
+  <data name="BaseCRC" xml:space="preserve">
+    <value>Bazowy CRC</value>
+  </data>
+  <data name="Capacity" xml:space="preserve">
+    <value>Pojemność</value>
+  </data>
+  <data name="CASLatenciesSupported" xml:space="preserve">
+    <value>Obsługiwane opóźnienia CAS</value>
+  </data>
+  <data name="DRAMManufacturer" xml:space="preserve">
+    <value>Producent pamięci RAM</value>
+  </data>
+  <data name="DRAMStepping" xml:space="preserve">
+    <value>Krokowanie DRAM-u</value>
+  </data>
+  <data name="FineGranularityRefreshRecoveryTime3DSDifferentLogicalRank" xml:space="preserve">
+    <value>Czas odzyskiwania dokładnego odświeżania (3DS, inna ranga logiczna)</value>
+  </data>
+  <data name="FineTimeBase" xml:space="preserve">
+    <value>Dobra podstawa czasu</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>Generał</value>
+  </data>
+  <data name="HasThermalSensor" xml:space="preserve">
+    <value>Posiada czujnik temperatury</value>
+  </data>
+  <data name="Manufacturing" xml:space="preserve">
+    <value>Produkcja</value>
+  </data>
+  <data name="MaximumCycleTime" xml:space="preserve">
+    <value>Maksymalny czas cyklu</value>
+  </data>
+  <data name="MediumTimeBase" xml:space="preserve">
+    <value>Średnia podstawa czasu</value>
+  </data>
+  <data name="MemoryType" xml:space="preserve">
+    <value>Typ pamięci</value>
+  </data>
+  <data name="MinimumActivateToActivateDelayDifferentBankGroup" xml:space="preserve">
+    <value>Minimalne opóźnienie aktywacji do aktywacji (inna grupa banków)</value>
+  </data>
+  <data name="MinimumActivateToActivateDelaySameBankGroup" xml:space="preserve">
+    <value>Minimalne opóźnienie aktywacji do aktywacji (ta sama grupa banków)</value>
+  </data>
+  <data name="MinimumActivateToActivateDelayTime" xml:space="preserve">
+    <value>Minimalny czas opóźnienia aktywacji do aktywacji</value>
+  </data>
+  <data name="MinimumActiveToActiveRefreshDelayTime" xml:space="preserve">
+    <value>Minimalny czas opóźnienia odświeżania z aktywnego do aktywnego</value>
+  </data>
+  <data name="MinimumActiveToPrechargeDelayTime" xml:space="preserve">
+    <value>Minimalny czas opóźnienia od stanu aktywnego do wstępnego ładowania</value>
+  </data>
+  <data name="MinimumCASLatencyTime" xml:space="preserve">
+    <value>Minimalny czas opóźnienia CAS</value>
+  </data>
+  <data name="MinimumCASToCASDelaySameBankGroup" xml:space="preserve">
+    <value>Minimalne opóźnienie CAS-to-CAS (ta sama grupa banków)</value>
+  </data>
+  <data name="MinimumCycleTime" xml:space="preserve">
+    <value>Minimalny czas cyklu</value>
+  </data>
+  <data name="MinimumFourActivateWindowTime" xml:space="preserve">
+    <value>Minimalny czas okna czterech aktywacji</value>
+  </data>
+  <data name="MinimumRASToCASDelayTime" xml:space="preserve">
+    <value>Minimalny czas opóźnienia między RAS a CAS</value>
+  </data>
+  <data name="MinimumReadToPrechargeTime" xml:space="preserve">
+    <value>Minimalny czas odczytu do wstępnego naładowania</value>
+  </data>
+  <data name="MinimumRefreshRecoveryDelayTime" xml:space="preserve">
+    <value>Minimalny czas opóźnienia przywracania odświeżania</value>
+  </data>
+  <data name="MinimumRefreshRecoveryDelayTime1" xml:space="preserve">
+    <value>Minimalny czas opóźnienia przywracania odświeżania 1</value>
+  </data>
+  <data name="MinimumRefreshRecoveryDelayTime2" xml:space="preserve">
+    <value>Minimalny czas opóźnienia przywracania odświeżania 2</value>
+  </data>
+  <data name="MinimumRefreshRecoveryDelayTime4" xml:space="preserve">
+    <value>Minimalny czas opóźnienia przywracania odświeżania 4</value>
+  </data>
+  <data name="MinimumRowPrechargeDelayTime" xml:space="preserve">
+    <value>Minimalny czas opóźnienia wstępnego ładowania rzędu</value>
+  </data>
+  <data name="MinimumWriteRecoveryTime" xml:space="preserve">
+    <value>Minimalny czas odzyskiwania zapisu</value>
+  </data>
+  <data name="MinimumWriteToReadTime" xml:space="preserve">
+    <value>Minimalny czas zapisu do odczytu</value>
+  </data>
+  <data name="MinimumWriteToReadTimeDifferentBankGroup" xml:space="preserve">
+    <value>Minimalny czas zapisu do odczytu (inna grupa banków)</value>
+  </data>
+  <data name="MinimumWriteToReadTimeSameBankGroup" xml:space="preserve">
+    <value>Minimalny czas zapisu do odczytu (ta sama grupa banków)</value>
+  </data>
+  <data name="Module" xml:space="preserve">
+    <value>Moduł</value>
+  </data>
+  <data name="ModuleManufacturer" xml:space="preserve">
+    <value>Producent modułu</value>
+  </data>
+  <data name="ModuleManufacturingDate" xml:space="preserve">
+    <value>Data produkcji modułu</value>
+  </data>
+  <data name="ModuleManufacturingLocation" xml:space="preserve">
+    <value>Lokalizacja produkcji modułów</value>
+  </data>
+  <data name="ModuleMemoryBusWidth" xml:space="preserve">
+    <value>Szerokość magistrali pamięci modułu</value>
+  </data>
+  <data name="ModuleOrganization" xml:space="preserve">
+    <value>Organizacja modułu</value>
+  </data>
+  <data name="ModulePartNumber" xml:space="preserve">
+    <value>Numer części modułu</value>
+  </data>
+  <data name="ModuleRevisionCode" xml:space="preserve">
+    <value>Kod wersji modułu</value>
+  </data>
+  <data name="ModuleSerialNumber" xml:space="preserve">
+    <value>Numer seryjny modułu</value>
+  </data>
+  <data name="ModuleType" xml:space="preserve">
+    <value>Typ modułu</value>
+  </data>
+  <data name="NominalVoltage" xml:space="preserve">
+    <value>Napięcie nominalne</value>
+  </data>
+  <data name="NormalRefreshRecoveryTime3DSDifferentLogicalRank" xml:space="preserve">
+    <value>Normalny czas odzyskiwania odświeżania (3DS, inna ranga logiczna)</value>
+  </data>
+  <data name="Profile" xml:space="preserve">
+    <value>Profil</value>
+  </data>
+  <data name="Profiles" xml:space="preserve">
+    <value>Profile</value>
+  </data>
+  <data name="ProfileVoltages" xml:space="preserve">
+    <value>Napięcia profilowe</value>
+  </data>
+  <data name="SameBankRefreshRecoveryTime" xml:space="preserve">
+    <value>Czas przywracania odświeżenia tego samego banku</value>
+  </data>
+  <data name="SameBankRefreshRecoveryTime3DSDifferentLogicalRank" xml:space="preserve">
+    <value>Czas przywracania odświeżenia tego samego banku (3DS, inna ranga logiczna)</value>
+  </data>
+  <data name="SPD" xml:space="preserve">
+    <value>SPD</value>
+  </data>
+  <data name="SPDLength" xml:space="preserve">
+    <value>Długość SPD</value>
+  </data>
+  <data name="SPDMemoryType" xml:space="preserve">
+    <value>Typ pamięci SPD</value>
+  </data>
+  <data name="SPDRevision" xml:space="preserve">
+    <value>Wersja SPD</value>
+  </data>
+  <data name="Timings" xml:space="preserve">
+    <value>Czasy</value>
+  </data>
+  <data name="Voltage" xml:space="preserve">
+    <value>Napięcie</value>
+  </data>
+  <data name="Voltages" xml:space="preserve">
+    <value>Napięcia</value>
+  </data>
+  <data name="Endurant" xml:space="preserve">
+    <value>Wytrzymały</value>
+  </data>
+  <data name="MemoryController" xml:space="preserve">
+    <value>Kontroler pamięci</value>
+  </data>
+  <data name="Nominal" xml:space="preserve">
+    <value>Nominalny</value>
+  </data>
+  <data name="Operable" xml:space="preserve">
+    <value>Obsługiwany</value>
+  </data>
+  <data name="PMICCount" xml:space="preserve">
+    <value>Liczba PMIC</value>
+  </data>
+  <data name="PMICVoltageStepSize" xml:space="preserve">
+    <value>Rozmiar kroku napięcia PMIC</value>
+  </data>
+  <data name="Present" xml:space="preserve">
+    <value>Obecny</value>
+  </data>
+  <data name="ProfileFlags" xml:space="preserve">
+    <value>Flagi profilu</value>
+  </data>
+  <data name="SPDByte" xml:space="preserve">
+    <value>Bajt SPD</value>
+  </data>
+  <data name="TimingFlags" xml:space="preserve">
+    <value>Flagi rozrządu</value>
+  </data>
+  <data name="VoltageRegulator" xml:space="preserve">
+    <value>Regulator napięcia</value>
+  </data>
+  <data name="ASCIISignature" xml:space="preserve">
+    <value>Podpis ASCII</value>
+  </data>
+  <data name="CriticalTemperature" xml:space="preserve">
+    <value>Krytyczna temperatura</value>
+  </data>
+  <data name="FirmwareVersion" xml:space="preserve">
+    <value>Wersja oprogramowania</value>
+  </data>
+  <data name="Interface" xml:space="preserve">
+    <value>Interfejs</value>
+  </data>
+  <data name="SerialNumber" xml:space="preserve">
+    <value>Numer seryjny</value>
+  </data>
+  <data name="WarningTemperature" xml:space="preserve">
+    <value>Ostrzeżenie Temperatura</value>
+  </data>
+  <data name="BaseboardCount" xml:space="preserve">
+    <value>Liczba listew przypodłogowych</value>
+  </data>
+  <data name="DMIRevision" xml:space="preserve">
+    <value>Wersja DMI</value>
+  </data>
+  <data name="Fields" xml:space="preserve">
+    <value>Pola</value>
+  </data>
+  <data name="Handle" xml:space="preserve">
+    <value>Uchwyt</value>
+  </data>
+  <data name="Length" xml:space="preserve">
+    <value>Długość</value>
+  </data>
+  <data name="SMBIOS" xml:space="preserve">
+    <value>SMBIOS</value>
+  </data>
+  <data name="Structure" xml:space="preserve">
+    <value>Struktura</value>
+  </data>
+  <data name="StructureCount" xml:space="preserve">
+    <value>Liczba struktur</value>
+  </data>
+  <data name="StructureType" xml:space="preserve">
+    <value>Typ struktury</value>
+  </data>
+  <data name="TableLength" xml:space="preserve">
+    <value>Długość stołu</value>
+  </data>
+  <data name="Type" xml:space="preserve">
+    <value>Wpisz</value>
+  </data>
+  <data name="Used20CallingMethod" xml:space="preserve">
+    <value>Używana metoda wywoływania 2.0</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Wersja</value>
+  </data>
+  <data name="Strings" xml:space="preserve">
+    <value>Struny</value>
+  </data>
+  <data name="GenericSuperIO" xml:space="preserve">
+    <value>Ogólne SuperIO</value>
+  </data>
+  <data name="Bad" xml:space="preserve">
+    <value>Złe</value>
+  </data>
+  <data name="Caution" xml:space="preserve">
+    <value>Uwaga</value>
+  </data>
+  <data name="DriveLetter" xml:space="preserve">
+    <value>List dysku</value>
+  </data>
+  <data name="FreeSpace" xml:space="preserve">
+    <value>Wolna przestrzeń</value>
+  </data>
+  <data name="Good" xml:space="preserve">
+    <value>Dobrze</value>
+  </data>
+  <data name="HealthDetails" xml:space="preserve">
+    <value>Szczegóły dotyczące zdrowia</value>
+  </data>
+  <data name="HealthStatus" xml:space="preserve">
+    <value>Stan zdrowia</value>
+  </data>
+  <data name="Partition" xml:space="preserve">
+    <value>Partycja</value>
+  </data>
+  <data name="Partitions" xml:space="preserve">
+    <value>Partycje</value>
+  </data>
+  <data name="PowerOnTime" xml:space="preserve">
+    <value>Czas włączenia</value>
+  </data>
+  <data name="SmartAttributes" xml:space="preserve">
+    <value>Inteligentne atrybuty</value>
+  </data>
+  <data name="Warning" xml:space="preserve">
+    <value>Ostrzeżenie</value>
+  </data>
+  <data name="PacketUnit" xml:space="preserve">
+    <value>pakiety</value>
+  </data>
+  <data name="LaneUnit" xml:space="preserve">
+    <value>linie</value>
+  </data>
+  <data name="RatioUnit" xml:space="preserve">
+    <value>stosunek</value>
+  </data>
+  <data name="BooleanUnit" xml:space="preserve">
+    <value>Tak/Nie</value>
+  </data>
+  <data name="FanControlWritesUnavailable" xml:space="preserve">
+    <value>Obsługa sterowania wentylatorami dla tego urządzenia jest eksperymentalna. Zapisy są dlatego niedostępne.</value>
+  </data>
+  <data name="FanControlWritesLimited" xml:space="preserve">
+    <value>Obsługa sterowania wentylatorami dla tego urządzenia jest eksperymentalna. Dostępne są tylko obsługiwane operacje pokazane tutaj.</value>
+  </data>
+  <data name="DellGlobalFanControlSafetyNote" xml:space="preserve">
+    <value>Tryb ręczny wyłącza regulację BIOS-u dla wszystkich wentylatorów. Pozostałe wykryte wentylatory są początkowo ustawiane na maksymalną prędkość. Tryb automatyczny przywraca regulację BIOS-u dla wszystkich wentylatorów.</value>
+  </data>
+  <data name="SharedFanControlCommand" xml:space="preserve">
+    <value>Ten kanał współdzieli polecenie oprogramowania układowego z innym kanałem wentylatora.</value>
+  </data>
+  <data name="FanControlWritesDisabledByOptions" xml:space="preserve">
+    <value>Zapisy sterowania wentylatorami są wyłączone w ustawieniach.</value>
+  </data>
+  <data name="FanCurveWritesDisabledByOptions" xml:space="preserve">
+    <value>Zapisy krzywych wentylatorów są wyłączone w ustawieniach.</value>
+  </data>
+  <data name="FanControlConfigurationWritesDisabledByOptions" xml:space="preserve">
+    <value>Zapisy konfiguracji sterowania wentylatorami są wyłączone w ustawieniach.</value>
+  </data>
+  <data name="UsageValidation" xml:space="preserve">
+    <value>Sprawdzenie historii użytkowania dysku</value>
+  </data>
+  <data name="UsageValidationBaseline" xml:space="preserve">
+    <value>Referencyjna liczba godzin pracy</value>
+  </data>
+  <data name="UsageValidationDiscrepancy" xml:space="preserve">
+    <value>Dzienniki dysku wskazują więcej godzin pracy niż standardowy licznik.</value>
+  </data>
+  <data name="UsageValidationNoDiscrepancy" xml:space="preserve">
+    <value>Nie wykryto rozbieżności</value>
+  </data>
+  <data name="UsageValidationFarm" xml:space="preserve">
+    <value>Godziny pracy według Seagate FARM</value>
+  </data>
+  <data name="UsageValidationStatistics" xml:space="preserve">
+    <value>Godziny pracy według ATA Device Statistics</value>
+  </data>
+  <data name="UsageValidationUnavailable" xml:space="preserve">
+    <value>Za mało danych do porównania</value>
+  </data>
+  <data name="AuthenticityControllerVendor" xml:space="preserve">
+    <value>Identyfikator producenta kontrolera PCI</value>
+  </data>
+  <data name="AuthenticityExpectedControllerVendor" xml:space="preserve">
+    <value>Oczekiwany identyfikator producenta PCI</value>
+  </data>
+  <data name="AuthenticityFarmFirmware" xml:space="preserve">
+    <value>Oprogramowanie układowe FARM</value>
+  </data>
+  <data name="AuthenticityFarmSerial" xml:space="preserve">
+    <value>Numer seryjny FARM</value>
+  </data>
+  <data name="AuthenticityReportedFirmware" xml:space="preserve">
+    <value>Zgłoszone oprogramowanie układowe</value>
+  </data>
+  <data name="AuthenticityReportedSerial" xml:space="preserve">
+    <value>Zgłoszony numer seryjny</value>
+  </data>
+  <data name="AuthenticityValidation" xml:space="preserve">
+    <value>Autentyczność dysku</value>
+  </data>
+  <data name="AuthenticityValidationControllerMismatch" xml:space="preserve">
+    <value>Producent kontrolera PCI nie odpowiada temu detalicznemu modelowi SSD.</value>
+  </data>
+  <data name="AuthenticityValidationIdentityMismatch" xml:space="preserve">
+    <value>Zgłoszona tożsamość różni się od danych w dzienniku FARM.</value>
+  </data>
+  <data name="AuthenticityValidationKnownFirmware" xml:space="preserve">
+    <value>To połączenie modelu i oprogramowania układowego wykryto w podrobionych dyskach.</value>
+  </data>
+  <data name="AuthenticityValidationNoDiscrepancy" xml:space="preserve">
+    <value>Nie wykryto rozbieżności tożsamości</value>
+  </data>
+  <data name="AuthenticityValidationUnavailable" xml:space="preserve">
+    <value>Za mało danych do sprawdzenia autentyczności</value>
+  </data>
+  <data name="LegionFanControlSafetyNote" xml:space="preserve">
+    <value>Eksperymentalne sterowanie wentylatorami. Żądany procent odnosi się do maksymalnych obrotów oryginalnej krzywej, a nie do wypełnienia PWM. Oryginalny punkt krzywej dla wysokich temperatur pozostaje aktywny.</value>
+  </data>
+</root>

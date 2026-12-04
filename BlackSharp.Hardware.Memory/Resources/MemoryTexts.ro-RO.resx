@@ -1,0 +1,186 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CategoryBase" xml:space="preserve">
+    <value>Baza</value>
+  </data>
+  <data name="CategoryConnector" xml:space="preserve">
+    <value>Conector</value>
+  </data>
+  <data name="CategoryExtended" xml:space="preserve">
+    <value>Extins</value>
+  </data>
+  <data name="BaseModuleTypeSection" xml:space="preserve">
+    <value>Secțiunea tip modul de bază</value>
+  </data>
+  <data name="CommonModuleParameters" xml:space="preserve">
+    <value>Parametri comuni ai modulului</value>
+  </data>
+  <data name="ConnectorToSDRAMBitMapping" xml:space="preserve">
+    <value>Conector la SDRAM Bit Mapping</value>
+  </data>
+  <data name="CRC" xml:space="preserve">
+    <value>CRC</value>
+  </data>
+  <data name="CRCForBaseConfigurationSection" xml:space="preserve">
+    <value>CRC pentru secțiunea de configurare de bază</value>
+  </data>
+  <data name="CRCForSPDBytes0To509" xml:space="preserve">
+    <value>CRC pentru octeți SPD 0~509</value>
+  </data>
+  <data name="DRAMDeviceType" xml:space="preserve">
+    <value>Tip de dispozitiv DRAM</value>
+  </data>
+  <data name="DRAMManufacturerID" xml:space="preserve">
+    <value>ID-ul producătorului DRAM</value>
+  </data>
+  <data name="ExtendedFunctionParameterBlock" xml:space="preserve">
+    <value>Bloc de parametri cu funcții extinse</value>
+  </data>
+  <data name="ExtendedModuleType" xml:space="preserve">
+    <value>Tip de modul extins</value>
+  </data>
+  <data name="FineTimebaseDividendDivisor" xml:space="preserve">
+    <value>Fine Timebase Dividend / Divizor</value>
+  </data>
+  <data name="FineTimingOffsets" xml:space="preserve">
+    <value>Decalaje fine de sincronizare</value>
+  </data>
+  <data name="FirstSDRAMAddressing" xml:space="preserve">
+    <value>Prima adresare SDRAM</value>
+  </data>
+  <data name="FirstSDRAMBankGroupsAndBanksPerBankGroup" xml:space="preserve">
+    <value>Primele grupuri bancare SDRAM și bănci per grup bancar</value>
+  </data>
+  <data name="FirstSDRAMDensityAndPackage" xml:space="preserve">
+    <value>Prima densitate și pachet SDRAM</value>
+  </data>
+  <data name="FirstSDRAMIOWidth" xml:space="preserve">
+    <value>Lățimea primului I/O SDRAM</value>
+  </data>
+  <data name="KeyByteHostBusCommandProtocolType" xml:space="preserve">
+    <value>Key Byte / Host Bus Command Protocol Tip</value>
+  </data>
+  <data name="KeyByteModuleType" xml:space="preserve">
+    <value>Key Byte / Tipul de modul</value>
+  </data>
+  <data name="MediumTimebaseDividend" xml:space="preserve">
+    <value>Dividende cu bază de timp medie</value>
+  </data>
+  <data name="MediumTimebaseDivisor" xml:space="preserve">
+    <value>Divizor mediu de bază de timp</value>
+  </data>
+  <data name="ModuleManufacturerID" xml:space="preserve">
+    <value>ID producător modul</value>
+  </data>
+  <data name="ModuleNominalVoltage" xml:space="preserve">
+    <value>Tensiune nominală modul</value>
+  </data>
+  <data name="ModuleThermalSensor" xml:space="preserve">
+    <value>Senzor termic modul</value>
+  </data>
+  <data name="ModuleTypeSpecificSection" xml:space="preserve">
+    <value>Secțiunea specifică tipului de modul</value>
+  </data>
+  <data name="NumberOfBytesInSPDDeviceAndBetaLevel" xml:space="preserve">
+    <value>Numărul de octeți din dispozitivul SPD și nivelul beta</value>
+  </data>
+  <data name="NumberOfSPDBytesUsedAndSPDDeviceSize" xml:space="preserve">
+    <value>Numărul de octeți SPD utilizați / Dimensiunea dispozitivului SPD</value>
+  </data>
+  <data name="NumberOfSPDBytesWrittenDeviceSizeAndCRCCoverage" xml:space="preserve">
+    <value>Numărul de octeți SPD scriși / Dimensiunea dispozitivului SPD / Acoperirea CRC</value>
+  </data>
+  <data name="OtherSDRAMOptionalFeatures" xml:space="preserve">
+    <value>Alte caracteristici opționale SDRAM</value>
+  </data>
+  <data name="RefreshManagementAndAdaptiveRefreshManagement" xml:space="preserve">
+    <value>Managementul reîmprospătărilor și managementul adaptiv al reîmprospătărilor</value>
+  </data>
+  <data name="SDRAMActivationCountingFaultHandlingAndTemperatureSense" xml:space="preserve">
+    <value>Numărarea activării SDRAM, gestionarea defecțiunilor și detectarea temperaturii</value>
+  </data>
+  <data name="SDRAMAddressing" xml:space="preserve">
+    <value>Adresare SDRAM</value>
+  </data>
+  <data name="SDRAMBL32AndPostPackageRepair" xml:space="preserve">
+    <value>SDRAM BL32 și reparație post pachet</value>
+  </data>
+  <data name="SDRAMDensityAndBanks" xml:space="preserve">
+    <value>Densitatea SDRAM și băncile</value>
+  </data>
+  <data name="SDRAMDeviceType" xml:space="preserve">
+    <value>Tip de dispozitiv SDRAM</value>
+  </data>
+  <data name="SDRAMDutyCycleAdjusterAndPartialArraySelfRefresh" xml:space="preserve">
+    <value>SDRAM Duty Cycle Adjuster și Auto-reîmprospătare parțială a matricei</value>
+  </data>
+  <data name="SDRAMMaximumActivateCount" xml:space="preserve">
+    <value>Valoarea contorului maxim de activare (MAC) SDRAM</value>
+  </data>
+  <data name="SDRAMNominalVoltageVDD" xml:space="preserve">
+    <value>Tensiune nominală SDRAM, VDD</value>
+  </data>
+  <data name="SDRAMNominalVoltageVDDQ" xml:space="preserve">
+    <value>Tensiune nominală SDRAM, VDDQ</value>
+  </data>
+  <data name="SDRAMNominalVoltageVPP" xml:space="preserve">
+    <value>Tensiune nominală SDRAM, VPP</value>
+  </data>
+  <data name="SDRAMOptionalFeatures" xml:space="preserve">
+    <value>Caracteristici opționale SDRAM</value>
+  </data>
+  <data name="SDRAMPackageType" xml:space="preserve">
+    <value>Tip pachet SDRAM</value>
+  </data>
+  <data name="SDRAMThermalAndRefreshOptions" xml:space="preserve">
+    <value>Opțiuni termice și de reîmprospătare SDRAM</value>
+  </data>
+  <data name="SDRAMTiming" xml:space="preserve">
+    <value>Timp SDRAM</value>
+  </data>
+  <data name="SecondSDRAMAddressing" xml:space="preserve">
+    <value>A doua adresare SDRAM</value>
+  </data>
+  <data name="SecondSDRAMBankGroupsAndBanksPerBankGroup" xml:space="preserve">
+    <value>Al doilea grup bancar SDRAM și bănci per grup bancar</value>
+  </data>
+  <data name="SecondSDRAMDensityAndPackage" xml:space="preserve">
+    <value>A doua densitate și pachet SDRAM</value>
+  </data>
+  <data name="SecondSDRAMIOWidth" xml:space="preserve">
+    <value>A doua lățime SDRAM I/O</value>
+  </data>
+  <data name="SecondarySDRAMPackageType" xml:space="preserve">
+    <value>Tip pachet SDRAM secundar</value>
+  </data>
+  <data name="SecondaryTimingParameters" xml:space="preserve">
+    <value>Parametrii de sincronizare secundari</value>
+  </data>
+  <data name="SPDRevisionForBaseConfigurationParameters" xml:space="preserve">
+    <value>Revizuirea SPD pentru parametrii de configurare de bază</value>
+  </data>
+  <data name="SPDRevisionForStandardModuleParameters" xml:space="preserve">
+    <value>Revizuirea SPD pentru parametrii modulului standard</value>
+  </data>
+  <data name="StandardModuleParameters" xml:space="preserve">
+    <value>Parametrii modulului standard</value>
+  </data>
+  <data name="Timebases" xml:space="preserve">
+    <value>Baze de timp</value>
+  </data>
+  <data name="TRASminAndTRCmin" xml:space="preserve">
+    <value>tRASmin și tRCmin</value>
+  </data>
+</root>

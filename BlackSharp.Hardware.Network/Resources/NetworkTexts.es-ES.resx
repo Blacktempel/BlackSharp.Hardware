@@ -1,0 +1,258 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CategoryAdapter" xml:space="preserve">
+    <value>Adaptador</value>
+  </data>
+  <data name="CategoryAddressing" xml:space="preserve">
+    <value>Dirigiéndose</value>
+  </data>
+  <data name="CategoryConnection" xml:space="preserve">
+    <value>Conexión</value>
+  </data>
+  <data name="CategoryWireless" xml:space="preserve">
+    <value>inalámbrico</value>
+  </data>
+  <data name="AddressSingular" xml:space="preserve">
+    <value>dirección</value>
+  </data>
+  <data name="AddressPlural" xml:space="preserve">
+    <value>direcciones</value>
+  </data>
+  <data name="BusAddress" xml:space="preserve">
+    <value>Dirección del autobús</value>
+  </data>
+  <data name="CurrentReceiveLinkSpeed" xml:space="preserve">
+    <value>Velocidad actual del enlace de recepción</value>
+  </data>
+  <data name="CurrentTransmitLinkSpeed" xml:space="preserve">
+    <value>Velocidad actual del enlace de transmisión</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>Descripción</value>
+  </data>
+  <data name="DescriptorSingular" xml:space="preserve">
+    <value>descriptor</value>
+  </data>
+  <data name="DescriptorPlural" xml:space="preserve">
+    <value>descriptores</value>
+  </data>
+  <data name="DeviceID" xml:space="preserve">
+    <value>ID del dispositivo</value>
+  </data>
+  <data name="DHCPEnabled" xml:space="preserve">
+    <value>DHCP habilitado</value>
+  </data>
+  <data name="DHCPServerAddresses" xml:space="preserve">
+    <value>Direcciones del servidor DHCP</value>
+  </data>
+  <data name="DNSAddresses" xml:space="preserve">
+    <value>Direcciones DNS</value>
+  </data>
+  <data name="DNSEnabled" xml:space="preserve">
+    <value>DNS habilitado</value>
+  </data>
+  <data name="DNSSuffix" xml:space="preserve">
+    <value>Sufijo DNS</value>
+  </data>
+  <data name="Driver" xml:space="preserve">
+    <value>Conductor</value>
+  </data>
+  <data name="DriverDate" xml:space="preserve">
+    <value>Fecha del conductor</value>
+  </data>
+  <data name="DriverVersion" xml:space="preserve">
+    <value>Versión del controlador</value>
+  </data>
+  <data name="DynamicDNSEnabled" xml:space="preserve">
+    <value>DNS dinámico habilitado</value>
+  </data>
+  <data name="GatewayAddresses" xml:space="preserve">
+    <value>Direcciones de puerta de enlace</value>
+  </data>
+  <data name="HiddenOrFilterInterface" xml:space="preserve">
+    <value>Interfaz oculta o de filtro</value>
+  </data>
+  <data name="InterfaceID" xml:space="preserve">
+    <value>ID de interfaz</value>
+  </data>
+  <data name="InterfaceType" xml:space="preserve">
+    <value>Tipo de interfaz</value>
+  </data>
+  <data name="IPAddresses" xml:space="preserve">
+    <value>Direcciones IP</value>
+  </data>
+  <data name="IPv4Supported" xml:space="preserve">
+    <value>Compatible con IPv4</value>
+  </data>
+  <data name="IPv6Supported" xml:space="preserve">
+    <value>Compatible con IPv6</value>
+  </data>
+  <data name="MACAddresses" xml:space="preserve">
+    <value>Direcciones MAC</value>
+  </data>
+  <data name="MaximumLinkSpeed" xml:space="preserve">
+    <value>Velocidad máxima de enlace</value>
+  </data>
+  <data name="MTU" xml:space="preserve">
+    <value>MTU</value>
+  </data>
+  <data name="MulticastSupported" xml:space="preserve">
+    <value>Compatible con multidifusión</value>
+  </data>
+  <data name="NetworkNameSSID" xml:space="preserve">
+    <value>Nombre de red (SSID)</value>
+  </data>
+  <data name="OperationalStatus" xml:space="preserve">
+    <value>Estado operativo</value>
+  </data>
+  <data name="PnPDeviceID" xml:space="preserve">
+    <value>ID del dispositivo PnP</value>
+  </data>
+  <data name="ReceiveBufferSize" xml:space="preserve">
+    <value>Tamaño del búfer de recepción</value>
+  </data>
+  <data name="ReceiveOnly" xml:space="preserve">
+    <value>Recibir sólo</value>
+  </data>
+  <data name="SignalQuality" xml:space="preserve">
+    <value>Calidad de la señal</value>
+  </data>
+  <data name="SubsystemDeviceID" xml:space="preserve">
+    <value>ID del dispositivo del subsistema</value>
+  </data>
+  <data name="SubsystemVendorID" xml:space="preserve">
+    <value>ID del proveedor del subsistema</value>
+  </data>
+  <data name="TransmitBufferSize" xml:space="preserve">
+    <value>Tamaño del búfer de transmisión</value>
+  </data>
+  <data name="Unavailable" xml:space="preserve">
+    <value>No disponible</value>
+  </data>
+  <data name="ValueSingular" xml:space="preserve">
+    <value>valor</value>
+  </data>
+  <data name="ValuePlural" xml:space="preserve">
+    <value>valores</value>
+  </data>
+  <data name="VendorID" xml:space="preserve">
+    <value>ID del proveedor</value>
+  </data>
+  <data name="VirtualInterface" xml:space="preserve">
+    <value>Interfaz virtual</value>
+  </data>
+  <data name="InterfaceTypeAsymmetricDSL" xml:space="preserve">
+    <value>DSL asimétrico</value>
+  </data>
+  <data name="InterfaceTypeATM" xml:space="preserve">
+    <value>cajero automático</value>
+  </data>
+  <data name="InterfaceTypeBasicISDN" xml:space="preserve">
+    <value>RDSI básica</value>
+  </data>
+  <data name="InterfaceTypeEthernet" xml:space="preserve">
+    <value>Ethernet</value>
+  </data>
+  <data name="InterfaceTypeEthernet3Megabit" xml:space="preserve">
+    <value>Ethernet de 3 Mbits</value>
+  </data>
+  <data name="InterfaceTypeFastEthernetFX" xml:space="preserve">
+    <value>Efectos Ethernet rápidos</value>
+  </data>
+  <data name="InterfaceTypeFastEthernetT" xml:space="preserve">
+    <value>Ethernet rápido T</value>
+  </data>
+  <data name="InterfaceTypeFDDI" xml:space="preserve">
+    <value>FDDI</value>
+  </data>
+  <data name="InterfaceTypeGenericModem" xml:space="preserve">
+    <value>Módem genérico</value>
+  </data>
+  <data name="InterfaceTypeGigabitEthernet" xml:space="preserve">
+    <value>GigabitEthernet</value>
+  </data>
+  <data name="InterfaceTypeHighPerformanceSerialBus" xml:space="preserve">
+    <value>Bus serie de alto rendimiento</value>
+  </data>
+  <data name="InterfaceTypeIPOverATM" xml:space="preserve">
+    <value>IP sobre cajero automático</value>
+  </data>
+  <data name="InterfaceTypeISDN" xml:space="preserve">
+    <value>RDSI</value>
+  </data>
+  <data name="InterfaceTypeLoopback" xml:space="preserve">
+    <value>Bucle invertido</value>
+  </data>
+  <data name="InterfaceTypeMultiRateSymmetricDSL" xml:space="preserve">
+    <value>DSL simétrico de múltiples velocidades</value>
+  </data>
+  <data name="InterfaceTypePPP" xml:space="preserve">
+    <value>APP</value>
+  </data>
+  <data name="InterfaceTypePrimaryISDN" xml:space="preserve">
+    <value>RDSI primaria</value>
+  </data>
+  <data name="InterfaceTypeRateAdaptDSL" xml:space="preserve">
+    <value>DSL con velocidad adaptable</value>
+  </data>
+  <data name="InterfaceTypeSLIP" xml:space="preserve">
+    <value>DESLIZAMIENTO</value>
+  </data>
+  <data name="InterfaceTypeSymmetricDSL" xml:space="preserve">
+    <value>DSL simétrico</value>
+  </data>
+  <data name="InterfaceTypeTokenRing" xml:space="preserve">
+    <value>Anillo simbólico</value>
+  </data>
+  <data name="InterfaceTypeTunnel" xml:space="preserve">
+    <value>Túnel</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Desconocido</value>
+  </data>
+  <data name="InterfaceTypeVeryHighSpeedDSL" xml:space="preserve">
+    <value>DSL de muy alta velocidad</value>
+  </data>
+  <data name="InterfaceTypeWireless80211" xml:space="preserve">
+    <value>Inalámbrico 802.11</value>
+  </data>
+  <data name="InterfaceTypeWMAN" xml:space="preserve">
+    <value>WMAN</value>
+  </data>
+  <data name="InterfaceTypeWWANPP" xml:space="preserve">
+    <value>WWANPP</value>
+  </data>
+  <data name="InterfaceTypeWWANPP2" xml:space="preserve">
+    <value>WWANPP2</value>
+  </data>
+  <data name="OperationalStatusDormant" xml:space="preserve">
+    <value>latente</value>
+  </data>
+  <data name="OperationalStatusDown" xml:space="preserve">
+    <value>abajo</value>
+  </data>
+  <data name="OperationalStatusLowerLayerDown" xml:space="preserve">
+    <value>Capa inferior hacia abajo</value>
+  </data>
+  <data name="OperationalStatusNotPresent" xml:space="preserve">
+    <value>No presente</value>
+  </data>
+  <data name="OperationalStatusTesting" xml:space="preserve">
+    <value>Pruebas</value>
+  </data>
+  <data name="OperationalStatusUp" xml:space="preserve">
+    <value>arriba</value>
+  </data>
+</root>

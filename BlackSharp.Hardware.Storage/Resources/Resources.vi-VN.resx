@@ -1,0 +1,828 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Smart.Attribute.AdaptiveReadRetryAttempts" xml:space="preserve">
+    <value>Số lần thử đọc lại thích ứng</value>
+  </data>
+  <data name="Smart.Attribute.AirflowTemperature" xml:space="preserve">
+    <value>Nhiệt độ luồng không khí</value>
+  </data>
+  <data name="Smart.Attribute.AvailableReservedSpace" xml:space="preserve">
+    <value>Không gian dành riêng có sẵn</value>
+  </data>
+  <data name="Smart.Attribute.AvailableSpare" xml:space="preserve">
+    <value>Có sẵn phụ tùng</value>
+  </data>
+  <data name="Smart.Attribute.AvailableSpareThreshold" xml:space="preserve">
+    <value>Ngưỡng dự phòng có sẵn</value>
+  </data>
+  <data name="Smart.Attribute.AverageEraseCount" xml:space="preserve">
+    <value>Số lần xóa trung bình</value>
+  </data>
+  <data name="Smart.Attribute.AverageEraseCountMaxEraseCount" xml:space="preserve">
+    <value>Số lần xóa trung bình, Số lần xóa tối đa</value>
+  </data>
+  <data name="Smart.Attribute.AverageNANDEraseCount" xml:space="preserve">
+    <value>Số lần xóa NAND trung bình</value>
+  </data>
+  <data name="Smart.Attribute.AveragePECycles" xml:space="preserve">
+    <value>Chu kỳ P/E trung bình</value>
+  </data>
+  <data name="Smart.Attribute.BackgroundProgramPageCount" xml:space="preserve">
+    <value>Số trang chương trình nền</value>
+  </data>
+  <data name="Smart.Attribute.BadBlockCount" xml:space="preserve">
+    <value>Số khối xấu ban đầu</value>
+  </data>
+  <data name="Smart.Attribute.BadBlockFullFlag" xml:space="preserve">
+    <value>Cờ đầy đủ chặn xấu</value>
+  </data>
+  <data name="Smart.Attribute.BadClusterTableCount" xml:space="preserve">
+    <value>Số lượng bảng cụm xấu</value>
+  </data>
+  <data name="Smart.Attribute.BitErrorCount" xml:space="preserve">
+    <value>Đếm lỗi bit</value>
+  </data>
+  <data name="Smart.Attribute.CRCErrorCount" xml:space="preserve">
+    <value>Đếm lỗi CRC UltraDMA</value>
+  </data>
+  <data name="Smart.Attribute.CapacitorHealth" xml:space="preserve">
+    <value>Sức khỏe tụ điện</value>
+  </data>
+  <data name="Smart.Attribute.CleanShutdownCount" xml:space="preserve">
+    <value>Đếm số lần tắt máy sạch</value>
+  </data>
+  <data name="Smart.Attribute.CommandTimeout" xml:space="preserve">
+    <value>Hết thời gian lệnh</value>
+  </data>
+  <data name="Smart.Attribute.CompositeTemperature" xml:space="preserve">
+    <value>Nhiệt độ tổng hợp</value>
+  </data>
+  <data name="Smart.Attribute.ControllerBusyTime" xml:space="preserve">
+    <value>Thời gian bận của bộ điều khiển</value>
+  </data>
+  <data name="Smart.Attribute.CriticalCompositeTemperatureTime" xml:space="preserve">
+    <value>Thời gian nhiệt độ tổng hợp tới hạn</value>
+  </data>
+  <data name="Smart.Attribute.CriticalWarning" xml:space="preserve">
+    <value>Cảnh báo nghiêm trọng</value>
+  </data>
+  <data name="Smart.Attribute.CumulativeProgramNANDPages" xml:space="preserve">
+    <value>Chương trình tích lũy Trang NAND</value>
+  </data>
+  <data name="Smart.Attribute.CurrentHeliumLevel" xml:space="preserve">
+    <value>Mức Heli hiện tại</value>
+  </data>
+  <data name="Smart.Attribute.DASPolarity" xml:space="preserve">
+    <value>Phân cực DAS</value>
+  </data>
+  <data name="Smart.Attribute.DRAM1BitErrorCount" xml:space="preserve">
+    <value>Số lỗi DRAM 1 bit</value>
+  </data>
+  <data name="Smart.Attribute.DataAddressMarkError" xml:space="preserve">
+    <value>Lỗi đánh dấu địa chỉ dữ liệu</value>
+  </data>
+  <data name="Smart.Attribute.DeviceCapacity" xml:space="preserve">
+    <value>Dung lượng thiết bị (NAND)</value>
+  </data>
+  <data name="Smart.Attribute.DiskShift" xml:space="preserve">
+    <value>Dịch chuyển đĩa</value>
+  </data>
+  <data name="Smart.Attribute.DriveLifeProtectionStatus" xml:space="preserve">
+    <value>Trạng thái bảo vệ tuổi thọ ổ đĩa</value>
+  </data>
+  <data name="Smart.Attribute.ECCBitCorrectionCount" xml:space="preserve">
+    <value>Số lần hiệu chỉnh bit ECC tích lũy</value>
+  </data>
+  <data name="Smart.Attribute.ECCBitsCorrected" xml:space="preserve">
+    <value>Bit ECC đã được sửa</value>
+  </data>
+  <data name="Smart.Attribute.ECCCumulativeThresholdEvents" xml:space="preserve">
+    <value>Sự kiện ngưỡng tích lũy ECC</value>
+  </data>
+  <data name="Smart.Attribute.ECCErrorRate" xml:space="preserve">
+    <value>Tỷ lệ lỗi ECC</value>
+  </data>
+  <data name="Smart.Attribute.ECCFailRecord" xml:space="preserve">
+    <value>Bản ghi lỗi ECC</value>
+  </data>
+  <data name="Smart.Attribute.EndToEndError" xml:space="preserve">
+    <value>Lỗi đầu cuối</value>
+  </data>
+  <data name="Smart.Attribute.EndToEndErrorsCorrected" xml:space="preserve">
+    <value>Đã sửa lỗi dữ liệu đầu cuối</value>
+  </data>
+  <data name="Smart.Attribute.EraseFailCount" xml:space="preserve">
+    <value>Xóa số lần thất bại</value>
+  </data>
+  <data name="Smart.Attribute.EraseFailCountInWorstDie" xml:space="preserve">
+    <value>Xóa số lần thất bại Số lần chết tệ nhất</value>
+  </data>
+  <data name="Smart.Attribute.EraseFailCountWorstCase" xml:space="preserve">
+    <value>Xóa số lần thất bại (Trường hợp xấu nhất)</value>
+  </data>
+  <data name="Smart.Attribute.EraseFailureBlockCount" xml:space="preserve">
+    <value>Xóa số khối lỗi</value>
+  </data>
+  <data name="Smart.Attribute.ErrorCorrectionCount" xml:space="preserve">
+    <value>Số lần sửa lỗi</value>
+  </data>
+  <data name="Smart.Attribute.ErrorDetection" xml:space="preserve">
+    <value>Phát hiện lỗi</value>
+  </data>
+  <data name="Smart.Attribute.FirmwareVersion" xml:space="preserve">
+    <value>Thông tin phiên bản phần sụn</value>
+  </data>
+  <data name="Smart.Attribute.FlashReadSectorCount" xml:space="preserve">
+    <value>Đếm khu vực đọc flash</value>
+  </data>
+  <data name="Smart.Attribute.FlashWriteSectorCount" xml:space="preserve">
+    <value>Đếm khu vực ghi flash</value>
+  </data>
+  <data name="Smart.Attribute.FlyingHeight" xml:space="preserve">
+    <value>Chiều cao bay</value>
+  </data>
+  <data name="Smart.Attribute.FreeFallProtection" xml:space="preserve">
+    <value>Bảo vệ rơi tự do</value>
+  </data>
+  <data name="Smart.Attribute.FreeSpace" xml:space="preserve">
+    <value>Không gian trống</value>
+  </data>
+  <data name="Smart.Attribute.GDN" xml:space="preserve">
+    <value>GDN</value>
+  </data>
+  <data name="Smart.Attribute.GMRHeadAmplitude" xml:space="preserve">
+    <value>Biên độ đầu GMR</value>
+  </data>
+  <data name="Smart.Attribute.GSenseErrorRate" xml:space="preserve">
+    <value>Tỷ lệ lỗi G-Sense</value>
+  </data>
+  <data name="Smart.Attribute.GigabytesErased" xml:space="preserve">
+    <value>Gigabyte đã bị xóa</value>
+  </data>
+  <data name="Smart.Attribute.GoodBlockCountSystemBlockCount" xml:space="preserve">
+    <value>Số khối tốt, Số khối hệ thống</value>
+  </data>
+  <data name="Smart.Attribute.GrownBadBlocks" xml:space="preserve">
+    <value>Khối xấu phát triển</value>
+  </data>
+  <data name="Smart.Attribute.HaltSystemIDFlashID" xml:space="preserve">
+    <value>Dừng ID hệ thống, ID Flash</value>
+  </data>
+  <data name="Smart.Attribute.HardwareECCRecovered" xml:space="preserve">
+    <value>Đã khôi phục ECC phần cứng</value>
+  </data>
+  <data name="Smart.Attribute.HeadFlyingHours" xml:space="preserve">
+    <value>Giờ bay đầu</value>
+  </data>
+  <data name="Smart.Attribute.HeliumConditionLower" xml:space="preserve">
+    <value>Tình trạng khí Heli thấp hơn</value>
+  </data>
+  <data name="Smart.Attribute.HeliumConditionUpper" xml:space="preserve">
+    <value>Tình trạng khí Heli trên</value>
+  </data>
+  <data name="Smart.Attribute.HighFlyWrites" xml:space="preserve">
+    <value>Viết bay cao</value>
+  </data>
+  <data name="Smart.Attribute.HostDataRead" xml:space="preserve">
+    <value>Tổng số lần đọc trên máy chủ</value>
+  </data>
+  <data name="Smart.Attribute.HostDataWritten" xml:space="preserve">
+    <value>Tổng số lần ghi trên máy chủ</value>
+  </data>
+  <data name="Smart.Attribute.HostProgramPageCount" xml:space="preserve">
+    <value>Số lượng trang chương trình máy chủ</value>
+  </data>
+  <data name="Smart.Attribute.HostReadCommands" xml:space="preserve">
+    <value>Lệnh đọc máy chủ</value>
+  </data>
+  <data name="Smart.Attribute.HostWriteCommands" xml:space="preserve">
+    <value>Lệnh ghi máy chủ</value>
+  </data>
+  <data name="Smart.Attribute.IOErrorDetectionCodeErrors" xml:space="preserve">
+    <value>Lỗi mã phát hiện lỗi I/O được báo cáo</value>
+  </data>
+  <data name="Smart.Attribute.InWarranty" xml:space="preserve">
+    <value>Đang bảo hành</value>
+  </data>
+  <data name="Smart.Attribute.LifetimePS3EntryCount" xml:space="preserve">
+    <value>Số lượng mục nhập PS3 trọn đời</value>
+  </data>
+  <data name="Smart.Attribute.LifetimePS4EntryCount" xml:space="preserve">
+    <value>Số lượng mục nhập PS4 trọn đời</value>
+  </data>
+  <data name="Smart.Attribute.LifetimeUsed" xml:space="preserve">
+    <value>Phần trăm trọn đời được sử dụng</value>
+  </data>
+  <data name="Smart.Attribute.LoadFriction" xml:space="preserve">
+    <value>Tải ma sát</value>
+  </data>
+  <data name="Smart.Attribute.LoadInTime" xml:space="preserve">
+    <value>Tải 'Trong' thời gian</value>
+  </data>
+  <data name="Smart.Attribute.LoadUnloadCycleCount" xml:space="preserve">
+    <value>Đếm chu kỳ tải/dỡ tải</value>
+  </data>
+  <data name="Smart.Attribute.LoadedHours" xml:space="preserve">
+    <value>Số giờ đã tải</value>
+  </data>
+  <data name="Smart.Attribute.MAMRHealthMonitor" xml:space="preserve">
+    <value>Máy theo dõi sức khỏe MAMR</value>
+  </data>
+  <data name="Smart.Attribute.MaxEraseCountOfSpec" xml:space="preserve">
+    <value>Số lần xóa tối đa thông số kỹ thuật</value>
+  </data>
+  <data name="Smart.Attribute.MaxRatedPECounts" xml:space="preserve">
+    <value>Số lượng PE được xếp hạng tối đa</value>
+  </data>
+  <data name="Smart.Attribute.MaximumBadBlocksPerDie" xml:space="preserve">
+    <value>Khối xấu tối đa mỗi lần chết</value>
+  </data>
+  <data name="Smart.Attribute.MaximumEraseCount" xml:space="preserve">
+    <value>Số lần xóa tối đa</value>
+  </data>
+  <data name="Smart.Attribute.MaximumNANDEraseCount" xml:space="preserve">
+    <value>Số lần xóa NAND tối đa</value>
+  </data>
+  <data name="Smart.Attribute.MaximumPECountSpecification" xml:space="preserve">
+    <value>Thông số số lượng PE tối đa</value>
+  </data>
+  <data name="Smart.Attribute.MaximumPECycles" xml:space="preserve">
+    <value>Chu kỳ P/E tối đa</value>
+  </data>
+  <data name="Smart.Attribute.MediaAndDataIntegrityErrors" xml:space="preserve">
+    <value>Lỗi toàn vẹn dữ liệu và phương tiện</value>
+  </data>
+  <data name="Smart.Attribute.MediaWearoutIndicator" xml:space="preserve">
+    <value>Chỉ báo hao mòn phương tiện</value>
+  </data>
+  <data name="Smart.Attribute.MinimumEraseCount" xml:space="preserve">
+    <value>Số lần xóa tối thiểu</value>
+  </data>
+  <data name="Smart.Attribute.MinimumNANDEraseCount" xml:space="preserve">
+    <value>Số lần xóa NAND tối thiểu</value>
+  </data>
+  <data name="Smart.Attribute.MinimumPECycles" xml:space="preserve">
+    <value>Chu kỳ P/E tối thiểu</value>
+  </data>
+  <data name="Smart.Attribute.NANDTemperature" xml:space="preserve">
+    <value>Nhiệt độ NAND</value>
+  </data>
+  <data name="Smart.Attribute.NandDataRead" xml:space="preserve">
+    <value>Đếm số lần đọc NAND</value>
+  </data>
+  <data name="Smart.Attribute.NandDataWritten" xml:space="preserve">
+    <value>Tổng số lần ghi NAND</value>
+  </data>
+  <data name="Smart.Attribute.NandReadRetryCount" xml:space="preserve">
+    <value>Đọc trang NAND trong khi thử lại</value>
+  </data>
+  <data name="Smart.Attribute.Non4KAlignedAccess" xml:space="preserve">
+    <value>Quyền truy cập không được căn chỉnh 4K</value>
+  </data>
+  <data name="Smart.Attribute.NumberOfCacheDataBlock" xml:space="preserve">
+    <value>Số lượng khối dữ liệu bộ đệm</value>
+  </data>
+  <data name="Smart.Attribute.NumberOfErrorInformationLogEntries" xml:space="preserve">
+    <value>Số Mục Nhật Ký Thông Tin Lỗi</value>
+  </data>
+  <data name="Smart.Attribute.NumberOfInvalidBlocks" xml:space="preserve">
+    <value>Khối không hợp lệ ban đầu</value>
+  </data>
+  <data name="Smart.Attribute.OfflineSeekPerformance" xml:space="preserve">
+    <value>Hiệu suất tìm kiếm ngoại tuyến</value>
+  </data>
+  <data name="Smart.Attribute.OfflineUncorrectableErrors" xml:space="preserve">
+    <value>Số lỗi không thể sửa được ngoại tuyến</value>
+  </data>
+  <data name="Smart.Attribute.PORRecoveryCount" xml:space="preserve">
+    <value>Số lần phục hồi POR</value>
+  </data>
+  <data name="Smart.Attribute.PartialPfail" xml:space="preserve">
+    <value>Lỗi một phần</value>
+  </data>
+  <data name="Smart.Attribute.PendingSectorCount" xml:space="preserve">
+    <value>Số lượng ngành đang chờ xử lý hiện tại</value>
+  </data>
+  <data name="Smart.Attribute.PercentOfTotalEraseCount" xml:space="preserve">
+    <value>Phần trăm của tổng số lần ghi/xóa</value>
+  </data>
+  <data name="Smart.Attribute.PercentOfTotalEraseCountBCBlocks" xml:space="preserve">
+    <value>Phần trăm của tổng số lần ghi/xóa (khối BC)</value>
+  </data>
+  <data name="Smart.Attribute.PercentageUsed" xml:space="preserve">
+    <value>Phần trăm được sử dụng</value>
+  </data>
+  <data name="Smart.Attribute.PowerCycleCount" xml:space="preserve">
+    <value>Đếm chu kỳ điện</value>
+  </data>
+  <data name="Smart.Attribute.PowerFailBackupHealth" xml:space="preserve">
+    <value>Tình trạng dự phòng mất điện</value>
+  </data>
+  <data name="Smart.Attribute.PowerLossProtectionFailure" xml:space="preserve">
+    <value>Lỗi bảo vệ mất điện</value>
+  </data>
+  <data name="Smart.Attribute.PowerOffRetractCount" xml:space="preserve">
+    <value>Số lần rút lại khi tắt nguồn</value>
+  </data>
+  <data name="Smart.Attribute.PowerOnHours" xml:space="preserve">
+    <value>Giờ bật nguồn</value>
+  </data>
+  <data name="Smart.Attribute.ProgramFailCount" xml:space="preserve">
+    <value>Số lần thất bại của chương trình</value>
+  </data>
+  <data name="Smart.Attribute.ProgramFailCountInWorstDie" xml:space="preserve">
+    <value>Chương trình thất bại Đếm số lần chết tồi tệ nhất</value>
+  </data>
+  <data name="Smart.Attribute.ProgramFailCountWorstCase" xml:space="preserve">
+    <value>Số lần thất bại của chương trình (Trường hợp xấu nhất)</value>
+  </data>
+  <data name="Smart.Attribute.ProgramFailureBlockCount" xml:space="preserve">
+    <value>Số khối lỗi chương trình</value>
+  </data>
+  <data name="Smart.Attribute.RAIDEventCount" xml:space="preserve">
+    <value>Số sự kiện RAID</value>
+  </data>
+  <data name="Smart.Attribute.RAIDRecoveryCount" xml:space="preserve">
+    <value>Số lần phục hồi RAID</value>
+  </data>
+  <data name="Smart.Attribute.RAIDUncorrectableCount" xml:space="preserve">
+    <value>Số lượng RAID không thể sửa được</value>
+  </data>
+  <data name="Smart.Attribute.RAISEECCCorrectableCount" xml:space="preserve">
+    <value>RAISE ECC Số lượng có thể sửa được</value>
+  </data>
+  <data name="Smart.Attribute.RawDataErrorRate" xml:space="preserve">
+    <value>Tỷ lệ lỗi dữ liệu thô</value>
+  </data>
+  <data name="Smart.Attribute.ReadChannelMargin" xml:space="preserve">
+    <value>Đọc lề kênh</value>
+  </data>
+  <data name="Smart.Attribute.ReadErrorRate" xml:space="preserve">
+    <value>Đọc tỷ lệ lỗi</value>
+  </data>
+  <data name="Smart.Attribute.ReadErrorRetryRate" xml:space="preserve">
+    <value>Tỷ lệ thử lại lỗi đọc</value>
+  </data>
+  <data name="Smart.Attribute.ReadFailureBlockCount" xml:space="preserve">
+    <value>Đọc số khối lỗi</value>
+  </data>
+  <data name="Smart.Attribute.ReallocatedNANDBlocks" xml:space="preserve">
+    <value>Khối NAND được phân bổ lại</value>
+  </data>
+  <data name="Smart.Attribute.ReallocatedSectorsCount" xml:space="preserve">
+    <value>Số lượng ngành được phân bổ lại</value>
+  </data>
+  <data name="Smart.Attribute.ReallocationEventCount" xml:space="preserve">
+    <value>Số sự kiện tái phân bổ</value>
+  </data>
+  <data name="Smart.Attribute.RecalibrationRetries" xml:space="preserve">
+    <value>Thử lại hiệu chỉnh lại</value>
+  </data>
+  <data name="Smart.Attribute.RemainingLife" xml:space="preserve">
+    <value>Cuộc sống còn lại</value>
+  </data>
+  <data name="Smart.Attribute.RemainingSpareBlocks" xml:space="preserve">
+    <value>Khối dự phòng còn lại</value>
+  </data>
+  <data name="Smart.Attribute.ReserveBlockCount" xml:space="preserve">
+    <value>Số khối dự trữ</value>
+  </data>
+  <data name="Smart.Attribute.Reserved" xml:space="preserve">
+    <value>Đã đặt trước</value>
+  </data>
+  <data name="Smart.Attribute.RetiredBlockCount" xml:space="preserve">
+    <value>Số khối đã gỡ bỏ</value>
+  </data>
+  <data name="Smart.Attribute.RunOutCancel" xml:space="preserve">
+    <value>Hết hạn Hủy bỏ</value>
+  </data>
+  <data name="Smart.Attribute.RuntimeBadBlock" xml:space="preserve">
+    <value>Khối xấu thời gian chạy (Tổng cộng)</value>
+  </data>
+  <data name="Smart.Attribute.SATADownshiftCount" xml:space="preserve">
+    <value>Số lần giảm tốc độ SATA</value>
+  </data>
+  <data name="Smart.Attribute.SATAPhysicalErrorCount" xml:space="preserve">
+    <value>Số lỗi SATA PHY</value>
+  </data>
+  <data name="Smart.Attribute.SATARErrors" xml:space="preserve">
+    <value>Số lỗi lỗi SATA R</value>
+  </data>
+  <data name="Smart.Attribute.SLCAverageEraseCount" xml:space="preserve">
+    <value>Số lần xóa SLC trung bình</value>
+  </data>
+  <data name="Smart.Attribute.SLCCache" xml:space="preserve">
+    <value>Bộ đệm SLC</value>
+  </data>
+  <data name="Smart.Attribute.SLCMaximumEraseCount" xml:space="preserve">
+    <value>Số lần xóa SLC tối đa</value>
+  </data>
+  <data name="Smart.Attribute.SLCMinimumEraseCount" xml:space="preserve">
+    <value>Số lần xóa SLC tối thiểu</value>
+  </data>
+  <data name="Smart.Attribute.SLCTotalEraseCount" xml:space="preserve">
+    <value>Tổng số lần xóa SLC</value>
+  </data>
+  <data name="Smart.Attribute.SPITestsRemaining" xml:space="preserve">
+    <value>Các bài kiểm tra SPI còn lại</value>
+  </data>
+  <data name="Smart.Attribute.SSDModeStatus" xml:space="preserve">
+    <value>Trạng thái chế độ SSD</value>
+  </data>
+  <data name="Smart.Attribute.SSDProtectMode" xml:space="preserve">
+    <value>Chế độ bảo vệ SSD</value>
+  </data>
+  <data name="Smart.Attribute.SeekErrorRate" xml:space="preserve">
+    <value>Tìm kiếm tỷ lệ lỗi</value>
+  </data>
+  <data name="Smart.Attribute.SeekTimePerformance" xml:space="preserve">
+    <value>Tìm kiếm hiệu suất thời gian</value>
+  </data>
+  <data name="Smart.Attribute.ShockDuringWrite" xml:space="preserve">
+    <value>Sốc trong khi viết</value>
+  </data>
+  <data name="Smart.Attribute.ShockEventCount" xml:space="preserve">
+    <value>Số sự kiện sốc Op</value>
+  </data>
+  <data name="Smart.Attribute.SimpleReadRetryAttempts" xml:space="preserve">
+    <value>Các lần thử đọc lại đơn giản</value>
+  </data>
+  <data name="Smart.Attribute.SoftECCCorrection" xml:space="preserve">
+    <value>Hiệu chỉnh ECC mềm</value>
+  </data>
+  <data name="Smart.Attribute.SoftReadErrorRate" xml:space="preserve">
+    <value>Tỷ lệ lỗi đọc mềm</value>
+  </data>
+  <data name="Smart.Attribute.SoftReadErrorRateStab" xml:space="preserve">
+    <value>Tỷ lệ lỗi đọc mềm ổn định</value>
+  </data>
+  <data name="Smart.Attribute.SpareBlocksAvailable" xml:space="preserve">
+    <value>Khối dự phòng có sẵn</value>
+  </data>
+  <data name="Smart.Attribute.SpinBuzz" xml:space="preserve">
+    <value>Quay Buzz</value>
+  </data>
+  <data name="Smart.Attribute.SpinHighCurrent" xml:space="preserve">
+    <value>Quay dòng điện cao</value>
+  </data>
+  <data name="Smart.Attribute.SpinRetryCount" xml:space="preserve">
+    <value>Số lần thử lại vòng quay</value>
+  </data>
+  <data name="Smart.Attribute.SpinUpTime" xml:space="preserve">
+    <value>Thời gian quay vòng</value>
+  </data>
+  <data name="Smart.Attribute.StartStopCount" xml:space="preserve">
+    <value>Đếm bắt đầu/dừng</value>
+  </data>
+  <data name="Smart.Attribute.SuccessfulRAINRecoveryCount" xml:space="preserve">
+    <value>Số lần phục hồi RAIN thành công</value>
+  </data>
+  <data name="Smart.Attribute.SuperCapStatus" xml:space="preserve">
+    <value>Trạng thái siêu giới hạn</value>
+  </data>
+  <data name="Smart.Attribute.Temperature" xml:space="preserve">
+    <value>Nhiệt độ</value>
+  </data>
+  <data name="Smart.Attribute.TemperatureSensor1" xml:space="preserve">
+    <value>Cảm biến nhiệt độ 1</value>
+  </data>
+  <data name="Smart.Attribute.TemperatureSensor2" xml:space="preserve">
+    <value>Cảm biến nhiệt độ 2</value>
+  </data>
+  <data name="Smart.Attribute.TemperatureSensor3" xml:space="preserve">
+    <value>Cảm biến nhiệt độ 3</value>
+  </data>
+  <data name="Smart.Attribute.TemperatureSensor4" xml:space="preserve">
+    <value>Cảm biến nhiệt độ 4</value>
+  </data>
+  <data name="Smart.Attribute.TemperatureSensor5" xml:space="preserve">
+    <value>Cảm biến nhiệt độ 5</value>
+  </data>
+  <data name="Smart.Attribute.TemperatureSensor6" xml:space="preserve">
+    <value>Cảm biến nhiệt độ 6</value>
+  </data>
+  <data name="Smart.Attribute.TemperatureSensor7" xml:space="preserve">
+    <value>Cảm biến nhiệt độ 7</value>
+  </data>
+  <data name="Smart.Attribute.TemperatureSensor8" xml:space="preserve">
+    <value>Cảm biến nhiệt độ 8</value>
+  </data>
+  <data name="Smart.Attribute.ThermalAsperityRate" xml:space="preserve">
+    <value>Tỷ lệ cường độ nhiệt</value>
+  </data>
+  <data name="Smart.Attribute.ThermalManagementTemperature1TransitionCount" xml:space="preserve">
+    <value>Quản lý nhiệt Nhiệt độ 1 Số lần chuyển tiếp</value>
+  </data>
+  <data name="Smart.Attribute.ThermalManagementTemperature2TransitionCount" xml:space="preserve">
+    <value>Quản lý nhiệt Nhiệt độ 2 Số lần chuyển tiếp</value>
+  </data>
+  <data name="Smart.Attribute.ThermalThrottleStatus" xml:space="preserve">
+    <value>Trạng thái bướm ga nhiệt</value>
+  </data>
+  <data name="Smart.Attribute.ThrottleStatistics" xml:space="preserve">
+    <value>Thống kê ga</value>
+  </data>
+  <data name="Smart.Attribute.ThroughputPerformance" xml:space="preserve">
+    <value>Hiệu suất thông lượng</value>
+  </data>
+  <data name="Smart.Attribute.TimedWorkloadHostReadWriteRatio" xml:space="preserve">
+    <value>Tỷ lệ đọc/ghi của máy chủ khối lượng công việc được tính thời gian</value>
+  </data>
+  <data name="Smart.Attribute.TimedWorkloadMediaWear" xml:space="preserve">
+    <value>Khối lượng công việc được tính thời gian trên phương tiện truyền thông</value>
+  </data>
+  <data name="Smart.Attribute.TimedWorkloadTimer" xml:space="preserve">
+    <value>Hẹn giờ khối lượng công việc được tính thời gian</value>
+  </data>
+  <data name="Smart.Attribute.TorqueAmplificationCount" xml:space="preserve">
+    <value>Đếm khuếch đại mô-men xoắn</value>
+  </data>
+  <data name="Smart.Attribute.TotalBackgroundScan" xml:space="preserve">
+    <value>Tổng quét nền</value>
+  </data>
+  <data name="Smart.Attribute.TotalBackgroundScanOverLimitCount" xml:space="preserve">
+    <value>Tổng số lần quét nền vượt quá giới hạn</value>
+  </data>
+  <data name="Smart.Attribute.TotalBlockEraseFailure" xml:space="preserve">
+    <value>Lỗi xóa toàn bộ khối</value>
+  </data>
+  <data name="Smart.Attribute.TotalBlockReMapPassCount" xml:space="preserve">
+    <value>Tổng số lần vượt qua bản đồ lại khối</value>
+  </data>
+  <data name="Smart.Attribute.TotalBlocksErased" xml:space="preserve">
+    <value>Tổng số khối đã bị xóa</value>
+  </data>
+  <data name="Smart.Attribute.TotalBytesRead" xml:space="preserve">
+    <value>Tổng số byte đã đọc</value>
+  </data>
+  <data name="Smart.Attribute.TotalCountErrorBitsFromFlash" xml:space="preserve">
+    <value>Tổng số bit lỗi từ flash</value>
+  </data>
+  <data name="Smart.Attribute.TotalCountReadCommands" xml:space="preserve">
+    <value>Tổng số lệnh đọc</value>
+  </data>
+  <data name="Smart.Attribute.TotalCountReadSectors" xml:space="preserve">
+    <value>Tổng số lĩnh vực đã đọc</value>
+  </data>
+  <data name="Smart.Attribute.TotalCountReadSectorsWithCorrectableBitErrors" xml:space="preserve">
+    <value>Tổng số khu vực đọc có lỗi bit có thể sửa được</value>
+  </data>
+  <data name="Smart.Attribute.TotalCountWriteCommands" xml:space="preserve">
+    <value>Tổng số lệnh ghi</value>
+  </data>
+  <data name="Smart.Attribute.TotalCountWriteSectors" xml:space="preserve">
+    <value>Tổng số lĩnh vực ghi</value>
+  </data>
+  <data name="Smart.Attribute.TotalDoRefCalCount" xml:space="preserve">
+    <value>Tổng số lần thực hiện RefCal</value>
+  </data>
+  <data name="Smart.Attribute.TotalEraseCount" xml:space="preserve">
+    <value>Tổng số lần xóa</value>
+  </data>
+  <data name="Smart.Attribute.TotalNANDEraseCount" xml:space="preserve">
+    <value>Tổng số lần xóa NAND</value>
+  </data>
+  <data name="Smart.Attribute.TotalNANDReadPlaneCountHigh" xml:space="preserve">
+    <value>Tổng số mặt phẳng đọc NAND (Cao 4Byte)</value>
+  </data>
+  <data name="Smart.Attribute.TotalNANDReadPlaneCountLow" xml:space="preserve">
+    <value>Tổng số mặt phẳng đọc NAND (Thấp 4Byte)</value>
+  </data>
+  <data name="Smart.Attribute.TotalNumberCorrectedBits" xml:space="preserve">
+    <value>Tổng số bit đã sửa</value>
+  </data>
+  <data name="Smart.Attribute.TotalReadFailures" xml:space="preserve">
+    <value>Tổng số lỗi đọc (Không thể sửa được)</value>
+  </data>
+  <data name="Smart.Attribute.TotalRefreshISPCount" xml:space="preserve">
+    <value>Tổng số ISP làm mới</value>
+  </data>
+  <data name="Smart.Attribute.TotalTimeThermalManagementTemperature1" xml:space="preserve">
+    <value>Tổng thời gian quản lý nhiệt Nhiệt độ 1</value>
+  </data>
+  <data name="Smart.Attribute.TotalTimeThermalManagementTemperature2" xml:space="preserve">
+    <value>Tổng thời gian quản lý nhiệt Nhiệt độ 2</value>
+  </data>
+  <data name="Smart.Attribute.TotalUncorrectableNANDReads" xml:space="preserve">
+    <value>Tổng số lần đọc NAND không thể sửa được</value>
+  </data>
+  <data name="Smart.Attribute.UnalignedAccessCount" xml:space="preserve">
+    <value>Số lượng truy cập chưa được phân bổ</value>
+  </data>
+  <data name="Smart.Attribute.UncorrectableErrors" xml:space="preserve">
+    <value>Đã báo cáo lỗi không thể sửa được</value>
+  </data>
+  <data name="Smart.Attribute.UncorrectableSectorCount" xml:space="preserve">
+    <value>Số lượng ngành không thể sửa được</value>
+  </data>
+  <data name="Smart.Attribute.UncorrectableSoftReadErrorRate" xml:space="preserve">
+    <value>Tỷ lệ lỗi đọc mềm không thể sửa được</value>
+  </data>
+  <data name="Smart.Attribute.UnexpectedPowerLoss" xml:space="preserve">
+    <value>Mất điện bất ngờ</value>
+  </data>
+  <data name="Smart.Attribute.UnsafeShutdownCount" xml:space="preserve">
+    <value>Tắt máy không an toàn</value>
+  </data>
+  <data name="Smart.Attribute.UnusedReservedBlockCount" xml:space="preserve">
+    <value>Số khối dự trữ chưa sử dụng (Tổng cộng)</value>
+  </data>
+  <data name="Smart.Attribute.UnusedSpareNANDBlocks" xml:space="preserve">
+    <value>Khối NAND dự phòng chưa sử dụng</value>
+  </data>
+  <data name="Smart.Attribute.UsedReservedBlockCount" xml:space="preserve">
+    <value>Số khối dự trữ đã sử dụng (Chip)</value>
+  </data>
+  <data name="Smart.Attribute.UsedReservedBlockCountWorstCase" xml:space="preserve">
+    <value>Số lượng khối dự trữ đã sử dụng (Trường hợp xấu nhất)</value>
+  </data>
+  <data name="Smart.Attribute.UsedReservedBlockCountWorstDie" xml:space="preserve">
+    <value>Số khối dự trữ đã qua sử dụng tệ nhất</value>
+  </data>
+  <data name="Smart.Attribute.UserCapacity" xml:space="preserve">
+    <value>Năng lực người dùng</value>
+  </data>
+  <data name="Smart.Attribute.VendorUnique" xml:space="preserve">
+    <value>Nhà cung cấp duy nhất</value>
+  </data>
+  <data name="Smart.Attribute.VibrationDuringWrite" xml:space="preserve">
+    <value>Rung trong khi viết</value>
+  </data>
+  <data name="Smart.Attribute.WarningCompositeTemperatureTime" xml:space="preserve">
+    <value>Cảnh báo thời gian nhiệt độ tổng hợp</value>
+  </data>
+  <data name="Smart.Attribute.WearLevelingCount" xml:space="preserve">
+    <value>Số lượng cân bằng hao mòn</value>
+  </data>
+  <data name="Smart.Attribute.WearRangeDelta" xml:space="preserve">
+    <value>Mặc phạm vi Delta</value>
+  </data>
+  <data name="Smart.Attribute.WriteAmplificationFactor" xml:space="preserve">
+    <value>Viết hệ số khuếch đại</value>
+  </data>
+  <data name="Smart.Attribute.WriteAmplificationMultipliedBy100" xml:space="preserve">
+    <value>Viết Khuếch đại nhân với 100</value>
+  </data>
+  <data name="Smart.Attribute.WriteErrorRate" xml:space="preserve">
+    <value>Tỷ lệ lỗi ghi</value>
+  </data>
+  <data name="Smart.Attribute.WriteHead" xml:space="preserve">
+    <value>Đầu viết</value>
+  </data>
+  <data name="Smart.Attribute.WriteProtectProgress" xml:space="preserve">
+    <value>Viết bảo vệ tiến trình</value>
+  </data>
+  <data name="Smart.Attribute.WriteThrottlingActivationFlag" xml:space="preserve">
+    <value>Viết cờ kích hoạt điều tiết</value>
+  </data>
+  <data name="HealthStatus.Reason.NvmeAvailableSpareBelowThreshold" xml:space="preserve">
+    <value>Dự phòng sẵn có đã giảm xuống dưới ngưỡng ({0}% &lt; {1}%).</value>
+  </data>
+  <data name="HealthStatus.Reason.NvmeTemperatureError" xml:space="preserve">
+    <value>Lỗi nhiệt độ đã được báo cáo (quá nóng hoặc quá lạnh).</value>
+  </data>
+  <data name="HealthStatus.Reason.NvmeSubsystemReliabilityDegraded" xml:space="preserve">
+    <value>Độ tin cậy của hệ thống con NVM đã bị suy giảm.</value>
+  </data>
+  <data name="HealthStatus.Reason.NvmeReadOnlyMode" xml:space="preserve">
+    <value>Phương tiện đã được đặt ở chế độ chỉ đọc.</value>
+  </data>
+  <data name="HealthStatus.Reason.NvmeVolatileMemoryBackupFailed" xml:space="preserve">
+    <value>Thiết bị sao lưu bộ nhớ dễ bay hơi đã thất bại.</value>
+  </data>
+  <data name="HealthStatus.Reason.NvmePersistentMemoryReadOnly" xml:space="preserve">
+    <value>Vùng bộ nhớ liên tục đã trở thành chỉ đọc.</value>
+  </data>
+  <data name="HealthStatus.Reason.NvmeAvailableSpareAtThreshold" xml:space="preserve">
+    <value>Dự phòng sẵn có đã đạt đến ngưỡng ({0}% = {1}%).</value>
+  </data>
+  <data name="HealthStatus.Reason.AttributeBelowThreshold" xml:space="preserve">
+    <value>Thuộc tính {0} ({1}) nằm dưới ngưỡng của nó ({2} &lt; {3}).</value>
+  </data>
+  <data name="HealthStatus.Reason.AttributeRawValueNonZero" xml:space="preserve">
+    <value>Thuộc tính {0} ({1}) báo cáo giá trị thô khác 0: {2}.</value>
+  </data>
+  <data name="HealthStatus.Reason.RemainingLifeLow" xml:space="preserve">
+    <value>Tuổi thọ còn lại thấp: {0}%.</value>
+  </data>
+  <data name="HealthStatus.Reason.RemainingLifeVeryLow" xml:space="preserve">
+    <value>Tuổi thọ còn lại rất thấp: {0}%.</value>
+  </data>
+  <data name="HealthStatus.Reason.RemainingLifeCritical" xml:space="preserve">
+    <value>Tuổi thọ còn lại cực kỳ thấp: {0}%.</value>
+  </data>
+  <data name="StorageSpaces.PoolModel" xml:space="preserve">
+    <value>Nhóm lưu trữ</value>
+  </data>
+  <data name="StorageSpaces.SpaceModel" xml:space="preserve">
+    <value>Không gian lưu trữ</value>
+  </data>
+  <data name="StorageSpaces.PoolID" xml:space="preserve">
+    <value>ID nhóm</value>
+  </data>
+  <data name="StorageSpaces.SpaceID" xml:space="preserve">
+    <value>ID không gian lưu trữ</value>
+  </data>
+  <data name="StorageSpaces.Description" xml:space="preserve">
+    <value>Mô tả</value>
+  </data>
+  <data name="StorageSpaces.PoolHealth" xml:space="preserve">
+    <value>Tình trạng nhóm</value>
+  </data>
+  <data name="StorageSpaces.SpaceHealth" xml:space="preserve">
+    <value>Tình trạng không gian</value>
+  </data>
+  <data name="StorageSpaces.PhysicalCapacity" xml:space="preserve">
+    <value>Dung lượng vật lý</value>
+  </data>
+  <data name="StorageSpaces.AllocatedCapacity" xml:space="preserve">
+    <value>Dung lượng đã cấp phát</value>
+  </data>
+  <data name="StorageSpaces.UnallocatedCapacity" xml:space="preserve">
+    <value>Dung lượng chưa cấp phát</value>
+  </data>
+  <data name="StorageSpaces.MemberID" xml:space="preserve">
+    <value>ID thành viên</value>
+  </data>
+  <data name="StorageSpaces.ReportedMemberIDs" xml:space="preserve">
+    <value>ID thành viên được báo cáo</value>
+  </data>
+  <data name="StorageSpaces.DetectedMemberDisks" xml:space="preserve">
+    <value>Ổ đĩa thành viên được phát hiện</value>
+  </data>
+  <data name="StorageSpaces.VirtualCapacity" xml:space="preserve">
+    <value>Dung lượng ảo</value>
+  </data>
+  <data name="StorageSpaces.ProvisionedVirtualCapacity" xml:space="preserve">
+    <value>Dung lượng ảo đã cung cấp</value>
+  </data>
+  <data name="StorageSpaces.PoolFootprint" xml:space="preserve">
+    <value>Mức sử dụng nhóm</value>
+  </data>
+  <data name="StorageSpaces.MountedVolumeCapacity" xml:space="preserve">
+    <value>Dung lượng các ổ đĩa đã gắn</value>
+  </data>
+  <data name="StorageSpaces.MountedVolumeUsed" xml:space="preserve">
+    <value>Dung lượng đã dùng trên các ổ đĩa đã gắn</value>
+  </data>
+  <data name="StorageSpaces.MountedVolumeFree" xml:space="preserve">
+    <value>Dung lượng trống trên các ổ đĩa đã gắn</value>
+  </data>
+  <data name="StorageSpaces.OperationalStatus" xml:space="preserve">
+    <value>Trạng thái hoạt động</value>
+  </data>
+  <data name="StorageSpaces.OperationalStatuses" xml:space="preserve">
+    <value>Các trạng thái hoạt động</value>
+  </data>
+  <data name="StorageSpaces.RepairProcessedBytes" xml:space="preserve">
+    <value>Số byte sửa chữa đã xử lý</value>
+  </data>
+  <data name="StorageSpaces.RepairTotalBytes" xml:space="preserve">
+    <value>Tổng số byte cần sửa chữa</value>
+  </data>
+  <data name="StorageSpaces.RepairProgress" xml:space="preserve">
+    <value>Tiến độ sửa chữa</value>
+  </data>
+  <data name="StorageSpaces.HealthHealthy" xml:space="preserve">
+    <value>Khỏe mạnh</value>
+  </data>
+  <data name="StorageSpaces.HealthWarning" xml:space="preserve">
+    <value>Cảnh báo</value>
+  </data>
+  <data name="StorageSpaces.HealthUnhealthy" xml:space="preserve">
+    <value>Không khỏe mạnh</value>
+  </data>
+  <data name="StorageSpaces.HealthUnknown" xml:space="preserve">
+    <value>Không xác định</value>
+  </data>
+  <data name="StorageSpaces.OperationalOK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="StorageSpaces.OperationalInService" xml:space="preserve">
+    <value>Đang bảo trì</value>
+  </data>
+  <data name="StorageSpaces.OperationalIncomplete" xml:space="preserve">
+    <value>Không đầy đủ</value>
+  </data>
+  <data name="StorageSpaces.OperationalDegraded" xml:space="preserve">
+    <value>Suy giảm</value>
+  </data>
+  <data name="StorageSpaces.OperationalDetached" xml:space="preserve">
+    <value>Đã tách</value>
+  </data>
+  <data name="StorageSpaces.OperationalUnknown" xml:space="preserve">
+    <value>Không xác định</value>
+  </data>
+</root>

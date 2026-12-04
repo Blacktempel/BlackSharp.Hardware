@@ -1,0 +1,172 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="CategoryColorGamut" xml:space="preserve">
+    <value>Цветовая гамма</value>
+  </data>
+  <data name="CategoryDisplay" xml:space="preserve">
+    <value>Дисплей</value>
+  </data>
+  <data name="CategoryDisplayModes" xml:space="preserve">
+    <value>Режимы отображения</value>
+  </data>
+  <data name="CategoryEDID" xml:space="preserve">
+    <value>EDID</value>
+  </data>
+  <data name="AdvertisedDisplayModes" xml:space="preserve">
+    <value>Рекламируемые режимы отображения</value>
+  </data>
+  <data name="BluePrimary" xml:space="preserve">
+    <value>Синий первичный</value>
+  </data>
+  <data name="ColorBitDepth" xml:space="preserve">
+    <value>Битовая глубина цвета</value>
+  </data>
+  <data name="ConnectionType" xml:space="preserve">
+    <value>Тип подключения</value>
+  </data>
+  <data name="Connector" xml:space="preserve">
+    <value>Разъем</value>
+  </data>
+  <data name="Coverage" xml:space="preserve">
+    <value>Покрытие</value>
+  </data>
+  <data name="CurrentDisplayMode" xml:space="preserve">
+    <value>Текущий режим отображения</value>
+  </data>
+  <data name="CurrentHorizontalFrequency" xml:space="preserve">
+    <value>Текущая частота горизонтальной развертки</value>
+  </data>
+  <data name="CurrentVerticalFrequency" xml:space="preserve">
+    <value>Текущая вертикальная частота</value>
+  </data>
+  <data name="DevicePath" xml:space="preserve">
+    <value>Путь к устройству</value>
+  </data>
+  <data name="DiagonalSize" xml:space="preserve">
+    <value>Размер диагонали</value>
+  </data>
+  <data name="EDIDBlockChecksums" xml:space="preserve">
+    <value>Контрольные суммы блоков EDID</value>
+  </data>
+  <data name="EDIDComplete" xml:space="preserve">
+    <value>EDID завершен</value>
+  </data>
+  <data name="EDIDValid" xml:space="preserve">
+    <value>EDID действителен</value>
+  </data>
+  <data name="EDIDVersion" xml:space="preserve">
+    <value>Версия EDID</value>
+  </data>
+  <data name="Gamma" xml:space="preserve">
+    <value>Гамма</value>
+  </data>
+  <data name="GreenPrimary" xml:space="preserve">
+    <value>Зеленый первичный</value>
+  </data>
+  <data name="HorizontalFrequency" xml:space="preserve">
+    <value>Горизонтальная частота</value>
+  </data>
+  <data name="InternalDisplay" xml:space="preserve">
+    <value>Внутренний дисплей</value>
+  </data>
+  <data name="ManufactureDate" xml:space="preserve">
+    <value>Дата изготовления</value>
+  </data>
+  <data name="ManufacturerID" xml:space="preserve">
+    <value>Идентификатор производителя</value>
+  </data>
+  <data name="ManufacturerName" xml:space="preserve">
+    <value>Название производителя</value>
+  </data>
+  <data name="MaximumHorizontalSize" xml:space="preserve">
+    <value>Макс. Горизонтальный размер</value>
+  </data>
+  <data name="MaximumPixelClock" xml:space="preserve">
+    <value>Макс. Пиксельные часы</value>
+  </data>
+  <data name="MaximumVerticalSize" xml:space="preserve">
+    <value>Макс. Вертикальный размер</value>
+  </data>
+  <data name="ModeSingular" xml:space="preserve">
+    <value>режим</value>
+  </data>
+  <data name="ModePlural" xml:space="preserve">
+    <value>режимы</value>
+  </data>
+  <data name="ModelYear" xml:space="preserve">
+    <value>Модельный год</value>
+  </data>
+  <data name="MonitorName" xml:space="preserve">
+    <value>Имя монитора</value>
+  </data>
+  <data name="OperatingSystemDisplayModes" xml:space="preserve">
+    <value>Режимы отображения операционной системы</value>
+  </data>
+  <data name="PanelType" xml:space="preserve">
+    <value>Тип панели</value>
+  </data>
+  <data name="PrimaryDisplay" xml:space="preserve">
+    <value>Основной дисплей</value>
+  </data>
+  <data name="ProductCode" xml:space="preserve">
+    <value>Код продукта</value>
+  </data>
+  <data name="RawEDID" xml:space="preserve">
+    <value>Необработанный EDID</value>
+  </data>
+  <data name="RedPrimary" xml:space="preserve">
+    <value>Красный Основной</value>
+  </data>
+  <data name="SerialNumber" xml:space="preserve">
+    <value>Серийный номер</value>
+  </data>
+  <data name="VerticalFrequency" xml:space="preserve">
+    <value>Вертикальная частота</value>
+  </data>
+  <data name="Week" xml:space="preserve">
+    <value>неделя</value>
+  </data>
+  <data name="WhitePoint" xml:space="preserve">
+    <value>Уайт-Пойнт</value>
+  </data>
+  <data name="ComponentVideo" xml:space="preserve">
+    <value>Компонентное видео</value>
+  </data>
+  <data name="CompositeVideo" xml:space="preserve">
+    <value>Композитное видео</value>
+  </data>
+  <data name="CurrentConfiguration" xml:space="preserve">
+    <value>Текущая конфигурация</value>
+  </data>
+  <data name="EmbeddedDisplayPort" xml:space="preserve">
+    <value>Встроенный порт DisplayPort</value>
+  </data>
+  <data name="Internal" xml:space="preserve">
+    <value>Внутренний</value>
+  </data>
+  <data name="Interlaced" xml:space="preserve">
+    <value>чересстрочный</value>
+  </data>
+  <data name="OperatingSystem" xml:space="preserve">
+    <value>Операционная система</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Неизвестно</value>
+  </data>
+  <data name="Virtual" xml:space="preserve">
+    <value>Виртуальный</value>
+  </data>
+  <data name="Wireless" xml:space="preserve">
+    <value>Беспроводная связь</value>
+  </data>
+  <data name="VCPBrightness" xml:space="preserve">
+    <value>Яркость VCP</value>
+  </data>
+  <data name="VCPPowerMode" xml:space="preserve">
+    <value>Режим питания VCP</value>
+  </data>
+</root>

@@ -1,0 +1,471 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Battery" xml:space="preserve">
+    <value>배터리</value>
+  </data>
+  <data name="BatteryTag" xml:space="preserve">
+    <value>배터리 태그</value>
+  </data>
+  <data name="BooleanFalse" xml:space="preserve">
+    <value>아니요</value>
+  </data>
+  <data name="BooleanTrue" xml:space="preserve">
+    <value>예</value>
+  </data>
+  <data name="Capabilities" xml:space="preserve">
+    <value>기능</value>
+  </data>
+  <data name="Chemistry" xml:space="preserve">
+    <value>화학</value>
+  </data>
+  <data name="ChemistryAlkalineManganese" xml:space="preserve">
+    <value>충전식 알칼리-망간</value>
+  </data>
+  <data name="ChemistryLeadAcid" xml:space="preserve">
+    <value>납산</value>
+  </data>
+  <data name="ChemistryLithiumIon" xml:space="preserve">
+    <value>리튬 이온</value>
+  </data>
+  <data name="ChemistryNickelCadmium" xml:space="preserve">
+    <value>니켈-카드뮴</value>
+  </data>
+  <data name="ChemistryNickelMetalHydride" xml:space="preserve">
+    <value>니켈수소화물</value>
+  </data>
+  <data name="ChemistryNickelZinc" xml:space="preserve">
+    <value>니켈-아연</value>
+  </data>
+  <data name="CycleCount" xml:space="preserve">
+    <value>사이클 수</value>
+  </data>
+  <data name="IsRechargeable" xml:space="preserve">
+    <value>충전식이다</value>
+  </data>
+  <data name="None" xml:space="preserve">
+    <value>없음</value>
+  </data>
+  <data name="RelativeCapacity" xml:space="preserve">
+    <value>상대 용량</value>
+  </data>
+  <data name="ShortTerm" xml:space="preserve">
+    <value>단기</value>
+  </data>
+  <data name="SystemBattery" xml:space="preserve">
+    <value>시스템 배터리</value>
+  </data>
+  <data name="UniqueID" xml:space="preserve">
+    <value>고유 ID</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>알 수 없음</value>
+  </data>
+  <data name="BaseCRC" xml:space="preserve">
+    <value>기본 CRC</value>
+  </data>
+  <data name="Capacity" xml:space="preserve">
+    <value>용량</value>
+  </data>
+  <data name="CASLatenciesSupported" xml:space="preserve">
+    <value>지원되는 CAS 대기 시간</value>
+  </data>
+  <data name="DRAMManufacturer" xml:space="preserve">
+    <value>DRAM 제조사</value>
+  </data>
+  <data name="DRAMStepping" xml:space="preserve">
+    <value>DRAM 스테핑</value>
+  </data>
+  <data name="FineGranularityRefreshRecoveryTime3DSDifferentLogicalRank" xml:space="preserve">
+    <value>세분화된 새로 고침 복구 시간(3DS, 다른 논리적 순위)</value>
+  </data>
+  <data name="FineTimeBase" xml:space="preserve">
+    <value>정밀한 시간축</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>일반</value>
+  </data>
+  <data name="HasThermalSensor" xml:space="preserve">
+    <value>열 센서 있음</value>
+  </data>
+  <data name="Manufacturing" xml:space="preserve">
+    <value>제조</value>
+  </data>
+  <data name="MaximumCycleTime" xml:space="preserve">
+    <value>최대 사이클 시간</value>
+  </data>
+  <data name="MediumTimeBase" xml:space="preserve">
+    <value>중간 시간 기준</value>
+  </data>
+  <data name="MemoryType" xml:space="preserve">
+    <value>메모리 유형</value>
+  </data>
+  <data name="MinimumActivateToActivateDelayDifferentBankGroup" xml:space="preserve">
+    <value>최소 활성화-활성화 지연(다른 은행 그룹)</value>
+  </data>
+  <data name="MinimumActivateToActivateDelaySameBankGroup" xml:space="preserve">
+    <value>최소 활성화 간 지연(동일 은행 그룹)</value>
+  </data>
+  <data name="MinimumActivateToActivateDelayTime" xml:space="preserve">
+    <value>최소 활성화 간 지연 시간</value>
+  </data>
+  <data name="MinimumActiveToActiveRefreshDelayTime" xml:space="preserve">
+    <value>최소 활성-활성 새로 고침 지연 시간</value>
+  </data>
+  <data name="MinimumActiveToPrechargeDelayTime" xml:space="preserve">
+    <value>최소 활성-사전 충전 지연 시간</value>
+  </data>
+  <data name="MinimumCASLatencyTime" xml:space="preserve">
+    <value>최소 CAS 대기 시간</value>
+  </data>
+  <data name="MinimumCASToCASDelaySameBankGroup" xml:space="preserve">
+    <value>최소 CAS-to-CAS 지연(동일 은행 그룹)</value>
+  </data>
+  <data name="MinimumCycleTime" xml:space="preserve">
+    <value>최소 사이클 시간</value>
+  </data>
+  <data name="MinimumFourActivateWindowTime" xml:space="preserve">
+    <value>최소 4개 활성화 창 시간</value>
+  </data>
+  <data name="MinimumRASToCASDelayTime" xml:space="preserve">
+    <value>RAS-CAS 최소 지연 시간</value>
+  </data>
+  <data name="MinimumReadToPrechargeTime" xml:space="preserve">
+    <value>최소 읽기-사전 충전 시간</value>
+  </data>
+  <data name="MinimumRefreshRecoveryDelayTime" xml:space="preserve">
+    <value>최소 새로 고침 복구 지연 시간</value>
+  </data>
+  <data name="MinimumRefreshRecoveryDelayTime1" xml:space="preserve">
+    <value>최소 새로 고침 복구 지연 시간 1</value>
+  </data>
+  <data name="MinimumRefreshRecoveryDelayTime2" xml:space="preserve">
+    <value>최소 새로 고침 복구 지연 시간 2</value>
+  </data>
+  <data name="MinimumRefreshRecoveryDelayTime4" xml:space="preserve">
+    <value>최소 새로 고침 복구 지연 시간 4</value>
+  </data>
+  <data name="MinimumRowPrechargeDelayTime" xml:space="preserve">
+    <value>최소 행 사전 충전 지연 시간</value>
+  </data>
+  <data name="MinimumWriteRecoveryTime" xml:space="preserve">
+    <value>최소 쓰기 복구 시간</value>
+  </data>
+  <data name="MinimumWriteToReadTime" xml:space="preserve">
+    <value>최소 쓰기-읽기 시간</value>
+  </data>
+  <data name="MinimumWriteToReadTimeDifferentBankGroup" xml:space="preserve">
+    <value>최소 쓰기-읽기 시간(다른 뱅크 그룹)</value>
+  </data>
+  <data name="MinimumWriteToReadTimeSameBankGroup" xml:space="preserve">
+    <value>최소 쓰기-읽기 시간(동일 뱅크 그룹)</value>
+  </data>
+  <data name="Module" xml:space="preserve">
+    <value>모듈</value>
+  </data>
+  <data name="ModuleManufacturer" xml:space="preserve">
+    <value>모듈 제조업체</value>
+  </data>
+  <data name="ModuleManufacturingDate" xml:space="preserve">
+    <value>모듈 제조일자</value>
+  </data>
+  <data name="ModuleManufacturingLocation" xml:space="preserve">
+    <value>모듈 제조 장소</value>
+  </data>
+  <data name="ModuleMemoryBusWidth" xml:space="preserve">
+    <value>모듈 메모리 버스 폭</value>
+  </data>
+  <data name="ModuleOrganization" xml:space="preserve">
+    <value>모듈 구성</value>
+  </data>
+  <data name="ModulePartNumber" xml:space="preserve">
+    <value>모듈 부품 번호</value>
+  </data>
+  <data name="ModuleRevisionCode" xml:space="preserve">
+    <value>모듈 개정 코드</value>
+  </data>
+  <data name="ModuleSerialNumber" xml:space="preserve">
+    <value>모듈 일련번호</value>
+  </data>
+  <data name="ModuleType" xml:space="preserve">
+    <value>모듈 유형</value>
+  </data>
+  <data name="NominalVoltage" xml:space="preserve">
+    <value>공칭 전압</value>
+  </data>
+  <data name="NormalRefreshRecoveryTime3DSDifferentLogicalRank" xml:space="preserve">
+    <value>일반 새로 고침 복구 시간(3DS, 다른 논리적 순위)</value>
+  </data>
+  <data name="Profile" xml:space="preserve">
+    <value>프로필</value>
+  </data>
+  <data name="Profiles" xml:space="preserve">
+    <value>프로필</value>
+  </data>
+  <data name="ProfileVoltages" xml:space="preserve">
+    <value>프로필 전압</value>
+  </data>
+  <data name="SameBankRefreshRecoveryTime" xml:space="preserve">
+    <value>동일 뱅크 새로 고침 복구 시간</value>
+  </data>
+  <data name="SameBankRefreshRecoveryTime3DSDifferentLogicalRank" xml:space="preserve">
+    <value>동일 뱅크 새로 고침 복구 시간(3DS, 다른 논리적 순위)</value>
+  </data>
+  <data name="SPD" xml:space="preserve">
+    <value>SPD</value>
+  </data>
+  <data name="SPDLength" xml:space="preserve">
+    <value>SPD 길이</value>
+  </data>
+  <data name="SPDMemoryType" xml:space="preserve">
+    <value>SPD 메모리 유형</value>
+  </data>
+  <data name="SPDRevision" xml:space="preserve">
+    <value>SPD 개정</value>
+  </data>
+  <data name="Timings" xml:space="preserve">
+    <value>타이밍</value>
+  </data>
+  <data name="Voltage" xml:space="preserve">
+    <value>전압</value>
+  </data>
+  <data name="Voltages" xml:space="preserve">
+    <value>전압</value>
+  </data>
+  <data name="Endurant" xml:space="preserve">
+    <value>내구성</value>
+  </data>
+  <data name="MemoryController" xml:space="preserve">
+    <value>메모리 컨트롤러</value>
+  </data>
+  <data name="Nominal" xml:space="preserve">
+    <value>공칭</value>
+  </data>
+  <data name="Operable" xml:space="preserve">
+    <value>작동 가능</value>
+  </data>
+  <data name="PMICCount" xml:space="preserve">
+    <value>PMIC 수</value>
+  </data>
+  <data name="PMICVoltageStepSize" xml:space="preserve">
+    <value>PMIC 전압 단계 크기</value>
+  </data>
+  <data name="Present" xml:space="preserve">
+    <value>현재</value>
+  </data>
+  <data name="ProfileFlags" xml:space="preserve">
+    <value>프로필 플래그</value>
+  </data>
+  <data name="SPDByte" xml:space="preserve">
+    <value>SPD 바이트</value>
+  </data>
+  <data name="TimingFlags" xml:space="preserve">
+    <value>타이밍 플래그</value>
+  </data>
+  <data name="VoltageRegulator" xml:space="preserve">
+    <value>전압 조정기</value>
+  </data>
+  <data name="ASCIISignature" xml:space="preserve">
+    <value>ASCII 서명</value>
+  </data>
+  <data name="CriticalTemperature" xml:space="preserve">
+    <value>임계온도</value>
+  </data>
+  <data name="FirmwareVersion" xml:space="preserve">
+    <value>펌웨어 버전</value>
+  </data>
+  <data name="Interface" xml:space="preserve">
+    <value>인터페이스</value>
+  </data>
+  <data name="SerialNumber" xml:space="preserve">
+    <value>일련번호</value>
+  </data>
+  <data name="WarningTemperature" xml:space="preserve">
+    <value>경고 온도</value>
+  </data>
+  <data name="BaseboardCount" xml:space="preserve">
+    <value>베이스보드 수</value>
+  </data>
+  <data name="DMIRevision" xml:space="preserve">
+    <value>DMI 개정</value>
+  </data>
+  <data name="Fields" xml:space="preserve">
+    <value>필드</value>
+  </data>
+  <data name="Handle" xml:space="preserve">
+    <value>손잡이</value>
+  </data>
+  <data name="Length" xml:space="preserve">
+    <value>길이</value>
+  </data>
+  <data name="SMBIOS" xml:space="preserve">
+    <value>SMBIOS</value>
+  </data>
+  <data name="Structure" xml:space="preserve">
+    <value>구조</value>
+  </data>
+  <data name="StructureCount" xml:space="preserve">
+    <value>구조물 수</value>
+  </data>
+  <data name="StructureType" xml:space="preserve">
+    <value>구조 유형</value>
+  </data>
+  <data name="TableLength" xml:space="preserve">
+    <value>테이블 길이</value>
+  </data>
+  <data name="Type" xml:space="preserve">
+    <value>유형</value>
+  </data>
+  <data name="Used20CallingMethod" xml:space="preserve">
+    <value>2.0 호출 방식 사용</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>버전</value>
+  </data>
+  <data name="Strings" xml:space="preserve">
+    <value>문자열</value>
+  </data>
+  <data name="GenericSuperIO" xml:space="preserve">
+    <value>일반 SuperIO</value>
+  </data>
+  <data name="Bad" xml:space="preserve">
+    <value>나쁨</value>
+  </data>
+  <data name="Caution" xml:space="preserve">
+    <value>주의</value>
+  </data>
+  <data name="DriveLetter" xml:space="preserve">
+    <value>드라이브 문자</value>
+  </data>
+  <data name="FreeSpace" xml:space="preserve">
+    <value>여유 공간</value>
+  </data>
+  <data name="Good" xml:space="preserve">
+    <value>좋음</value>
+  </data>
+  <data name="HealthDetails" xml:space="preserve">
+    <value>건강 세부정보</value>
+  </data>
+  <data name="HealthStatus" xml:space="preserve">
+    <value>건강상태</value>
+  </data>
+  <data name="Partition" xml:space="preserve">
+    <value>파티션</value>
+  </data>
+  <data name="Partitions" xml:space="preserve">
+    <value>파티션</value>
+  </data>
+  <data name="PowerOnTime" xml:space="preserve">
+    <value>전원 켜짐 시간</value>
+  </data>
+  <data name="SmartAttributes" xml:space="preserve">
+    <value>스마트 속성</value>
+  </data>
+  <data name="Warning" xml:space="preserve">
+    <value>경고</value>
+  </data>
+  <data name="PacketUnit" xml:space="preserve">
+    <value>패킷</value>
+  </data>
+  <data name="LaneUnit" xml:space="preserve">
+    <value>레인</value>
+  </data>
+  <data name="RatioUnit" xml:space="preserve">
+    <value>비율</value>
+  </data>
+  <data name="BooleanUnit" xml:space="preserve">
+    <value>예/아니요</value>
+  </data>
+  <data name="FanControlWritesUnavailable" xml:space="preserve">
+    <value>이 장치의 팬 제어 지원은 실험적입니다. 따라서 쓰기를 사용할 수 없습니다.</value>
+  </data>
+  <data name="FanControlWritesLimited" xml:space="preserve">
+    <value>이 장치의 팬 제어 지원은 실험적입니다. 여기에 표시된 지원 작업만 사용할 수 있습니다.</value>
+  </data>
+  <data name="DellGlobalFanControlSafetyNote" xml:space="preserve">
+    <value>수동 모드에서는 모든 팬의 BIOS 제어가 비활성화됩니다. 감지된 다른 팬은 처음에 최대 속도로 설정됩니다. 자동 모드에서는 모든 팬의 BIOS 제어가 복원됩니다.</value>
+  </data>
+  <data name="SharedFanControlCommand" xml:space="preserve">
+    <value>이 채널은 다른 팬 채널과 펌웨어 명령을 공유합니다.</value>
+  </data>
+  <data name="FanControlWritesDisabledByOptions" xml:space="preserve">
+    <value>설정에서 팬 제어 쓰기가 비활성화되어 있습니다.</value>
+  </data>
+  <data name="FanCurveWritesDisabledByOptions" xml:space="preserve">
+    <value>설정에서 팬 곡선 쓰기가 비활성화되어 있습니다.</value>
+  </data>
+  <data name="FanControlConfigurationWritesDisabledByOptions" xml:space="preserve">
+    <value>설정에서 팬 제어 구성 쓰기가 비활성화되어 있습니다.</value>
+  </data>
+  <data name="UsageValidation" xml:space="preserve">
+    <value>드라이브 사용 이력 검사</value>
+  </data>
+  <data name="UsageValidationBaseline" xml:space="preserve">
+    <value>기준 작동 시간</value>
+  </data>
+  <data name="UsageValidationDiscrepancy" xml:space="preserve">
+    <value>드라이브 로그에 표준 카운터보다 긴 작동 시간이 기록되어 있습니다.</value>
+  </data>
+  <data name="UsageValidationNoDiscrepancy" xml:space="preserve">
+    <value>불일치가 감지되지 않음</value>
+  </data>
+  <data name="UsageValidationFarm" xml:space="preserve">
+    <value>Seagate FARM 작동 시간</value>
+  </data>
+  <data name="UsageValidationStatistics" xml:space="preserve">
+    <value>ATA Device Statistics 작동 시간</value>
+  </data>
+  <data name="UsageValidationUnavailable" xml:space="preserve">
+    <value>비교에 필요한 데이터가 부족함</value>
+  </data>
+  <data name="AuthenticityControllerVendor" xml:space="preserve">
+    <value>PCI 컨트롤러 제조사 ID</value>
+  </data>
+  <data name="AuthenticityExpectedControllerVendor" xml:space="preserve">
+    <value>예상 PCI 제조사 ID</value>
+  </data>
+  <data name="AuthenticityFarmFirmware" xml:space="preserve">
+    <value>FARM 펌웨어</value>
+  </data>
+  <data name="AuthenticityFarmSerial" xml:space="preserve">
+    <value>FARM 일련번호</value>
+  </data>
+  <data name="AuthenticityReportedFirmware" xml:space="preserve">
+    <value>보고된 펌웨어</value>
+  </data>
+  <data name="AuthenticityReportedSerial" xml:space="preserve">
+    <value>보고된 일련번호</value>
+  </data>
+  <data name="AuthenticityValidation" xml:space="preserve">
+    <value>드라이브 진위 여부</value>
+  </data>
+  <data name="AuthenticityValidationControllerMismatch" xml:space="preserve">
+    <value>PCI 컨트롤러 제조사가 이 소매용 SSD 모델과 일치하지 않습니다.</value>
+  </data>
+  <data name="AuthenticityValidationIdentityMismatch" xml:space="preserve">
+    <value>보고된 식별 정보가 FARM 로그와 다릅니다.</value>
+  </data>
+  <data name="AuthenticityValidationKnownFirmware" xml:space="preserve">
+    <value>이 모델과 펌웨어 조합이 위조 드라이브에서 확인되었습니다.</value>
+  </data>
+  <data name="AuthenticityValidationNoDiscrepancy" xml:space="preserve">
+    <value>식별 정보 불일치가 감지되지 않음</value>
+  </data>
+  <data name="AuthenticityValidationUnavailable" xml:space="preserve">
+    <value>진위를 확인할 데이터가 부족함</value>
+  </data>
+  <data name="LegionFanControlSafetyNote" xml:space="preserve">
+    <value>실험적 팬 제어입니다. 요청한 백분율은 PWM 듀티가 아니라 원래 곡선의 최대 RPM을 기준으로 합니다. 고온용 원래 곡선 지점은 계속 활성화됩니다.</value>
+  </data>
+</root>

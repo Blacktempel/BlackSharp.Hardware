@@ -1,0 +1,186 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CategoryBase" xml:space="preserve">
+    <value>Base</value>
+  </data>
+  <data name="CategoryConnector" xml:space="preserve">
+    <value>Kobling</value>
+  </data>
+  <data name="CategoryExtended" xml:space="preserve">
+    <value>Utvidet</value>
+  </data>
+  <data name="BaseModuleTypeSection" xml:space="preserve">
+    <value>Base Modul Type Seksjon</value>
+  </data>
+  <data name="CommonModuleParameters" xml:space="preserve">
+    <value>Vanlige modulparametre</value>
+  </data>
+  <data name="ConnectorToSDRAMBitMapping" xml:space="preserve">
+    <value>Kobling til SDRAM Bit Mapping</value>
+  </data>
+  <data name="CRC" xml:space="preserve">
+    <value>CRC</value>
+  </data>
+  <data name="CRCForBaseConfigurationSection" xml:space="preserve">
+    <value>CRC for Base Configuration Section</value>
+  </data>
+  <data name="CRCForSPDBytes0To509" xml:space="preserve">
+    <value>CRC for SPD-byte 0~509</value>
+  </data>
+  <data name="DRAMDeviceType" xml:space="preserve">
+    <value>DRAM-enhetstype</value>
+  </data>
+  <data name="DRAMManufacturerID" xml:space="preserve">
+    <value>DRAM-produsent-ID</value>
+  </data>
+  <data name="ExtendedFunctionParameterBlock" xml:space="preserve">
+    <value>Utvidet funksjonsparameterblokk</value>
+  </data>
+  <data name="ExtendedModuleType" xml:space="preserve">
+    <value>Utvidet modultype</value>
+  </data>
+  <data name="FineTimebaseDividendDivisor" xml:space="preserve">
+    <value>Fin tidsbase Dividende / Divisor</value>
+  </data>
+  <data name="FineTimingOffsets" xml:space="preserve">
+    <value>Fine tidsforskyvninger</value>
+  </data>
+  <data name="FirstSDRAMAddressing" xml:space="preserve">
+    <value>Første SDRAM-adressering</value>
+  </data>
+  <data name="FirstSDRAMBankGroupsAndBanksPerBankGroup" xml:space="preserve">
+    <value>Første SDRAM Bank Groups og Banks Per Bank Group</value>
+  </data>
+  <data name="FirstSDRAMDensityAndPackage" xml:space="preserve">
+    <value>Første SDRAM-tetthet og pakke</value>
+  </data>
+  <data name="FirstSDRAMIOWidth" xml:space="preserve">
+    <value>Første SDRAM I/O-bredde</value>
+  </data>
+  <data name="KeyByteHostBusCommandProtocolType" xml:space="preserve">
+    <value>Key Byte / Host Bus Command Protocol Type</value>
+  </data>
+  <data name="KeyByteModuleType" xml:space="preserve">
+    <value>Nøkkelbyte / modultype</value>
+  </data>
+  <data name="MediumTimebaseDividend" xml:space="preserve">
+    <value>Middels tidsbase utbytte</value>
+  </data>
+  <data name="MediumTimebaseDivisor" xml:space="preserve">
+    <value>Middels tidsbasedeler</value>
+  </data>
+  <data name="ModuleManufacturerID" xml:space="preserve">
+    <value>Modulprodusent-ID</value>
+  </data>
+  <data name="ModuleNominalVoltage" xml:space="preserve">
+    <value>Modul nominell spenning</value>
+  </data>
+  <data name="ModuleThermalSensor" xml:space="preserve">
+    <value>Modul termisk sensor</value>
+  </data>
+  <data name="ModuleTypeSpecificSection" xml:space="preserve">
+    <value>Modultypespesifikk seksjon</value>
+  </data>
+  <data name="NumberOfBytesInSPDDeviceAndBetaLevel" xml:space="preserve">
+    <value>Antall byte i SPD-enhet og betanivå</value>
+  </data>
+  <data name="NumberOfSPDBytesUsedAndSPDDeviceSize" xml:space="preserve">
+    <value>Antall SPD-byte brukt / SPD-enhetsstørrelse</value>
+  </data>
+  <data name="NumberOfSPDBytesWrittenDeviceSizeAndCRCCoverage" xml:space="preserve">
+    <value>Antall SPD-byte skrevet / SPD-enhetsstørrelse / CRC-dekning</value>
+  </data>
+  <data name="OtherSDRAMOptionalFeatures" xml:space="preserve">
+    <value>Andre SDRAM valgfrie funksjoner</value>
+  </data>
+  <data name="RefreshManagementAndAdaptiveRefreshManagement" xml:space="preserve">
+    <value>Refresh Management og Adaptive Refresh Management</value>
+  </data>
+  <data name="SDRAMActivationCountingFaultHandlingAndTemperatureSense" xml:space="preserve">
+    <value>SDRAM-aktiveringstelling, feilhåndtering og temperaturføling</value>
+  </data>
+  <data name="SDRAMAddressing" xml:space="preserve">
+    <value>SDRAM-adressering</value>
+  </data>
+  <data name="SDRAMBL32AndPostPackageRepair" xml:space="preserve">
+    <value>SDRAM BL32 og postpakkereparasjon</value>
+  </data>
+  <data name="SDRAMDensityAndBanks" xml:space="preserve">
+    <value>SDRAM-tetthet og banker</value>
+  </data>
+  <data name="SDRAMDeviceType" xml:space="preserve">
+    <value>SDRAM-enhetstype</value>
+  </data>
+  <data name="SDRAMDutyCycleAdjusterAndPartialArraySelfRefresh" xml:space="preserve">
+    <value>SDRAM Duty Cycle Adjuster og Partial Array Self Refresh</value>
+  </data>
+  <data name="SDRAMMaximumActivateCount" xml:space="preserve">
+    <value>SDRAM Maksimal Activate Count (MAC) verdi</value>
+  </data>
+  <data name="SDRAMNominalVoltageVDD" xml:space="preserve">
+    <value>SDRAM nominell spenning, VDD</value>
+  </data>
+  <data name="SDRAMNominalVoltageVDDQ" xml:space="preserve">
+    <value>SDRAM nominell spenning, VDDQ</value>
+  </data>
+  <data name="SDRAMNominalVoltageVPP" xml:space="preserve">
+    <value>SDRAM nominell spenning, VPP</value>
+  </data>
+  <data name="SDRAMOptionalFeatures" xml:space="preserve">
+    <value>SDRAM valgfrie funksjoner</value>
+  </data>
+  <data name="SDRAMPackageType" xml:space="preserve">
+    <value>SDRAM-pakketype</value>
+  </data>
+  <data name="SDRAMThermalAndRefreshOptions" xml:space="preserve">
+    <value>SDRAM termiske og oppdateringsalternativer</value>
+  </data>
+  <data name="SDRAMTiming" xml:space="preserve">
+    <value>SDRAM Timing</value>
+  </data>
+  <data name="SecondSDRAMAddressing" xml:space="preserve">
+    <value>Andre SDRAM-adressering</value>
+  </data>
+  <data name="SecondSDRAMBankGroupsAndBanksPerBankGroup" xml:space="preserve">
+    <value>Andre SDRAM Bank Groups og Banks Per Bank Group</value>
+  </data>
+  <data name="SecondSDRAMDensityAndPackage" xml:space="preserve">
+    <value>Andre SDRAM-tetthet og pakke</value>
+  </data>
+  <data name="SecondSDRAMIOWidth" xml:space="preserve">
+    <value>Andre SDRAM I/O-bredde</value>
+  </data>
+  <data name="SecondarySDRAMPackageType" xml:space="preserve">
+    <value>Sekundær SDRAM-pakketype</value>
+  </data>
+  <data name="SecondaryTimingParameters" xml:space="preserve">
+    <value>Sekundære tidsparametere</value>
+  </data>
+  <data name="SPDRevisionForBaseConfigurationParameters" xml:space="preserve">
+    <value>SPD-revisjon for basekonfigurasjonsparametere</value>
+  </data>
+  <data name="SPDRevisionForStandardModuleParameters" xml:space="preserve">
+    <value>SPD-revisjon for standardmodulparametere</value>
+  </data>
+  <data name="StandardModuleParameters" xml:space="preserve">
+    <value>Standard modulparametere</value>
+  </data>
+  <data name="Timebases" xml:space="preserve">
+    <value>Tidsbaser</value>
+  </data>
+  <data name="TRASminAndTRCmin" xml:space="preserve">
+    <value>tRASmin og tRCmin</value>
+  </data>
+</root>

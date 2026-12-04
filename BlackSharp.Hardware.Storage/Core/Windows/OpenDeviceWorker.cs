@@ -1,0 +1,194 @@
+﻿// SPDX-License-Identifier: MPL-2.0
+
+using Microsoft.Win32.SafeHandles;
+using OS = BlackSharp.Core.Platform.OperatingSystem;
+
+namespace BlackSharp.Hardware.Storage.Core.Windows
+{
+    /// <summary>
+    /// Provides the open device worker implementation used by the hardware monitoring system.
+    /// </summary>
+    internal sealed class OpenDeviceWorker
+    {
+        #region Constructor
+
+        /// <summary>
+        /// Initializes a new instance of the <see cref="OpenDeviceWorker"/> class.
+        /// </summary>
+        /// <param name="id">The stable identifier associated with the target object.</param>
+        /// <exception cref="PlatformNotSupportedException">Thrown when the operation cannot be completed.</exception>
+        public OpenDeviceWorker(int id)
+        {
+            if (!OS.IsWindows())
+            {
+                throw new PlatformNotSupportedException();
+            }
+
+            ID = id;
+
+            _thread = new Thread(ProcessRequests)
+            {
+                IsBackground = true,
+                Name = $"{nameof(WindowsStorageIoControl)}.{nameof(OpenDeviceWorker)}"
+            };
+
+            _thread.Start();
+        }
+
+        #endregion
+
+        #region Fields
+
+        /// <summary>
+        /// Synchronizes access to state shared by concurrent operations.
+        /// </summary>
+        private readonly object _syncRoot = new();
+
+        /// <summary>
+        /// Stores the request available state associated with this instance.
+        /// </summary>
+        private readonly AutoResetEvent _requestAvailable = new(false);
+
+        /// <summary>
+        /// Stores the thread state associated with this instance.
+        /// </summary>
+        private readonly Thread _thread;
+
+        /// <summary>
+        /// Stores the request state associated with this instance.
+        /// </summary>
+        private OpenDeviceRequest _request;
+
+        /// <summary>
+        /// Stores the abandoned state associated with this instance.
+        /// </summary>
+        private bool _abandoned;
+
+        #endregion
+
+        #region Properties
+
+        /// <summary>
+        /// Gets the stable identifier associated with this instance.
+        /// </summary>
+        public int ID { get; }
+
+        /// <summary>
+        /// Gets a value indicating whether accept work can be performed.
+        /// </summary>
+        public bool CanAcceptWork
+        {
+            get
+            {
+                lock (_syncRoot)
+                {
+                    return !_abandoned;
+                }
+            }
+        }
+
+        #endregion
+
+        #region Public
+
+        /// <summary>
+        /// Attempts to enqueue.
+        /// </summary>
+        /// <param name="request">The request used by the operation.</param>
+        /// <returns><see langword="true"/> when the operation succeeds; otherwise, <see langword="false"/>.</returns>
+        public bool TryEnqueue(OpenDeviceRequest request)
+        {
+            lock (_syncRoot)
+            {
+                if (_abandoned || _request != null)
+                {
+                    return false;
+                }
+
+                _request = request;
+
+                _requestAvailable.Set();
+
+                return true;
+            }
+        }
+
+        /// <summary>
+        /// Processes mark abandoned for the open device worker component.
+        /// </summary>
+        public void MarkAbandoned()
+        {
+            lock (_syncRoot)
+            {
+                _abandoned = true;
+            }
+        }
+
+        #endregion
+
+        #region Private
+
+        /// <summary>
+        /// Processes process requests for the open device worker component.
+        /// </summary>
+        private void ProcessRequests()
+        {
+            try
+            {
+                // Process blocking device opens until shutdown and complete each queued request exactly once.
+                while (true)
+                {
+                    _requestAvailable.WaitOne();
+
+                    OpenDeviceRequest request;
+
+                    lock (_syncRoot)
+                    {
+                        request  = _request;
+                        _request = null;
+                    }
+
+                    if (request != null)
+                    {
+                        ProcessRequest(request);
+                    }
+
+                    lock (_syncRoot)
+                    {
+                        if (_abandoned)
+                        {
+                            break;
+                        }
+                    }
+                }
+            }
+            finally
+            {
+                _requestAvailable.Dispose();
+            }
+        }
+
+        /// <summary>
+        /// Processes process request for the open device worker component.
+        /// </summary>
+        /// <param name="request">The request used by the operation.</param>
+        private static void ProcessRequest(OpenDeviceRequest request)
+        {
+            SafeFileHandle result    = null;
+            Exception      exception = null;
+
+            try
+            {
+                result = WindowsStorageIoControl.OpenDeviceCore(request.Path, request.DesiredAccess, request.ShareMode, request.CreationDisposition, request.FlagsAndAttributes);
+            }
+            catch (Exception ex)
+            {
+                exception = ex;
+            }
+
+            request.Complete(result, exception);
+        }
+
+        #endregion
+    }
+}

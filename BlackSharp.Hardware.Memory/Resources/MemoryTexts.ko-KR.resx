@@ -1,0 +1,186 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CategoryBase" xml:space="preserve">
+    <value>베이스</value>
+  </data>
+  <data name="CategoryConnector" xml:space="preserve">
+    <value>커넥터</value>
+  </data>
+  <data name="CategoryExtended" xml:space="preserve">
+    <value>확장됨</value>
+  </data>
+  <data name="BaseModuleTypeSection" xml:space="preserve">
+    <value>기본 모듈 유형 섹션</value>
+  </data>
+  <data name="CommonModuleParameters" xml:space="preserve">
+    <value>공통 모듈 매개변수</value>
+  </data>
+  <data name="ConnectorToSDRAMBitMapping" xml:space="preserve">
+    <value>SDRAM 비트 매핑에 대한 커넥터</value>
+  </data>
+  <data name="CRC" xml:space="preserve">
+    <value>CRC</value>
+  </data>
+  <data name="CRCForBaseConfigurationSection" xml:space="preserve">
+    <value>기본 구성 섹션에 대한 CRC</value>
+  </data>
+  <data name="CRCForSPDBytes0To509" xml:space="preserve">
+    <value>SPD 바이트 0~509용 CRC</value>
+  </data>
+  <data name="DRAMDeviceType" xml:space="preserve">
+    <value>DRAM 장치 유형</value>
+  </data>
+  <data name="DRAMManufacturerID" xml:space="preserve">
+    <value>DRAM 제조업체 ID</value>
+  </data>
+  <data name="ExtendedFunctionParameterBlock" xml:space="preserve">
+    <value>확장 기능 매개변수 블록</value>
+  </data>
+  <data name="ExtendedModuleType" xml:space="preserve">
+    <value>확장 모듈 유형</value>
+  </data>
+  <data name="FineTimebaseDividendDivisor" xml:space="preserve">
+    <value>정밀한 타임베이스 배당/제수</value>
+  </data>
+  <data name="FineTimingOffsets" xml:space="preserve">
+    <value>미세한 타이밍 오프셋</value>
+  </data>
+  <data name="FirstSDRAMAddressing" xml:space="preserve">
+    <value>첫 번째 SDRAM 주소 지정</value>
+  </data>
+  <data name="FirstSDRAMBankGroupsAndBanksPerBankGroup" xml:space="preserve">
+    <value>최초의 SDRAM 뱅크 그룹 및 뱅크 그룹당 뱅크</value>
+  </data>
+  <data name="FirstSDRAMDensityAndPackage" xml:space="preserve">
+    <value>최초의 SDRAM 밀도 및 패키지</value>
+  </data>
+  <data name="FirstSDRAMIOWidth" xml:space="preserve">
+    <value>첫 번째 SDRAM I/O 폭</value>
+  </data>
+  <data name="KeyByteHostBusCommandProtocolType" xml:space="preserve">
+    <value>키 바이트/호스트 버스 명령 프로토콜 유형</value>
+  </data>
+  <data name="KeyByteModuleType" xml:space="preserve">
+    <value>키 바이트/모듈 유형</value>
+  </data>
+  <data name="MediumTimebaseDividend" xml:space="preserve">
+    <value>중간 시간축 배당</value>
+  </data>
+  <data name="MediumTimebaseDivisor" xml:space="preserve">
+    <value>중간 시간축 제수</value>
+  </data>
+  <data name="ModuleManufacturerID" xml:space="preserve">
+    <value>모듈 제조업체 ID</value>
+  </data>
+  <data name="ModuleNominalVoltage" xml:space="preserve">
+    <value>모듈 공칭 전압</value>
+  </data>
+  <data name="ModuleThermalSensor" xml:space="preserve">
+    <value>모듈 열 센서</value>
+  </data>
+  <data name="ModuleTypeSpecificSection" xml:space="preserve">
+    <value>모듈 유형별 섹션</value>
+  </data>
+  <data name="NumberOfBytesInSPDDeviceAndBetaLevel" xml:space="preserve">
+    <value>SPD 장치의 바이트 수 및 베타 수준</value>
+  </data>
+  <data name="NumberOfSPDBytesUsedAndSPDDeviceSize" xml:space="preserve">
+    <value>사용된 SPD 바이트 수/SPD 장치 크기</value>
+  </data>
+  <data name="NumberOfSPDBytesWrittenDeviceSizeAndCRCCoverage" xml:space="preserve">
+    <value>쓴 SPD 바이트 수 / SPD 장치 크기 / CRC 적용 범위</value>
+  </data>
+  <data name="OtherSDRAMOptionalFeatures" xml:space="preserve">
+    <value>기타 SDRAM 옵션 기능</value>
+  </data>
+  <data name="RefreshManagementAndAdaptiveRefreshManagement" xml:space="preserve">
+    <value>새로 고침 관리 및 적응형 새로 고침 관리</value>
+  </data>
+  <data name="SDRAMActivationCountingFaultHandlingAndTemperatureSense" xml:space="preserve">
+    <value>SDRAM 활성화 계산, 오류 처리 및 온도 감지</value>
+  </data>
+  <data name="SDRAMAddressing" xml:space="preserve">
+    <value>SDRAM 주소 지정</value>
+  </data>
+  <data name="SDRAMBL32AndPostPackageRepair" xml:space="preserve">
+    <value>SDRAM BL32 및 패키지 후 수리</value>
+  </data>
+  <data name="SDRAMDensityAndBanks" xml:space="preserve">
+    <value>SDRAM 밀도 및 뱅크</value>
+  </data>
+  <data name="SDRAMDeviceType" xml:space="preserve">
+    <value>SDRAM 장치 유형</value>
+  </data>
+  <data name="SDRAMDutyCycleAdjusterAndPartialArraySelfRefresh" xml:space="preserve">
+    <value>SDRAM 듀티 사이클 조정기 및 부분 어레이 자체 새로 고침</value>
+  </data>
+  <data name="SDRAMMaximumActivateCount" xml:space="preserve">
+    <value>SDRAM 최대 활성화 횟수(MAC) 값</value>
+  </data>
+  <data name="SDRAMNominalVoltageVDD" xml:space="preserve">
+    <value>SDRAM 공칭 전압, VDD</value>
+  </data>
+  <data name="SDRAMNominalVoltageVDDQ" xml:space="preserve">
+    <value>SDRAM 공칭 전압, VDDQ</value>
+  </data>
+  <data name="SDRAMNominalVoltageVPP" xml:space="preserve">
+    <value>SDRAM 공칭 전압, VPP</value>
+  </data>
+  <data name="SDRAMOptionalFeatures" xml:space="preserve">
+    <value>SDRAM 옵션 기능</value>
+  </data>
+  <data name="SDRAMPackageType" xml:space="preserve">
+    <value>SDRAM 패키지 유형</value>
+  </data>
+  <data name="SDRAMThermalAndRefreshOptions" xml:space="preserve">
+    <value>SDRAM 열 및 새로 고침 옵션</value>
+  </data>
+  <data name="SDRAMTiming" xml:space="preserve">
+    <value>SDRAM 타이밍</value>
+  </data>
+  <data name="SecondSDRAMAddressing" xml:space="preserve">
+    <value>두 번째 SDRAM 주소 지정</value>
+  </data>
+  <data name="SecondSDRAMBankGroupsAndBanksPerBankGroup" xml:space="preserve">
+    <value>두 번째 SDRAM 뱅크 그룹 및 뱅크 그룹당 뱅크</value>
+  </data>
+  <data name="SecondSDRAMDensityAndPackage" xml:space="preserve">
+    <value>두 번째 SDRAM 밀도 및 패키지</value>
+  </data>
+  <data name="SecondSDRAMIOWidth" xml:space="preserve">
+    <value>두 번째 SDRAM I/O 폭</value>
+  </data>
+  <data name="SecondarySDRAMPackageType" xml:space="preserve">
+    <value>보조 SDRAM 패키지 유형</value>
+  </data>
+  <data name="SecondaryTimingParameters" xml:space="preserve">
+    <value>보조 타이밍 매개변수</value>
+  </data>
+  <data name="SPDRevisionForBaseConfigurationParameters" xml:space="preserve">
+    <value>기본 구성 매개변수에 대한 SPD 개정</value>
+  </data>
+  <data name="SPDRevisionForStandardModuleParameters" xml:space="preserve">
+    <value>표준 모듈 매개변수에 대한 SPD 개정</value>
+  </data>
+  <data name="StandardModuleParameters" xml:space="preserve">
+    <value>표준 모듈 매개변수</value>
+  </data>
+  <data name="Timebases" xml:space="preserve">
+    <value>타임베이스</value>
+  </data>
+  <data name="TRASminAndTRCmin" xml:space="preserve">
+    <value>tRASmin 및 tRCmin</value>
+  </data>
+</root>

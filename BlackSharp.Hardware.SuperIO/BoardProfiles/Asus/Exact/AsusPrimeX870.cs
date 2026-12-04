@@ -1,0 +1,36 @@
+﻿// SPDX-License-Identifier: MPL-2.0
+
+namespace BlackSharp.Hardware.SuperIO.BoardProfiles.Asus.Exact
+{
+    /// <summary>
+    /// Defines the Super I/O sensor profile for the ASUS PRIME X870 mainboard.
+    /// </summary>
+    public sealed class AsusPrimeX870 : AsusNuvotonExactBoardProfileBase
+    {
+        #region Constructor
+
+        /// <summary>
+        /// Initializes a new instance of the <see cref="AsusPrimeX870"/> class.
+        /// </summary>
+        public AsusPrimeX870()
+            : base(DisplayName, ProductName)
+        {
+        }
+
+        #endregion
+
+        #region Fields
+
+        /// <summary>
+        /// Defines the fixed display name value used by this component.
+        /// </summary>
+        const string DisplayName = "PRIME X870";
+
+        /// <summary>
+        /// Defines the mainboard product name matched by this sensor profile.
+        /// </summary>
+        const string ProductName = "PRIME X870";
+
+        #endregion
+    }
+}

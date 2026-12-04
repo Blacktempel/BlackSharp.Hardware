@@ -1,0 +1,1422 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActiveProfile" xml:space="preserve">
+    <value>Hồ sơ hoạt động</value>
+  </data>
+  <data name="AirVolume" xml:space="preserve">
+    <value>Khối lượng không khí</value>
+  </data>
+  <data name="AlarmBuffer1" xml:space="preserve">
+    <value>Bộ đệm báo động 1</value>
+  </data>
+  <data name="AlarmBuffer2" xml:space="preserve">
+    <value>Bộ đệm báo động 2</value>
+  </data>
+  <data name="AlarmLevel" xml:space="preserve">
+    <value>Mức báo động</value>
+  </data>
+  <data name="AlarmState1" xml:space="preserve">
+    <value>Trạng thái báo động 1</value>
+  </data>
+  <data name="AlarmState2" xml:space="preserve">
+    <value>Trạng thái báo động 2</value>
+  </data>
+  <data name="AlarmTimer" xml:space="preserve">
+    <value>Hẹn giờ báo thức</value>
+  </data>
+  <data name="AmbientTemperature" xml:space="preserve">
+    <value>Nhiệt độ môi trường xung quanh</value>
+  </data>
+  <data name="AtxPowerTotal" xml:space="preserve">
+    <value>Tổng công suất ATX</value>
+  </data>
+  <data name="AverageActiveCores" xml:space="preserve">
+    <value>Lõi hoạt động trung bình</value>
+  </data>
+  <data name="AverageEffectiveClock" xml:space="preserve">
+    <value>Đồng hồ hiệu quả trung bình</value>
+  </data>
+  <data name="AverageInputVoltage" xml:space="preserve">
+    <value>Điện áp đầu vào trung bình</value>
+  </data>
+  <data name="AveragePinVoltage" xml:space="preserve">
+    <value>Điện áp pin trung bình</value>
+  </data>
+  <data name="BalanceCurrentLimit" xml:space="preserve">
+    <value>Giới hạn số dư hiện tại</value>
+  </data>
+  <data name="BalancePowerLimit" xml:space="preserve">
+    <value>Giới hạn sức mạnh cân bằng</value>
+  </data>
+  <data name="BatteryTemperature" xml:space="preserve">
+    <value>Nhiệt độ pin</value>
+  </data>
+  <data name="BusClock" xml:space="preserve">
+    <value>Đồng hồ xe buýt</value>
+  </data>
+  <data name="Channel" xml:space="preserve">
+    <value>Kênh</value>
+  </data>
+  <data name="ChargeCurrent" xml:space="preserve">
+    <value>Sạc hiện tại</value>
+  </data>
+  <data name="ChargeDischargeCurrent" xml:space="preserve">
+    <value>Sạc/Xả Hiện Tại</value>
+  </data>
+  <data name="ChargeDischargeRate" xml:space="preserve">
+    <value>Tỷ lệ sạc/xả</value>
+  </data>
+  <data name="ChargeLevel" xml:space="preserve">
+    <value>Mức phí</value>
+  </data>
+  <data name="ChargeLevelEstimated" xml:space="preserve">
+    <value>Mức sạc (ước tính)</value>
+  </data>
+  <data name="ChargeRate" xml:space="preserve">
+    <value>Tỷ lệ phí</value>
+  </data>
+  <data name="DischargeCurrent" xml:space="preserve">
+    <value>Xả hiện tại</value>
+  </data>
+  <data name="DischargeRate" xml:space="preserve">
+    <value>Tỷ lệ xả</value>
+  </data>
+  <data name="ChipTemperature" xml:space="preserve">
+    <value>Nhiệt độ chip</value>
+  </data>
+  <data name="Clock" xml:space="preserve">
+    <value>Đồng hồ</value>
+  </data>
+  <data name="Conductivity" xml:space="preserve">
+    <value>Độ dẫn điện</value>
+  </data>
+  <data name="ConfigurationVersion" xml:space="preserve">
+    <value>Phiên bản cấu hình</value>
+  </data>
+  <data name="ConnectorInputTemperature" xml:space="preserve">
+    <value>Nhiệt độ đầu vào của đầu nối</value>
+  </data>
+  <data name="ConnectorOutputTemperature" xml:space="preserve">
+    <value>Nhiệt độ đầu ra của đầu nối</value>
+  </data>
+  <data name="ControlMode" xml:space="preserve">
+    <value>Chế độ điều khiển</value>
+  </data>
+  <data name="Core" xml:space="preserve">
+    <value>Cốt lõi</value>
+  </data>
+  <data name="CoreC3ResidencyNumber" xml:space="preserve">
+    <value>Cốt lõi {0} Cư trú C3</value>
+  </data>
+  <data name="CoreC6ResidencyNumber" xml:space="preserve">
+    <value>Cốt lõi {0} Cư trú C6</value>
+  </data>
+  <data name="CoreC7ResidencyNumber" xml:space="preserve">
+    <value>Cốt lõi {0} Cư trú C7</value>
+  </data>
+  <data name="CoreClockNumber" xml:space="preserve">
+    <value>Đồng hồ lõi {0}</value>
+  </data>
+  <data name="CoreCriticalTemperatureNumber" xml:space="preserve">
+    <value>Lõi {0} Nhiệt độ tới hạn</value>
+  </data>
+  <data name="CoreDistanceToTjMaxNumber" xml:space="preserve">
+    <value>Lõi {0} Khoảng cách đến TjMAX</value>
+  </data>
+  <data name="CoreEffectiveClockNumber" xml:space="preserve">
+    <value>Core {0} Đồng hồ hiệu dụng</value>
+  </data>
+  <data name="CoreEnergyNumber" xml:space="preserve">
+    <value>Lõi {0} Năng lượng</value>
+  </data>
+  <data name="CoreMax" xml:space="preserve">
+    <value>Cốt lõi tối đa</value>
+  </data>
+  <data name="CoreNumber" xml:space="preserve">
+    <value>Lõi {0}</value>
+  </data>
+  <data name="CorePowerLimitExceededNumber" xml:space="preserve">
+    <value>Lõi {0} Đã vượt quá giới hạn công suất</value>
+  </data>
+  <data name="CorePowerNumber" xml:space="preserve">
+    <value>Lõi {0} Nguồn</value>
+  </data>
+  <data name="CoreRatioNumber" xml:space="preserve">
+    <value>Tỷ lệ lõi {0}</value>
+  </data>
+  <data name="CoreThermalThrottlingNumber" xml:space="preserve">
+    <value>Lõi {0} Điều tiết nhiệt</value>
+  </data>
+  <data name="CoreUsageNumber" xml:space="preserve">
+    <value>Cách sử dụng lõi {0}</value>
+  </data>
+  <data name="CoreVoltageNumber" xml:space="preserve">
+    <value>Lõi {0} Điện áp lõi</value>
+  </data>
+  <data name="Counter" xml:space="preserve">
+    <value>quầy</value>
+  </data>
+  <data name="CpuCcd" xml:space="preserve">
+    <value>CCD CPU</value>
+  </data>
+  <data name="CpuCcdTdieNumber" xml:space="preserve">
+    <value>CPU CCD{0} (Tdie)</value>
+  </data>
+  <data name="CpuCoresEnergy" xml:space="preserve">
+    <value>Năng lượng lõi CPU</value>
+  </data>
+  <data name="CpuCoresPower" xml:space="preserve">
+    <value>Sức mạnh lõi CPU</value>
+  </data>
+  <data name="CpuDpcUsage" xml:space="preserve">
+    <value>Cách sử dụng CPU DPC</value>
+  </data>
+  <data name="CpuGraphicsEnergy" xml:space="preserve">
+    <value>Năng lượng đồ họa CPU</value>
+  </data>
+  <data name="CpuInterruptUsage" xml:space="preserve">
+    <value>Sử dụng ngắt CPU</value>
+  </data>
+  <data name="CpuKernelUsage" xml:space="preserve">
+    <value>Cách sử dụng hạt nhân CPU</value>
+  </data>
+  <data name="CpuPackage" xml:space="preserve">
+    <value>Gói CPU</value>
+  </data>
+  <data name="CpuPackageDistanceToTemperatureTarget" xml:space="preserve">
+    <value>Khoảng cách gói CPU đến mục tiêu nhiệt độ</value>
+  </data>
+  <data name="CpuPackageEnergy" xml:space="preserve">
+    <value>Năng lượng gói CPU</value>
+  </data>
+  <data name="CpuPackagePower" xml:space="preserve">
+    <value>Sức mạnh gói CPU</value>
+  </data>
+  <data name="CpuPackagePowerLimit1" xml:space="preserve">
+    <value>Giới hạn công suất gói CPU 1</value>
+  </data>
+  <data name="CpuPackagePowerLimit2" xml:space="preserve">
+    <value>Giới hạn công suất gói CPU 2</value>
+  </data>
+  <data name="CpuPower" xml:space="preserve">
+    <value>Nguồn CPU</value>
+  </data>
+  <data name="CpuTctl" xml:space="preserve">
+    <value>CPU (Tctl)</value>
+  </data>
+  <data name="CpuTctlTdie" xml:space="preserve">
+    <value>CPU (Tctl/Tdie)</value>
+  </data>
+  <data name="CpuTdie" xml:space="preserve">
+    <value>CPU (Tdie)</value>
+  </data>
+  <data name="CpuUserUsage" xml:space="preserve">
+    <value>Mức sử dụng CPU của người dùng</value>
+  </data>
+  <data name="CriticalTemperature" xml:space="preserve">
+    <value>Nhiệt độ tới hạn</value>
+  </data>
+  <data name="Current" xml:space="preserve">
+    <value>hiện tại</value>
+  </data>
+  <data name="CurrentDeviation" xml:space="preserve">
+    <value>Độ lệch hiện tại</value>
+  </data>
+  <data name="DataDownloaded" xml:space="preserve">
+    <value>Dữ liệu đã tải xuống</value>
+  </data>
+  <data name="DataUploaded" xml:space="preserve">
+    <value>Dữ liệu đã tải lên</value>
+  </data>
+  <data name="DedicatedMemoryUsed" xml:space="preserve">
+    <value>Bộ nhớ chuyên dụng đã sử dụng</value>
+  </data>
+  <data name="DegradationLevel" xml:space="preserve">
+    <value>Mức độ xuống cấp</value>
+  </data>
+  <data name="DesignedCapacity" xml:space="preserve">
+    <value>Công suất thiết kế</value>
+  </data>
+  <data name="Dimm" xml:space="preserve">
+    <value>DIMM</value>
+  </data>
+  <data name="DimmNumber" xml:space="preserve">
+    <value>DIMM #{0}</value>
+  </data>
+  <data name="DownloadSpeed" xml:space="preserve">
+    <value>Tốc độ tải xuống</value>
+  </data>
+  <data name="DownloadUtilization" xml:space="preserve">
+    <value>Tải xuống sử dụng</value>
+  </data>
+  <data name="Efficiency" xml:space="preserve">
+    <value>Hiệu quả</value>
+  </data>
+  <data name="Energy" xml:space="preserve">
+    <value>năng lượng</value>
+  </data>
+  <data name="EpsPowerTotal" xml:space="preserve">
+    <value>Tổng công suất EPS</value>
+  </data>
+  <data name="EstimatedInputPower" xml:space="preserve">
+    <value>Công suất đầu vào ước tính</value>
+  </data>
+  <data name="Ext1" xml:space="preserve">
+    <value>Ext1</value>
+  </data>
+  <data name="Ext2" xml:space="preserve">
+    <value>Ext2</value>
+  </data>
+  <data name="ExternalTemperature" xml:space="preserve">
+    <value>Nhiệt độ bên ngoài</value>
+  </data>
+  <data name="ExternalTemperatureAlarm" xml:space="preserve">
+    <value>Báo động nhiệt độ bên ngoài</value>
+  </data>
+  <data name="Fan" xml:space="preserve">
+    <value>quạt</value>
+  </data>
+  <data name="FanDuty" xml:space="preserve">
+    <value>Nhiệm vụ của quạt</value>
+  </data>
+  <data name="Fans" xml:space="preserve">
+    <value>người hâm mộ</value>
+  </data>
+  <data name="FlowAlarm" xml:space="preserve">
+    <value>Báo động dòng chảy</value>
+  </data>
+  <data name="FreeSpace" xml:space="preserve">
+    <value>Không gian trống</value>
+  </data>
+  <data name="FullyChargedCapacity" xml:space="preserve">
+    <value>Công suất sạc đầy</value>
+  </data>
+  <data name="GearMode" xml:space="preserve">
+    <value>Chế độ bánh răng</value>
+  </data>
+  <data name="Gpu12VHPWRConnectorTotalPower" xml:space="preserve">
+    <value>Tổng công suất đầu nối GPU 12VHPWR</value>
+  </data>
+  <data name="Gpu12VHPWRPinCurrentNumber" xml:space="preserve">
+    <value>Chân GPU 12VHPWR {0} Hiện tại</value>
+  </data>
+  <data name="Gpu12VHPWRPinPowerNumber" xml:space="preserve">
+    <value>Pin GPU 12VHPWR {0} Nguồn điện</value>
+  </data>
+  <data name="Gpu12VHPWRPinVoltageNumber" xml:space="preserve">
+    <value>Điện áp chân GPU 12VHPWR {0}</value>
+  </data>
+  <data name="Gpu3DLoad" xml:space="preserve">
+    <value>Tải GPU 3D</value>
+  </data>
+  <data name="GpuBoard" xml:space="preserve">
+    <value>Bo mạch GPU</value>
+  </data>
+  <data name="GpuBoardInputCurrent" xml:space="preserve">
+    <value>Dòng điện đầu vào bo mạch GPU</value>
+  </data>
+  <data name="GpuBoardPowerNumber" xml:space="preserve">
+    <value>Công suất bo mạch GPU {0}</value>
+  </data>
+  <data name="GpuComputeLoad" xml:space="preserve">
+    <value>Tải tính toán GPU</value>
+  </data>
+  <data name="GpuCoolerCoolant" xml:space="preserve">
+    <value>Chất làm mát GPU</value>
+  </data>
+  <data name="GpuCopyLoad" xml:space="preserve">
+    <value>Tải sao chép GPU</value>
+  </data>
+  <data name="GpuCore" xml:space="preserve">
+    <value>Lõi GPU</value>
+  </data>
+  <data name="GpuCoreLoad" xml:space="preserve">
+    <value>Tải lõi GPU</value>
+  </data>
+  <data name="GpuCoreVID" xml:space="preserve">
+    <value>VID lõi GPU</value>
+  </data>
+  <data name="GpuDispIOTemperature" xml:space="preserve">
+    <value>GPU TS0 (DispIO)</value>
+  </data>
+  <data name="GpuFan" xml:space="preserve">
+    <value>Quạt GPU</value>
+  </data>
+  <data name="GpuFanDuty" xml:space="preserve">
+    <value>Nhiệm vụ của quạt GPU</value>
+  </data>
+  <data name="GpuFanDutyNumber" xml:space="preserve">
+    <value>Nhiệm vụ của Quạt GPU {0}</value>
+  </data>
+  <data name="GpuFanNumber" xml:space="preserve">
+    <value>Quạt GPU {0}</value>
+  </data>
+  <data name="GpuGTUsage" xml:space="preserve">
+    <value>Mức sử dụng GT của GPU</value>
+  </data>
+  <data name="GpuHotSpot" xml:space="preserve">
+    <value>Điểm nóng GPU</value>
+  </data>
+  <data name="GpuHotSpotSensorNumber" xml:space="preserve">
+    <value>Cảm biến điểm nóng GPU {0}</value>
+  </data>
+  <data name="GpuLiquid" xml:space="preserve">
+    <value>GPU chất lỏng</value>
+  </data>
+  <data name="GpuMediaEngineLoad" xml:space="preserve">
+    <value>Bộ xử lý đa phương tiện GPU</value>
+  </data>
+  <data name="GpuMemory" xml:space="preserve">
+    <value>Bộ nhớ GPU</value>
+  </data>
+  <data name="GpuMemoryJunction" xml:space="preserve">
+    <value>Nhiệt độ mối nối bộ nhớ GPU</value>
+  </data>
+  <data name="GpuMemoryBandwidth" xml:space="preserve">
+    <value>Băng thông bộ nhớ GPU</value>
+  </data>
+  <data name="GpuMemoryLoad" xml:space="preserve">
+    <value>Tải bộ nhớ GPU</value>
+  </data>
+  <data name="GpuMemoryRead" xml:space="preserve">
+    <value>Đọc bộ nhớ GPU</value>
+  </data>
+  <data name="GpuMemoryWrite" xml:space="preserve">
+    <value>Ghi bộ nhớ GPU</value>
+  </data>
+  <data name="GpuMemoryChipBackTemperature" xml:space="preserve">
+    <value>Nhiệt độ bộ nhớ GPU {0} (mặt sau)</value>
+  </data>
+  <data name="GpuMemoryChipTemperature" xml:space="preserve">
+    <value>Nhiệt độ bộ nhớ GPU {0}</value>
+  </data>
+  <data name="GpuMemoryTemperatureNumber" xml:space="preserve">
+    <value>Nhiệt độ bộ nhớ GPU số {0}</value>
+  </data>
+  <data name="GpuMeasuredCoreClock" xml:space="preserve">
+    <value>Xung nhịp GPU (đo được)</value>
+  </data>
+  <data name="GpuMeasuredCrossbarClock" xml:space="preserve">
+    <value>Xung nhịp Crossbar GPU (đo được)</value>
+  </data>
+  <data name="GpuMeasuredMemoryClock" xml:space="preserve">
+    <value>Xung nhịp bộ nhớ GPU (đo được)</value>
+  </data>
+  <data name="GpuMsvddCurrent" xml:space="preserve">
+    <value>Dòng điện MSVDD của GPU</value>
+  </data>
+  <data name="GpuNvvddCurrent" xml:space="preserve">
+    <value>Dòng điện NVVDD của GPU</value>
+  </data>
+  <data name="GpuPackage" xml:space="preserve">
+    <value>Gói GPU</value>
+  </data>
+  <data name="GpuPlx" xml:space="preserve">
+    <value>GPU PLX</value>
+  </data>
+  <data name="GpuPowerLimit" xml:space="preserve">
+    <value>Giới hạn công suất GPU (đang áp dụng)</value>
+  </data>
+  <data name="GpuPowerLimitDefault" xml:space="preserve">
+    <value>Giới hạn công suất GPU (mặc định)</value>
+  </data>
+  <data name="GpuPowerLimitMaximum" xml:space="preserve">
+    <value>Giới hạn công suất GPU (tối đa có thể đặt)</value>
+  </data>
+  <data name="GpuPowerPolicyNumber" xml:space="preserve">
+    <value>Chính sách nguồn GPU {0}</value>
+  </data>
+  <data name="GpuPowerRailBoard" xml:space="preserve">
+    <value>Bo mạch {0}</value>
+  </data>
+  <data name="GpuPowerRailChannel" xml:space="preserve">
+    <value>{0} (kênh {1})</value>
+  </data>
+  <data name="GpuPowerRailConnector" xml:space="preserve">
+    <value>Đầu nối {0} chân số {1}</value>
+  </data>
+  <data name="GpuPowerRailCore" xml:space="preserve">
+    <value>Lõi ({0})</value>
+  </data>
+  <data name="GpuPowerRailEstimated" xml:space="preserve">
+    <value>{0} (ước tính)</value>
+  </data>
+  <data name="GpuPowerRailHighVoltage" xml:space="preserve">
+    <value>Điện áp cao {0}</value>
+  </data>
+  <data name="GpuPowerRailInput" xml:space="preserve">
+    <value>GPU {0} – đầu vào: {1}</value>
+  </data>
+  <data name="GpuPowerRailMemory" xml:space="preserve">
+    <value>Bộ nhớ ({0})</value>
+  </data>
+  <data name="GpuPowerRailMiscellaneous" xml:space="preserve">
+    <value>Khác {0}</value>
+  </data>
+  <data name="GpuPowerRailOutput" xml:space="preserve">
+    <value>GPU {0} – đầu ra: {1}</value>
+  </data>
+  <data name="GpuPowerRailQuantity" xml:space="preserve">
+    <value>GPU {0}: {1}</value>
+  </data>
+  <data name="GpuPowerRailSum" xml:space="preserve">
+    <value>{0} (tổng)</value>
+  </data>
+  <data name="GpuPowerRailTotal" xml:space="preserve">
+    <value>Toàn bộ</value>
+  </data>
+  <data name="GpuPowerRailUnknown" xml:space="preserve">
+    <value>Đường cấp nguồn GPU {0}, kênh {1}: {2}</value>
+  </data>
+  <data name="GpuPowerTotal" xml:space="preserve">
+    <value>Tổng công suất GPU</value>
+  </data>
+  <data name="GpuPsu" xml:space="preserve">
+    <value>GPU GPU</value>
+  </data>
+  <data name="GpuPsuFanFault" xml:space="preserve">
+    <value>Lỗi quạt GPU PSU</value>
+  </data>
+  <data name="GpuPsuVoltageStatus" xml:space="preserve">
+    <value>Trạng thái điện áp GPU PSU</value>
+  </data>
+  <data name="GpuRepairStatus" xml:space="preserve">
+    <value>Trạng thái sửa chữa GPU</value>
+  </data>
+  <data name="GpuResetReasons" xml:space="preserve">
+    <value>Lý do đặt lại GPU</value>
+  </data>
+  <data name="GpuShader" xml:space="preserve">
+    <value>Trình đổ bóng GPU</value>
+  </data>
+  <data name="GpuSoc" xml:space="preserve">
+    <value>GPU SoC</value>
+  </data>
+  <data name="GpuSocVrm" xml:space="preserve">
+    <value>GPU SoC VRM</value>
+  </data>
+  <data name="GpuThermalDiode" xml:space="preserve">
+    <value>Điốt nhiệt GPU</value>
+  </data>
+  <data name="GpuThermalLimit" xml:space="preserve">
+    <value>Giới hạn nhiệt độ GPU</value>
+  </data>
+  <data name="GpuVideo" xml:space="preserve">
+    <value>Video GPU</value>
+  </data>
+  <data name="GpuVramVrm" xml:space="preserve">
+    <value>GPU VRAM VRM</value>
+  </data>
+  <data name="GpuVrm" xml:space="preserve">
+    <value>GPU VRM</value>
+  </data>
+  <data name="GridNoise" xml:space="preserve">
+    <value>Tiếng ồn lưới</value>
+  </data>
+  <data name="GtCoresPower" xml:space="preserve">
+    <value>Sức mạnh lõi GT</value>
+  </data>
+  <data name="HotspotTemperature" xml:space="preserve">
+    <value>Nhiệt độ điểm nóng</value>
+  </data>
+  <data name="InfinityFabricClock" xml:space="preserve">
+    <value>Đồng hồ vải vô cực (FCLK)</value>
+  </data>
+  <data name="IaCoresPower" xml:space="preserve">
+    <value>Sức mạnh lõi IA</value>
+  </data>
+  <data name="InletTemperature" xml:space="preserve">
+    <value>Nhiệt độ đầu vào</value>
+  </data>
+  <data name="InputCurrent" xml:space="preserve">
+    <value>đầu vào hiện tại</value>
+  </data>
+  <data name="InputPower" xml:space="preserve">
+    <value>Nguồn đầu vào</value>
+  </data>
+  <data name="InputVoltage" xml:space="preserve">
+    <value>Điện áp đầu vào</value>
+  </data>
+  <data name="InternalSupplyVoltage" xml:space="preserve">
+    <value>Điện áp cung cấp nội bộ</value>
+  </data>
+  <data name="L3Cache" xml:space="preserve">
+    <value>Bộ đệm L3</value>
+  </data>
+  <data name="L3CachePowerNumber" xml:space="preserve">
+    <value>Bộ nhớ đệm L3 {0} Nguồn</value>
+  </data>
+  <data name="LeakageIndicator" xml:space="preserve">
+    <value>Chỉ báo rò rỉ</value>
+  </data>
+  <data name="Liquid" xml:space="preserve">
+    <value>Chất lỏng</value>
+  </data>
+  <data name="LiquidTemperature" xml:space="preserve">
+    <value>Nhiệt độ chất lỏng</value>
+  </data>
+  <data name="Load" xml:space="preserve">
+    <value>Tải</value>
+  </data>
+  <data name="MaximumHotspotTemperature" xml:space="preserve">
+    <value>Nhiệt độ điểm nóng tối đa</value>
+  </data>
+  <data name="MaximumLinkSpeed" xml:space="preserve">
+    <value>Tốc độ liên kết tối đa</value>
+  </data>
+  <data name="MaximumTotalCurrent" xml:space="preserve">
+    <value>Tổng số hiện tại tối đa</value>
+  </data>
+  <data name="MaximumTotalPower" xml:space="preserve">
+    <value>Tổng công suất tối đa</value>
+  </data>
+  <data name="MemoryClock" xml:space="preserve">
+    <value>Đồng hồ bộ nhớ hệ thống hiện tại (MCLK)</value>
+  </data>
+  <data name="MemoryController" xml:space="preserve">
+    <value>Bộ điều khiển bộ nhớ</value>
+  </data>
+  <data name="MemoryControllerClock" xml:space="preserve">
+    <value>Đồng hồ điều khiển bộ nhớ (UCLK)</value>
+  </data>
+  <data name="MemoryControllerRatio" xml:space="preserve">
+    <value>Tỷ lệ UCLK</value>
+  </data>
+  <data name="MemoryControllerReferenceClock" xml:space="preserve">
+    <value>Đồng hồ tham chiếu bộ điều khiển bộ nhớ</value>
+  </data>
+  <data name="MemoryEffectiveClock" xml:space="preserve">
+    <value>Đồng hồ hiệu quả của bộ nhớ hệ thống hiện tại</value>
+  </data>
+  <data name="MemoryEnergy" xml:space="preserve">
+    <value>Năng lượng bộ nhớ</value>
+  </data>
+  <data name="MemoryRatio" xml:space="preserve">
+    <value>Tỷ lệ MCLK</value>
+  </data>
+  <data name="MemoryReferenceClock" xml:space="preserve">
+    <value>Đồng hồ tham chiếu bộ nhớ hệ thống hiện tại</value>
+  </data>
+  <data name="NetworkUtilization" xml:space="preserve">
+    <value>Sử dụng mạng</value>
+  </data>
+  <data name="NominalClock" xml:space="preserve">
+    <value>Đồng hồ danh nghĩa</value>
+  </data>
+  <data name="OutputPower" xml:space="preserve">
+    <value>Công suất đầu ra</value>
+  </data>
+  <data name="OutputQueueLength" xml:space="preserve">
+    <value>Độ dài hàng đợi đầu ra</value>
+  </data>
+  <data name="PackageRingCriticalTemperature" xml:space="preserve">
+    <value>Gói/Vòng Nhiệt độ tới hạn</value>
+  </data>
+  <data name="PackageRingPowerLimitExceeded" xml:space="preserve">
+    <value>Đã vượt quá giới hạn sức mạnh của gói/vòng</value>
+  </data>
+  <data name="PackageRingThermalThrottling" xml:space="preserve">
+    <value>Điều tiết nhiệt gói/vòng</value>
+  </data>
+  <data name="PacketsReceived" xml:space="preserve">
+    <value>Gói đã nhận</value>
+  </data>
+  <data name="PacketsSent" xml:space="preserve">
+    <value>Gói đã gửi</value>
+  </data>
+  <data name="Pcb1Temperature" xml:space="preserve">
+    <value>Nhiệt độ PCB 1</value>
+  </data>
+  <data name="Pcb2Temperature" xml:space="preserve">
+    <value>Nhiệt độ PCB 2</value>
+  </data>
+  <data name="PcbHotspotTemperature" xml:space="preserve">
+    <value>Nhiệt độ điểm nóng PCB</value>
+  </data>
+  <data name="PcieConnectorPowerTotal" xml:space="preserve">
+    <value>Tổng công suất đầu nối PCIe</value>
+  </data>
+  <data name="PcieLinkBandwidth" xml:space="preserve">
+    <value>Băng thông liên kết PCIe</value>
+  </data>
+  <data name="PcieLinkStatus" xml:space="preserve">
+    <value>Trạng thái liên kết PCIe</value>
+  </data>
+  <data name="PcieLinkWidth" xml:space="preserve">
+    <value>Độ rộng liên kết PCIe</value>
+  </data>
+  <data name="PcieRx" xml:space="preserve">
+    <value>PCIe RX</value>
+  </data>
+  <data name="PcieSlotPowerTotal" xml:space="preserve">
+    <value>Tổng công suất khe cắm PCIe</value>
+  </data>
+  <data name="PcieTx" xml:space="preserve">
+    <value>PCIe TX</value>
+  </data>
+  <data name="PhysicalFree" xml:space="preserve">
+    <value>Bộ nhớ vật lý miễn phí</value>
+  </data>
+  <data name="PhysicalLoad" xml:space="preserve">
+    <value>Tải bộ nhớ vật lý</value>
+  </data>
+  <data name="PhysicalTotal" xml:space="preserve">
+    <value>Tổng bộ nhớ vật lý</value>
+  </data>
+  <data name="PhysicalUsed" xml:space="preserve">
+    <value>Bộ nhớ vật lý được sử dụng</value>
+  </data>
+  <data name="Pin" xml:space="preserve">
+    <value>Ghim</value>
+  </data>
+  <data name="PlatformEnergy" xml:space="preserve">
+    <value>Năng lượng nền tảng</value>
+  </data>
+  <data name="PositiveVoltage12" xml:space="preserve">
+    <value>+12V</value>
+  </data>
+  <data name="PositiveVoltage3Point3" xml:space="preserve">
+    <value>+3,3V</value>
+  </data>
+  <data name="PositiveVoltage5" xml:space="preserve">
+    <value>+5V</value>
+  </data>
+  <data name="Power" xml:space="preserve">
+    <value>Quyền lực</value>
+  </data>
+  <data name="PowerCapability" xml:space="preserve">
+    <value>Khả năng điện</value>
+  </data>
+  <data name="PowerLimitExceeded" xml:space="preserve">
+    <value>Đã vượt quá giới hạn quyền lực</value>
+  </data>
+  <data name="Pressure" xml:space="preserve">
+    <value>Áp lực</value>
+  </data>
+  <data name="PressureLeakRate1" xml:space="preserve">
+    <value>Tỷ lệ rò rỉ áp suất 1</value>
+  </data>
+  <data name="PressureLeakRate2" xml:space="preserve">
+    <value>Tỷ lệ rò rỉ áp suất 2</value>
+  </data>
+  <data name="Pump" xml:space="preserve">
+    <value>Máy bơm</value>
+  </data>
+  <data name="PumpFrequency" xml:space="preserve">
+    <value>Tần số bơm</value>
+  </data>
+  <data name="PumpMaxFrequency" xml:space="preserve">
+    <value>Tần số tối đa của bơm</value>
+  </data>
+  <data name="PumpPressure" xml:space="preserve">
+    <value>Áp suất bơm</value>
+  </data>
+  <data name="ReceiveDiscards" xml:space="preserve">
+    <value>Nhận được loại bỏ</value>
+  </data>
+  <data name="ReceiveErrors" xml:space="preserve">
+    <value>Nhận lỗi</value>
+  </data>
+  <data name="ReceiveLinkSpeed" xml:space="preserve">
+    <value>Nhận tốc độ liên kết</value>
+  </data>
+  <data name="RemainingCapacity" xml:space="preserve">
+    <value>Công suất còn lại</value>
+  </data>
+  <data name="RemainingLife" xml:space="preserve">
+    <value>Cuộc sống còn lại</value>
+  </data>
+  <data name="RemainingTimeEstimated" xml:space="preserve">
+    <value>Thời gian còn lại (ước tính)</value>
+  </data>
+  <data name="Runtime" xml:space="preserve">
+    <value>Thời gian chạy</value>
+  </data>
+  <data name="SensorMode" xml:space="preserve">
+    <value>Chế độ cảm biến</value>
+  </data>
+  <data name="SettingsChanged" xml:space="preserve">
+    <value>Cài đặt đã thay đổi</value>
+  </data>
+  <data name="SharedMemoryUsed" xml:space="preserve">
+    <value>Bộ nhớ dùng chung đã được sử dụng</value>
+  </data>
+  <data name="SupplyVoltage" xml:space="preserve">
+    <value>Điện áp cung cấp</value>
+  </data>
+  <data name="StorageDevice" xml:space="preserve">
+    <value>Thiết bị lưu trữ</value>
+  </data>
+  <data name="SystemPowerTotal" xml:space="preserve">
+    <value>Tổng công suất hệ thống</value>
+  </data>
+  <data name="Temperature" xml:space="preserve">
+    <value>Nhiệt độ</value>
+  </data>
+  <data name="TemperatureIn" xml:space="preserve">
+    <value>Nhiệt độ trong</value>
+  </data>
+  <data name="TemperatureOut" xml:space="preserve">
+    <value>Nhiệt độ ra</value>
+  </data>
+  <data name="TemperatureSensor1" xml:space="preserve">
+    <value>Cảm biến nhiệt độ 1</value>
+  </data>
+  <data name="TemperatureSensor2" xml:space="preserve">
+    <value>Cảm biến nhiệt độ 2</value>
+  </data>
+  <data name="ThermalThrottling" xml:space="preserve">
+    <value>Điều tiết nhiệt</value>
+  </data>
+  <data name="ThreadDpcUsageNumber" xml:space="preserve">
+    <value>Chủ đề {0} Cách sử dụng DPC</value>
+  </data>
+  <data name="ThreadInterruptUsageNumber" xml:space="preserve">
+    <value>Chủ đề {0} Sử dụng ngắt</value>
+  </data>
+  <data name="ThreadKernelUsageNumber" xml:space="preserve">
+    <value>Chủ đề {0} Cách sử dụng hạt nhân</value>
+  </data>
+  <data name="ThreadUsageNumber" xml:space="preserve">
+    <value>Cách sử dụng chủ đề {0}</value>
+  </data>
+  <data name="ThreadUserUsageNumber" xml:space="preserve">
+    <value>Chủ đề {0} Cách sử dụng của người dùng</value>
+  </data>
+  <data name="TotalCpuUsage" xml:space="preserve">
+    <value>Tổng mức sử dụng CPU</value>
+  </data>
+  <data name="TotalCurrent" xml:space="preserve">
+    <value>Tổng hiện tại</value>
+  </data>
+  <data name="TotalDramPower" xml:space="preserve">
+    <value>Tổng công suất DRAM</value>
+  </data>
+  <data name="TotalHostReads" xml:space="preserve">
+    <value>Tổng số lần đọc trên máy chủ</value>
+  </data>
+  <data name="TotalHostWrites" xml:space="preserve">
+    <value>Tổng số lần ghi trên máy chủ</value>
+  </data>
+  <data name="TotalPower" xml:space="preserve">
+    <value>Tổng công suất</value>
+  </data>
+  <data name="TotalPowerLoss" xml:space="preserve">
+    <value>Tổng tổn thất điện năng</value>
+  </data>
+  <data name="TotalSystemPower" xml:space="preserve">
+    <value>Tổng công suất hệ thống</value>
+  </data>
+  <data name="TotalVolume" xml:space="preserve">
+    <value>Tổng khối lượng</value>
+  </data>
+  <data name="TransmitDiscards" xml:space="preserve">
+    <value>Truyền bỏ bài</value>
+  </data>
+  <data name="TransmitErrors" xml:space="preserve">
+    <value>Truyền lỗi</value>
+  </data>
+  <data name="TransmitLinkSpeed" xml:space="preserve">
+    <value>Tốc độ liên kết truyền</value>
+  </data>
+  <data name="UncoreClock" xml:space="preserve">
+    <value>Đồng hồ bỏ lõi</value>
+  </data>
+  <data name="UnknownProtocolPackets" xml:space="preserve">
+    <value>Gói giao thức không xác định</value>
+  </data>
+  <data name="UploadSpeed" xml:space="preserve">
+    <value>Tốc độ tải lên</value>
+  </data>
+  <data name="UploadUtilization" xml:space="preserve">
+    <value>Tải lên cách sử dụng</value>
+  </data>
+  <data name="VideoDecodeLoad" xml:space="preserve">
+    <value>Tải giải mã video</value>
+  </data>
+  <data name="VideoEncodeLoad" xml:space="preserve">
+    <value>Tải mã hóa video</value>
+  </data>
+  <data name="VirtualFree" xml:space="preserve">
+    <value>Bộ nhớ ảo miễn phí</value>
+  </data>
+  <data name="VirtualLoad" xml:space="preserve">
+    <value>Tải bộ nhớ ảo</value>
+  </data>
+  <data name="VirtualTotal" xml:space="preserve">
+    <value>Tổng bộ nhớ ảo</value>
+  </data>
+  <data name="VirtualUsed" xml:space="preserve">
+    <value>Bộ nhớ ảo đã sử dụng</value>
+  </data>
+  <data name="Voltage" xml:space="preserve">
+    <value>Điện áp</value>
+  </data>
+  <data name="Voltage12Current" xml:space="preserve">
+    <value>Dòng điện 12V</value>
+  </data>
+  <data name="Voltage12Power" xml:space="preserve">
+    <value>Nguồn điện 12V</value>
+  </data>
+  <data name="Voltage3Point3Current" xml:space="preserve">
+    <value>Dòng điện 3,3V</value>
+  </data>
+  <data name="Voltage3Point3Power" xml:space="preserve">
+    <value>Nguồn 3,3V</value>
+  </data>
+  <data name="Voltage5Current" xml:space="preserve">
+    <value>Dòng điện 5V</value>
+  </data>
+  <data name="Voltage5Power" xml:space="preserve">
+    <value>Nguồn 5V</value>
+  </data>
+  <data name="VolumeChange" xml:space="preserve">
+    <value>Thay đổi âm lượng</value>
+  </data>
+  <data name="WaterFlow" xml:space="preserve">
+    <value>Dòng nước</value>
+  </data>
+  <data name="WaterQuality" xml:space="preserve">
+    <value>Chất lượng nước</value>
+  </data>
+  <data name="WaterQualityAlarm" xml:space="preserve">
+    <value>Báo động chất lượng nước</value>
+  </data>
+  <data name="WaterTemperatureAlarm" xml:space="preserve">
+    <value>Báo động nhiệt độ nước</value>
+  </data>
+  <data name="WaterVolume" xml:space="preserve">
+    <value>Lượng nước</value>
+  </data>
+  <data name="WiFiSignalQuality" xml:space="preserve">
+    <value>Chất lượng tín hiệu Wi-Fi</value>
+  </data>
+  <data name="Auxiliary" xml:space="preserve">
+    <value>phụ trợ</value>
+  </data>
+  <data name="AuxiliaryController" xml:space="preserve">
+    <value>Bộ điều khiển phụ trợ</value>
+  </data>
+  <data name="AuxiliaryFan" xml:space="preserve">
+    <value>Quạt phụ</value>
+  </data>
+  <data name="ChassisFan" xml:space="preserve">
+    <value>Quạt khung gầm</value>
+  </data>
+  <data name="Cpu" xml:space="preserve">
+    <value>CPU</value>
+  </data>
+  <data name="CpuFan" xml:space="preserve">
+    <value>Quạt CPU</value>
+  </data>
+  <data name="CpuPeci" xml:space="preserve">
+    <value>CPU PECI</value>
+  </data>
+  <data name="Motherboard" xml:space="preserve">
+    <value>bo mạch chủ</value>
+  </data>
+  <data name="Pch" xml:space="preserve">
+    <value>PCH</value>
+  </data>
+  <data name="PcieX16" xml:space="preserve">
+    <value>PCIe x16</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>Hệ thống</value>
+  </data>
+  <data name="SystemMemory" xml:space="preserve">
+    <value>Bộ nhớ hệ thống</value>
+  </data>
+  <data name="SystemFan" xml:space="preserve">
+    <value>Quạt hệ thống</value>
+  </data>
+  <data name="Temp" xml:space="preserve">
+    <value>Nhiệt độ</value>
+  </data>
+  <data name="Vrm" xml:space="preserve">
+    <value>VRM</value>
+  </data>
+  <data name="CpuPackageNumber" xml:space="preserve">
+    <value>Gói CPU {0}</value>
+  </data>
+  <data name="GridFanNumber" xml:space="preserve">
+    <value>Quạt GRID #{0}</value>
+  </data>
+  <data name="GridFanControlNumber" xml:space="preserve">
+    <value>Điều khiển quạt GRID #{0}</value>
+  </data>
+  <data name="Cta861AmdVendorSpecificDataBlock" xml:space="preserve">
+    <value>Khối dữ liệu dành riêng cho nhà cung cấp AMD CTA-861</value>
+  </data>
+  <data name="DdcCiMonitorConfigurationApi" xml:space="preserve">
+    <value>API cấu hình màn hình DDC/CI</value>
+  </data>
+  <data name="DisplayIDDisplayDeviceDataBlock" xml:space="preserve">
+    <value>Khối dữ liệu thiết bị hiển thị DisplayID</value>
+  </data>
+  <data name="DisplayIDDisplayParametersDataBlock" xml:space="preserve">
+    <value>Khối dữ liệu thông số hiển thị DisplayID</value>
+  </data>
+  <data name="EdidDisplayModel" xml:space="preserve">
+    <value>Mô hình hiển thị EDID</value>
+  </data>
+  <data name="ChannelCurrentNumber" xml:space="preserve">
+    <value>Kênh {0} Hiện tại</value>
+  </data>
+  <data name="ChannelVoltageNumber" xml:space="preserve">
+    <value>Kênh {0} Điện áp</value>
+  </data>
+  <data name="ChannelInputVoltageNumber" xml:space="preserve">
+    <value>Kênh {0} Điện áp đầu vào</value>
+  </data>
+  <data name="ChannelMosfetResistanceNumber" xml:space="preserve">
+    <value>Kênh {0} Điện trở MOSFET</value>
+  </data>
+  <data name="ChannelOutputVoltageNumber" xml:space="preserve">
+    <value>Kênh {0} Điện áp đầu ra</value>
+  </data>
+  <data name="ChannelPowerLossNumber" xml:space="preserve">
+    <value>Kênh {0} Mất điện</value>
+  </data>
+  <data name="ChannelPowerNumber" xml:space="preserve">
+    <value>Kênh {0} Nguồn</value>
+  </data>
+  <data name="CombinedName" xml:space="preserve">
+    <value>{0} {1}</value>
+  </data>
+  <data name="LimitFormat" xml:space="preserve">
+    <value>Giới hạn {0}</value>
+  </data>
+  <data name="ControlName" xml:space="preserve">
+    <value>Kiểm soát {0}</value>
+  </data>
+  <data name="ControllerChannelName" xml:space="preserve">
+    <value>Bộ điều khiển {0} {1}</value>
+  </data>
+  <data name="Coolant" xml:space="preserve">
+    <value>chất làm mát</value>
+  </data>
+  <data name="CoolantTemperature" xml:space="preserve">
+    <value>Nhiệt độ nước làm mát</value>
+  </data>
+  <data name="CounterNumber" xml:space="preserve">
+    <value>Bộ đếm {0}</value>
+  </data>
+  <data name="CpuCoolerCoolant" xml:space="preserve">
+    <value>Chất làm mát CPU</value>
+  </data>
+  <data name="DissipatedPower" xml:space="preserve">
+    <value>Năng lượng tiêu tán</value>
+  </data>
+  <data name="External" xml:space="preserve">
+    <value>Bên ngoài</value>
+  </data>
+  <data name="ExternalFan" xml:space="preserve">
+    <value>Quạt ngoài</value>
+  </data>
+  <data name="ExternalFanControl" xml:space="preserve">
+    <value>Điều khiển quạt bên ngoài</value>
+  </data>
+  <data name="ExternalFanVrm" xml:space="preserve">
+    <value>Quạt ngoài VRM</value>
+  </data>
+  <data name="ExternalSensor" xml:space="preserve">
+    <value>Cảm biến bên ngoài</value>
+  </data>
+  <data name="FanControl" xml:space="preserve">
+    <value>Điều khiển quạt</value>
+  </data>
+  <data name="FanControlNumber" xml:space="preserve">
+    <value>Điều khiển quạt #{0}</value>
+  </data>
+  <data name="FanNumber" xml:space="preserve">
+    <value>Quạt #{0}</value>
+  </data>
+  <data name="FanPower" xml:space="preserve">
+    <value>Công suất quạt</value>
+  </data>
+  <data name="FansControl" xml:space="preserve">
+    <value>Kiểm soát quạt</value>
+  </data>
+  <data name="FaultsLogName" xml:space="preserve">
+    <value>Lỗi (Nhật ký) - {0}</value>
+  </data>
+  <data name="FaultsStatusName" xml:space="preserve">
+    <value>Lỗi (Trạng thái) - {0}</value>
+  </data>
+  <data name="FillLevel" xml:space="preserve">
+    <value>Mức điền</value>
+  </data>
+  <data name="Flow" xml:space="preserve">
+    <value>Dòng chảy</value>
+  </data>
+  <data name="Input" xml:space="preserve">
+    <value>đầu vào</value>
+  </data>
+  <data name="InternalWater" xml:space="preserve">
+    <value>Nước nội bộ</value>
+  </data>
+  <data name="PinCurrentNumber" xml:space="preserve">
+    <value>Ghim {0} hiện tại</value>
+  </data>
+  <data name="PinPowerNumber" xml:space="preserve">
+    <value>Pin {0} Nguồn</value>
+  </data>
+  <data name="PinVoltageNumber" xml:space="preserve">
+    <value>Pin {0} Điện áp</value>
+  </data>
+  <data name="PositiveVoltage12Voltage" xml:space="preserve">
+    <value>+ Điện áp 12V</value>
+  </data>
+  <data name="PositiveVoltage5Voltage" xml:space="preserve">
+    <value>Điện áp +5V</value>
+  </data>
+  <data name="PumpControl" xml:space="preserve">
+    <value>Điều khiển bơm</value>
+  </data>
+  <data name="PumpPower" xml:space="preserve">
+    <value>Công suất bơm</value>
+  </data>
+  <data name="PumpVoltage" xml:space="preserve">
+    <value>Điện áp bơm</value>
+  </data>
+  <data name="RailCurrent" xml:space="preserve">
+    <value>{0} Hiện tại</value>
+  </data>
+  <data name="RailPower" xml:space="preserve">
+    <value>{0} Nguồn</value>
+  </data>
+  <data name="RailVoltage" xml:space="preserve">
+    <value>{0} Điện áp</value>
+  </data>
+  <data name="TemperatureNumber" xml:space="preserve">
+    <value>Nhiệt độ #{0}</value>
+  </data>
+  <data name="Vcc" xml:space="preserve">
+    <value>VCC</value>
+  </data>
+  <data name="VccUsb" xml:space="preserve">
+    <value>USB VCC</value>
+  </data>
+  <data name="VirtualFlow" xml:space="preserve">
+    <value>Luồng ảo</value>
+  </data>
+  <data name="WaterTemperature" xml:space="preserve">
+    <value>Nhiệt độ nước</value>
+  </data>
+  <data name="FanVoltage" xml:space="preserve">
+    <value>Điện áp quạt</value>
+  </data>
+  <data name="CpuPump" xml:space="preserve">
+    <value>Bơm CPU</value>
+  </data>
+  <data name="FanSpaceNumber" xml:space="preserve">
+    <value>Người hâm mộ {0}</value>
+  </data>
+  <data name="FaultsLog" xml:space="preserve">
+    <value>Lỗi (Nhật ký)</value>
+  </data>
+  <data name="FaultsStatus" xml:space="preserve">
+    <value>Lỗi (Trạng thái)</value>
+  </data>
+  <data name="GpuPump" xml:space="preserve">
+    <value>Bơm GPU</value>
+  </data>
+  <data name="PumpFan" xml:space="preserve">
+    <value>Quạt bơm</value>
+  </data>
+  <data name="PumpNumber" xml:space="preserve">
+    <value>Máy bơm{0}</value>
+  </data>
+  <data name="RadiatorFan" xml:space="preserve">
+    <value>Quạt tản nhiệt</value>
+  </data>
+  <data name="TemperatureLimitExceededSensor" xml:space="preserve">
+    <value>Đã vượt quá giới hạn nhiệt độ (Cảm biến)</value>
+  </data>
+  <data name="TemperatureSensor" xml:space="preserve">
+    <value>Cảm biến nhiệt độ</value>
+  </data>
+  <data name="TemperatureLimitExceeded" xml:space="preserve">
+    <value>Vượt quá giới hạn nhiệt độ</value>
+  </data>
+  <data name="FanNominalSpeedFormat" xml:space="preserve">
+    <value>Tốc độ quay danh định: {0}</value>
+  </data>
+  <data name="FanSpeedToleranceRawFormat" xml:space="preserve">
+    <value>Dung sai tốc độ quay (giá trị thô): {0}</value>
+  </data>
+  <data name="FanNotConnected" xml:space="preserve">
+    <value>Quạt không được kết nối</value>
+  </data>
+  <data name="PumpNotConnected" xml:space="preserve">
+    <value>Máy bơm không được kết nối</value>
+  </data>
+  <data name="Fan1NotConnected" xml:space="preserve">
+    <value>Fan1 chưa được kết nối</value>
+  </data>
+  <data name="Fan2NotConnected" xml:space="preserve">
+    <value>Fan2 không được kết nối</value>
+  </data>
+  <data name="Fan3NotConnected" xml:space="preserve">
+    <value>Fan3 không được kết nối</value>
+  </data>
+  <data name="Fan4NotConnected" xml:space="preserve">
+    <value>Fan4 không được kết nối</value>
+  </data>
+  <data name="Pump1NotConnected" xml:space="preserve">
+    <value>Pump1 Không được kết nối</value>
+  </data>
+  <data name="Pump2NotConnected" xml:space="preserve">
+    <value>Pump2 Không được kết nối</value>
+  </data>
+  <data name="Fan1Stalled" xml:space="preserve">
+    <value>Fan1 bị đình trệ</value>
+  </data>
+  <data name="Fan2Stalled" xml:space="preserve">
+    <value>Fan2 bị đình trệ</value>
+  </data>
+  <data name="Fan3Stalled" xml:space="preserve">
+    <value>Fan3 bị đình trệ</value>
+  </data>
+  <data name="Fan4Stalled" xml:space="preserve">
+    <value>Fan4 bị đình trệ</value>
+  </data>
+  <data name="Pump1Stalled" xml:space="preserve">
+    <value>Máy bơm1 bị đình trệ</value>
+  </data>
+  <data name="Pump2Stalled" xml:space="preserve">
+    <value>Pump2 bị đình trệ</value>
+  </data>
+  <data name="Display" xml:space="preserve">
+    <value>Hiển thị</value>
+  </data>
+  <data name="NetworkInterface" xml:space="preserve">
+    <value>Giao diện mạng</value>
+  </data>
+  <data name="SensorNumber" xml:space="preserve">
+    <value>Cảm biến {0}</value>
+  </data>
+  <data name="TemperatureLimitExceededChip" xml:space="preserve">
+    <value>Đã vượt quá giới hạn nhiệt độ (chip)</value>
+  </data>
+  <data name="OvercurrentLimitExceededTotal" xml:space="preserve">
+    <value>Đã vượt quá giới hạn quá dòng (tổng)</value>
+  </data>
+  <data name="OvercurrentLimitExceededWire" xml:space="preserve">
+    <value>Đã vượt quá giới hạn quá dòng (dây)</value>
+  </data>
+  <data name="CurrentImbalance" xml:space="preserve">
+    <value>Mất cân bằng dòng điện</value>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>Khác</value>
+  </data>
+  <data name="Ambient" xml:space="preserve">
+    <value>Môi trường</value>
+  </data>
+  <data name="CpuInternal" xml:space="preserve">
+    <value>CPU bên trong</value>
+  </data>
+  <data name="Chipset" xml:space="preserve">
+    <value>Chipset</value>
+  </data>
+  <data name="Charger" xml:space="preserve">
+    <value>Bộ sạc</value>
+  </data>
+  <data name="Backlight" xml:space="preserve">
+    <value>Đèn nền</value>
+  </data>
+  <data name="Memory" xml:space="preserve">
+    <value>Bộ nhớ</value>
+  </data>
+  <data name="TopFan" xml:space="preserve">
+    <value>Quạt trên</value>
+  </data>
+  <data name="FrontFan" xml:space="preserve">
+    <value>Quạt trước</value>
+  </data>
+  <data name="DockingFormat" xml:space="preserve">
+    <value>{0} (đế cắm)</value>
+  </data>
+  <data name="DiscreteGpuFan" xml:space="preserve">
+    <value>Quạt dGPU</value>
+  </data>
+  <data name="LiquidCoolerPump" xml:space="preserve">
+    <value>Bơm làm mát bằng chất lỏng</value>
+  </data>
+  <data name="ThermalSolutionFan" xml:space="preserve">
+    <value>Quạt giải pháp tản nhiệt</value>
+  </data>
+  <data name="InternalAmbient" xml:space="preserve">
+    <value>Môi trường bên trong</value>
+  </data>
+  <data name="CpuVrm" xml:space="preserve">
+    <value>VRM CPU</value>
+  </data>
+  <data name="DiscreteGpuVrm" xml:space="preserve">
+    <value>VRM dGPU</value>
+  </data>
+  <data name="MotherboardAmbientM2" xml:space="preserve">
+    <value>Môi trường bo mạch chủ (M.2)</value>
+  </data>
+  <data name="MotherboardAmbientM2SlotFormat" xml:space="preserve">
+    <value>Môi trường bo mạch chủ (khe M.2 {0})</value>
+  </data>
+  <data name="MotherboardAmbientMemory" xml:space="preserve">
+    <value>Môi trường bo mạch chủ (bộ nhớ)</value>
+  </data>
+  <data name="MotherboardAmbientFanAirVent" xml:space="preserve">
+    <value>Môi trường bo mạch chủ (lỗ thông hơi quạt)</value>
+  </data>
+  <data name="BaseboardAmbient" xml:space="preserve">
+    <value>Môi trường bo mạch nền</value>
+  </data>
+  <data name="CpuCoreVoltage" xml:space="preserve">
+    <value>Điện áp lõi CPU</value>
+  </data>
+  <data name="CpuFanNumber" xml:space="preserve">
+    <value>Quạt CPU {0}</value>
+  </data>
+  <data name="CpuIo" xml:space="preserve">
+    <value>I/O CPU</value>
+  </data>
+  <data name="CpuVccin" xml:space="preserve">
+    <value>CPU VCCIN</value>
+  </data>
+  <data name="DirectCurrentInput" xml:space="preserve">
+    <value>Đầu vào DC</value>
+  </data>
+  <data name="GpuSystemAgent" xml:space="preserve">
+    <value>Tác nhân hệ thống GPU</value>
+  </data>
+  <data name="GpuSystemAgentController" xml:space="preserve">
+    <value>Bộ điều khiển tác nhân hệ thống GPU</value>
+  </data>
+  <data name="IntegratedGpu" xml:space="preserve">
+    <value>iGPU</value>
+  </data>
+  <data name="PositiveVoltage3Point3Standby" xml:space="preserve">
+    <value>+3.3V VSB</value>
+  </data>
+  <data name="PositiveVoltage5Standby" xml:space="preserve">
+    <value>+5V VSB</value>
+  </data>
+  <data name="SystemFanNumber" xml:space="preserve">
+    <value>Quạt hệ thống {0}</value>
+  </data>
+  <data name="WaterLeak" xml:space="preserve">
+    <value>Rò rỉ nước</value>
+  </data>
+  <data name="TemperatureSensorResolution" xml:space="preserve">
+    <value>Độ phân giải của cảm biến nhiệt độ</value>
+  </data>
+  <data name="ThermalSensorCriticalHighLimit" xml:space="preserve">
+    <value>Giới hạn trên tới hạn của cảm biến nhiệt</value>
+  </data>
+  <data name="ThermalSensorCriticalLimit" xml:space="preserve">
+    <value>Giới hạn tới hạn của cảm biến nhiệt</value>
+  </data>
+  <data name="ThermalSensorCriticalLowLimit" xml:space="preserve">
+    <value>Giới hạn dưới tới hạn của cảm biến nhiệt</value>
+  </data>
+  <data name="ThermalSensorHighLimit" xml:space="preserve">
+    <value>Giới hạn trên của cảm biến nhiệt</value>
+  </data>
+  <data name="ThermalSensorLowLimit" xml:space="preserve">
+    <value>Giới hạn dưới của cảm biến nhiệt</value>
+  </data>
+  <data name="LastLevelCacheMisses" xml:space="preserve">
+    <value>Lỗi bộ nhớ đệm cấp cuối</value>
+  </data>
+  <data name="OnBattery" xml:space="preserve">
+    <value>Đang dùng pin</value>
+  </data>
+  <data name="OutputVoltage" xml:space="preserve">
+    <value>Điện áp đầu ra</value>
+  </data>
+  <data name="CpuCurrent" xml:space="preserve">
+    <value>Dòng điện CPU</value>
+  </data>
+  <data name="ChipsetFan" xml:space="preserve">
+    <value>Quạt chipset</value>
+  </data>
+  <data name="CpuOptionalFan" xml:space="preserve">
+    <value>Quạt CPU phụ</value>
+  </data>
+  <data name="VrmHeatSinkFan" xml:space="preserve">
+    <value>Quạt tản nhiệt VRM</value>
+  </data>
+  <data name="WaterBlockInlet" xml:space="preserve">
+    <value>Đầu vào khối nước</value>
+  </data>
+  <data name="WaterInlet" xml:space="preserve">
+    <value>Đầu nước vào</value>
+  </data>
+  <data name="WaterOutlet" xml:space="preserve">
+    <value>Đầu nước ra</value>
+  </data>
+  <data name="WaterPump" xml:space="preserve">
+    <value>Bơm nước</value>
+  </data>
+  <data name="CpuLiquidCoolingPumpNumber" xml:space="preserve">
+    <value>Bơm làm mát bằng chất lỏng cho CPU {0}</value>
+  </data>
+  <data name="CpuTemperatureNumber" xml:space="preserve">
+    <value>Nhiệt độ CPU {0}</value>
+  </data>
+  <data name="FrontChassisFanNumber" xml:space="preserve">
+    <value>Quạt phía trước vỏ máy {0}</value>
+  </data>
+  <data name="MemoryFanNumber" xml:space="preserve">
+    <value>Quạt làm mát bộ nhớ {0}</value>
+  </data>
+  <data name="RearChassisFanNumber" xml:space="preserve">
+    <value>Quạt phía sau vỏ máy {0}</value>
+  </data>
+  <data name="SystemAmbientTemperature" xml:space="preserve">
+    <value>Nhiệt độ môi trường quanh hệ thống</value>
+  </data>
+  <data name="SessionRuntime" xml:space="preserve">
+    <value>Thời gian hoạt động kể từ khi bật nguồn</value>
+  </data>
+  <data name="FanActualDuty" xml:space="preserve">
+    <value>Chu kỳ hoạt động thực tế của quạt</value>
+  </data>
+  <data name="FanCalculatedDuty" xml:space="preserve">
+    <value>Chu kỳ hoạt động tính toán của quạt</value>
+  </data>
+  <data name="FanRequestedDuty" xml:space="preserve">
+    <value>Chu kỳ hoạt động yêu cầu của quạt</value>
+  </data>
+  <data name="ZeroFanMode" xml:space="preserve">
+    <value>Chế độ dừng quạt</value>
+  </data>
+  <data name="FanModeCode" xml:space="preserve">
+    <value>Mã chế độ quạt</value>
+  </data>
+  <data name="SafeguardConnectorStatusCode" xml:space="preserve">
+    <value>Mã trạng thái GPU Safeguard+ của đầu nối {0}</value>
+  </data>
+  <data name="OvercurrentFaultName" xml:space="preserve">
+    <value>Lỗi quá dòng ({0})</value>
+  </data>
+  <data name="FanFailure" xml:space="preserve">
+    <value>Lỗi quạt</value>
+  </data>
+  <data name="ConnectorPinOvercurrent" xml:space="preserve">
+    <value>Quá dòng ở chân {1} của đầu nối +12V-2x6 số {0}</value>
+  </data>
+</root>

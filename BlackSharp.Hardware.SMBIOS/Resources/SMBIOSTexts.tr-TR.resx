@@ -1,0 +1,1020 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="FieldAccessMethod" xml:space="preserve">
+    <value>Erişim Yöntemi</value>
+  </data>
+  <data name="FieldAccessMethodAddress" xml:space="preserve">
+    <value>Erişim Yöntemi Adresi</value>
+  </data>
+  <data name="FieldAccuracy" xml:space="preserve">
+    <value>doğruluk</value>
+  </data>
+  <data name="FieldAddress" xml:space="preserve">
+    <value>Adres</value>
+  </data>
+  <data name="FieldAddressType" xml:space="preserve">
+    <value>Adres Türü</value>
+  </data>
+  <data name="FieldAssetTag" xml:space="preserve">
+    <value>Varlık Etiketi</value>
+  </data>
+  <data name="FieldAssetTagNumber" xml:space="preserve">
+    <value>Varlık Etiket Numarası</value>
+  </data>
+  <data name="FieldAssociatedMemorySlots" xml:space="preserve">
+    <value>İlişkili Bellek Yuvaları</value>
+  </data>
+  <data name="FieldAssociativity" xml:space="preserve">
+    <value>çağrışımsallık</value>
+  </data>
+  <data name="FieldAttributes" xml:space="preserve">
+    <value>Nitelikler</value>
+  </data>
+  <data name="FieldBankConnections" xml:space="preserve">
+    <value>Banka Bağlantıları</value>
+  </data>
+  <data name="FieldBankLocator" xml:space="preserve">
+    <value>Banka Bulucu</value>
+  </data>
+  <data name="FieldBaseAddress" xml:space="preserve">
+    <value>Temel Adres</value>
+  </data>
+  <data name="FieldBaseAddressModifierInterruptInfo" xml:space="preserve">
+    <value>Temel Adres Değiştirici/Kesme Bilgisi</value>
+  </data>
+  <data name="FieldBIOSStartingAddressSegment" xml:space="preserve">
+    <value>BIOS Başlangıç Adresi Segmenti</value>
+  </data>
+  <data name="FieldBISEntryPointData" xml:space="preserve">
+    <value>BIS Giriş Noktası Verileri</value>
+  </data>
+  <data name="FieldBoardType" xml:space="preserve">
+    <value>Pano Tipi</value>
+  </data>
+  <data name="FieldBootStatus" xml:space="preserve">
+    <value>Önyükleme Durumu</value>
+  </data>
+  <data name="FieldBootupState" xml:space="preserve">
+    <value>Açılış Durumu</value>
+  </data>
+  <data name="FieldBusNumber" xml:space="preserve">
+    <value>Otobüs Numarası</value>
+  </data>
+  <data name="FieldButtons" xml:space="preserve">
+    <value>Düğmeler</value>
+  </data>
+  <data name="FieldCacheConfiguration" xml:space="preserve">
+    <value>Önbellek Yapılandırması</value>
+  </data>
+  <data name="FieldCacheSize" xml:space="preserve">
+    <value>Önbellek Boyutu</value>
+  </data>
+  <data name="FieldCacheSpeed" xml:space="preserve">
+    <value>Önbellek Hızı</value>
+  </data>
+  <data name="FieldCapabilities" xml:space="preserve">
+    <value>Yetenekler</value>
+  </data>
+  <data name="FieldChannelType" xml:space="preserve">
+    <value>Kanal Tipi</value>
+  </data>
+  <data name="FieldCharacteristics" xml:space="preserve">
+    <value>Özellikler</value>
+  </data>
+  <data name="FieldChassisHandle" xml:space="preserve">
+    <value>Şasi Kolu</value>
+  </data>
+  <data name="FieldComponentHandle" xml:space="preserve">
+    <value>Bileşen Kolu</value>
+  </data>
+  <data name="FieldConfiguredMemorySpeed" xml:space="preserve">
+    <value>Yapılandırılmış Bellek Hızı</value>
+  </data>
+  <data name="FieldConfiguredVoltage" xml:space="preserve">
+    <value>Yapılandırılmış Gerilim</value>
+  </data>
+  <data name="FieldConnections" xml:space="preserve">
+    <value>Bağlantılar</value>
+  </data>
+  <data name="FieldContainedElementCount" xml:space="preserve">
+    <value>İçerdiği Eleman Sayısı</value>
+  </data>
+  <data name="FieldContainedElementRecordLength" xml:space="preserve">
+    <value>İçerilen Eleman Kayıt Uzunluğu</value>
+  </data>
+  <data name="FieldCoolingDeviceHandle" xml:space="preserve">
+    <value>Soğutma Cihazı Kolu</value>
+  </data>
+  <data name="FieldCoolingUnitGroup" xml:space="preserve">
+    <value>Soğutma Ünitesi Grubu</value>
+  </data>
+  <data name="FieldCoreCount" xml:space="preserve">
+    <value>Çekirdek Sayısı</value>
+  </data>
+  <data name="FieldCoreCount2" xml:space="preserve">
+    <value>Çekirdek Sayısı 2</value>
+  </data>
+  <data name="FieldCoreEnabled" xml:space="preserve">
+    <value>Çekirdek Etkinleştirildi</value>
+  </data>
+  <data name="FieldCoreEnabled2" xml:space="preserve">
+    <value>Çekirdek Etkinleştirilmiş 2</value>
+  </data>
+  <data name="FieldCurrentInterleave" xml:space="preserve">
+    <value>Güncel Aralık</value>
+  </data>
+  <data name="FieldCurrentLanguage" xml:space="preserve">
+    <value>Geçerli Dil</value>
+  </data>
+  <data name="FieldCurrentMemoryType" xml:space="preserve">
+    <value>Geçerli Bellek Türü</value>
+  </data>
+  <data name="FieldCurrentSpeed" xml:space="preserve">
+    <value>Mevcut Hız</value>
+  </data>
+  <data name="FieldCurrentSRAMType" xml:space="preserve">
+    <value>Mevcut SRAM Türü</value>
+  </data>
+  <data name="FieldCurrentUsage" xml:space="preserve">
+    <value>Mevcut Kullanım</value>
+  </data>
+  <data name="FieldDataBusWidth" xml:space="preserve">
+    <value>Veri Yolu Genişliği</value>
+  </data>
+  <data name="FieldDataWidth" xml:space="preserve">
+    <value>Veri Genişliği</value>
+  </data>
+  <data name="FieldDescription" xml:space="preserve">
+    <value>Açıklama</value>
+  </data>
+  <data name="FieldDesignCapacity" xml:space="preserve">
+    <value>Tasarım Kapasitesi</value>
+  </data>
+  <data name="FieldDesignCapacityMultiplier" xml:space="preserve">
+    <value>Tasarım Kapasitesi Çarpanı</value>
+  </data>
+  <data name="FieldDesignVoltage" xml:space="preserve">
+    <value>Tasarım Gerilimi</value>
+  </data>
+  <data name="FieldDeviceChemistry" xml:space="preserve">
+    <value>Cihaz Kimyası</value>
+  </data>
+  <data name="FieldDeviceCount" xml:space="preserve">
+    <value>Cihaz Sayısı</value>
+  </data>
+  <data name="FieldDeviceErrorAddress" xml:space="preserve">
+    <value>Cihaz Hata Adresi</value>
+  </data>
+  <data name="FieldDeviceLocator" xml:space="preserve">
+    <value>Cihaz Bulucu</value>
+  </data>
+  <data name="FieldDeviceName" xml:space="preserve">
+    <value>Cihaz Adı</value>
+  </data>
+  <data name="FieldDeviceSet" xml:space="preserve">
+    <value>Cihaz Seti</value>
+  </data>
+  <data name="FieldDeviceType" xml:space="preserve">
+    <value>Cihaz Türü</value>
+  </data>
+  <data name="FieldDeviceTypeAndStatus" xml:space="preserve">
+    <value>Cihaz Türü ve Durumu</value>
+  </data>
+  <data name="FieldDeviceTypeInstance" xml:space="preserve">
+    <value>Cihaz Türü Örneği</value>
+  </data>
+  <data name="FieldDeviceFunctionNumber" xml:space="preserve">
+    <value>Cihaz/İşlev Numarası</value>
+  </data>
+  <data name="FieldEmbeddedControllerFirmwareMajorRelease" xml:space="preserve">
+    <value>Yerleşik Denetleyici Ürün Yazılımı Ana Sürümü</value>
+  </data>
+  <data name="FieldEmbeddedControllerFirmwareMinorRelease" xml:space="preserve">
+    <value>Katıştırılmış Denetleyici Ürün Yazılımı Küçük Sürümü</value>
+  </data>
+  <data name="FieldEnabledSize" xml:space="preserve">
+    <value>Etkin Boyut</value>
+  </data>
+  <data name="FieldEndingAddress" xml:space="preserve">
+    <value>Bitiş Adresi</value>
+  </data>
+  <data name="FieldErrorCorrectingCapability" xml:space="preserve">
+    <value>Hata Düzeltme Yeteneği</value>
+  </data>
+  <data name="FieldErrorCorrectionType" xml:space="preserve">
+    <value>Hata Düzeltme Türü</value>
+  </data>
+  <data name="FieldErrorDetectingMethod" xml:space="preserve">
+    <value>Hata Tespit Yöntemi</value>
+  </data>
+  <data name="FieldErrorGranularity" xml:space="preserve">
+    <value>Hata Ayrıntı Düzeyi</value>
+  </data>
+  <data name="FieldErrorOperation" xml:space="preserve">
+    <value>Hata İşlemi</value>
+  </data>
+  <data name="FieldErrorResolution" xml:space="preserve">
+    <value>Hata Çözümü</value>
+  </data>
+  <data name="FieldErrorStatus" xml:space="preserve">
+    <value>Hata Durumu</value>
+  </data>
+  <data name="FieldErrorType" xml:space="preserve">
+    <value>Hata Türü</value>
+  </data>
+  <data name="FieldExtendedConfiguredMemorySpeed" xml:space="preserve">
+    <value>Genişletilmiş Yapılandırılmış Bellek Hızı</value>
+  </data>
+  <data name="FieldExtendedEndingAddress" xml:space="preserve">
+    <value>Genişletilmiş Bitiş Adresi</value>
+  </data>
+  <data name="FieldExtendedFirmwareROMSize" xml:space="preserve">
+    <value>Genişletilmiş Firmware ROM Boyutu</value>
+  </data>
+  <data name="FieldExtendedMaximumCapacity" xml:space="preserve">
+    <value>Genişletilmiş Maksimum Kapasite</value>
+  </data>
+  <data name="FieldExtendedSize" xml:space="preserve">
+    <value>Genişletilmiş Boyut</value>
+  </data>
+  <data name="FieldExtendedSpeed" xml:space="preserve">
+    <value>Artırılmış Hız</value>
+  </data>
+  <data name="FieldExtendedStartingAddress" xml:space="preserve">
+    <value>Genişletilmiş Başlangıç Adresi</value>
+  </data>
+  <data name="FieldExternalClock" xml:space="preserve">
+    <value>Harici Saat</value>
+  </data>
+  <data name="FieldExternalConnectorType" xml:space="preserve">
+    <value>Harici Konektör Tipi</value>
+  </data>
+  <data name="FieldExternalReferenceDesignator" xml:space="preserve">
+    <value>Harici Referans Belirleyici</value>
+  </data>
+  <data name="FieldFamily" xml:space="preserve">
+    <value>Aile</value>
+  </data>
+  <data name="FieldFeatureFlags" xml:space="preserve">
+    <value>Özellik Bayrakları</value>
+  </data>
+  <data name="FieldFirmwareCharacteristics" xml:space="preserve">
+    <value>Firmware Özellikleri</value>
+  </data>
+  <data name="FieldFirmwareCharacteristicsExtensionByte1" xml:space="preserve">
+    <value>Donanım Yazılımı Özellikleri Uzatma Baytı 1</value>
+  </data>
+  <data name="FieldFirmwareCharacteristicsExtensionByte2" xml:space="preserve">
+    <value>Donanım Yazılımı Özellikleri Uzatma Baytı 2</value>
+  </data>
+  <data name="FieldFirmwareComponentName" xml:space="preserve">
+    <value>Firmware Bileşen Adı</value>
+  </data>
+  <data name="FieldFirmwareID" xml:space="preserve">
+    <value>Donanım yazılımı kimliği</value>
+  </data>
+  <data name="FieldFirmwareIDFormat" xml:space="preserve">
+    <value>Firmware Kimlik Formatı</value>
+  </data>
+  <data name="FieldFirmwareReleaseDate" xml:space="preserve">
+    <value>Firmware Çıkış Tarihi</value>
+  </data>
+  <data name="FieldFirmwareROMSize" xml:space="preserve">
+    <value>Firmware ROM Boyutu</value>
+  </data>
+  <data name="FieldFirmwareVersion" xml:space="preserve">
+    <value>Donanım Yazılımı Sürümü</value>
+  </data>
+  <data name="FieldFirmwareVersion1" xml:space="preserve">
+    <value>Firmware Sürüm 1</value>
+  </data>
+  <data name="FieldFirmwareVersion2" xml:space="preserve">
+    <value>Firmware Versiyonu 2</value>
+  </data>
+  <data name="FieldFlags" xml:space="preserve">
+    <value>Bayraklar</value>
+  </data>
+  <data name="FieldFormFactor" xml:space="preserve">
+    <value>Form Faktörü</value>
+  </data>
+  <data name="FieldGroupName" xml:space="preserve">
+    <value>Grup Adı</value>
+  </data>
+  <data name="FieldHandle" xml:space="preserve">
+    <value>Kolu</value>
+  </data>
+  <data name="FieldHardwareSecuritySettings" xml:space="preserve">
+    <value>Donanım Güvenliği Ayarları</value>
+  </data>
+  <data name="FieldHeight" xml:space="preserve">
+    <value>Yükseklik</value>
+  </data>
+  <data name="FieldHostInterfaceDataLength" xml:space="preserve">
+    <value>Ana Bilgisayar Arayüzü Veri Uzunluğu</value>
+  </data>
+  <data name="FieldHostInterfaceType" xml:space="preserve">
+    <value>Ana Bilgisayar Arayüzü Türü</value>
+  </data>
+  <data name="FieldI2CSlaveAddress" xml:space="preserve">
+    <value>I2C Bağımlı Adresi</value>
+  </data>
+  <data name="FieldImageSize" xml:space="preserve">
+    <value>Resim Boyutu</value>
+  </data>
+  <data name="FieldInputCurrentProbeHandle" xml:space="preserve">
+    <value>Giriş Akımı Probu Kolu</value>
+  </data>
+  <data name="FieldInputVoltageProbeHandle" xml:space="preserve">
+    <value>Giriş Gerilimi Probu Kolu</value>
+  </data>
+  <data name="FieldInstallableLanguages" xml:space="preserve">
+    <value>Yüklenebilir Diller</value>
+  </data>
+  <data name="FieldInstalledCacheSize2" xml:space="preserve">
+    <value>Yüklü Önbellek Boyutu 2</value>
+  </data>
+  <data name="FieldInstalledSize" xml:space="preserve">
+    <value>Kurulu Boyut</value>
+  </data>
+  <data name="FieldInterface" xml:space="preserve">
+    <value>Arayüz</value>
+  </data>
+  <data name="FieldInterfaceType" xml:space="preserve">
+    <value>Arayüz Türü</value>
+  </data>
+  <data name="FieldInterleavePosition" xml:space="preserve">
+    <value>Aralıklı Konum</value>
+  </data>
+  <data name="FieldInterleavedDataDepth" xml:space="preserve">
+    <value>Aralıklı Veri Derinliği</value>
+  </data>
+  <data name="FieldInternalConnectorType" xml:space="preserve">
+    <value>Dahili Konektör Türü</value>
+  </data>
+  <data name="FieldInternalReferenceDesignator" xml:space="preserve">
+    <value>Dahili Referans Belirleyici</value>
+  </data>
+  <data name="FieldInterruptNumber" xml:space="preserve">
+    <value>Kesinti Numarası</value>
+  </data>
+  <data name="FieldL1CacheHandle" xml:space="preserve">
+    <value>L1 Önbellek Tutamağı</value>
+  </data>
+  <data name="FieldL2CacheHandle" xml:space="preserve">
+    <value>L2 Önbellek Tutamağı</value>
+  </data>
+  <data name="FieldL3CacheHandle" xml:space="preserve">
+    <value>L3 Önbellek Tutamağı</value>
+  </data>
+  <data name="FieldLength" xml:space="preserve">
+    <value>Uzunluk</value>
+  </data>
+  <data name="FieldLengthOfEachLogTypeDescriptor" xml:space="preserve">
+    <value>Her Günlük Türü Tanımlayıcısının Uzunluğu</value>
+  </data>
+  <data name="FieldLocation" xml:space="preserve">
+    <value>Konum</value>
+  </data>
+  <data name="FieldLocationAndStatus" xml:space="preserve">
+    <value>Konum ve Durum</value>
+  </data>
+  <data name="FieldLocationInChassis" xml:space="preserve">
+    <value>Şasideki konum</value>
+  </data>
+  <data name="FieldLogAreaLength" xml:space="preserve">
+    <value>Günlük Alanı Uzunluğu</value>
+  </data>
+  <data name="FieldLogChangeToken" xml:space="preserve">
+    <value>Günlük Değişiklik Belirteci</value>
+  </data>
+  <data name="FieldLogDataStartOffset" xml:space="preserve">
+    <value>Günlük Verisi Başlangıç Dengesi</value>
+  </data>
+  <data name="FieldLogHeaderFormat" xml:space="preserve">
+    <value>Günlük Başlığı Formatı</value>
+  </data>
+  <data name="FieldLogHeaderStartOffset" xml:space="preserve">
+    <value>Günlük Başlığı Başlangıç Uzaklığı</value>
+  </data>
+  <data name="FieldLogStatus" xml:space="preserve">
+    <value>Günlük Durumu</value>
+  </data>
+  <data name="FieldLogicalSize" xml:space="preserve">
+    <value>Mantıksal Boyut</value>
+  </data>
+  <data name="FieldLowerCriticalThreshold" xml:space="preserve">
+    <value>Düşük Kritik Eşik</value>
+  </data>
+  <data name="FieldLowerNoncriticalThreshold" xml:space="preserve">
+    <value>Kritik Olmayan Alt Eşik</value>
+  </data>
+  <data name="FieldLowerNonrecoverableThreshold" xml:space="preserve">
+    <value>Kurtarılamaz Alt Eşik</value>
+  </data>
+  <data name="FieldLowestSupportedFirmwareVersion" xml:space="preserve">
+    <value>Desteklenen En Düşük Firmware Sürümü</value>
+  </data>
+  <data name="FieldMajorSpecificationVersion" xml:space="preserve">
+    <value>Ana Spesifikasyon Sürümü</value>
+  </data>
+  <data name="FieldManagementDeviceHandle" xml:space="preserve">
+    <value>Yönetim Cihazı Kolu</value>
+  </data>
+  <data name="FieldManufactureDate" xml:space="preserve">
+    <value>Üretim Tarihi</value>
+  </data>
+  <data name="FieldManufacturer" xml:space="preserve">
+    <value>Üretici</value>
+  </data>
+  <data name="FieldManufacturerName" xml:space="preserve">
+    <value>Üretici Adı</value>
+  </data>
+  <data name="FieldMaxSpeed" xml:space="preserve">
+    <value>Maksimum Hız</value>
+  </data>
+  <data name="FieldMaximumCacheSize" xml:space="preserve">
+    <value>Maksimum Önbellek Boyutu</value>
+  </data>
+  <data name="FieldMaximumCacheSize2" xml:space="preserve">
+    <value>Maksimum Önbellek Boyutu 2</value>
+  </data>
+  <data name="FieldMaximumCapacity" xml:space="preserve">
+    <value>Maksimum Kapasite</value>
+  </data>
+  <data name="FieldMaximumChannelLoad" xml:space="preserve">
+    <value>Maksimum Kanal Yükü</value>
+  </data>
+  <data name="FieldMaximumError" xml:space="preserve">
+    <value>Maksimum Hata</value>
+  </data>
+  <data name="FieldMaximumMemoryModuleSize" xml:space="preserve">
+    <value>Maksimum Bellek Modülü Boyutu</value>
+  </data>
+  <data name="FieldMaximumPowerCapacity" xml:space="preserve">
+    <value>Maksimum Güç Kapasitesi</value>
+  </data>
+  <data name="FieldMaximumValue" xml:space="preserve">
+    <value>Maksimum Değer</value>
+  </data>
+  <data name="FieldMaximumVoltage" xml:space="preserve">
+    <value>Maksimum Gerilim</value>
+  </data>
+  <data name="FieldMemoryArrayErrorAddress" xml:space="preserve">
+    <value>Bellek Dizisi Hata Adresi</value>
+  </data>
+  <data name="FieldMemoryArrayHandle" xml:space="preserve">
+    <value>Bellek Dizisi Kolu</value>
+  </data>
+  <data name="FieldMemoryArrayMappedAddressHandle" xml:space="preserve">
+    <value>Bellek Dizisi Eşlenmiş Adres Tutacağı</value>
+  </data>
+  <data name="FieldMemoryDeviceCount" xml:space="preserve">
+    <value>Bellek Cihazı Sayısı</value>
+  </data>
+  <data name="FieldMemoryDeviceHandle" xml:space="preserve">
+    <value>Bellek Aygıtı Tutamağı</value>
+  </data>
+  <data name="FieldMemoryErrorCorrection" xml:space="preserve">
+    <value>Bellek Hatası Düzeltme</value>
+  </data>
+  <data name="FieldMemoryErrorInformationHandle" xml:space="preserve">
+    <value>Bellek Hatası Bilgi Kolu</value>
+  </data>
+  <data name="FieldMemoryModuleVoltage" xml:space="preserve">
+    <value>Bellek Modülü Gerilimi</value>
+  </data>
+  <data name="FieldMemoryOperatingModeCapability" xml:space="preserve">
+    <value>Bellek Çalışma Modu Yeteneği</value>
+  </data>
+  <data name="FieldMemorySubsystemControllerManufacturerID" xml:space="preserve">
+    <value>Bellek Alt Sistemi Denetleyicisi Üretici Kimliği</value>
+  </data>
+  <data name="FieldMemorySubsystemControllerProductID" xml:space="preserve">
+    <value>Bellek Alt Sistemi Denetleyicisi Ürün Kimliği</value>
+  </data>
+  <data name="FieldMemoryTechnology" xml:space="preserve">
+    <value>Bellek Teknolojisi</value>
+  </data>
+  <data name="FieldMemoryType" xml:space="preserve">
+    <value>Bellek Türü</value>
+  </data>
+  <data name="FieldMinimumValue" xml:space="preserve">
+    <value>Minimum Değer</value>
+  </data>
+  <data name="FieldMinimumVoltage" xml:space="preserve">
+    <value>Minimum Gerilim</value>
+  </data>
+  <data name="FieldMinorSpecificationVersion" xml:space="preserve">
+    <value>Küçük Şartname Sürümü</value>
+  </data>
+  <data name="FieldModelPartNumber" xml:space="preserve">
+    <value>Model Parça Numarası</value>
+  </data>
+  <data name="FieldModuleManufacturerID" xml:space="preserve">
+    <value>Modül Üretici Kimliği</value>
+  </data>
+  <data name="FieldModuleProductID" xml:space="preserve">
+    <value>Modül Ürün Kimliği</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnDayOfMonth" xml:space="preserve">
+    <value>Ayın Sonraki Planlanan Açılış Günü</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnHour" xml:space="preserve">
+    <value>Sonraki Planlanmış Açılış Saati</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnMinute" xml:space="preserve">
+    <value>Sonraki Planlanan Açılış Dakikası</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnMonth" xml:space="preserve">
+    <value>Sonraki Planlanan Açılış Ayı</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnSecond" xml:space="preserve">
+    <value>Sonraki Planlanan Açılış Saniyesi</value>
+  </data>
+  <data name="FieldNominalSpeed" xml:space="preserve">
+    <value>Nominal Hız</value>
+  </data>
+  <data name="FieldNominalValue" xml:space="preserve">
+    <value>Nominal Değer</value>
+  </data>
+  <data name="FieldNonvolatileSize" xml:space="preserve">
+    <value>Uçucu Olmayan Boyut</value>
+  </data>
+  <data name="FieldNumberOfAdditionalInformationEntries" xml:space="preserve">
+    <value>Ek Bilgi Girişi Sayısı</value>
+  </data>
+  <data name="FieldNumberOfAssociatedComponents" xml:space="preserve">
+    <value>İlişkili Bileşen Sayısı</value>
+  </data>
+  <data name="FieldNumberOfContainedObjectHandles" xml:space="preserve">
+    <value>İçerilen Nesne Tutamaçlarının Sayısı</value>
+  </data>
+  <data name="FieldNumberOfMemoryDevices" xml:space="preserve">
+    <value>Bellek Cihazı Sayısı</value>
+  </data>
+  <data name="FieldNumberOfPowerCords" xml:space="preserve">
+    <value>Güç Kablosu Sayısı</value>
+  </data>
+  <data name="FieldNumberOfSupportedLogTypeDescriptors" xml:space="preserve">
+    <value>Desteklenen Günlük Türü Tanımlayıcılarının Sayısı</value>
+  </data>
+  <data name="FieldNVStorageDeviceAddress" xml:space="preserve">
+    <value>NV Depolama Cihazı Adresi</value>
+  </data>
+  <data name="FieldOEMDefined" xml:space="preserve">
+    <value>OEM tanımlı</value>
+  </data>
+  <data name="FieldOEMspecific" xml:space="preserve">
+    <value>OEM'e özel</value>
+  </data>
+  <data name="FieldParentHandle" xml:space="preserve">
+    <value>Ebeveyn Tutamağı</value>
+  </data>
+  <data name="FieldPartNumber" xml:space="preserve">
+    <value>Parça Numarası</value>
+  </data>
+  <data name="FieldPartitionRowPosition" xml:space="preserve">
+    <value>Bölüm Satır Konumu</value>
+  </data>
+  <data name="FieldPartitionWidth" xml:space="preserve">
+    <value>Bölme Genişliği</value>
+  </data>
+  <data name="FieldPeerGroupingCount" xml:space="preserve">
+    <value>Akran Gruplandırma Sayısı</value>
+  </data>
+  <data name="FieldPhysicalMemoryArrayHandle" xml:space="preserve">
+    <value>Fiziksel Bellek Dizisi Tutamağı</value>
+  </data>
+  <data name="FieldPlatformFirmwareMajorRelease" xml:space="preserve">
+    <value>Platform Firmware Ana Sürümü</value>
+  </data>
+  <data name="FieldPlatformFirmwareMinorRelease" xml:space="preserve">
+    <value>Platform Firmware Küçük Sürümü</value>
+  </data>
+  <data name="FieldPMIC0ManufacturerID" xml:space="preserve">
+    <value>PMIC0 Üretici Kimliği</value>
+  </data>
+  <data name="FieldPMIC0RevisionNumber" xml:space="preserve">
+    <value>PMIC0 Revizyon Numarası</value>
+  </data>
+  <data name="FieldPortType" xml:space="preserve">
+    <value>Bağlantı Noktası Türü</value>
+  </data>
+  <data name="FieldPowerSupplyCharacteristics" xml:space="preserve">
+    <value>Güç Kaynağı Özellikleri</value>
+  </data>
+  <data name="FieldPowerSupplyState" xml:space="preserve">
+    <value>Güç Kaynağı Durumu</value>
+  </data>
+  <data name="FieldPowerUnitGroup" xml:space="preserve">
+    <value>Güç Ünitesi Grubu</value>
+  </data>
+  <data name="FieldProcessorCharacteristics" xml:space="preserve">
+    <value>İşlemci Özellikleri</value>
+  </data>
+  <data name="FieldProcessorFamily" xml:space="preserve">
+    <value>İşlemci Ailesi</value>
+  </data>
+  <data name="FieldProcessorFamily2" xml:space="preserve">
+    <value>İşlemci Ailesi 2</value>
+  </data>
+  <data name="FieldProcessorID" xml:space="preserve">
+    <value>İşlemci Kimliği</value>
+  </data>
+  <data name="FieldProcessorManufacturer" xml:space="preserve">
+    <value>İşlemci Üreticisi</value>
+  </data>
+  <data name="FieldProcessorSpecificBlockLength" xml:space="preserve">
+    <value>İşlemciye Özel Blok Uzunluğu</value>
+  </data>
+  <data name="FieldProcessorSpecificBlockType" xml:space="preserve">
+    <value>İşlemciye Özel Blok Türü</value>
+  </data>
+  <data name="FieldProcessorType" xml:space="preserve">
+    <value>İşlemci Türü</value>
+  </data>
+  <data name="FieldProcessorUpgrade" xml:space="preserve">
+    <value>İşlemci Yükseltmesi</value>
+  </data>
+  <data name="FieldProcessorVersion" xml:space="preserve">
+    <value>İşlemci Sürümü</value>
+  </data>
+  <data name="FieldProduct" xml:space="preserve">
+    <value>Ürün</value>
+  </data>
+  <data name="FieldProductName" xml:space="preserve">
+    <value>Ürün Adı</value>
+  </data>
+  <data name="FieldRCDManufacturerID" xml:space="preserve">
+    <value>RCD Üretici Kimliği</value>
+  </data>
+  <data name="FieldRCDRevisionNumber" xml:space="preserve">
+    <value>RCD Revizyon Numarası</value>
+  </data>
+  <data name="FieldReferenceDesignation" xml:space="preserve">
+    <value>Referans Adı</value>
+  </data>
+  <data name="FieldReferencedHandle" xml:space="preserve">
+    <value>Başvurulan Tutamaç</value>
+  </data>
+  <data name="FieldReleaseDate" xml:space="preserve">
+    <value>Çıkış Tarihi</value>
+  </data>
+  <data name="FieldReserved" xml:space="preserve">
+    <value>Ayrılmış</value>
+  </data>
+  <data name="FieldResetCount" xml:space="preserve">
+    <value>Sayımı Sıfırla</value>
+  </data>
+  <data name="FieldResetLimit" xml:space="preserve">
+    <value>Limiti Sıfırla</value>
+  </data>
+  <data name="FieldResolution" xml:space="preserve">
+    <value>Çözünürlük</value>
+  </data>
+  <data name="FieldRevisionLevel" xml:space="preserve">
+    <value>Revizyon Düzeyi</value>
+  </data>
+  <data name="FieldSBDSDeviceChemistry" xml:space="preserve">
+    <value>SBDS Cihaz Kimyası</value>
+  </data>
+  <data name="FieldSBDSManufactureDate" xml:space="preserve">
+    <value>SBDS Üretim Tarihi</value>
+  </data>
+  <data name="FieldSBDSSerialNumber" xml:space="preserve">
+    <value>SBDS Seri Numarası</value>
+  </data>
+  <data name="FieldSBDSVersionNumber" xml:space="preserve">
+    <value>SBDS Sürüm Numarası</value>
+  </data>
+  <data name="FieldSecurityStatus" xml:space="preserve">
+    <value>Güvenlik Durumu</value>
+  </data>
+  <data name="FieldSegmentGroupNumber" xml:space="preserve">
+    <value>Segment Grup Numarası</value>
+  </data>
+  <data name="FieldSerialNumber" xml:space="preserve">
+    <value>Seri Numarası</value>
+  </data>
+  <data name="FieldSize" xml:space="preserve">
+    <value>Boyut</value>
+  </data>
+  <data name="FieldSKUNumber" xml:space="preserve">
+    <value>SKU Numarası</value>
+  </data>
+  <data name="FieldSlotCharacteristics1" xml:space="preserve">
+    <value>Yuva Özellikleri 1</value>
+  </data>
+  <data name="FieldSlotCharacteristics2" xml:space="preserve">
+    <value>Yuva Özellikleri 2</value>
+  </data>
+  <data name="FieldSlotDataBusWidth" xml:space="preserve">
+    <value>Yuva Veri Yolu Genişliği</value>
+  </data>
+  <data name="FieldSlotDesignation" xml:space="preserve">
+    <value>Yuva Tanımı</value>
+  </data>
+  <data name="FieldSlotID" xml:space="preserve">
+    <value>Yuva Kimliği</value>
+  </data>
+  <data name="FieldSlotLength" xml:space="preserve">
+    <value>Yuva Uzunluğu</value>
+  </data>
+  <data name="FieldSlotType" xml:space="preserve">
+    <value>Yuva Tipi</value>
+  </data>
+  <data name="FieldSocketDesignation" xml:space="preserve">
+    <value>Soket Tanımı</value>
+  </data>
+  <data name="FieldSpecificationRevision" xml:space="preserve">
+    <value>Şartname Revizyonu</value>
+  </data>
+  <data name="FieldSpeed" xml:space="preserve">
+    <value>Hız</value>
+  </data>
+  <data name="FieldStartingAddress" xml:space="preserve">
+    <value>Başlangıç Adresi</value>
+  </data>
+  <data name="FieldState" xml:space="preserve">
+    <value>Eyalet</value>
+  </data>
+  <data name="FieldStatus" xml:space="preserve">
+    <value>Durum</value>
+  </data>
+  <data name="FieldStringCount" xml:space="preserve">
+    <value>Dize Sayısı</value>
+  </data>
+  <data name="FieldStringPropertyID" xml:space="preserve">
+    <value>Dize Özellik Kimliği</value>
+  </data>
+  <data name="FieldStringPropertyValue" xml:space="preserve">
+    <value>Dize Özellik Değeri</value>
+  </data>
+  <data name="FieldSupportedInterleave" xml:space="preserve">
+    <value>Desteklenen Aralıklı</value>
+  </data>
+  <data name="FieldSupportedMemoryTypes" xml:space="preserve">
+    <value>Desteklenen Bellek Türleri</value>
+  </data>
+  <data name="FieldSupportedSpeeds" xml:space="preserve">
+    <value>Desteklenen Hızlar</value>
+  </data>
+  <data name="FieldSupportedSRAMType" xml:space="preserve">
+    <value>Desteklenen SRAM Türü</value>
+  </data>
+  <data name="FieldSystemCacheType" xml:space="preserve">
+    <value>Sistem Önbellek Türü</value>
+  </data>
+  <data name="FieldTemperatureProbeHandle" xml:space="preserve">
+    <value>Sıcaklık Probu Kolu</value>
+  </data>
+  <data name="FieldThermalState" xml:space="preserve">
+    <value>Termal Durum</value>
+  </data>
+  <data name="FieldThreadCount" xml:space="preserve">
+    <value>Konu Sayısı</value>
+  </data>
+  <data name="FieldThreadCount2" xml:space="preserve">
+    <value>Konu Sayısı 2</value>
+  </data>
+  <data name="FieldThreadEnabled" xml:space="preserve">
+    <value>Konu Etkinleştirildi</value>
+  </data>
+  <data name="FieldThresholdHandle" xml:space="preserve">
+    <value>Eşik Tutacağı</value>
+  </data>
+  <data name="FieldTimeout" xml:space="preserve">
+    <value>Zaman aşımı</value>
+  </data>
+  <data name="FieldTimerInterval" xml:space="preserve">
+    <value>Zamanlayıcı Aralığı</value>
+  </data>
+  <data name="FieldTolerance" xml:space="preserve">
+    <value>Hoşgörü</value>
+  </data>
+  <data name="FieldTotalWidth" xml:space="preserve">
+    <value>Toplam Genişlik</value>
+  </data>
+  <data name="FieldType" xml:space="preserve">
+    <value>Tür</value>
+  </data>
+  <data name="FieldTypeDetail" xml:space="preserve">
+    <value>Tip Detayı</value>
+  </data>
+  <data name="FieldUpperCriticalThreshold" xml:space="preserve">
+    <value>Üst Kritik Eşik</value>
+  </data>
+  <data name="FieldUpperNoncriticalThreshold" xml:space="preserve">
+    <value>Üst Kritik Olmayan Eşik</value>
+  </data>
+  <data name="FieldUpperNonrecoverableThreshold" xml:space="preserve">
+    <value>Kurtarılamaz Üst Eşik</value>
+  </data>
+  <data name="FieldUse" xml:space="preserve">
+    <value>Kullanım</value>
+  </data>
+  <data name="FieldUUID" xml:space="preserve">
+    <value>UUID</value>
+  </data>
+  <data name="FieldVendor" xml:space="preserve">
+    <value>Satıcı</value>
+  </data>
+  <data name="FieldVendorID" xml:space="preserve">
+    <value>Satıcı Kimliği</value>
+  </data>
+  <data name="FieldVendorSyndrome" xml:space="preserve">
+    <value>Satıcı Sendromu</value>
+  </data>
+  <data name="FieldVersion" xml:space="preserve">
+    <value>Sürüm</value>
+  </data>
+  <data name="FieldVersionFormat" xml:space="preserve">
+    <value>Sürüm Formatı</value>
+  </data>
+  <data name="FieldVolatileSize" xml:space="preserve">
+    <value>Uçucu Boyut</value>
+  </data>
+  <data name="FieldVoltage" xml:space="preserve">
+    <value>Gerilim</value>
+  </data>
+  <data name="FieldWakeupType" xml:space="preserve">
+    <value>Uyandırma Türü</value>
+  </data>
+  <data name="FieldStringIndex" xml:space="preserve">
+    <value>Dize[{0}]</value>
+  </data>
+  <data name="FieldFormattedDataOffset" xml:space="preserve">
+    <value>BiçimlendirilmişVeri[{0}]</value>
+  </data>
+  <data name="FieldDeviceTypeAndStatusIndex" xml:space="preserve">
+    <value>Cihaz[{0}].TypeAndStatus</value>
+  </data>
+  <data name="FieldDeviceDescriptionIndex" xml:space="preserve">
+    <value>Cihaz[{0}].Açıklama</value>
+  </data>
+  <data name="StructureTypePlatformFirmwareInformation" xml:space="preserve">
+    <value>Platform Firmware Bilgileri</value>
+  </data>
+  <data name="StructureTypeSystemInformation" xml:space="preserve">
+    <value>Sistem Bilgileri</value>
+  </data>
+  <data name="StructureTypeBaseboardOrModuleInformation" xml:space="preserve">
+    <value>Süpürgelik veya Modül Bilgileri</value>
+  </data>
+  <data name="StructureTypeSystemEnclosureOrChassis" xml:space="preserve">
+    <value>Sistem Muhafazası veya Şasi</value>
+  </data>
+  <data name="StructureTypeProcessorInformation" xml:space="preserve">
+    <value>İşlemci Bilgileri</value>
+  </data>
+  <data name="StructureTypeMemoryControllerInformation" xml:space="preserve">
+    <value>Bellek Denetleyicisi Bilgileri</value>
+  </data>
+  <data name="StructureTypeMemoryModuleInformation" xml:space="preserve">
+    <value>Bellek Modülü Bilgileri</value>
+  </data>
+  <data name="StructureTypeCacheInformation" xml:space="preserve">
+    <value>Önbellek Bilgileri</value>
+  </data>
+  <data name="StructureTypePortConnectorInformation" xml:space="preserve">
+    <value>Bağlantı Noktası Konektörü Bilgileri</value>
+  </data>
+  <data name="StructureTypeSystemSlots" xml:space="preserve">
+    <value>Sistem Yuvaları</value>
+  </data>
+  <data name="StructureTypeOnboardDevicesInformation" xml:space="preserve">
+    <value>Yerleşik Cihaz Bilgileri</value>
+  </data>
+  <data name="StructureTypeOEMStrings" xml:space="preserve">
+    <value>OEM Dizeleri</value>
+  </data>
+  <data name="StructureTypeSystemConfigurationOptions" xml:space="preserve">
+    <value>Sistem Yapılandırma Seçenekleri</value>
+  </data>
+  <data name="StructureTypeFirmwareLanguageInformation" xml:space="preserve">
+    <value>Firmware Dil Bilgisi</value>
+  </data>
+  <data name="StructureTypeGroupAssociations" xml:space="preserve">
+    <value>Grup Dernekleri</value>
+  </data>
+  <data name="StructureTypeSystemEventLog" xml:space="preserve">
+    <value>Sistem Olay Günlüğü</value>
+  </data>
+  <data name="StructureTypePhysicalMemoryArray" xml:space="preserve">
+    <value>Fiziksel Bellek Dizisi</value>
+  </data>
+  <data name="StructureTypeMemoryDevice" xml:space="preserve">
+    <value>Bellek Cihazı</value>
+  </data>
+  <data name="StructureTypeMemoryErrorInformation32Bit" xml:space="preserve">
+    <value>32-Bit Bellek Hatası Bilgisi</value>
+  </data>
+  <data name="StructureTypeMemoryArrayMappedAddress" xml:space="preserve">
+    <value>Bellek Dizisi Eşlenmiş Adres</value>
+  </data>
+  <data name="StructureTypeMemoryDeviceMappedAddress" xml:space="preserve">
+    <value>Bellek Aygıtının Eşlenmiş Adresi</value>
+  </data>
+  <data name="StructureTypeBuiltInPointingDevice" xml:space="preserve">
+    <value>Yerleşik İşaretleme Aygıtı</value>
+  </data>
+  <data name="StructureTypePortableBattery" xml:space="preserve">
+    <value>Taşınabilir Pil</value>
+  </data>
+  <data name="StructureTypeSystemReset" xml:space="preserve">
+    <value>Sistem Sıfırlama</value>
+  </data>
+  <data name="StructureTypeHardwareSecurity" xml:space="preserve">
+    <value>Donanım Güvenliği</value>
+  </data>
+  <data name="StructureTypeSystemPowerControls" xml:space="preserve">
+    <value>Sistem Güç Kontrolleri</value>
+  </data>
+  <data name="StructureTypeVoltageProbe" xml:space="preserve">
+    <value>Gerilim Probu</value>
+  </data>
+  <data name="StructureTypeCoolingDevice" xml:space="preserve">
+    <value>Soğutma Cihazı</value>
+  </data>
+  <data name="StructureTypeTemperatureProbe" xml:space="preserve">
+    <value>Sıcaklık Probu</value>
+  </data>
+  <data name="StructureTypeElectricalCurrentProbe" xml:space="preserve">
+    <value>Elektrik Akımı Probu</value>
+  </data>
+  <data name="StructureTypeOutOfBandRemoteAccess" xml:space="preserve">
+    <value>Bant Dışı Uzaktan Erişim</value>
+  </data>
+  <data name="StructureTypeBootIntegrityServicesEntryPoint" xml:space="preserve">
+    <value>Önyükleme Bütünlüğü Hizmetleri Giriş Noktası</value>
+  </data>
+  <data name="StructureTypeSystemBootInformation" xml:space="preserve">
+    <value>Sistem Önyükleme Bilgileri</value>
+  </data>
+  <data name="StructureTypeMemoryErrorInformation64Bit" xml:space="preserve">
+    <value>64-Bit Bellek Hatası Bilgisi</value>
+  </data>
+  <data name="StructureTypeManagementDevice" xml:space="preserve">
+    <value>Yönetim Cihazı</value>
+  </data>
+  <data name="StructureTypeManagementDeviceComponent" xml:space="preserve">
+    <value>Yönetim Cihazı Bileşeni</value>
+  </data>
+  <data name="StructureTypeManagementDeviceThresholdData" xml:space="preserve">
+    <value>Yönetim Cihazı Eşik Verileri</value>
+  </data>
+  <data name="StructureTypeMemoryChannel" xml:space="preserve">
+    <value>Bellek Kanalı</value>
+  </data>
+  <data name="StructureTypeIPMIDeviceInformation" xml:space="preserve">
+    <value>IPMI Cihaz Bilgileri</value>
+  </data>
+  <data name="StructureTypeSystemPowerSupply" xml:space="preserve">
+    <value>Sistem Güç Kaynağı</value>
+  </data>
+  <data name="StructureTypeAdditionalInformation" xml:space="preserve">
+    <value>Ek Bilgiler</value>
+  </data>
+  <data name="StructureTypeOnboardDevicesExtendedInformation" xml:space="preserve">
+    <value>Genişletilmiş Yerleşik Cihaz Bilgileri</value>
+  </data>
+  <data name="StructureTypeManagementControllerHostInterface" xml:space="preserve">
+    <value>Yönetim Denetleyicisi Ana Bilgisayar Arayüzü</value>
+  </data>
+  <data name="StructureTypeTPMDevice" xml:space="preserve">
+    <value>TPM Cihazı</value>
+  </data>
+  <data name="StructureTypeProcessorAdditionalInformation" xml:space="preserve">
+    <value>Ek İşlemci Bilgileri</value>
+  </data>
+  <data name="StructureTypeFirmwareInventoryInformation" xml:space="preserve">
+    <value>Firmware Envanter Bilgileri</value>
+  </data>
+  <data name="StructureTypeStringProperty" xml:space="preserve">
+    <value>Dize Özelliği</value>
+  </data>
+  <data name="StructureTypeInactive" xml:space="preserve">
+    <value>Etkin değil</value>
+  </data>
+  <data name="StructureTypeEndOfTable" xml:space="preserve">
+    <value>Tablonun Sonu</value>
+  </data>
+  <data name="StructureTypeOEMSpecificStart" xml:space="preserve">
+    <value>OEM'e Özel Başlangıç</value>
+  </data>
+  <data name="StructureTypeOEMSpecificEnd" xml:space="preserve">
+    <value>OEM'e Özel Uç</value>
+  </data>
+</root>

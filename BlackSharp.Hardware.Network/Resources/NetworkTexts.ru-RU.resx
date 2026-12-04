@@ -1,0 +1,258 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CategoryAdapter" xml:space="preserve">
+    <value>Адаптер</value>
+  </data>
+  <data name="CategoryAddressing" xml:space="preserve">
+    <value>Адресация</value>
+  </data>
+  <data name="CategoryConnection" xml:space="preserve">
+    <value>Подключение</value>
+  </data>
+  <data name="CategoryWireless" xml:space="preserve">
+    <value>Беспроводная связь</value>
+  </data>
+  <data name="AddressSingular" xml:space="preserve">
+    <value>адрес</value>
+  </data>
+  <data name="AddressPlural" xml:space="preserve">
+    <value>адреса</value>
+  </data>
+  <data name="BusAddress" xml:space="preserve">
+    <value>Адрес автобуса</value>
+  </data>
+  <data name="CurrentReceiveLinkSpeed" xml:space="preserve">
+    <value>Текущая скорость канала приема</value>
+  </data>
+  <data name="CurrentTransmitLinkSpeed" xml:space="preserve">
+    <value>Текущая скорость канала передачи</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>Описание</value>
+  </data>
+  <data name="DescriptorSingular" xml:space="preserve">
+    <value>дескриптор</value>
+  </data>
+  <data name="DescriptorPlural" xml:space="preserve">
+    <value>дескрипторы</value>
+  </data>
+  <data name="DeviceID" xml:space="preserve">
+    <value>Идентификатор устройства</value>
+  </data>
+  <data name="DHCPEnabled" xml:space="preserve">
+    <value>DHCP включен</value>
+  </data>
+  <data name="DHCPServerAddresses" xml:space="preserve">
+    <value>Адреса DHCP-серверов</value>
+  </data>
+  <data name="DNSAddresses" xml:space="preserve">
+    <value>DNS-адреса</value>
+  </data>
+  <data name="DNSEnabled" xml:space="preserve">
+    <value>DNS включен</value>
+  </data>
+  <data name="DNSSuffix" xml:space="preserve">
+    <value>DNS-суффикс</value>
+  </data>
+  <data name="Driver" xml:space="preserve">
+    <value>Водитель</value>
+  </data>
+  <data name="DriverDate" xml:space="preserve">
+    <value>Дата водителя</value>
+  </data>
+  <data name="DriverVersion" xml:space="preserve">
+    <value>Версия драйвера</value>
+  </data>
+  <data name="DynamicDNSEnabled" xml:space="preserve">
+    <value>Динамический DNS включен</value>
+  </data>
+  <data name="GatewayAddresses" xml:space="preserve">
+    <value>Адреса шлюзов</value>
+  </data>
+  <data name="HiddenOrFilterInterface" xml:space="preserve">
+    <value>Скрытый или фильтрованный интерфейс</value>
+  </data>
+  <data name="InterfaceID" xml:space="preserve">
+    <value>Идентификатор интерфейса</value>
+  </data>
+  <data name="InterfaceType" xml:space="preserve">
+    <value>Тип интерфейса</value>
+  </data>
+  <data name="IPAddresses" xml:space="preserve">
+    <value>IP-адреса</value>
+  </data>
+  <data name="IPv4Supported" xml:space="preserve">
+    <value>IPv4 поддерживается</value>
+  </data>
+  <data name="IPv6Supported" xml:space="preserve">
+    <value>IPv6 поддерживается</value>
+  </data>
+  <data name="MACAddresses" xml:space="preserve">
+    <value>MAC-адреса</value>
+  </data>
+  <data name="MaximumLinkSpeed" xml:space="preserve">
+    <value>Максимальная скорость соединения</value>
+  </data>
+  <data name="MTU" xml:space="preserve">
+    <value>МТУ</value>
+  </data>
+  <data name="MulticastSupported" xml:space="preserve">
+    <value>Поддержка многоадресной рассылки</value>
+  </data>
+  <data name="NetworkNameSSID" xml:space="preserve">
+    <value>Имя сети (SSID)</value>
+  </data>
+  <data name="OperationalStatus" xml:space="preserve">
+    <value>Рабочий статус</value>
+  </data>
+  <data name="PnPDeviceID" xml:space="preserve">
+    <value>Идентификатор PnP-устройства</value>
+  </data>
+  <data name="ReceiveBufferSize" xml:space="preserve">
+    <value>Получить размер буфера</value>
+  </data>
+  <data name="ReceiveOnly" xml:space="preserve">
+    <value>Только получать</value>
+  </data>
+  <data name="SignalQuality" xml:space="preserve">
+    <value>Качество сигнала</value>
+  </data>
+  <data name="SubsystemDeviceID" xml:space="preserve">
+    <value>Идентификатор устройства подсистемы</value>
+  </data>
+  <data name="SubsystemVendorID" xml:space="preserve">
+    <value>Идентификатор поставщика подсистемы</value>
+  </data>
+  <data name="TransmitBufferSize" xml:space="preserve">
+    <value>Размер буфера передачи</value>
+  </data>
+  <data name="Unavailable" xml:space="preserve">
+    <value>Недоступно</value>
+  </data>
+  <data name="ValueSingular" xml:space="preserve">
+    <value>ценность</value>
+  </data>
+  <data name="ValuePlural" xml:space="preserve">
+    <value>ценности</value>
+  </data>
+  <data name="VendorID" xml:space="preserve">
+    <value>Идентификатор поставщика</value>
+  </data>
+  <data name="VirtualInterface" xml:space="preserve">
+    <value>Виртуальный интерфейс</value>
+  </data>
+  <data name="InterfaceTypeAsymmetricDSL" xml:space="preserve">
+    <value>Асимметричный DSL</value>
+  </data>
+  <data name="InterfaceTypeATM" xml:space="preserve">
+    <value>банкомат</value>
+  </data>
+  <data name="InterfaceTypeBasicISDN" xml:space="preserve">
+    <value>Базовый ISDN</value>
+  </data>
+  <data name="InterfaceTypeEthernet" xml:space="preserve">
+    <value>Ethernet</value>
+  </data>
+  <data name="InterfaceTypeEthernet3Megabit" xml:space="preserve">
+    <value>3 Мбит Ethernet</value>
+  </data>
+  <data name="InterfaceTypeFastEthernetFX" xml:space="preserve">
+    <value>Быстрый Ethernet FX</value>
+  </data>
+  <data name="InterfaceTypeFastEthernetT" xml:space="preserve">
+    <value>Быстрый Ethernet Т</value>
+  </data>
+  <data name="InterfaceTypeFDDI" xml:space="preserve">
+    <value>ФДДИ</value>
+  </data>
+  <data name="InterfaceTypeGenericModem" xml:space="preserve">
+    <value>Универсальный модем</value>
+  </data>
+  <data name="InterfaceTypeGigabitEthernet" xml:space="preserve">
+    <value>Гигабитный Ethernet</value>
+  </data>
+  <data name="InterfaceTypeHighPerformanceSerialBus" xml:space="preserve">
+    <value>Высокопроизводительный последовательный автобус</value>
+  </data>
+  <data name="InterfaceTypeIPOverATM" xml:space="preserve">
+    <value>IP через банкомат</value>
+  </data>
+  <data name="InterfaceTypeISDN" xml:space="preserve">
+    <value>ISDN</value>
+  </data>
+  <data name="InterfaceTypeLoopback" xml:space="preserve">
+    <value>петлевая проверка</value>
+  </data>
+  <data name="InterfaceTypeMultiRateSymmetricDSL" xml:space="preserve">
+    <value>Многоскоростной симметричный DSL</value>
+  </data>
+  <data name="InterfaceTypePPP" xml:space="preserve">
+    <value>ГЧП</value>
+  </data>
+  <data name="InterfaceTypePrimaryISDN" xml:space="preserve">
+    <value>Первичный ISDN</value>
+  </data>
+  <data name="InterfaceTypeRateAdaptDSL" xml:space="preserve">
+    <value>Адаптивная скорость DSL</value>
+  </data>
+  <data name="InterfaceTypeSLIP" xml:space="preserve">
+    <value>СЛИП</value>
+  </data>
+  <data name="InterfaceTypeSymmetricDSL" xml:space="preserve">
+    <value>Симметричный DSL</value>
+  </data>
+  <data name="InterfaceTypeTokenRing" xml:space="preserve">
+    <value>Токен-ринг</value>
+  </data>
+  <data name="InterfaceTypeTunnel" xml:space="preserve">
+    <value>Туннель</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Неизвестно</value>
+  </data>
+  <data name="InterfaceTypeVeryHighSpeedDSL" xml:space="preserve">
+    <value>Очень высокоскоростная DSL</value>
+  </data>
+  <data name="InterfaceTypeWireless80211" xml:space="preserve">
+    <value>Беспроводная связь 802.11</value>
+  </data>
+  <data name="InterfaceTypeWMAN" xml:space="preserve">
+    <value>WMAN</value>
+  </data>
+  <data name="InterfaceTypeWWANPP" xml:space="preserve">
+    <value>WWANPP</value>
+  </data>
+  <data name="InterfaceTypeWWANPP2" xml:space="preserve">
+    <value>WWANPP2</value>
+  </data>
+  <data name="OperationalStatusDormant" xml:space="preserve">
+    <value>Спящий</value>
+  </data>
+  <data name="OperationalStatusDown" xml:space="preserve">
+    <value>Вниз</value>
+  </data>
+  <data name="OperationalStatusLowerLayerDown" xml:space="preserve">
+    <value>Нижний слой вниз</value>
+  </data>
+  <data name="OperationalStatusNotPresent" xml:space="preserve">
+    <value>Нет</value>
+  </data>
+  <data name="OperationalStatusTesting" xml:space="preserve">
+    <value>Тестирование</value>
+  </data>
+  <data name="OperationalStatusUp" xml:space="preserve">
+    <value>Вверх</value>
+  </data>
+</root>

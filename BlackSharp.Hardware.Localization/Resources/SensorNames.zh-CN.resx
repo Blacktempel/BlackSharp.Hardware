@@ -1,0 +1,1422 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActiveProfile" xml:space="preserve">
+    <value>活动档案</value>
+  </data>
+  <data name="AirVolume" xml:space="preserve">
+    <value>风量</value>
+  </data>
+  <data name="AlarmBuffer1" xml:space="preserve">
+    <value>报警缓冲器1</value>
+  </data>
+  <data name="AlarmBuffer2" xml:space="preserve">
+    <value>报警缓冲器2</value>
+  </data>
+  <data name="AlarmLevel" xml:space="preserve">
+    <value>警报级别</value>
+  </data>
+  <data name="AlarmState1" xml:space="preserve">
+    <value>报警状态1</value>
+  </data>
+  <data name="AlarmState2" xml:space="preserve">
+    <value>报警状态2</value>
+  </data>
+  <data name="AlarmTimer" xml:space="preserve">
+    <value>闹钟定时器</value>
+  </data>
+  <data name="AmbientTemperature" xml:space="preserve">
+    <value>环境温度</value>
+  </data>
+  <data name="AtxPowerTotal" xml:space="preserve">
+    <value>ATX 总电源</value>
+  </data>
+  <data name="AverageActiveCores" xml:space="preserve">
+    <value>平均活跃核心数</value>
+  </data>
+  <data name="AverageEffectiveClock" xml:space="preserve">
+    <value>平均有效时钟</value>
+  </data>
+  <data name="AverageInputVoltage" xml:space="preserve">
+    <value>平均输入电压</value>
+  </data>
+  <data name="AveragePinVoltage" xml:space="preserve">
+    <value>平均引脚电压</value>
+  </data>
+  <data name="BalanceCurrentLimit" xml:space="preserve">
+    <value>平衡电流限制</value>
+  </data>
+  <data name="BalancePowerLimit" xml:space="preserve">
+    <value>平衡功率限制</value>
+  </data>
+  <data name="BatteryTemperature" xml:space="preserve">
+    <value>电池温度</value>
+  </data>
+  <data name="BusClock" xml:space="preserve">
+    <value>巴士时钟</value>
+  </data>
+  <data name="Channel" xml:space="preserve">
+    <value>频道</value>
+  </data>
+  <data name="ChargeCurrent" xml:space="preserve">
+    <value>充电电流</value>
+  </data>
+  <data name="ChargeDischargeCurrent" xml:space="preserve">
+    <value>充放电电流</value>
+  </data>
+  <data name="ChargeDischargeRate" xml:space="preserve">
+    <value>充放电率</value>
+  </data>
+  <data name="ChargeLevel" xml:space="preserve">
+    <value>充电水平</value>
+  </data>
+  <data name="ChargeLevelEstimated" xml:space="preserve">
+    <value>电量（估计）</value>
+  </data>
+  <data name="ChargeRate" xml:space="preserve">
+    <value>收费率</value>
+  </data>
+  <data name="DischargeCurrent" xml:space="preserve">
+    <value>放电电流</value>
+  </data>
+  <data name="DischargeRate" xml:space="preserve">
+    <value>放电率</value>
+  </data>
+  <data name="ChipTemperature" xml:space="preserve">
+    <value>芯片温度</value>
+  </data>
+  <data name="Clock" xml:space="preserve">
+    <value>时钟</value>
+  </data>
+  <data name="Conductivity" xml:space="preserve">
+    <value>电导率</value>
+  </data>
+  <data name="ConfigurationVersion" xml:space="preserve">
+    <value>配置版本</value>
+  </data>
+  <data name="ConnectorInputTemperature" xml:space="preserve">
+    <value>连接器输入温度</value>
+  </data>
+  <data name="ConnectorOutputTemperature" xml:space="preserve">
+    <value>连接器输出温度</value>
+  </data>
+  <data name="ControlMode" xml:space="preserve">
+    <value>控制方式</value>
+  </data>
+  <data name="Core" xml:space="preserve">
+    <value>核心</value>
+  </data>
+  <data name="CoreC3ResidencyNumber" xml:space="preserve">
+    <value>核心 {0} C3 驻场实习</value>
+  </data>
+  <data name="CoreC6ResidencyNumber" xml:space="preserve">
+    <value>核心 {0} C6 驻场实习</value>
+  </data>
+  <data name="CoreC7ResidencyNumber" xml:space="preserve">
+    <value>核心 {0} C7 驻场实习</value>
+  </data>
+  <data name="CoreClockNumber" xml:space="preserve">
+    <value>核心 {0} 时钟</value>
+  </data>
+  <data name="CoreCriticalTemperatureNumber" xml:space="preserve">
+    <value>核心{0}临界温度</value>
+  </data>
+  <data name="CoreDistanceToTjMaxNumber" xml:space="preserve">
+    <value>核心 {0} 到 TjMAX 的距离</value>
+  </data>
+  <data name="CoreEffectiveClockNumber" xml:space="preserve">
+    <value>核心 {0} 有效时钟</value>
+  </data>
+  <data name="CoreEnergyNumber" xml:space="preserve">
+    <value>核心{0}能源</value>
+  </data>
+  <data name="CoreMax" xml:space="preserve">
+    <value>核心最大</value>
+  </data>
+  <data name="CoreNumber" xml:space="preserve">
+    <value>核心{0}</value>
+  </data>
+  <data name="CorePowerLimitExceededNumber" xml:space="preserve">
+    <value>超出核心 {0} 功率限制</value>
+  </data>
+  <data name="CorePowerNumber" xml:space="preserve">
+    <value>核心 {0} 电源</value>
+  </data>
+  <data name="CoreRatioNumber" xml:space="preserve">
+    <value>核心{0}比率</value>
+  </data>
+  <data name="CoreThermalThrottlingNumber" xml:space="preserve">
+    <value>核心 {0} 热节流</value>
+  </data>
+  <data name="CoreUsageNumber" xml:space="preserve">
+    <value>核心{0}用法</value>
+  </data>
+  <data name="CoreVoltageNumber" xml:space="preserve">
+    <value>核心 {0} 电压</value>
+  </data>
+  <data name="Counter" xml:space="preserve">
+    <value>柜台</value>
+  </data>
+  <data name="CpuCcd" xml:space="preserve">
+    <value>中央处理器CCD</value>
+  </data>
+  <data name="CpuCcdTdieNumber" xml:space="preserve">
+    <value>CPU CCD{0}（Tdie）</value>
+  </data>
+  <data name="CpuCoresEnergy" xml:space="preserve">
+    <value>CPU 核心能量</value>
+  </data>
+  <data name="CpuCoresPower" xml:space="preserve">
+    <value>CPU核心功率</value>
+  </data>
+  <data name="CpuDpcUsage" xml:space="preserve">
+    <value>CPU DPC 使用率</value>
+  </data>
+  <data name="CpuGraphicsEnergy" xml:space="preserve">
+    <value>CPU 图形能量</value>
+  </data>
+  <data name="CpuInterruptUsage" xml:space="preserve">
+    <value>CPU 中断使用情况</value>
+  </data>
+  <data name="CpuKernelUsage" xml:space="preserve">
+    <value>CPU内核使用情况</value>
+  </data>
+  <data name="CpuPackage" xml:space="preserve">
+    <value>CPU封装</value>
+  </data>
+  <data name="CpuPackageDistanceToTemperatureTarget" xml:space="preserve">
+    <value>CPU 封装与温度目标的距离</value>
+  </data>
+  <data name="CpuPackageEnergy" xml:space="preserve">
+    <value>CPU封装能量</value>
+  </data>
+  <data name="CpuPackagePower" xml:space="preserve">
+    <value>CPU封装功率</value>
+  </data>
+  <data name="CpuPackagePowerLimit1" xml:space="preserve">
+    <value>CPU封装功率限制1</value>
+  </data>
+  <data name="CpuPackagePowerLimit2" xml:space="preserve">
+    <value>CPU封装功率限制2</value>
+  </data>
+  <data name="CpuPower" xml:space="preserve">
+    <value>中央处理器功率</value>
+  </data>
+  <data name="CpuTctl" xml:space="preserve">
+    <value>中央处理器（Tctl）</value>
+  </data>
+  <data name="CpuTctlTdie" xml:space="preserve">
+    <value>CPU（Tctl/Tdie）</value>
+  </data>
+  <data name="CpuTdie" xml:space="preserve">
+    <value>CPU（芯片）</value>
+  </data>
+  <data name="CpuUserUsage" xml:space="preserve">
+    <value>CPU用户使用率</value>
+  </data>
+  <data name="CriticalTemperature" xml:space="preserve">
+    <value>临界温度</value>
+  </data>
+  <data name="Current" xml:space="preserve">
+    <value>当前</value>
+  </data>
+  <data name="CurrentDeviation" xml:space="preserve">
+    <value>电流偏差</value>
+  </data>
+  <data name="DataDownloaded" xml:space="preserve">
+    <value>数据已下载</value>
+  </data>
+  <data name="DataUploaded" xml:space="preserve">
+    <value>数据上传</value>
+  </data>
+  <data name="DedicatedMemoryUsed" xml:space="preserve">
+    <value>使用的专用内存</value>
+  </data>
+  <data name="DegradationLevel" xml:space="preserve">
+    <value>退化水平</value>
+  </data>
+  <data name="DesignedCapacity" xml:space="preserve">
+    <value>设计容量</value>
+  </data>
+  <data name="Dimm" xml:space="preserve">
+    <value>内存模块</value>
+  </data>
+  <data name="DimmNumber" xml:space="preserve">
+    <value>内存#{0}</value>
+  </data>
+  <data name="DownloadSpeed" xml:space="preserve">
+    <value>下载速度</value>
+  </data>
+  <data name="DownloadUtilization" xml:space="preserve">
+    <value>下载利用率</value>
+  </data>
+  <data name="Efficiency" xml:space="preserve">
+    <value>效率</value>
+  </data>
+  <data name="Energy" xml:space="preserve">
+    <value>能源</value>
+  </data>
+  <data name="EpsPowerTotal" xml:space="preserve">
+    <value>EPS 总功率</value>
+  </data>
+  <data name="EstimatedInputPower" xml:space="preserve">
+    <value>预计输入功率</value>
+  </data>
+  <data name="Ext1" xml:space="preserve">
+    <value>外部1</value>
+  </data>
+  <data name="Ext2" xml:space="preserve">
+    <value>外部2</value>
+  </data>
+  <data name="ExternalTemperature" xml:space="preserve">
+    <value>外部温度</value>
+  </data>
+  <data name="ExternalTemperatureAlarm" xml:space="preserve">
+    <value>外部温度报警</value>
+  </data>
+  <data name="Fan" xml:space="preserve">
+    <value>风扇</value>
+  </data>
+  <data name="FanDuty" xml:space="preserve">
+    <value>粉丝职责</value>
+  </data>
+  <data name="Fans" xml:space="preserve">
+    <value>粉丝</value>
+  </data>
+  <data name="FlowAlarm" xml:space="preserve">
+    <value>流量报警</value>
+  </data>
+  <data name="FreeSpace" xml:space="preserve">
+    <value>自由空间</value>
+  </data>
+  <data name="FullyChargedCapacity" xml:space="preserve">
+    <value>充满电容量</value>
+  </data>
+  <data name="GearMode" xml:space="preserve">
+    <value>齿轮模式</value>
+  </data>
+  <data name="Gpu12VHPWRConnectorTotalPower" xml:space="preserve">
+    <value>GPU 12VHPWR 连接器总功率</value>
+  </data>
+  <data name="Gpu12VHPWRPinCurrentNumber" xml:space="preserve">
+    <value>GPU 12VHPWR 引脚 {0} 当前</value>
+  </data>
+  <data name="Gpu12VHPWRPinPowerNumber" xml:space="preserve">
+    <value>GPU 12VHPWR 引脚 {0} 电源</value>
+  </data>
+  <data name="Gpu12VHPWRPinVoltageNumber" xml:space="preserve">
+    <value>GPU 12VHPWR 引脚 {0} 电压</value>
+  </data>
+  <data name="Gpu3DLoad" xml:space="preserve">
+    <value>GPU 3D 负载</value>
+  </data>
+  <data name="GpuBoard" xml:space="preserve">
+    <value>GPU板</value>
+  </data>
+  <data name="GpuBoardInputCurrent" xml:space="preserve">
+    <value>GPU 板卡输入电流</value>
+  </data>
+  <data name="GpuBoardPowerNumber" xml:space="preserve">
+    <value>GPU 板卡功率 {0}</value>
+  </data>
+  <data name="GpuComputeLoad" xml:space="preserve">
+    <value>GPU 计算负载</value>
+  </data>
+  <data name="GpuCoolerCoolant" xml:space="preserve">
+    <value>GPU 冷却器冷却液</value>
+  </data>
+  <data name="GpuCopyLoad" xml:space="preserve">
+    <value>GPU 复制加载</value>
+  </data>
+  <data name="GpuCore" xml:space="preserve">
+    <value>GPU核心</value>
+  </data>
+  <data name="GpuCoreLoad" xml:space="preserve">
+    <value>GPU核心负载</value>
+  </data>
+  <data name="GpuCoreVID" xml:space="preserve">
+    <value>GPU 核心 VID</value>
+  </data>
+  <data name="GpuDispIOTemperature" xml:space="preserve">
+    <value>GPU TS0 (DispIO)</value>
+  </data>
+  <data name="GpuFan" xml:space="preserve">
+    <value>显卡风扇</value>
+  </data>
+  <data name="GpuFanDuty" xml:space="preserve">
+    <value>GPU 风扇负载</value>
+  </data>
+  <data name="GpuFanDutyNumber" xml:space="preserve">
+    <value>GPU 风扇 {0} 职责</value>
+  </data>
+  <data name="GpuFanNumber" xml:space="preserve">
+    <value>GPU 风扇 {0}</value>
+  </data>
+  <data name="GpuGTUsage" xml:space="preserve">
+    <value>GPU GT 使用率</value>
+  </data>
+  <data name="GpuHotSpot" xml:space="preserve">
+    <value>GPU热点</value>
+  </data>
+  <data name="GpuHotSpotSensorNumber" xml:space="preserve">
+    <value>GPU 热点传感器 {0}</value>
+  </data>
+  <data name="GpuLiquid" xml:space="preserve">
+    <value>GPU液体</value>
+  </data>
+  <data name="GpuMediaEngineLoad" xml:space="preserve">
+    <value>GPU 媒体引擎</value>
+  </data>
+  <data name="GpuMemory" xml:space="preserve">
+    <value>显存</value>
+  </data>
+  <data name="GpuMemoryJunction" xml:space="preserve">
+    <value>GPU 显存结温</value>
+  </data>
+  <data name="GpuMemoryBandwidth" xml:space="preserve">
+    <value>GPU显存带宽</value>
+  </data>
+  <data name="GpuMemoryLoad" xml:space="preserve">
+    <value>GPU 内存负载</value>
+  </data>
+  <data name="GpuMemoryRead" xml:space="preserve">
+    <value>GPU内存读取</value>
+  </data>
+  <data name="GpuMemoryWrite" xml:space="preserve">
+    <value>GPU内存写入</value>
+  </data>
+  <data name="GpuMemoryChipBackTemperature" xml:space="preserve">
+    <value>显存 {0} 温度（背面）</value>
+  </data>
+  <data name="GpuMemoryChipTemperature" xml:space="preserve">
+    <value>显存 {0} 温度</value>
+  </data>
+  <data name="GpuMemoryTemperatureNumber" xml:space="preserve">
+    <value>显存温度 {0}</value>
+  </data>
+  <data name="GpuMeasuredCoreClock" xml:space="preserve">
+    <value>GPU 时钟（实测）</value>
+  </data>
+  <data name="GpuMeasuredCrossbarClock" xml:space="preserve">
+    <value>GPU Crossbar 时钟（实测）</value>
+  </data>
+  <data name="GpuMeasuredMemoryClock" xml:space="preserve">
+    <value>显存时钟（实测）</value>
+  </data>
+  <data name="GpuMsvddCurrent" xml:space="preserve">
+    <value>GPU MSVDD 电流</value>
+  </data>
+  <data name="GpuNvvddCurrent" xml:space="preserve">
+    <value>GPU NVVDD 电流</value>
+  </data>
+  <data name="GpuPackage" xml:space="preserve">
+    <value>GPU封装</value>
+  </data>
+  <data name="GpuPlx" xml:space="preserve">
+    <value>图形处理器PLX</value>
+  </data>
+  <data name="GpuPowerLimit" xml:space="preserve">
+    <value>GPU 功率上限 (当前生效)</value>
+  </data>
+  <data name="GpuPowerLimitDefault" xml:space="preserve">
+    <value>GPU 功率上限 (默认)</value>
+  </data>
+  <data name="GpuPowerLimitMaximum" xml:space="preserve">
+    <value>GPU 功率上限 (最大可设值)</value>
+  </data>
+  <data name="GpuPowerPolicyNumber" xml:space="preserve">
+    <value>GPU 功率策略 {0}</value>
+  </data>
+  <data name="GpuPowerRailBoard" xml:space="preserve">
+    <value>板卡 {0}</value>
+  </data>
+  <data name="GpuPowerRailChannel" xml:space="preserve">
+    <value>{0}（通道 {1}）</value>
+  </data>
+  <data name="GpuPowerRailConnector" xml:space="preserve">
+    <value>{0} 针连接器 #{1}</value>
+  </data>
+  <data name="GpuPowerRailCore" xml:space="preserve">
+    <value>核心（{0}）</value>
+  </data>
+  <data name="GpuPowerRailEstimated" xml:space="preserve">
+    <value>{0}（估算）</value>
+  </data>
+  <data name="GpuPowerRailHighVoltage" xml:space="preserve">
+    <value>高压 {0}</value>
+  </data>
+  <data name="GpuPowerRailInput" xml:space="preserve">
+    <value>GPU {0} 输入{1}</value>
+  </data>
+  <data name="GpuPowerRailMemory" xml:space="preserve">
+    <value>显存（{0}）</value>
+  </data>
+  <data name="GpuPowerRailMiscellaneous" xml:space="preserve">
+    <value>其他 {0}</value>
+  </data>
+  <data name="GpuPowerRailOutput" xml:space="preserve">
+    <value>GPU {0} 输出{1}</value>
+  </data>
+  <data name="GpuPowerRailQuantity" xml:space="preserve">
+    <value>GPU {0} {1}</value>
+  </data>
+  <data name="GpuPowerRailSum" xml:space="preserve">
+    <value>{0}（合计）</value>
+  </data>
+  <data name="GpuPowerRailTotal" xml:space="preserve">
+    <value>总计</value>
+  </data>
+  <data name="GpuPowerRailUnknown" xml:space="preserve">
+    <value>GPU 电源轨 {0} 通道 {1} {2}</value>
+  </data>
+  <data name="GpuPowerTotal" xml:space="preserve">
+    <value>GPU 总功率</value>
+  </data>
+  <data name="GpuPsu" xml:space="preserve">
+    <value>显卡电源</value>
+  </data>
+  <data name="GpuPsuFanFault" xml:space="preserve">
+    <value>GPU PSU 风扇故障</value>
+  </data>
+  <data name="GpuPsuVoltageStatus" xml:space="preserve">
+    <value>GPU PSU 电压状态</value>
+  </data>
+  <data name="GpuRepairStatus" xml:space="preserve">
+    <value>GPU修复状态</value>
+  </data>
+  <data name="GpuResetReasons" xml:space="preserve">
+    <value>GPU重置原因</value>
+  </data>
+  <data name="GpuShader" xml:space="preserve">
+    <value>GPU着色器</value>
+  </data>
+  <data name="GpuSoc" xml:space="preserve">
+    <value>图形处理器芯片</value>
+  </data>
+  <data name="GpuSocVrm" xml:space="preserve">
+    <value>GPU SoC VRM</value>
+  </data>
+  <data name="GpuThermalDiode" xml:space="preserve">
+    <value>GPU 热敏二极管</value>
+  </data>
+  <data name="GpuThermalLimit" xml:space="preserve">
+    <value>GPU 温度限制</value>
+  </data>
+  <data name="GpuVideo" xml:space="preserve">
+    <value>GPU视频</value>
+  </data>
+  <data name="GpuVramVrm" xml:space="preserve">
+    <value>GPU 显存 VRM</value>
+  </data>
+  <data name="GpuVrm" xml:space="preserve">
+    <value>GPU VRM</value>
+  </data>
+  <data name="GridNoise" xml:space="preserve">
+    <value>电网噪声</value>
+  </data>
+  <data name="GtCoresPower" xml:space="preserve">
+    <value>GT 核心功率</value>
+  </data>
+  <data name="HotspotTemperature" xml:space="preserve">
+    <value>热点温度</value>
+  </data>
+  <data name="InfinityFabricClock" xml:space="preserve">
+    <value>无限结构时钟 (FCLK)</value>
+  </data>
+  <data name="IaCoresPower" xml:space="preserve">
+    <value>IA 核心功率</value>
+  </data>
+  <data name="InletTemperature" xml:space="preserve">
+    <value>入口温度</value>
+  </data>
+  <data name="InputCurrent" xml:space="preserve">
+    <value>输入电流</value>
+  </data>
+  <data name="InputPower" xml:space="preserve">
+    <value>输入功率</value>
+  </data>
+  <data name="InputVoltage" xml:space="preserve">
+    <value>输入电压</value>
+  </data>
+  <data name="InternalSupplyVoltage" xml:space="preserve">
+    <value>内部电源电压</value>
+  </data>
+  <data name="L3Cache" xml:space="preserve">
+    <value>三级缓存</value>
+  </data>
+  <data name="L3CachePowerNumber" xml:space="preserve">
+    <value>L3 缓存 {0} 功率</value>
+  </data>
+  <data name="LeakageIndicator" xml:space="preserve">
+    <value>泄漏指示器</value>
+  </data>
+  <data name="Liquid" xml:space="preserve">
+    <value>液体</value>
+  </data>
+  <data name="LiquidTemperature" xml:space="preserve">
+    <value>液体温度</value>
+  </data>
+  <data name="Load" xml:space="preserve">
+    <value>负载</value>
+  </data>
+  <data name="MaximumHotspotTemperature" xml:space="preserve">
+    <value>最高热点温度</value>
+  </data>
+  <data name="MaximumLinkSpeed" xml:space="preserve">
+    <value>最大链接速度</value>
+  </data>
+  <data name="MaximumTotalCurrent" xml:space="preserve">
+    <value>最大总电流</value>
+  </data>
+  <data name="MaximumTotalPower" xml:space="preserve">
+    <value>最大总功率</value>
+  </data>
+  <data name="MemoryClock" xml:space="preserve">
+    <value>当前系统内存时钟 (MCLK)</value>
+  </data>
+  <data name="MemoryController" xml:space="preserve">
+    <value>内存控制器</value>
+  </data>
+  <data name="MemoryControllerClock" xml:space="preserve">
+    <value>内存控制器时钟 (UCLK)</value>
+  </data>
+  <data name="MemoryControllerRatio" xml:space="preserve">
+    <value>UCLK比率</value>
+  </data>
+  <data name="MemoryControllerReferenceClock" xml:space="preserve">
+    <value>内存控制器参考时钟</value>
+  </data>
+  <data name="MemoryEffectiveClock" xml:space="preserve">
+    <value>当前系统内存有效时钟</value>
+  </data>
+  <data name="MemoryEnergy" xml:space="preserve">
+    <value>记忆能量</value>
+  </data>
+  <data name="MemoryRatio" xml:space="preserve">
+    <value>MCLK比率</value>
+  </data>
+  <data name="MemoryReferenceClock" xml:space="preserve">
+    <value>当前系统内存参考时钟</value>
+  </data>
+  <data name="NetworkUtilization" xml:space="preserve">
+    <value>网络利用率</value>
+  </data>
+  <data name="NominalClock" xml:space="preserve">
+    <value>标称时钟</value>
+  </data>
+  <data name="OutputPower" xml:space="preserve">
+    <value>输出功率</value>
+  </data>
+  <data name="OutputQueueLength" xml:space="preserve">
+    <value>输出队列长度</value>
+  </data>
+  <data name="PackageRingCriticalTemperature" xml:space="preserve">
+    <value>封装/环临界温度</value>
+  </data>
+  <data name="PackageRingPowerLimitExceeded" xml:space="preserve">
+    <value>超出封装/环功率限制</value>
+  </data>
+  <data name="PackageRingThermalThrottling" xml:space="preserve">
+    <value>封装/环热节流</value>
+  </data>
+  <data name="PacketsReceived" xml:space="preserve">
+    <value>收到的数据包</value>
+  </data>
+  <data name="PacketsSent" xml:space="preserve">
+    <value>发送的数据包</value>
+  </data>
+  <data name="Pcb1Temperature" xml:space="preserve">
+    <value>PCB 1 温度</value>
+  </data>
+  <data name="Pcb2Temperature" xml:space="preserve">
+    <value>PCB 2 温度</value>
+  </data>
+  <data name="PcbHotspotTemperature" xml:space="preserve">
+    <value>PCB 热点温度</value>
+  </data>
+  <data name="PcieConnectorPowerTotal" xml:space="preserve">
+    <value>PCIe 连接器总功率</value>
+  </data>
+  <data name="PcieLinkBandwidth" xml:space="preserve">
+    <value>PCIe 链路带宽</value>
+  </data>
+  <data name="PcieLinkStatus" xml:space="preserve">
+    <value>PCIe 链路状态</value>
+  </data>
+  <data name="PcieLinkWidth" xml:space="preserve">
+    <value>PCIe 链路宽度</value>
+  </data>
+  <data name="PcieRx" xml:space="preserve">
+    <value>PCIe 接收</value>
+  </data>
+  <data name="PcieSlotPowerTotal" xml:space="preserve">
+    <value>PCIe 插槽总功率</value>
+  </data>
+  <data name="PcieTx" xml:space="preserve">
+    <value>PCIe TX</value>
+  </data>
+  <data name="PhysicalFree" xml:space="preserve">
+    <value>物理内存空闲</value>
+  </data>
+  <data name="PhysicalLoad" xml:space="preserve">
+    <value>物理内存负载</value>
+  </data>
+  <data name="PhysicalTotal" xml:space="preserve">
+    <value>物理内存总计</value>
+  </data>
+  <data name="PhysicalUsed" xml:space="preserve">
+    <value>使用的物理内存</value>
+  </data>
+  <data name="Pin" xml:space="preserve">
+    <value>销</value>
+  </data>
+  <data name="PlatformEnergy" xml:space="preserve">
+    <value>平台能源</value>
+  </data>
+  <data name="PositiveVoltage12" xml:space="preserve">
+    <value>+12V</value>
+  </data>
+  <data name="PositiveVoltage3Point3" xml:space="preserve">
+    <value>+3.3V</value>
+  </data>
+  <data name="PositiveVoltage5" xml:space="preserve">
+    <value>+5V</value>
+  </data>
+  <data name="Power" xml:space="preserve">
+    <value>电源</value>
+  </data>
+  <data name="PowerCapability" xml:space="preserve">
+    <value>电源能力</value>
+  </data>
+  <data name="PowerLimitExceeded" xml:space="preserve">
+    <value>超出功率限制</value>
+  </data>
+  <data name="Pressure" xml:space="preserve">
+    <value>压力</value>
+  </data>
+  <data name="PressureLeakRate1" xml:space="preserve">
+    <value>压力泄漏率1</value>
+  </data>
+  <data name="PressureLeakRate2" xml:space="preserve">
+    <value>压力泄漏率2</value>
+  </data>
+  <data name="Pump" xml:space="preserve">
+    <value>泵</value>
+  </data>
+  <data name="PumpFrequency" xml:space="preserve">
+    <value>泵频率</value>
+  </data>
+  <data name="PumpMaxFrequency" xml:space="preserve">
+    <value>泵最大频率</value>
+  </data>
+  <data name="PumpPressure" xml:space="preserve">
+    <value>泵压力</value>
+  </data>
+  <data name="ReceiveDiscards" xml:space="preserve">
+    <value>接收丢弃物</value>
+  </data>
+  <data name="ReceiveErrors" xml:space="preserve">
+    <value>接收错误</value>
+  </data>
+  <data name="ReceiveLinkSpeed" xml:space="preserve">
+    <value>接收链路速度</value>
+  </data>
+  <data name="RemainingCapacity" xml:space="preserve">
+    <value>剩余容量</value>
+  </data>
+  <data name="RemainingLife" xml:space="preserve">
+    <value>剩余寿命</value>
+  </data>
+  <data name="RemainingTimeEstimated" xml:space="preserve">
+    <value>剩余时间（预计）</value>
+  </data>
+  <data name="Runtime" xml:space="preserve">
+    <value>运行时</value>
+  </data>
+  <data name="SensorMode" xml:space="preserve">
+    <value>传感器模式</value>
+  </data>
+  <data name="SettingsChanged" xml:space="preserve">
+    <value>设置已更改</value>
+  </data>
+  <data name="SharedMemoryUsed" xml:space="preserve">
+    <value>使用的共享内存</value>
+  </data>
+  <data name="SupplyVoltage" xml:space="preserve">
+    <value>电源电压</value>
+  </data>
+  <data name="StorageDevice" xml:space="preserve">
+    <value>存储设备</value>
+  </data>
+  <data name="SystemPowerTotal" xml:space="preserve">
+    <value>系统总功率</value>
+  </data>
+  <data name="Temperature" xml:space="preserve">
+    <value>温度</value>
+  </data>
+  <data name="TemperatureIn" xml:space="preserve">
+    <value>温度输入</value>
+  </data>
+  <data name="TemperatureOut" xml:space="preserve">
+    <value>温度输出</value>
+  </data>
+  <data name="TemperatureSensor1" xml:space="preserve">
+    <value>温度传感器1</value>
+  </data>
+  <data name="TemperatureSensor2" xml:space="preserve">
+    <value>温度传感器2</value>
+  </data>
+  <data name="ThermalThrottling" xml:space="preserve">
+    <value>热节流</value>
+  </data>
+  <data name="ThreadDpcUsageNumber" xml:space="preserve">
+    <value>线程 {0} DPC 使用情况</value>
+  </data>
+  <data name="ThreadInterruptUsageNumber" xml:space="preserve">
+    <value>线程 {0} 中断使用</value>
+  </data>
+  <data name="ThreadKernelUsageNumber" xml:space="preserve">
+    <value>线程 {0} 内核使用情况</value>
+  </data>
+  <data name="ThreadUsageNumber" xml:space="preserve">
+    <value>线程 {0} 用法</value>
+  </data>
+  <data name="ThreadUserUsageNumber" xml:space="preserve">
+    <value>主题 {0} 用户使用情况</value>
+  </data>
+  <data name="TotalCpuUsage" xml:space="preserve">
+    <value>CPU 总使用率</value>
+  </data>
+  <data name="TotalCurrent" xml:space="preserve">
+    <value>总电流</value>
+  </data>
+  <data name="TotalDramPower" xml:space="preserve">
+    <value>DRAM 总功率</value>
+  </data>
+  <data name="TotalHostReads" xml:space="preserve">
+    <value>主机读取总数</value>
+  </data>
+  <data name="TotalHostWrites" xml:space="preserve">
+    <value>主机写入总数</value>
+  </data>
+  <data name="TotalPower" xml:space="preserve">
+    <value>总功率</value>
+  </data>
+  <data name="TotalPowerLoss" xml:space="preserve">
+    <value>总功率损耗</value>
+  </data>
+  <data name="TotalSystemPower" xml:space="preserve">
+    <value>系统总功率</value>
+  </data>
+  <data name="TotalVolume" xml:space="preserve">
+    <value>总体积</value>
+  </data>
+  <data name="TransmitDiscards" xml:space="preserve">
+    <value>传输丢弃</value>
+  </data>
+  <data name="TransmitErrors" xml:space="preserve">
+    <value>传输错误</value>
+  </data>
+  <data name="TransmitLinkSpeed" xml:space="preserve">
+    <value>传输链路速度</value>
+  </data>
+  <data name="UncoreClock" xml:space="preserve">
+    <value>非核心时钟</value>
+  </data>
+  <data name="UnknownProtocolPackets" xml:space="preserve">
+    <value>未知协议数据包</value>
+  </data>
+  <data name="UploadSpeed" xml:space="preserve">
+    <value>上传速度</value>
+  </data>
+  <data name="UploadUtilization" xml:space="preserve">
+    <value>上传利用率</value>
+  </data>
+  <data name="VideoDecodeLoad" xml:space="preserve">
+    <value>视频解码加载</value>
+  </data>
+  <data name="VideoEncodeLoad" xml:space="preserve">
+    <value>视频编码负载</value>
+  </data>
+  <data name="VirtualFree" xml:space="preserve">
+    <value>虚拟内存免费</value>
+  </data>
+  <data name="VirtualLoad" xml:space="preserve">
+    <value>虚拟内存负载</value>
+  </data>
+  <data name="VirtualTotal" xml:space="preserve">
+    <value>虚拟内存总计</value>
+  </data>
+  <data name="VirtualUsed" xml:space="preserve">
+    <value>使用的虚拟内存</value>
+  </data>
+  <data name="Voltage" xml:space="preserve">
+    <value>电压</value>
+  </data>
+  <data name="Voltage12Current" xml:space="preserve">
+    <value>12V电流</value>
+  </data>
+  <data name="Voltage12Power" xml:space="preserve">
+    <value>12V电源</value>
+  </data>
+  <data name="Voltage3Point3Current" xml:space="preserve">
+    <value>3.3V电流</value>
+  </data>
+  <data name="Voltage3Point3Power" xml:space="preserve">
+    <value>3.3V电源</value>
+  </data>
+  <data name="Voltage5Current" xml:space="preserve">
+    <value>5V电流</value>
+  </data>
+  <data name="Voltage5Power" xml:space="preserve">
+    <value>5V电源</value>
+  </data>
+  <data name="VolumeChange" xml:space="preserve">
+    <value>体积变化</value>
+  </data>
+  <data name="WaterFlow" xml:space="preserve">
+    <value>水流量</value>
+  </data>
+  <data name="WaterQuality" xml:space="preserve">
+    <value>水质</value>
+  </data>
+  <data name="WaterQualityAlarm" xml:space="preserve">
+    <value>水质报警器</value>
+  </data>
+  <data name="WaterTemperatureAlarm" xml:space="preserve">
+    <value>水温报警</value>
+  </data>
+  <data name="WaterVolume" xml:space="preserve">
+    <value>水量</value>
+  </data>
+  <data name="WiFiSignalQuality" xml:space="preserve">
+    <value>Wi-Fi 信号质量</value>
+  </data>
+  <data name="Auxiliary" xml:space="preserve">
+    <value>辅助</value>
+  </data>
+  <data name="AuxiliaryController" xml:space="preserve">
+    <value>辅助控制器</value>
+  </data>
+  <data name="AuxiliaryFan" xml:space="preserve">
+    <value>辅助风扇</value>
+  </data>
+  <data name="ChassisFan" xml:space="preserve">
+    <value>机箱风扇</value>
+  </data>
+  <data name="Cpu" xml:space="preserve">
+    <value>中央处理器</value>
+  </data>
+  <data name="CpuFan" xml:space="preserve">
+    <value>CPU风扇</value>
+  </data>
+  <data name="CpuPeci" xml:space="preserve">
+    <value>中央处理器PECI</value>
+  </data>
+  <data name="Motherboard" xml:space="preserve">
+    <value>主板</value>
+  </data>
+  <data name="Pch" xml:space="preserve">
+    <value>聚氯乙烯</value>
+  </data>
+  <data name="PcieX16" xml:space="preserve">
+    <value>PCIe x16</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>系统</value>
+  </data>
+  <data name="SystemMemory" xml:space="preserve">
+    <value>系统内存</value>
+  </data>
+  <data name="SystemFan" xml:space="preserve">
+    <value>系统风扇</value>
+  </data>
+  <data name="Temp" xml:space="preserve">
+    <value>温度</value>
+  </data>
+  <data name="Vrm" xml:space="preserve">
+    <value>VRM</value>
+  </data>
+  <data name="CpuPackageNumber" xml:space="preserve">
+    <value>CPU 封装 {0}</value>
+  </data>
+  <data name="GridFanNumber" xml:space="preserve">
+    <value>网格风扇 #{0}</value>
+  </data>
+  <data name="GridFanControlNumber" xml:space="preserve">
+    <value>网格风扇 #{0} 控制</value>
+  </data>
+  <data name="Cta861AmdVendorSpecificDataBlock" xml:space="preserve">
+    <value>CTA-861 AMD 供应商特定数据块</value>
+  </data>
+  <data name="DdcCiMonitorConfigurationApi" xml:space="preserve">
+    <value>DDC/CI 监视器配置 API</value>
+  </data>
+  <data name="DisplayIDDisplayDeviceDataBlock" xml:space="preserve">
+    <value>DisplayID 显示设备数据块</value>
+  </data>
+  <data name="DisplayIDDisplayParametersDataBlock" xml:space="preserve">
+    <value>DisplayID 显示参数数据块</value>
+  </data>
+  <data name="EdidDisplayModel" xml:space="preserve">
+    <value>EDID显示型号</value>
+  </data>
+  <data name="ChannelCurrentNumber" xml:space="preserve">
+    <value>通道 {0} 当前</value>
+  </data>
+  <data name="ChannelVoltageNumber" xml:space="preserve">
+    <value>通道 {0} 电压</value>
+  </data>
+  <data name="ChannelInputVoltageNumber" xml:space="preserve">
+    <value>通道 {0} 输入电压</value>
+  </data>
+  <data name="ChannelMosfetResistanceNumber" xml:space="preserve">
+    <value>通道 {0} MOSFET 电阻</value>
+  </data>
+  <data name="ChannelOutputVoltageNumber" xml:space="preserve">
+    <value>通道 {0} 输出电压</value>
+  </data>
+  <data name="ChannelPowerLossNumber" xml:space="preserve">
+    <value>通道 {0} 断电</value>
+  </data>
+  <data name="ChannelPowerNumber" xml:space="preserve">
+    <value>通道 {0} 功率</value>
+  </data>
+  <data name="CombinedName" xml:space="preserve">
+    <value>{0} {1}</value>
+  </data>
+  <data name="LimitFormat" xml:space="preserve">
+    <value>{0}限值</value>
+  </data>
+  <data name="ControlName" xml:space="preserve">
+    <value>{0} 控制</value>
+  </data>
+  <data name="ControllerChannelName" xml:space="preserve">
+    <value>控制器 {0} {1}</value>
+  </data>
+  <data name="Coolant" xml:space="preserve">
+    <value>冷却液</value>
+  </data>
+  <data name="CoolantTemperature" xml:space="preserve">
+    <value>冷却液温度</value>
+  </data>
+  <data name="CounterNumber" xml:space="preserve">
+    <value>计数器 {0}</value>
+  </data>
+  <data name="CpuCoolerCoolant" xml:space="preserve">
+    <value>CPU散热器冷却剂</value>
+  </data>
+  <data name="DissipatedPower" xml:space="preserve">
+    <value>耗散功率</value>
+  </data>
+  <data name="External" xml:space="preserve">
+    <value>外部</value>
+  </data>
+  <data name="ExternalFan" xml:space="preserve">
+    <value>外部风扇</value>
+  </data>
+  <data name="ExternalFanControl" xml:space="preserve">
+    <value>外部风扇控制</value>
+  </data>
+  <data name="ExternalFanVrm" xml:space="preserve">
+    <value>外部风扇 VRM</value>
+  </data>
+  <data name="ExternalSensor" xml:space="preserve">
+    <value>外部传感器</value>
+  </data>
+  <data name="FanControl" xml:space="preserve">
+    <value>风扇控制</value>
+  </data>
+  <data name="FanControlNumber" xml:space="preserve">
+    <value>风扇 #{0} 控制</value>
+  </data>
+  <data name="FanNumber" xml:space="preserve">
+    <value>粉丝#{0}</value>
+  </data>
+  <data name="FanPower" xml:space="preserve">
+    <value>风扇功率</value>
+  </data>
+  <data name="FansControl" xml:space="preserve">
+    <value>风扇控制</value>
+  </data>
+  <data name="FaultsLogName" xml:space="preserve">
+    <value>故障（日志）- {0}</value>
+  </data>
+  <data name="FaultsStatusName" xml:space="preserve">
+    <value>故障（状态）- {0}</value>
+  </data>
+  <data name="FillLevel" xml:space="preserve">
+    <value>填充水平</value>
+  </data>
+  <data name="Flow" xml:space="preserve">
+    <value>流量</value>
+  </data>
+  <data name="Input" xml:space="preserve">
+    <value>输入</value>
+  </data>
+  <data name="InternalWater" xml:space="preserve">
+    <value>内部水</value>
+  </data>
+  <data name="PinCurrentNumber" xml:space="preserve">
+    <value>引脚 {0} 当前</value>
+  </data>
+  <data name="PinPowerNumber" xml:space="preserve">
+    <value>引脚 {0} 电源</value>
+  </data>
+  <data name="PinVoltageNumber" xml:space="preserve">
+    <value>引脚 {0} 电压</value>
+  </data>
+  <data name="PositiveVoltage12Voltage" xml:space="preserve">
+    <value>+12V电压</value>
+  </data>
+  <data name="PositiveVoltage5Voltage" xml:space="preserve">
+    <value>+5V电压</value>
+  </data>
+  <data name="PumpControl" xml:space="preserve">
+    <value>泵控制</value>
+  </data>
+  <data name="PumpPower" xml:space="preserve">
+    <value>泵功率</value>
+  </data>
+  <data name="PumpVoltage" xml:space="preserve">
+    <value>泵电压</value>
+  </data>
+  <data name="RailCurrent" xml:space="preserve">
+    <value>{0} 当前</value>
+  </data>
+  <data name="RailPower" xml:space="preserve">
+    <value>{0} 电源</value>
+  </data>
+  <data name="RailVoltage" xml:space="preserve">
+    <value>{0} 电压</value>
+  </data>
+  <data name="TemperatureNumber" xml:space="preserve">
+    <value>温度 #{0}</value>
+  </data>
+  <data name="Vcc" xml:space="preserve">
+    <value>电压控制电路</value>
+  </data>
+  <data name="VccUsb" xml:space="preserve">
+    <value>VCC USB</value>
+  </data>
+  <data name="VirtualFlow" xml:space="preserve">
+    <value>虚拟流</value>
+  </data>
+  <data name="WaterTemperature" xml:space="preserve">
+    <value>水温</value>
+  </data>
+  <data name="FanVoltage" xml:space="preserve">
+    <value>风扇电压</value>
+  </data>
+  <data name="CpuPump" xml:space="preserve">
+    <value>CPU泵</value>
+  </data>
+  <data name="FanSpaceNumber" xml:space="preserve">
+    <value>风扇{0}</value>
+  </data>
+  <data name="FaultsLog" xml:space="preserve">
+    <value>故障（日志）</value>
+  </data>
+  <data name="FaultsStatus" xml:space="preserve">
+    <value>故障（状态）</value>
+  </data>
+  <data name="GpuPump" xml:space="preserve">
+    <value>GPU泵</value>
+  </data>
+  <data name="PumpFan" xml:space="preserve">
+    <value>水泵风机</value>
+  </data>
+  <data name="PumpNumber" xml:space="preserve">
+    <value>泵{0}</value>
+  </data>
+  <data name="RadiatorFan" xml:space="preserve">
+    <value>散热器风扇</value>
+  </data>
+  <data name="TemperatureLimitExceededSensor" xml:space="preserve">
+    <value>超出温度限制（传感器）</value>
+  </data>
+  <data name="TemperatureSensor" xml:space="preserve">
+    <value>温度传感器</value>
+  </data>
+  <data name="TemperatureLimitExceeded" xml:space="preserve">
+    <value>超过温度限制</value>
+  </data>
+  <data name="FanNominalSpeedFormat" xml:space="preserve">
+    <value>标称转速：{0}</value>
+  </data>
+  <data name="FanSpeedToleranceRawFormat" xml:space="preserve">
+    <value>转速容差（原始值）：{0}</value>
+  </data>
+  <data name="FanNotConnected" xml:space="preserve">
+    <value>风扇未连接</value>
+  </data>
+  <data name="PumpNotConnected" xml:space="preserve">
+    <value>泵未连接</value>
+  </data>
+  <data name="Fan1NotConnected" xml:space="preserve">
+    <value>风扇 1 未连接</value>
+  </data>
+  <data name="Fan2NotConnected" xml:space="preserve">
+    <value>风扇2未连接</value>
+  </data>
+  <data name="Fan3NotConnected" xml:space="preserve">
+    <value>风扇3未连接</value>
+  </data>
+  <data name="Fan4NotConnected" xml:space="preserve">
+    <value>风扇4未连接</value>
+  </data>
+  <data name="Pump1NotConnected" xml:space="preserve">
+    <value>泵 1 未连接</value>
+  </data>
+  <data name="Pump2NotConnected" xml:space="preserve">
+    <value>泵 2 未连接</value>
+  </data>
+  <data name="Fan1Stalled" xml:space="preserve">
+    <value>风扇 1 停止运转</value>
+  </data>
+  <data name="Fan2Stalled" xml:space="preserve">
+    <value>风扇 2 停止运转</value>
+  </data>
+  <data name="Fan3Stalled" xml:space="preserve">
+    <value>风扇3停转</value>
+  </data>
+  <data name="Fan4Stalled" xml:space="preserve">
+    <value>风扇 4 停止运转</value>
+  </data>
+  <data name="Pump1Stalled" xml:space="preserve">
+    <value>泵 1 停止运行</value>
+  </data>
+  <data name="Pump2Stalled" xml:space="preserve">
+    <value>泵 2 停止运行</value>
+  </data>
+  <data name="Display" xml:space="preserve">
+    <value>显示</value>
+  </data>
+  <data name="NetworkInterface" xml:space="preserve">
+    <value>网络接口</value>
+  </data>
+  <data name="SensorNumber" xml:space="preserve">
+    <value>传感器 {0}</value>
+  </data>
+  <data name="TemperatureLimitExceededChip" xml:space="preserve">
+    <value>超出温度限制（芯片）</value>
+  </data>
+  <data name="OvercurrentLimitExceededTotal" xml:space="preserve">
+    <value>超出过流限制（总计）</value>
+  </data>
+  <data name="OvercurrentLimitExceededWire" xml:space="preserve">
+    <value>超出过流限制（导线）</value>
+  </data>
+  <data name="CurrentImbalance" xml:space="preserve">
+    <value>电流不平衡</value>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>其他</value>
+  </data>
+  <data name="Ambient" xml:space="preserve">
+    <value>环境</value>
+  </data>
+  <data name="CpuInternal" xml:space="preserve">
+    <value>CPU 内部</value>
+  </data>
+  <data name="Chipset" xml:space="preserve">
+    <value>芯片组</value>
+  </data>
+  <data name="Charger" xml:space="preserve">
+    <value>充电器</value>
+  </data>
+  <data name="Backlight" xml:space="preserve">
+    <value>背光</value>
+  </data>
+  <data name="Memory" xml:space="preserve">
+    <value>内存</value>
+  </data>
+  <data name="TopFan" xml:space="preserve">
+    <value>顶部风扇</value>
+  </data>
+  <data name="FrontFan" xml:space="preserve">
+    <value>前置风扇</value>
+  </data>
+  <data name="DockingFormat" xml:space="preserve">
+    <value>{0}（扩展坞）</value>
+  </data>
+  <data name="DiscreteGpuFan" xml:space="preserve">
+    <value>dGPU 风扇</value>
+  </data>
+  <data name="LiquidCoolerPump" xml:space="preserve">
+    <value>液冷泵</value>
+  </data>
+  <data name="ThermalSolutionFan" xml:space="preserve">
+    <value>散热解决方案风扇</value>
+  </data>
+  <data name="InternalAmbient" xml:space="preserve">
+    <value>内部环境</value>
+  </data>
+  <data name="CpuVrm" xml:space="preserve">
+    <value>CPU VRM</value>
+  </data>
+  <data name="DiscreteGpuVrm" xml:space="preserve">
+    <value>dGPU VRM</value>
+  </data>
+  <data name="MotherboardAmbientM2" xml:space="preserve">
+    <value>主板环境 (M.2)</value>
+  </data>
+  <data name="MotherboardAmbientM2SlotFormat" xml:space="preserve">
+    <value>主板环境（M.2 插槽 {0}）</value>
+  </data>
+  <data name="MotherboardAmbientMemory" xml:space="preserve">
+    <value>主板环境（内存）</value>
+  </data>
+  <data name="MotherboardAmbientFanAirVent" xml:space="preserve">
+    <value>主板环境（风扇出风口）</value>
+  </data>
+  <data name="BaseboardAmbient" xml:space="preserve">
+    <value>基板环境</value>
+  </data>
+  <data name="CpuCoreVoltage" xml:space="preserve">
+    <value>CPU 核心电压</value>
+  </data>
+  <data name="CpuFanNumber" xml:space="preserve">
+    <value>CPU 风扇 {0}</value>
+  </data>
+  <data name="CpuIo" xml:space="preserve">
+    <value>CPU I/O</value>
+  </data>
+  <data name="CpuVccin" xml:space="preserve">
+    <value>CPU VCCIN</value>
+  </data>
+  <data name="DirectCurrentInput" xml:space="preserve">
+    <value>直流输入</value>
+  </data>
+  <data name="GpuSystemAgent" xml:space="preserve">
+    <value>GPU 系统代理</value>
+  </data>
+  <data name="GpuSystemAgentController" xml:space="preserve">
+    <value>GPU 系统代理控制器</value>
+  </data>
+  <data name="IntegratedGpu" xml:space="preserve">
+    <value>iGPU</value>
+  </data>
+  <data name="PositiveVoltage3Point3Standby" xml:space="preserve">
+    <value>+3.3V VSB</value>
+  </data>
+  <data name="PositiveVoltage5Standby" xml:space="preserve">
+    <value>+5V VSB</value>
+  </data>
+  <data name="SystemFanNumber" xml:space="preserve">
+    <value>系统风扇 {0}</value>
+  </data>
+  <data name="WaterLeak" xml:space="preserve">
+    <value>漏水</value>
+  </data>
+  <data name="TemperatureSensorResolution" xml:space="preserve">
+    <value>温度传感器分辨率</value>
+  </data>
+  <data name="ThermalSensorCriticalHighLimit" xml:space="preserve">
+    <value>温度传感器临界上限</value>
+  </data>
+  <data name="ThermalSensorCriticalLimit" xml:space="preserve">
+    <value>温度传感器临界限值</value>
+  </data>
+  <data name="ThermalSensorCriticalLowLimit" xml:space="preserve">
+    <value>温度传感器临界下限</value>
+  </data>
+  <data name="ThermalSensorHighLimit" xml:space="preserve">
+    <value>温度传感器上限</value>
+  </data>
+  <data name="ThermalSensorLowLimit" xml:space="preserve">
+    <value>温度传感器下限</value>
+  </data>
+  <data name="LastLevelCacheMisses" xml:space="preserve">
+    <value>末级缓存未命中</value>
+  </data>
+  <data name="OnBattery" xml:space="preserve">
+    <value>电池供电</value>
+  </data>
+  <data name="OutputVoltage" xml:space="preserve">
+    <value>输出电压</value>
+  </data>
+  <data name="CpuCurrent" xml:space="preserve">
+    <value>CPU 电流</value>
+  </data>
+  <data name="ChipsetFan" xml:space="preserve">
+    <value>芯片组风扇</value>
+  </data>
+  <data name="CpuOptionalFan" xml:space="preserve">
+    <value>CPU 辅助风扇</value>
+  </data>
+  <data name="VrmHeatSinkFan" xml:space="preserve">
+    <value>VRM 散热器风扇</value>
+  </data>
+  <data name="WaterBlockInlet" xml:space="preserve">
+    <value>水冷头进水口</value>
+  </data>
+  <data name="WaterInlet" xml:space="preserve">
+    <value>进水口</value>
+  </data>
+  <data name="WaterOutlet" xml:space="preserve">
+    <value>出水口</value>
+  </data>
+  <data name="WaterPump" xml:space="preserve">
+    <value>水泵</value>
+  </data>
+  <data name="CpuLiquidCoolingPumpNumber" xml:space="preserve">
+    <value>CPU {0} 液冷泵</value>
+  </data>
+  <data name="CpuTemperatureNumber" xml:space="preserve">
+    <value>CPU {0} 温度</value>
+  </data>
+  <data name="FrontChassisFanNumber" xml:space="preserve">
+    <value>机箱前部风扇 {0}</value>
+  </data>
+  <data name="MemoryFanNumber" xml:space="preserve">
+    <value>内存风扇 {0}</value>
+  </data>
+  <data name="RearChassisFanNumber" xml:space="preserve">
+    <value>机箱后部风扇 {0}</value>
+  </data>
+  <data name="SystemAmbientTemperature" xml:space="preserve">
+    <value>系统环境温度</value>
+  </data>
+  <data name="SessionRuntime" xml:space="preserve">
+    <value>开机以来的运行时间</value>
+  </data>
+  <data name="FanActualDuty" xml:space="preserve">
+    <value>风扇实际占空比</value>
+  </data>
+  <data name="FanCalculatedDuty" xml:space="preserve">
+    <value>风扇计算占空比</value>
+  </data>
+  <data name="FanRequestedDuty" xml:space="preserve">
+    <value>风扇请求占空比</value>
+  </data>
+  <data name="ZeroFanMode" xml:space="preserve">
+    <value>风扇停转模式</value>
+  </data>
+  <data name="FanModeCode" xml:space="preserve">
+    <value>风扇模式代码</value>
+  </data>
+  <data name="SafeguardConnectorStatusCode" xml:space="preserve">
+    <value>接口 {0} 的 GPU Safeguard+ 状态代码</value>
+  </data>
+  <data name="OvercurrentFaultName" xml:space="preserve">
+    <value>过流故障（{0}）</value>
+  </data>
+  <data name="FanFailure" xml:space="preserve">
+    <value>风扇故障</value>
+  </data>
+  <data name="ConnectorPinOvercurrent" xml:space="preserve">
+    <value>+12V-2x6 接口 {0} 的引脚 {1} 过流</value>
+  </data>
+</root>

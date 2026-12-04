@@ -1,0 +1,172 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="CategoryColorGamut" xml:space="preserve">
+    <value>ขอบเขตสี</value>
+  </data>
+  <data name="CategoryDisplay" xml:space="preserve">
+    <value>จอแสดงผล</value>
+  </data>
+  <data name="CategoryDisplayModes" xml:space="preserve">
+    <value>โหมดการแสดงผล</value>
+  </data>
+  <data name="CategoryEDID" xml:space="preserve">
+    <value>แก้ไข</value>
+  </data>
+  <data name="AdvertisedDisplayModes" xml:space="preserve">
+    <value>โหมดการแสดงผลโฆษณา</value>
+  </data>
+  <data name="BluePrimary" xml:space="preserve">
+    <value>ประถมศึกษาสีน้ำเงิน</value>
+  </data>
+  <data name="ColorBitDepth" xml:space="preserve">
+    <value>ความลึกบิตสี</value>
+  </data>
+  <data name="ConnectionType" xml:space="preserve">
+    <value>ประเภทการเชื่อมต่อ</value>
+  </data>
+  <data name="Connector" xml:space="preserve">
+    <value>ตัวเชื่อมต่อ</value>
+  </data>
+  <data name="Coverage" xml:space="preserve">
+    <value>ความคุ้มครอง</value>
+  </data>
+  <data name="CurrentDisplayMode" xml:space="preserve">
+    <value>โหมดการแสดงผลปัจจุบัน</value>
+  </data>
+  <data name="CurrentHorizontalFrequency" xml:space="preserve">
+    <value>ความถี่แนวนอนปัจจุบัน</value>
+  </data>
+  <data name="CurrentVerticalFrequency" xml:space="preserve">
+    <value>ความถี่แนวตั้งปัจจุบัน</value>
+  </data>
+  <data name="DevicePath" xml:space="preserve">
+    <value>เส้นทางอุปกรณ์</value>
+  </data>
+  <data name="DiagonalSize" xml:space="preserve">
+    <value>ขนาดเส้นทแยงมุม</value>
+  </data>
+  <data name="EDIDBlockChecksums" xml:space="preserve">
+    <value>การตรวจสอบผลรวมบล็อก EDID</value>
+  </data>
+  <data name="EDIDComplete" xml:space="preserve">
+    <value>แก้ไข EDID เรียบร้อยแล้ว</value>
+  </data>
+  <data name="EDIDValid" xml:space="preserve">
+    <value>EDID ถูกต้อง</value>
+  </data>
+  <data name="EDIDVersion" xml:space="preserve">
+    <value>เวอร์ชัน EDID</value>
+  </data>
+  <data name="Gamma" xml:space="preserve">
+    <value>แกมมา</value>
+  </data>
+  <data name="GreenPrimary" xml:space="preserve">
+    <value>ประถมศึกษาสีเขียว</value>
+  </data>
+  <data name="HorizontalFrequency" xml:space="preserve">
+    <value>ความถี่แนวนอน</value>
+  </data>
+  <data name="InternalDisplay" xml:space="preserve">
+    <value>จอแสดงผลภายใน</value>
+  </data>
+  <data name="ManufactureDate" xml:space="preserve">
+    <value>วันที่ผลิต</value>
+  </data>
+  <data name="ManufacturerID" xml:space="preserve">
+    <value>รหัสผู้ผลิต</value>
+  </data>
+  <data name="ManufacturerName" xml:space="preserve">
+    <value>ชื่อผู้ผลิต</value>
+  </data>
+  <data name="MaximumHorizontalSize" xml:space="preserve">
+    <value>สูงสุด ขนาดแนวนอน</value>
+  </data>
+  <data name="MaximumPixelClock" xml:space="preserve">
+    <value>สูงสุด นาฬิกาพิกเซล</value>
+  </data>
+  <data name="MaximumVerticalSize" xml:space="preserve">
+    <value>สูงสุด ขนาดแนวตั้ง</value>
+  </data>
+  <data name="ModeSingular" xml:space="preserve">
+    <value>โหมด</value>
+  </data>
+  <data name="ModePlural" xml:space="preserve">
+    <value>โหมด</value>
+  </data>
+  <data name="ModelYear" xml:space="preserve">
+    <value>รุ่นปี</value>
+  </data>
+  <data name="MonitorName" xml:space="preserve">
+    <value>ชื่อมอนิเตอร์</value>
+  </data>
+  <data name="OperatingSystemDisplayModes" xml:space="preserve">
+    <value>โหมดการแสดงผลระบบปฏิบัติการ</value>
+  </data>
+  <data name="PanelType" xml:space="preserve">
+    <value>ประเภทแผง</value>
+  </data>
+  <data name="PrimaryDisplay" xml:space="preserve">
+    <value>จอแสดงผลหลัก</value>
+  </data>
+  <data name="ProductCode" xml:space="preserve">
+    <value>รหัสสินค้า</value>
+  </data>
+  <data name="RawEDID" xml:space="preserve">
+    <value>EDID ดิบ</value>
+  </data>
+  <data name="RedPrimary" xml:space="preserve">
+    <value>ประถมสีแดง</value>
+  </data>
+  <data name="SerialNumber" xml:space="preserve">
+    <value>หมายเลขซีเรียล</value>
+  </data>
+  <data name="VerticalFrequency" xml:space="preserve">
+    <value>ความถี่แนวตั้ง</value>
+  </data>
+  <data name="Week" xml:space="preserve">
+    <value>สัปดาห์</value>
+  </data>
+  <data name="WhitePoint" xml:space="preserve">
+    <value>จุดขาว</value>
+  </data>
+  <data name="ComponentVideo" xml:space="preserve">
+    <value>คอมโพเนนต์วิดีโอ</value>
+  </data>
+  <data name="CompositeVideo" xml:space="preserve">
+    <value>วิดีโอคอมโพสิต</value>
+  </data>
+  <data name="CurrentConfiguration" xml:space="preserve">
+    <value>การกำหนดค่าปัจจุบัน</value>
+  </data>
+  <data name="EmbeddedDisplayPort" xml:space="preserve">
+    <value>DisplayPort แบบฝัง</value>
+  </data>
+  <data name="Internal" xml:space="preserve">
+    <value>ภายใน</value>
+  </data>
+  <data name="Interlaced" xml:space="preserve">
+    <value>พัวพัน</value>
+  </data>
+  <data name="OperatingSystem" xml:space="preserve">
+    <value>ระบบปฏิบัติการ</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>ไม่ทราบ</value>
+  </data>
+  <data name="Virtual" xml:space="preserve">
+    <value>เสมือนจริง</value>
+  </data>
+  <data name="Wireless" xml:space="preserve">
+    <value>ไร้สาย</value>
+  </data>
+  <data name="VCPBrightness" xml:space="preserve">
+    <value>ความสว่าง VCP</value>
+  </data>
+  <data name="VCPPowerMode" xml:space="preserve">
+    <value>โหมดพลังงาน VCP</value>
+  </data>
+</root>

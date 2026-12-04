@@ -1,0 +1,258 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CategoryAdapter" xml:space="preserve">
+    <value>어댑터</value>
+  </data>
+  <data name="CategoryAddressing" xml:space="preserve">
+    <value>어드레싱</value>
+  </data>
+  <data name="CategoryConnection" xml:space="preserve">
+    <value>연결</value>
+  </data>
+  <data name="CategoryWireless" xml:space="preserve">
+    <value>무선</value>
+  </data>
+  <data name="AddressSingular" xml:space="preserve">
+    <value>주소</value>
+  </data>
+  <data name="AddressPlural" xml:space="preserve">
+    <value>주소</value>
+  </data>
+  <data name="BusAddress" xml:space="preserve">
+    <value>버스 주소</value>
+  </data>
+  <data name="CurrentReceiveLinkSpeed" xml:space="preserve">
+    <value>현재 수신 링크 속도</value>
+  </data>
+  <data name="CurrentTransmitLinkSpeed" xml:space="preserve">
+    <value>현재 전송 링크 속도</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>설명</value>
+  </data>
+  <data name="DescriptorSingular" xml:space="preserve">
+    <value>설명자</value>
+  </data>
+  <data name="DescriptorPlural" xml:space="preserve">
+    <value>설명자</value>
+  </data>
+  <data name="DeviceID" xml:space="preserve">
+    <value>장치 ID</value>
+  </data>
+  <data name="DHCPEnabled" xml:space="preserve">
+    <value>DHCP 활성화됨</value>
+  </data>
+  <data name="DHCPServerAddresses" xml:space="preserve">
+    <value>DHCP 서버 주소</value>
+  </data>
+  <data name="DNSAddresses" xml:space="preserve">
+    <value>DNS 주소</value>
+  </data>
+  <data name="DNSEnabled" xml:space="preserve">
+    <value>DNS 활성화됨</value>
+  </data>
+  <data name="DNSSuffix" xml:space="preserve">
+    <value>DNS 접미사</value>
+  </data>
+  <data name="Driver" xml:space="preserve">
+    <value>드라이버</value>
+  </data>
+  <data name="DriverDate" xml:space="preserve">
+    <value>드라이버 날짜</value>
+  </data>
+  <data name="DriverVersion" xml:space="preserve">
+    <value>드라이버 버전</value>
+  </data>
+  <data name="DynamicDNSEnabled" xml:space="preserve">
+    <value>동적 DNS 활성화</value>
+  </data>
+  <data name="GatewayAddresses" xml:space="preserve">
+    <value>게이트웨이 주소</value>
+  </data>
+  <data name="HiddenOrFilterInterface" xml:space="preserve">
+    <value>숨겨진 또는 필터 인터페이스</value>
+  </data>
+  <data name="InterfaceID" xml:space="preserve">
+    <value>인터페이스 ID</value>
+  </data>
+  <data name="InterfaceType" xml:space="preserve">
+    <value>인터페이스 유형</value>
+  </data>
+  <data name="IPAddresses" xml:space="preserve">
+    <value>IP 주소</value>
+  </data>
+  <data name="IPv4Supported" xml:space="preserve">
+    <value>IPv4 지원</value>
+  </data>
+  <data name="IPv6Supported" xml:space="preserve">
+    <value>IPv6 지원</value>
+  </data>
+  <data name="MACAddresses" xml:space="preserve">
+    <value>MAC 주소</value>
+  </data>
+  <data name="MaximumLinkSpeed" xml:space="preserve">
+    <value>최대 링크 속도</value>
+  </data>
+  <data name="MTU" xml:space="preserve">
+    <value>MTU</value>
+  </data>
+  <data name="MulticastSupported" xml:space="preserve">
+    <value>멀티캐스트 지원</value>
+  </data>
+  <data name="NetworkNameSSID" xml:space="preserve">
+    <value>네트워크 이름(SSID)</value>
+  </data>
+  <data name="OperationalStatus" xml:space="preserve">
+    <value>운영현황</value>
+  </data>
+  <data name="PnPDeviceID" xml:space="preserve">
+    <value>PnP 장치 ID</value>
+  </data>
+  <data name="ReceiveBufferSize" xml:space="preserve">
+    <value>수신 버퍼 크기</value>
+  </data>
+  <data name="ReceiveOnly" xml:space="preserve">
+    <value>수신만 가능</value>
+  </data>
+  <data name="SignalQuality" xml:space="preserve">
+    <value>신호 품질</value>
+  </data>
+  <data name="SubsystemDeviceID" xml:space="preserve">
+    <value>하위 시스템 장치 ID</value>
+  </data>
+  <data name="SubsystemVendorID" xml:space="preserve">
+    <value>하위 시스템 공급업체 ID</value>
+  </data>
+  <data name="TransmitBufferSize" xml:space="preserve">
+    <value>전송 버퍼 크기</value>
+  </data>
+  <data name="Unavailable" xml:space="preserve">
+    <value>이용 불가</value>
+  </data>
+  <data name="ValueSingular" xml:space="preserve">
+    <value>가치</value>
+  </data>
+  <data name="ValuePlural" xml:space="preserve">
+    <value>가치</value>
+  </data>
+  <data name="VendorID" xml:space="preserve">
+    <value>공급업체 ID</value>
+  </data>
+  <data name="VirtualInterface" xml:space="preserve">
+    <value>가상 인터페이스</value>
+  </data>
+  <data name="InterfaceTypeAsymmetricDSL" xml:space="preserve">
+    <value>비대칭 DSL</value>
+  </data>
+  <data name="InterfaceTypeATM" xml:space="preserve">
+    <value>ATM</value>
+  </data>
+  <data name="InterfaceTypeBasicISDN" xml:space="preserve">
+    <value>기본 ISDN</value>
+  </data>
+  <data name="InterfaceTypeEthernet" xml:space="preserve">
+    <value>이더넷</value>
+  </data>
+  <data name="InterfaceTypeEthernet3Megabit" xml:space="preserve">
+    <value>3Mbit 이더넷</value>
+  </data>
+  <data name="InterfaceTypeFastEthernetFX" xml:space="preserve">
+    <value>고속 이더넷 FX</value>
+  </data>
+  <data name="InterfaceTypeFastEthernetT" xml:space="preserve">
+    <value>패스트 이더넷 T</value>
+  </data>
+  <data name="InterfaceTypeFDDI" xml:space="preserve">
+    <value>FDDI</value>
+  </data>
+  <data name="InterfaceTypeGenericModem" xml:space="preserve">
+    <value>일반 모뎀</value>
+  </data>
+  <data name="InterfaceTypeGigabitEthernet" xml:space="preserve">
+    <value>기가비트 이더넷</value>
+  </data>
+  <data name="InterfaceTypeHighPerformanceSerialBus" xml:space="preserve">
+    <value>고성능 직렬 버스</value>
+  </data>
+  <data name="InterfaceTypeIPOverATM" xml:space="preserve">
+    <value>ATM을 통한 IP</value>
+  </data>
+  <data name="InterfaceTypeISDN" xml:space="preserve">
+    <value>ISDN</value>
+  </data>
+  <data name="InterfaceTypeLoopback" xml:space="preserve">
+    <value>루프백</value>
+  </data>
+  <data name="InterfaceTypeMultiRateSymmetricDSL" xml:space="preserve">
+    <value>다중 속도 대칭 DSL</value>
+  </data>
+  <data name="InterfaceTypePPP" xml:space="preserve">
+    <value>PPP</value>
+  </data>
+  <data name="InterfaceTypePrimaryISDN" xml:space="preserve">
+    <value>1차 ISDN</value>
+  </data>
+  <data name="InterfaceTypeRateAdaptDSL" xml:space="preserve">
+    <value>속도 적응형 DSL</value>
+  </data>
+  <data name="InterfaceTypeSLIP" xml:space="preserve">
+    <value>슬립</value>
+  </data>
+  <data name="InterfaceTypeSymmetricDSL" xml:space="preserve">
+    <value>대칭 DSL</value>
+  </data>
+  <data name="InterfaceTypeTokenRing" xml:space="preserve">
+    <value>토큰링</value>
+  </data>
+  <data name="InterfaceTypeTunnel" xml:space="preserve">
+    <value>터널</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>알 수 없음</value>
+  </data>
+  <data name="InterfaceTypeVeryHighSpeedDSL" xml:space="preserve">
+    <value>초고속 DSL</value>
+  </data>
+  <data name="InterfaceTypeWireless80211" xml:space="preserve">
+    <value>무선 802.11</value>
+  </data>
+  <data name="InterfaceTypeWMAN" xml:space="preserve">
+    <value>여남</value>
+  </data>
+  <data name="InterfaceTypeWWANPP" xml:space="preserve">
+    <value>WWANPP</value>
+  </data>
+  <data name="InterfaceTypeWWANPP2" xml:space="preserve">
+    <value>WWANPP2</value>
+  </data>
+  <data name="OperationalStatusDormant" xml:space="preserve">
+    <value>휴면</value>
+  </data>
+  <data name="OperationalStatusDown" xml:space="preserve">
+    <value>아래로</value>
+  </data>
+  <data name="OperationalStatusLowerLayerDown" xml:space="preserve">
+    <value>하위 레이어 아래</value>
+  </data>
+  <data name="OperationalStatusNotPresent" xml:space="preserve">
+    <value>존재하지 않음</value>
+  </data>
+  <data name="OperationalStatusTesting" xml:space="preserve">
+    <value>테스트</value>
+  </data>
+  <data name="OperationalStatusUp" xml:space="preserve">
+    <value>위로</value>
+  </data>
+</root>

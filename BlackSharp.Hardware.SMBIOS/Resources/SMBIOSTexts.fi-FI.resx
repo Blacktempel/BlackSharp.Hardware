@@ -1,0 +1,1020 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="FieldAccessMethod" xml:space="preserve">
+    <value>Pääsymenetelmä</value>
+  </data>
+  <data name="FieldAccessMethodAddress" xml:space="preserve">
+    <value>Pääsymenetelmän osoite</value>
+  </data>
+  <data name="FieldAccuracy" xml:space="preserve">
+    <value>Tarkkuus</value>
+  </data>
+  <data name="FieldAddress" xml:space="preserve">
+    <value>Osoite</value>
+  </data>
+  <data name="FieldAddressType" xml:space="preserve">
+    <value>Osoitetyyppi</value>
+  </data>
+  <data name="FieldAssetTag" xml:space="preserve">
+    <value>Asset Tag</value>
+  </data>
+  <data name="FieldAssetTagNumber" xml:space="preserve">
+    <value>Omaisuuden tunnisteen numero</value>
+  </data>
+  <data name="FieldAssociatedMemorySlots" xml:space="preserve">
+    <value>Liittyvät muistipaikat</value>
+  </data>
+  <data name="FieldAssociativity" xml:space="preserve">
+    <value>Assosiatiivisuus</value>
+  </data>
+  <data name="FieldAttributes" xml:space="preserve">
+    <value>Attribuutit</value>
+  </data>
+  <data name="FieldBankConnections" xml:space="preserve">
+    <value>Pankkiyhteydet</value>
+  </data>
+  <data name="FieldBankLocator" xml:space="preserve">
+    <value>Pankkihaku</value>
+  </data>
+  <data name="FieldBaseAddress" xml:space="preserve">
+    <value>Perusosoite</value>
+  </data>
+  <data name="FieldBaseAddressModifierInterruptInfo" xml:space="preserve">
+    <value>Perusosoitteen muuntaja/keskeytystiedot</value>
+  </data>
+  <data name="FieldBIOSStartingAddressSegment" xml:space="preserve">
+    <value>BIOS-aloitusosoitesegmentti</value>
+  </data>
+  <data name="FieldBISEntryPointData" xml:space="preserve">
+    <value>BIS-tulopisteen tiedot</value>
+  </data>
+  <data name="FieldBoardType" xml:space="preserve">
+    <value>Lautatyyppi</value>
+  </data>
+  <data name="FieldBootStatus" xml:space="preserve">
+    <value>Käynnistystila</value>
+  </data>
+  <data name="FieldBootupState" xml:space="preserve">
+    <value>Käynnistysvaihe</value>
+  </data>
+  <data name="FieldBusNumber" xml:space="preserve">
+    <value>Bussinumero</value>
+  </data>
+  <data name="FieldButtons" xml:space="preserve">
+    <value>Painikkeet</value>
+  </data>
+  <data name="FieldCacheConfiguration" xml:space="preserve">
+    <value>Välimuistin asetukset</value>
+  </data>
+  <data name="FieldCacheSize" xml:space="preserve">
+    <value>Välimuistin koko</value>
+  </data>
+  <data name="FieldCacheSpeed" xml:space="preserve">
+    <value>Välimuistin nopeus</value>
+  </data>
+  <data name="FieldCapabilities" xml:space="preserve">
+    <value>Kyvykkyydet</value>
+  </data>
+  <data name="FieldChannelType" xml:space="preserve">
+    <value>Kanavan tyyppi</value>
+  </data>
+  <data name="FieldCharacteristics" xml:space="preserve">
+    <value>Ominaisuudet</value>
+  </data>
+  <data name="FieldChassisHandle" xml:space="preserve">
+    <value>Alustan kahva</value>
+  </data>
+  <data name="FieldComponentHandle" xml:space="preserve">
+    <value>Komponenttikahva</value>
+  </data>
+  <data name="FieldConfiguredMemorySpeed" xml:space="preserve">
+    <value>Muistin nopeus määritetty</value>
+  </data>
+  <data name="FieldConfiguredVoltage" xml:space="preserve">
+    <value>Konfiguroitu jännite</value>
+  </data>
+  <data name="FieldConnections" xml:space="preserve">
+    <value>Liitännät</value>
+  </data>
+  <data name="FieldContainedElementCount" xml:space="preserve">
+    <value>Sisältyvien elementtien määrä</value>
+  </data>
+  <data name="FieldContainedElementRecordLength" xml:space="preserve">
+    <value>Sisältyvien elementtien ennätyspituus</value>
+  </data>
+  <data name="FieldCoolingDeviceHandle" xml:space="preserve">
+    <value>Jäähdytyslaitteen kahva</value>
+  </data>
+  <data name="FieldCoolingUnitGroup" xml:space="preserve">
+    <value>Jäähdytysyksikköryhmä</value>
+  </data>
+  <data name="FieldCoreCount" xml:space="preserve">
+    <value>Ydinmäärä</value>
+  </data>
+  <data name="FieldCoreCount2" xml:space="preserve">
+    <value>Ydinluku 2</value>
+  </data>
+  <data name="FieldCoreEnabled" xml:space="preserve">
+    <value>Ydin käytössä</value>
+  </data>
+  <data name="FieldCoreEnabled2" xml:space="preserve">
+    <value>Ydin käytössä 2</value>
+  </data>
+  <data name="FieldCurrentInterleave" xml:space="preserve">
+    <value>Nykyinen Interleave</value>
+  </data>
+  <data name="FieldCurrentLanguage" xml:space="preserve">
+    <value>Nykyinen kieli</value>
+  </data>
+  <data name="FieldCurrentMemoryType" xml:space="preserve">
+    <value>Nykyinen muistityyppi</value>
+  </data>
+  <data name="FieldCurrentSpeed" xml:space="preserve">
+    <value>Nykyinen nopeus</value>
+  </data>
+  <data name="FieldCurrentSRAMType" xml:space="preserve">
+    <value>Nykyinen SRAM-tyyppi</value>
+  </data>
+  <data name="FieldCurrentUsage" xml:space="preserve">
+    <value>Nykyinen käyttö</value>
+  </data>
+  <data name="FieldDataBusWidth" xml:space="preserve">
+    <value>Dataväylän leveys</value>
+  </data>
+  <data name="FieldDataWidth" xml:space="preserve">
+    <value>Tietojen leveys</value>
+  </data>
+  <data name="FieldDescription" xml:space="preserve">
+    <value>Kuvaus</value>
+  </data>
+  <data name="FieldDesignCapacity" xml:space="preserve">
+    <value>Suunnittelukapasiteetti</value>
+  </data>
+  <data name="FieldDesignCapacityMultiplier" xml:space="preserve">
+    <value>Suunnittelukapasiteetin kerroin</value>
+  </data>
+  <data name="FieldDesignVoltage" xml:space="preserve">
+    <value>Suunnittelujännite</value>
+  </data>
+  <data name="FieldDeviceChemistry" xml:space="preserve">
+    <value>Laitteen kemia</value>
+  </data>
+  <data name="FieldDeviceCount" xml:space="preserve">
+    <value>Laitteiden määrä</value>
+  </data>
+  <data name="FieldDeviceErrorAddress" xml:space="preserve">
+    <value>Laitteen virheosoite</value>
+  </data>
+  <data name="FieldDeviceLocator" xml:space="preserve">
+    <value>Laitteen paikannus</value>
+  </data>
+  <data name="FieldDeviceName" xml:space="preserve">
+    <value>Laitteen nimi</value>
+  </data>
+  <data name="FieldDeviceSet" xml:space="preserve">
+    <value>Laitesarja</value>
+  </data>
+  <data name="FieldDeviceType" xml:space="preserve">
+    <value>Laitteen tyyppi</value>
+  </data>
+  <data name="FieldDeviceTypeAndStatus" xml:space="preserve">
+    <value>Laitteen tyyppi ja tila</value>
+  </data>
+  <data name="FieldDeviceTypeInstance" xml:space="preserve">
+    <value>Laitetyypin ilmentymä</value>
+  </data>
+  <data name="FieldDeviceFunctionNumber" xml:space="preserve">
+    <value>Laite/toimintonumero</value>
+  </data>
+  <data name="FieldEmbeddedControllerFirmwareMajorRelease" xml:space="preserve">
+    <value>Sulautetun ohjaimen laiteohjelmiston pääjulkaisu</value>
+  </data>
+  <data name="FieldEmbeddedControllerFirmwareMinorRelease" xml:space="preserve">
+    <value>Sulautetun ohjaimen laiteohjelmiston pieni julkaisu</value>
+  </data>
+  <data name="FieldEnabledSize" xml:space="preserve">
+    <value>Käytössä koko</value>
+  </data>
+  <data name="FieldEndingAddress" xml:space="preserve">
+    <value>Loppuosoite</value>
+  </data>
+  <data name="FieldErrorCorrectingCapability" xml:space="preserve">
+    <value>Virheenkorjausominaisuus</value>
+  </data>
+  <data name="FieldErrorCorrectionType" xml:space="preserve">
+    <value>Virheenkorjaustyyppi</value>
+  </data>
+  <data name="FieldErrorDetectingMethod" xml:space="preserve">
+    <value>Virhe tunnistusmenetelmässä</value>
+  </data>
+  <data name="FieldErrorGranularity" xml:space="preserve">
+    <value>Tarkkuusvirhe</value>
+  </data>
+  <data name="FieldErrorOperation" xml:space="preserve">
+    <value>Virhetoiminto</value>
+  </data>
+  <data name="FieldErrorResolution" xml:space="preserve">
+    <value>Virheen ratkaisu</value>
+  </data>
+  <data name="FieldErrorStatus" xml:space="preserve">
+    <value>Virheen tila</value>
+  </data>
+  <data name="FieldErrorType" xml:space="preserve">
+    <value>Virhetyyppi</value>
+  </data>
+  <data name="FieldExtendedConfiguredMemorySpeed" xml:space="preserve">
+    <value>Laajennettu konfiguroitu muistinopeus</value>
+  </data>
+  <data name="FieldExtendedEndingAddress" xml:space="preserve">
+    <value>Laajennettu loppuosoite</value>
+  </data>
+  <data name="FieldExtendedFirmwareROMSize" xml:space="preserve">
+    <value>Laajennettu laiteohjelmiston ROM-koko</value>
+  </data>
+  <data name="FieldExtendedMaximumCapacity" xml:space="preserve">
+    <value>Laajennettu maksimikapasiteetti</value>
+  </data>
+  <data name="FieldExtendedSize" xml:space="preserve">
+    <value>Laajennettu koko</value>
+  </data>
+  <data name="FieldExtendedSpeed" xml:space="preserve">
+    <value>Laajennettu nopeus</value>
+  </data>
+  <data name="FieldExtendedStartingAddress" xml:space="preserve">
+    <value>Laajennettu aloitusosoite</value>
+  </data>
+  <data name="FieldExternalClock" xml:space="preserve">
+    <value>Ulkoinen kello</value>
+  </data>
+  <data name="FieldExternalConnectorType" xml:space="preserve">
+    <value>Ulkoisen liittimen tyyppi</value>
+  </data>
+  <data name="FieldExternalReferenceDesignator" xml:space="preserve">
+    <value>Ulkoinen viitemerkki</value>
+  </data>
+  <data name="FieldFamily" xml:space="preserve">
+    <value>Perhe</value>
+  </data>
+  <data name="FieldFeatureFlags" xml:space="preserve">
+    <value>Ominaisuusliput</value>
+  </data>
+  <data name="FieldFirmwareCharacteristics" xml:space="preserve">
+    <value>Laiteohjelmiston ominaisuudet</value>
+  </data>
+  <data name="FieldFirmwareCharacteristicsExtensionByte1" xml:space="preserve">
+    <value>Laiteohjelmiston ominaisuuksien laajennustavu 1</value>
+  </data>
+  <data name="FieldFirmwareCharacteristicsExtensionByte2" xml:space="preserve">
+    <value>Laiteohjelmiston ominaisuuksien laajennustavu 2</value>
+  </data>
+  <data name="FieldFirmwareComponentName" xml:space="preserve">
+    <value>Laiteohjelmiston komponentin nimi</value>
+  </data>
+  <data name="FieldFirmwareID" xml:space="preserve">
+    <value>Laiteohjelmiston tunnus</value>
+  </data>
+  <data name="FieldFirmwareIDFormat" xml:space="preserve">
+    <value>Laiteohjelmiston tunnuksen muoto</value>
+  </data>
+  <data name="FieldFirmwareReleaseDate" xml:space="preserve">
+    <value>Laiteohjelmiston julkaisupäivä</value>
+  </data>
+  <data name="FieldFirmwareROMSize" xml:space="preserve">
+    <value>Laiteohjelmiston ROM-koko</value>
+  </data>
+  <data name="FieldFirmwareVersion" xml:space="preserve">
+    <value>Laiteohjelmiston versio</value>
+  </data>
+  <data name="FieldFirmwareVersion1" xml:space="preserve">
+    <value>Laiteohjelmiston versio 1</value>
+  </data>
+  <data name="FieldFirmwareVersion2" xml:space="preserve">
+    <value>Laiteohjelmiston versio 2</value>
+  </data>
+  <data name="FieldFlags" xml:space="preserve">
+    <value>Liput</value>
+  </data>
+  <data name="FieldFormFactor" xml:space="preserve">
+    <value>Muototekijä</value>
+  </data>
+  <data name="FieldGroupName" xml:space="preserve">
+    <value>Ryhmän nimi</value>
+  </data>
+  <data name="FieldHandle" xml:space="preserve">
+    <value>Kahva</value>
+  </data>
+  <data name="FieldHardwareSecuritySettings" xml:space="preserve">
+    <value>Laitteiston suojausasetukset</value>
+  </data>
+  <data name="FieldHeight" xml:space="preserve">
+    <value>Korkeus</value>
+  </data>
+  <data name="FieldHostInterfaceDataLength" xml:space="preserve">
+    <value>Isäntäliittymän datan pituus</value>
+  </data>
+  <data name="FieldHostInterfaceType" xml:space="preserve">
+    <value>Isäntäliittymän tyyppi</value>
+  </data>
+  <data name="FieldI2CSlaveAddress" xml:space="preserve">
+    <value>I2C-orjan osoite</value>
+  </data>
+  <data name="FieldImageSize" xml:space="preserve">
+    <value>Kuvan koko</value>
+  </data>
+  <data name="FieldInputCurrentProbeHandle" xml:space="preserve">
+    <value>Tulovirran anturin kahva</value>
+  </data>
+  <data name="FieldInputVoltageProbeHandle" xml:space="preserve">
+    <value>Tulojännitemittapään kahva</value>
+  </data>
+  <data name="FieldInstallableLanguages" xml:space="preserve">
+    <value>Asennettavat kielet</value>
+  </data>
+  <data name="FieldInstalledCacheSize2" xml:space="preserve">
+    <value>Asennettu välimuistin koko 2</value>
+  </data>
+  <data name="FieldInstalledSize" xml:space="preserve">
+    <value>Asennettu koko</value>
+  </data>
+  <data name="FieldInterface" xml:space="preserve">
+    <value>Käyttöliittymä</value>
+  </data>
+  <data name="FieldInterfaceType" xml:space="preserve">
+    <value>Käyttöliittymän tyyppi</value>
+  </data>
+  <data name="FieldInterleavePosition" xml:space="preserve">
+    <value>Limityksen sijainti</value>
+  </data>
+  <data name="FieldInterleavedDataDepth" xml:space="preserve">
+    <value>Limitetty datan syvyys</value>
+  </data>
+  <data name="FieldInternalConnectorType" xml:space="preserve">
+    <value>Sisäisen liittimen tyyppi</value>
+  </data>
+  <data name="FieldInternalReferenceDesignator" xml:space="preserve">
+    <value>Sisäinen viitemerkki</value>
+  </data>
+  <data name="FieldInterruptNumber" xml:space="preserve">
+    <value>Keskeytysnumero</value>
+  </data>
+  <data name="FieldL1CacheHandle" xml:space="preserve">
+    <value>L1-välimuistin kahva</value>
+  </data>
+  <data name="FieldL2CacheHandle" xml:space="preserve">
+    <value>L2-välimuistin kahva</value>
+  </data>
+  <data name="FieldL3CacheHandle" xml:space="preserve">
+    <value>L3-välimuistin kahva</value>
+  </data>
+  <data name="FieldLength" xml:space="preserve">
+    <value>Pituus</value>
+  </data>
+  <data name="FieldLengthOfEachLogTypeDescriptor" xml:space="preserve">
+    <value>Jokaisen lokityypin kuvaajan pituus</value>
+  </data>
+  <data name="FieldLocation" xml:space="preserve">
+    <value>Sijainti</value>
+  </data>
+  <data name="FieldLocationAndStatus" xml:space="preserve">
+    <value>Sijainti ja tila</value>
+  </data>
+  <data name="FieldLocationInChassis" xml:space="preserve">
+    <value>Sijainti alustassa</value>
+  </data>
+  <data name="FieldLogAreaLength" xml:space="preserve">
+    <value>Tukkialueen pituus</value>
+  </data>
+  <data name="FieldLogChangeToken" xml:space="preserve">
+    <value>Log Change Token</value>
+  </data>
+  <data name="FieldLogDataStartOffset" xml:space="preserve">
+    <value>Lokitietojen aloituspoikkeama</value>
+  </data>
+  <data name="FieldLogHeaderFormat" xml:space="preserve">
+    <value>Lokin otsikon muoto</value>
+  </data>
+  <data name="FieldLogHeaderStartOffset" xml:space="preserve">
+    <value>Lokin otsikon aloituspoikkeama</value>
+  </data>
+  <data name="FieldLogStatus" xml:space="preserve">
+    <value>Lokin tila</value>
+  </data>
+  <data name="FieldLogicalSize" xml:space="preserve">
+    <value>Looginen koko</value>
+  </data>
+  <data name="FieldLowerCriticalThreshold" xml:space="preserve">
+    <value>Alempi kriittinen kynnys</value>
+  </data>
+  <data name="FieldLowerNoncriticalThreshold" xml:space="preserve">
+    <value>Alempi ei-kriittinen kynnys</value>
+  </data>
+  <data name="FieldLowerNonrecoverableThreshold" xml:space="preserve">
+    <value>Alempi ei-palautettava kynnys</value>
+  </data>
+  <data name="FieldLowestSupportedFirmwareVersion" xml:space="preserve">
+    <value>Pienin tuettu laiteohjelmistoversio</value>
+  </data>
+  <data name="FieldMajorSpecificationVersion" xml:space="preserve">
+    <value>Tärkeä spesifikaatioversio</value>
+  </data>
+  <data name="FieldManagementDeviceHandle" xml:space="preserve">
+    <value>Hallintalaitteen kahva</value>
+  </data>
+  <data name="FieldManufactureDate" xml:space="preserve">
+    <value>Valmistuspäivämäärä</value>
+  </data>
+  <data name="FieldManufacturer" xml:space="preserve">
+    <value>Valmistaja</value>
+  </data>
+  <data name="FieldManufacturerName" xml:space="preserve">
+    <value>Valmistajan nimi</value>
+  </data>
+  <data name="FieldMaxSpeed" xml:space="preserve">
+    <value>Max nopeus</value>
+  </data>
+  <data name="FieldMaximumCacheSize" xml:space="preserve">
+    <value>Välimuistin enimmäiskoko</value>
+  </data>
+  <data name="FieldMaximumCacheSize2" xml:space="preserve">
+    <value>Välimuistin enimmäiskoko 2</value>
+  </data>
+  <data name="FieldMaximumCapacity" xml:space="preserve">
+    <value>Suurin kapasiteetti</value>
+  </data>
+  <data name="FieldMaximumChannelLoad" xml:space="preserve">
+    <value>Kanavan enimmäiskuormitus</value>
+  </data>
+  <data name="FieldMaximumError" xml:space="preserve">
+    <value>Suurin virhe</value>
+  </data>
+  <data name="FieldMaximumMemoryModuleSize" xml:space="preserve">
+    <value>Muistimoduulin enimmäiskoko</value>
+  </data>
+  <data name="FieldMaximumPowerCapacity" xml:space="preserve">
+    <value>Suurin tehokapasiteetti</value>
+  </data>
+  <data name="FieldMaximumValue" xml:space="preserve">
+    <value>Suurin arvo</value>
+  </data>
+  <data name="FieldMaximumVoltage" xml:space="preserve">
+    <value>Suurin jännite</value>
+  </data>
+  <data name="FieldMemoryArrayErrorAddress" xml:space="preserve">
+    <value>Muistiryhmän virheosoite</value>
+  </data>
+  <data name="FieldMemoryArrayHandle" xml:space="preserve">
+    <value>Muistiryhmän kahva</value>
+  </data>
+  <data name="FieldMemoryArrayMappedAddressHandle" xml:space="preserve">
+    <value>Muistitaulukon osoitekahva</value>
+  </data>
+  <data name="FieldMemoryDeviceCount" xml:space="preserve">
+    <value>Muistilaitteiden määrä</value>
+  </data>
+  <data name="FieldMemoryDeviceHandle" xml:space="preserve">
+    <value>Muistilaitteen kahva</value>
+  </data>
+  <data name="FieldMemoryErrorCorrection" xml:space="preserve">
+    <value>Muistivirheiden korjaus</value>
+  </data>
+  <data name="FieldMemoryErrorInformationHandle" xml:space="preserve">
+    <value>Muistivirhetietojen kahva</value>
+  </data>
+  <data name="FieldMemoryModuleVoltage" xml:space="preserve">
+    <value>Muistimoduulin jännite</value>
+  </data>
+  <data name="FieldMemoryOperatingModeCapability" xml:space="preserve">
+    <value>Muistin käyttötilan ominaisuus</value>
+  </data>
+  <data name="FieldMemorySubsystemControllerManufacturerID" xml:space="preserve">
+    <value>Muistialijärjestelmän ohjaimen valmistajan tunnus</value>
+  </data>
+  <data name="FieldMemorySubsystemControllerProductID" xml:space="preserve">
+    <value>Muistialijärjestelmän ohjaimen tuotetunnus</value>
+  </data>
+  <data name="FieldMemoryTechnology" xml:space="preserve">
+    <value>Muistitekniikka</value>
+  </data>
+  <data name="FieldMemoryType" xml:space="preserve">
+    <value>Muistin tyyppi</value>
+  </data>
+  <data name="FieldMinimumValue" xml:space="preserve">
+    <value>Minimiarvo</value>
+  </data>
+  <data name="FieldMinimumVoltage" xml:space="preserve">
+    <value>Minimijännite</value>
+  </data>
+  <data name="FieldMinorSpecificationVersion" xml:space="preserve">
+    <value>Pieni erittelyversio</value>
+  </data>
+  <data name="FieldModelPartNumber" xml:space="preserve">
+    <value>Mallin osanumero</value>
+  </data>
+  <data name="FieldModuleManufacturerID" xml:space="preserve">
+    <value>Moduulin valmistajan tunnus</value>
+  </data>
+  <data name="FieldModuleProductID" xml:space="preserve">
+    <value>Moduulin tuotetunnus</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnDayOfMonth" xml:space="preserve">
+    <value>Kuukauden seuraava suunniteltu käynnistyspäivä</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnHour" xml:space="preserve">
+    <value>Seuraava suunniteltu käynnistystunti</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnMinute" xml:space="preserve">
+    <value>Seuraava suunniteltu käynnistys minuutti</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnMonth" xml:space="preserve">
+    <value>Seuraava suunniteltu käynnistyskuukausi</value>
+  </data>
+  <data name="FieldNextScheduledPowerOnSecond" xml:space="preserve">
+    <value>Seuraava ajoitettu käynnistys toinen</value>
+  </data>
+  <data name="FieldNominalSpeed" xml:space="preserve">
+    <value>Nimellinen nopeus</value>
+  </data>
+  <data name="FieldNominalValue" xml:space="preserve">
+    <value>Nimellisarvo</value>
+  </data>
+  <data name="FieldNonvolatileSize" xml:space="preserve">
+    <value>Haihtumaton koko</value>
+  </data>
+  <data name="FieldNumberOfAdditionalInformationEntries" xml:space="preserve">
+    <value>Lisätietojen määrä</value>
+  </data>
+  <data name="FieldNumberOfAssociatedComponents" xml:space="preserve">
+    <value>Liittyvien komponenttien lukumäärä</value>
+  </data>
+  <data name="FieldNumberOfContainedObjectHandles" xml:space="preserve">
+    <value>Sisältyvien objektien kahvojen määrä</value>
+  </data>
+  <data name="FieldNumberOfMemoryDevices" xml:space="preserve">
+    <value>Muistilaitteiden määrä</value>
+  </data>
+  <data name="FieldNumberOfPowerCords" xml:space="preserve">
+    <value>Virtajohtojen määrä</value>
+  </data>
+  <data name="FieldNumberOfSupportedLogTypeDescriptors" xml:space="preserve">
+    <value>Tuettujen lokityyppikuvaajien määrä</value>
+  </data>
+  <data name="FieldNVStorageDeviceAddress" xml:space="preserve">
+    <value>NV-tallennuslaitteen osoite</value>
+  </data>
+  <data name="FieldOEMDefined" xml:space="preserve">
+    <value>OEM-määritelty</value>
+  </data>
+  <data name="FieldOEMspecific" xml:space="preserve">
+    <value>OEM-kohtainen</value>
+  </data>
+  <data name="FieldParentHandle" xml:space="preserve">
+    <value>Vanhemman kahva</value>
+  </data>
+  <data name="FieldPartNumber" xml:space="preserve">
+    <value>Osanumero</value>
+  </data>
+  <data name="FieldPartitionRowPosition" xml:space="preserve">
+    <value>Osion rivin sijainti</value>
+  </data>
+  <data name="FieldPartitionWidth" xml:space="preserve">
+    <value>Osion leveys</value>
+  </data>
+  <data name="FieldPeerGroupingCount" xml:space="preserve">
+    <value>Vertaisryhmittelyjen määrä</value>
+  </data>
+  <data name="FieldPhysicalMemoryArrayHandle" xml:space="preserve">
+    <value>Fyysisen muistijärjestelmän kahva</value>
+  </data>
+  <data name="FieldPlatformFirmwareMajorRelease" xml:space="preserve">
+    <value>Alustan laiteohjelmiston pääjulkaisu</value>
+  </data>
+  <data name="FieldPlatformFirmwareMinorRelease" xml:space="preserve">
+    <value>Alustan laiteohjelmiston pieni julkaisu</value>
+  </data>
+  <data name="FieldPMIC0ManufacturerID" xml:space="preserve">
+    <value>PMIC0 Valmistajan tunnus</value>
+  </data>
+  <data name="FieldPMIC0RevisionNumber" xml:space="preserve">
+    <value>PMIC0-versionumero</value>
+  </data>
+  <data name="FieldPortType" xml:space="preserve">
+    <value>Portin tyyppi</value>
+  </data>
+  <data name="FieldPowerSupplyCharacteristics" xml:space="preserve">
+    <value>Virtalähteen ominaisuudet</value>
+  </data>
+  <data name="FieldPowerSupplyState" xml:space="preserve">
+    <value>Virtalähteen tila</value>
+  </data>
+  <data name="FieldPowerUnitGroup" xml:space="preserve">
+    <value>Voimayksikköryhmä</value>
+  </data>
+  <data name="FieldProcessorCharacteristics" xml:space="preserve">
+    <value>Prosessorin ominaisuudet</value>
+  </data>
+  <data name="FieldProcessorFamily" xml:space="preserve">
+    <value>Prosessoriperhe</value>
+  </data>
+  <data name="FieldProcessorFamily2" xml:space="preserve">
+    <value>Prosessoriperhe 2</value>
+  </data>
+  <data name="FieldProcessorID" xml:space="preserve">
+    <value>Prosessorin tunnus</value>
+  </data>
+  <data name="FieldProcessorManufacturer" xml:space="preserve">
+    <value>Prosessorin valmistaja</value>
+  </data>
+  <data name="FieldProcessorSpecificBlockLength" xml:space="preserve">
+    <value>Prosessorikohtainen lohkon pituus</value>
+  </data>
+  <data name="FieldProcessorSpecificBlockType" xml:space="preserve">
+    <value>Prosessorikohtainen lohkotyyppi</value>
+  </data>
+  <data name="FieldProcessorType" xml:space="preserve">
+    <value>Prosessorin tyyppi</value>
+  </data>
+  <data name="FieldProcessorUpgrade" xml:space="preserve">
+    <value>Prosessorin päivitys</value>
+  </data>
+  <data name="FieldProcessorVersion" xml:space="preserve">
+    <value>Prosessorin versio</value>
+  </data>
+  <data name="FieldProduct" xml:space="preserve">
+    <value>Tuote</value>
+  </data>
+  <data name="FieldProductName" xml:space="preserve">
+    <value>Tuotteen nimi</value>
+  </data>
+  <data name="FieldRCDManufacturerID" xml:space="preserve">
+    <value>RCD:n valmistajan tunnus</value>
+  </data>
+  <data name="FieldRCDRevisionNumber" xml:space="preserve">
+    <value>RCD:n versionumero</value>
+  </data>
+  <data name="FieldReferenceDesignation" xml:space="preserve">
+    <value>Viitenimitys</value>
+  </data>
+  <data name="FieldReferencedHandle" xml:space="preserve">
+    <value>Viitattu kahva</value>
+  </data>
+  <data name="FieldReleaseDate" xml:space="preserve">
+    <value>Julkaisupäivä</value>
+  </data>
+  <data name="FieldReserved" xml:space="preserve">
+    <value>Varattu</value>
+  </data>
+  <data name="FieldResetCount" xml:space="preserve">
+    <value>Nollaa määrä</value>
+  </data>
+  <data name="FieldResetLimit" xml:space="preserve">
+    <value>Nollaa raja</value>
+  </data>
+  <data name="FieldResolution" xml:space="preserve">
+    <value>Resoluutio</value>
+  </data>
+  <data name="FieldRevisionLevel" xml:space="preserve">
+    <value>Version taso</value>
+  </data>
+  <data name="FieldSBDSDeviceChemistry" xml:space="preserve">
+    <value>SBDS-laitteen kemia</value>
+  </data>
+  <data name="FieldSBDSManufactureDate" xml:space="preserve">
+    <value>SBDS:n valmistuspäivämäärä</value>
+  </data>
+  <data name="FieldSBDSSerialNumber" xml:space="preserve">
+    <value>SBDS-sarjanumero</value>
+  </data>
+  <data name="FieldSBDSVersionNumber" xml:space="preserve">
+    <value>SBDS-versionumero</value>
+  </data>
+  <data name="FieldSecurityStatus" xml:space="preserve">
+    <value>Turvallisuustila</value>
+  </data>
+  <data name="FieldSegmentGroupNumber" xml:space="preserve">
+    <value>Segmenttiryhmän numero</value>
+  </data>
+  <data name="FieldSerialNumber" xml:space="preserve">
+    <value>Sarjanumero</value>
+  </data>
+  <data name="FieldSize" xml:space="preserve">
+    <value>Koko</value>
+  </data>
+  <data name="FieldSKUNumber" xml:space="preserve">
+    <value>SKU-numero</value>
+  </data>
+  <data name="FieldSlotCharacteristics1" xml:space="preserve">
+    <value>Slotin ominaisuudet 1</value>
+  </data>
+  <data name="FieldSlotCharacteristics2" xml:space="preserve">
+    <value>Slotin ominaisuudet 2</value>
+  </data>
+  <data name="FieldSlotDataBusWidth" xml:space="preserve">
+    <value>Paikan dataväylän leveys</value>
+  </data>
+  <data name="FieldSlotDesignation" xml:space="preserve">
+    <value>Slotin nimitys</value>
+  </data>
+  <data name="FieldSlotID" xml:space="preserve">
+    <value>Slot ID</value>
+  </data>
+  <data name="FieldSlotLength" xml:space="preserve">
+    <value>Aukon pituus</value>
+  </data>
+  <data name="FieldSlotType" xml:space="preserve">
+    <value>Paikan tyyppi</value>
+  </data>
+  <data name="FieldSocketDesignation" xml:space="preserve">
+    <value>Pistorasian nimitys</value>
+  </data>
+  <data name="FieldSpecificationRevision" xml:space="preserve">
+    <value>Erittelyn tarkistus</value>
+  </data>
+  <data name="FieldSpeed" xml:space="preserve">
+    <value>Nopeus</value>
+  </data>
+  <data name="FieldStartingAddress" xml:space="preserve">
+    <value>Aloitusosoite</value>
+  </data>
+  <data name="FieldState" xml:space="preserve">
+    <value>osavaltio</value>
+  </data>
+  <data name="FieldStatus" xml:space="preserve">
+    <value>Tila</value>
+  </data>
+  <data name="FieldStringCount" xml:space="preserve">
+    <value>String Count</value>
+  </data>
+  <data name="FieldStringPropertyID" xml:space="preserve">
+    <value>Merkkijonon omaisuuden tunnus</value>
+  </data>
+  <data name="FieldStringPropertyValue" xml:space="preserve">
+    <value>Merkkijonon ominaisuuden arvo</value>
+  </data>
+  <data name="FieldSupportedInterleave" xml:space="preserve">
+    <value>Tuettu Interleave</value>
+  </data>
+  <data name="FieldSupportedMemoryTypes" xml:space="preserve">
+    <value>Tuetut muistityypit</value>
+  </data>
+  <data name="FieldSupportedSpeeds" xml:space="preserve">
+    <value>Tuetut nopeudet</value>
+  </data>
+  <data name="FieldSupportedSRAMType" xml:space="preserve">
+    <value>Tuettu SRAM-tyyppi</value>
+  </data>
+  <data name="FieldSystemCacheType" xml:space="preserve">
+    <value>Järjestelmän välimuistin tyyppi</value>
+  </data>
+  <data name="FieldTemperatureProbeHandle" xml:space="preserve">
+    <value>Lämpötila-anturin kahva</value>
+  </data>
+  <data name="FieldThermalState" xml:space="preserve">
+    <value>Lämpötila</value>
+  </data>
+  <data name="FieldThreadCount" xml:space="preserve">
+    <value>Lankojen määrä</value>
+  </data>
+  <data name="FieldThreadCount2" xml:space="preserve">
+    <value>Lankamäärä 2</value>
+  </data>
+  <data name="FieldThreadEnabled" xml:space="preserve">
+    <value>Säie käytössä</value>
+  </data>
+  <data name="FieldThresholdHandle" xml:space="preserve">
+    <value>Kynnyskahva</value>
+  </data>
+  <data name="FieldTimeout" xml:space="preserve">
+    <value>Aikakatkaisu</value>
+  </data>
+  <data name="FieldTimerInterval" xml:space="preserve">
+    <value>Ajastinväli</value>
+  </data>
+  <data name="FieldTolerance" xml:space="preserve">
+    <value>Toleranssi</value>
+  </data>
+  <data name="FieldTotalWidth" xml:space="preserve">
+    <value>Kokonaisleveys</value>
+  </data>
+  <data name="FieldType" xml:space="preserve">
+    <value>Kirjoita</value>
+  </data>
+  <data name="FieldTypeDetail" xml:space="preserve">
+    <value>Tyyppi Tiedot</value>
+  </data>
+  <data name="FieldUpperCriticalThreshold" xml:space="preserve">
+    <value>Ylempi kriittinen kynnys</value>
+  </data>
+  <data name="FieldUpperNoncriticalThreshold" xml:space="preserve">
+    <value>Ylempi ei-kriittinen kynnys</value>
+  </data>
+  <data name="FieldUpperNonrecoverableThreshold" xml:space="preserve">
+    <value>Ylempi ei-palautettava kynnys</value>
+  </data>
+  <data name="FieldUse" xml:space="preserve">
+    <value>Käytä</value>
+  </data>
+  <data name="FieldUUID" xml:space="preserve">
+    <value>UUID</value>
+  </data>
+  <data name="FieldVendor" xml:space="preserve">
+    <value>Myyjä</value>
+  </data>
+  <data name="FieldVendorID" xml:space="preserve">
+    <value>Toimittajan tunnus</value>
+  </data>
+  <data name="FieldVendorSyndrome" xml:space="preserve">
+    <value>Myyjän oireyhtymä</value>
+  </data>
+  <data name="FieldVersion" xml:space="preserve">
+    <value>Versio</value>
+  </data>
+  <data name="FieldVersionFormat" xml:space="preserve">
+    <value>Version muoto</value>
+  </data>
+  <data name="FieldVolatileSize" xml:space="preserve">
+    <value>Haihtuva koko</value>
+  </data>
+  <data name="FieldVoltage" xml:space="preserve">
+    <value>Jännite</value>
+  </data>
+  <data name="FieldWakeupType" xml:space="preserve">
+    <value>Herätystyyppi</value>
+  </data>
+  <data name="FieldStringIndex" xml:space="preserve">
+    <value>Merkkijono [{0}]</value>
+  </data>
+  <data name="FieldFormattedDataOffset" xml:space="preserve">
+    <value>Muotoiltu data[{0}]</value>
+  </data>
+  <data name="FieldDeviceTypeAndStatusIndex" xml:space="preserve">
+    <value>Laite[{0}]. TyyppiAndStatus</value>
+  </data>
+  <data name="FieldDeviceDescriptionIndex" xml:space="preserve">
+    <value>Laite[{0}]. Kuvaus</value>
+  </data>
+  <data name="StructureTypePlatformFirmwareInformation" xml:space="preserve">
+    <value>Alustan laiteohjelmistotiedot</value>
+  </data>
+  <data name="StructureTypeSystemInformation" xml:space="preserve">
+    <value>Järjestelmätiedot</value>
+  </data>
+  <data name="StructureTypeBaseboardOrModuleInformation" xml:space="preserve">
+    <value>Jalustan tai moduulin tiedot</value>
+  </data>
+  <data name="StructureTypeSystemEnclosureOrChassis" xml:space="preserve">
+    <value>Järjestelmän kotelo tai runko</value>
+  </data>
+  <data name="StructureTypeProcessorInformation" xml:space="preserve">
+    <value>Prosessorin tiedot</value>
+  </data>
+  <data name="StructureTypeMemoryControllerInformation" xml:space="preserve">
+    <value>Muistiohjaimen tiedot</value>
+  </data>
+  <data name="StructureTypeMemoryModuleInformation" xml:space="preserve">
+    <value>Muistimoduulin tiedot</value>
+  </data>
+  <data name="StructureTypeCacheInformation" xml:space="preserve">
+    <value>Välimuistin tiedot</value>
+  </data>
+  <data name="StructureTypePortConnectorInformation" xml:space="preserve">
+    <value>Porttiliittimen tiedot</value>
+  </data>
+  <data name="StructureTypeSystemSlots" xml:space="preserve">
+    <value>Järjestelmän paikat</value>
+  </data>
+  <data name="StructureTypeOnboardDevicesInformation" xml:space="preserve">
+    <value>Sisäisten laitteiden tiedot</value>
+  </data>
+  <data name="StructureTypeOEMStrings" xml:space="preserve">
+    <value>OEM merkkijonot</value>
+  </data>
+  <data name="StructureTypeSystemConfigurationOptions" xml:space="preserve">
+    <value>Järjestelmän kokoonpanoasetukset</value>
+  </data>
+  <data name="StructureTypeFirmwareLanguageInformation" xml:space="preserve">
+    <value>Laiteohjelmiston kielitiedot</value>
+  </data>
+  <data name="StructureTypeGroupAssociations" xml:space="preserve">
+    <value>Ryhmäyhdistykset</value>
+  </data>
+  <data name="StructureTypeSystemEventLog" xml:space="preserve">
+    <value>Järjestelmän tapahtumaloki</value>
+  </data>
+  <data name="StructureTypePhysicalMemoryArray" xml:space="preserve">
+    <value>Fyysinen muistijärjestelmä</value>
+  </data>
+  <data name="StructureTypeMemoryDevice" xml:space="preserve">
+    <value>Muisti laite</value>
+  </data>
+  <data name="StructureTypeMemoryErrorInformation32Bit" xml:space="preserve">
+    <value>32-bittisen muistin virhetiedot</value>
+  </data>
+  <data name="StructureTypeMemoryArrayMappedAddress" xml:space="preserve">
+    <value>Muistitaulukkoon yhdistetty osoite</value>
+  </data>
+  <data name="StructureTypeMemoryDeviceMappedAddress" xml:space="preserve">
+    <value>Muistilaitteen osoite</value>
+  </data>
+  <data name="StructureTypeBuiltInPointingDevice" xml:space="preserve">
+    <value>Sisäänrakennettu osoitinlaite</value>
+  </data>
+  <data name="StructureTypePortableBattery" xml:space="preserve">
+    <value>Kannettava akku</value>
+  </data>
+  <data name="StructureTypeSystemReset" xml:space="preserve">
+    <value>Järjestelmän nollaus</value>
+  </data>
+  <data name="StructureTypeHardwareSecurity" xml:space="preserve">
+    <value>Laitteiston suojaus</value>
+  </data>
+  <data name="StructureTypeSystemPowerControls" xml:space="preserve">
+    <value>Järjestelmän virransäätimet</value>
+  </data>
+  <data name="StructureTypeVoltageProbe" xml:space="preserve">
+    <value>Jännitteen anturi</value>
+  </data>
+  <data name="StructureTypeCoolingDevice" xml:space="preserve">
+    <value>Jäähdytyslaite</value>
+  </data>
+  <data name="StructureTypeTemperatureProbe" xml:space="preserve">
+    <value>Lämpötila-anturi</value>
+  </data>
+  <data name="StructureTypeElectricalCurrentProbe" xml:space="preserve">
+    <value>Sähkövirtaanturi</value>
+  </data>
+  <data name="StructureTypeOutOfBandRemoteAccess" xml:space="preserve">
+    <value>Kaistan ulkopuolinen etäkäyttö</value>
+  </data>
+  <data name="StructureTypeBootIntegrityServicesEntryPoint" xml:space="preserve">
+    <value>Boot Integrity Services aloituspiste</value>
+  </data>
+  <data name="StructureTypeSystemBootInformation" xml:space="preserve">
+    <value>Järjestelmän käynnistystiedot</value>
+  </data>
+  <data name="StructureTypeMemoryErrorInformation64Bit" xml:space="preserve">
+    <value>64-bittisen muistin virhetiedot</value>
+  </data>
+  <data name="StructureTypeManagementDevice" xml:space="preserve">
+    <value>Hallintalaite</value>
+  </data>
+  <data name="StructureTypeManagementDeviceComponent" xml:space="preserve">
+    <value>Hallintalaitekomponentti</value>
+  </data>
+  <data name="StructureTypeManagementDeviceThresholdData" xml:space="preserve">
+    <value>Hallintalaitteen kynnystiedot</value>
+  </data>
+  <data name="StructureTypeMemoryChannel" xml:space="preserve">
+    <value>Muistikanava</value>
+  </data>
+  <data name="StructureTypeIPMIDeviceInformation" xml:space="preserve">
+    <value>IPMI-laitteen tiedot</value>
+  </data>
+  <data name="StructureTypeSystemPowerSupply" xml:space="preserve">
+    <value>Järjestelmän virtalähde</value>
+  </data>
+  <data name="StructureTypeAdditionalInformation" xml:space="preserve">
+    <value>Lisätietoja</value>
+  </data>
+  <data name="StructureTypeOnboardDevicesExtendedInformation" xml:space="preserve">
+    <value>Laajennetut sisäisten laitteiden tiedot</value>
+  </data>
+  <data name="StructureTypeManagementControllerHostInterface" xml:space="preserve">
+    <value>Hallinto-ohjaimen isäntäliittymä</value>
+  </data>
+  <data name="StructureTypeTPMDevice" xml:space="preserve">
+    <value>TPM-laite</value>
+  </data>
+  <data name="StructureTypeProcessorAdditionalInformation" xml:space="preserve">
+    <value>Lisätiedot prosessorista</value>
+  </data>
+  <data name="StructureTypeFirmwareInventoryInformation" xml:space="preserve">
+    <value>Laiteohjelmiston inventaarion tiedot</value>
+  </data>
+  <data name="StructureTypeStringProperty" xml:space="preserve">
+    <value>Merkkijono-ominaisuus</value>
+  </data>
+  <data name="StructureTypeInactive" xml:space="preserve">
+    <value>Ei-aktiivinen</value>
+  </data>
+  <data name="StructureTypeEndOfTable" xml:space="preserve">
+    <value>Taulukon loppu</value>
+  </data>
+  <data name="StructureTypeOEMSpecificStart" xml:space="preserve">
+    <value>OEM-kohtainen aloitus</value>
+  </data>
+  <data name="StructureTypeOEMSpecificEnd" xml:space="preserve">
+    <value>OEM-kohtainen pää</value>
+  </data>
+</root>

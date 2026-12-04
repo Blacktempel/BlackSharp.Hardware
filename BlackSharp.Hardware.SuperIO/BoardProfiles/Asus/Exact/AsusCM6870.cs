@@ -1,0 +1,36 @@
+﻿// SPDX-License-Identifier: MPL-2.0
+
+namespace BlackSharp.Hardware.SuperIO.BoardProfiles.Asus.Exact
+{
+    /// <summary>
+    /// Defines the Super I/O sensor profile for the ASUS CM6870 mainboard.
+    /// </summary>
+    public sealed class AsusCM6870 : AsusNuvotonExactBoardProfileBase
+    {
+        #region Constructor
+
+        /// <summary>
+        /// Initializes a new instance of the <see cref="AsusCM6870"/> class.
+        /// </summary>
+        public AsusCM6870()
+            : base(DisplayName, ProductName)
+        {
+        }
+
+        #endregion
+
+        #region Fields
+
+        /// <summary>
+        /// Defines the fixed display name value used by this component.
+        /// </summary>
+        const string DisplayName = "CM6870";
+
+        /// <summary>
+        /// Defines the mainboard product name matched by this sensor profile.
+        /// </summary>
+        const string ProductName = "CM6870";
+
+        #endregion
+    }
+}

@@ -1,0 +1,258 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CategoryAdapter" xml:space="preserve">
+    <value>Adaptör</value>
+  </data>
+  <data name="CategoryAddressing" xml:space="preserve">
+    <value>Adresleme</value>
+  </data>
+  <data name="CategoryConnection" xml:space="preserve">
+    <value>Bağlantı</value>
+  </data>
+  <data name="CategoryWireless" xml:space="preserve">
+    <value>Kablosuz</value>
+  </data>
+  <data name="AddressSingular" xml:space="preserve">
+    <value>adres</value>
+  </data>
+  <data name="AddressPlural" xml:space="preserve">
+    <value>adresler</value>
+  </data>
+  <data name="BusAddress" xml:space="preserve">
+    <value>Otobüs Adresi</value>
+  </data>
+  <data name="CurrentReceiveLinkSpeed" xml:space="preserve">
+    <value>Mevcut Alma Bağlantı Hızı</value>
+  </data>
+  <data name="CurrentTransmitLinkSpeed" xml:space="preserve">
+    <value>Mevcut İletim Bağlantı Hızı</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>Açıklama</value>
+  </data>
+  <data name="DescriptorSingular" xml:space="preserve">
+    <value>tanımlayıcı</value>
+  </data>
+  <data name="DescriptorPlural" xml:space="preserve">
+    <value>tanımlayıcılar</value>
+  </data>
+  <data name="DeviceID" xml:space="preserve">
+    <value>Cihaz Kimliği</value>
+  </data>
+  <data name="DHCPEnabled" xml:space="preserve">
+    <value>DHCP Etkin</value>
+  </data>
+  <data name="DHCPServerAddresses" xml:space="preserve">
+    <value>DHCP Sunucu Adresleri</value>
+  </data>
+  <data name="DNSAddresses" xml:space="preserve">
+    <value>DNS Adresleri</value>
+  </data>
+  <data name="DNSEnabled" xml:space="preserve">
+    <value>DNS Etkin</value>
+  </data>
+  <data name="DNSSuffix" xml:space="preserve">
+    <value>DNS Son Eki</value>
+  </data>
+  <data name="Driver" xml:space="preserve">
+    <value>Sürücü</value>
+  </data>
+  <data name="DriverDate" xml:space="preserve">
+    <value>Sürücü Tarihi</value>
+  </data>
+  <data name="DriverVersion" xml:space="preserve">
+    <value>Sürücü Sürümü</value>
+  </data>
+  <data name="DynamicDNSEnabled" xml:space="preserve">
+    <value>Dinamik DNS Etkin</value>
+  </data>
+  <data name="GatewayAddresses" xml:space="preserve">
+    <value>Ağ Geçidi Adresleri</value>
+  </data>
+  <data name="HiddenOrFilterInterface" xml:space="preserve">
+    <value>Gizli veya Filtre Arayüzü</value>
+  </data>
+  <data name="InterfaceID" xml:space="preserve">
+    <value>Arayüz Kimliği</value>
+  </data>
+  <data name="InterfaceType" xml:space="preserve">
+    <value>Arayüz Türü</value>
+  </data>
+  <data name="IPAddresses" xml:space="preserve">
+    <value>IP Adresleri</value>
+  </data>
+  <data name="IPv4Supported" xml:space="preserve">
+    <value>IPv4 Desteklenir</value>
+  </data>
+  <data name="IPv6Supported" xml:space="preserve">
+    <value>IPv6 Desteklenir</value>
+  </data>
+  <data name="MACAddresses" xml:space="preserve">
+    <value>MAC Adresleri</value>
+  </data>
+  <data name="MaximumLinkSpeed" xml:space="preserve">
+    <value>Maksimum Bağlantı Hızı</value>
+  </data>
+  <data name="MTU" xml:space="preserve">
+    <value>MTU</value>
+  </data>
+  <data name="MulticastSupported" xml:space="preserve">
+    <value>Çok Noktaya Yayın Destekleniyor</value>
+  </data>
+  <data name="NetworkNameSSID" xml:space="preserve">
+    <value>Ağ Adı (SSID)</value>
+  </data>
+  <data name="OperationalStatus" xml:space="preserve">
+    <value>Operasyonel Durum</value>
+  </data>
+  <data name="PnPDeviceID" xml:space="preserve">
+    <value>PnP Cihaz Kimliği</value>
+  </data>
+  <data name="ReceiveBufferSize" xml:space="preserve">
+    <value>Tampon Boyutunu Al</value>
+  </data>
+  <data name="ReceiveOnly" xml:space="preserve">
+    <value>Yalnızca Alma</value>
+  </data>
+  <data name="SignalQuality" xml:space="preserve">
+    <value>Sinyal Kalitesi</value>
+  </data>
+  <data name="SubsystemDeviceID" xml:space="preserve">
+    <value>Alt Sistem Cihaz Kimliği</value>
+  </data>
+  <data name="SubsystemVendorID" xml:space="preserve">
+    <value>Alt Sistem Satıcı Kimliği</value>
+  </data>
+  <data name="TransmitBufferSize" xml:space="preserve">
+    <value>İletim Arabelleği Boyutu</value>
+  </data>
+  <data name="Unavailable" xml:space="preserve">
+    <value>Kullanılamıyor</value>
+  </data>
+  <data name="ValueSingular" xml:space="preserve">
+    <value>değer</value>
+  </data>
+  <data name="ValuePlural" xml:space="preserve">
+    <value>değerler</value>
+  </data>
+  <data name="VendorID" xml:space="preserve">
+    <value>Satıcı Kimliği</value>
+  </data>
+  <data name="VirtualInterface" xml:space="preserve">
+    <value>Sanal Arayüz</value>
+  </data>
+  <data name="InterfaceTypeAsymmetricDSL" xml:space="preserve">
+    <value>Asimetrik DSL</value>
+  </data>
+  <data name="InterfaceTypeATM" xml:space="preserve">
+    <value>bankamatik</value>
+  </data>
+  <data name="InterfaceTypeBasicISDN" xml:space="preserve">
+    <value>Temel ISDN</value>
+  </data>
+  <data name="InterfaceTypeEthernet" xml:space="preserve">
+    <value>ethernet</value>
+  </data>
+  <data name="InterfaceTypeEthernet3Megabit" xml:space="preserve">
+    <value>3Mbit Ethernet</value>
+  </data>
+  <data name="InterfaceTypeFastEthernetFX" xml:space="preserve">
+    <value>Hızlı Ethernet FX</value>
+  </data>
+  <data name="InterfaceTypeFastEthernetT" xml:space="preserve">
+    <value>Hızlı Ethernet T</value>
+  </data>
+  <data name="InterfaceTypeFDDI" xml:space="preserve">
+    <value>FDDI</value>
+  </data>
+  <data name="InterfaceTypeGenericModem" xml:space="preserve">
+    <value>Jenerik Modem</value>
+  </data>
+  <data name="InterfaceTypeGigabitEthernet" xml:space="preserve">
+    <value>Gigabit Ethernet</value>
+  </data>
+  <data name="InterfaceTypeHighPerformanceSerialBus" xml:space="preserve">
+    <value>Yüksek Performanslı Seri Veri Yolu</value>
+  </data>
+  <data name="InterfaceTypeIPOverATM" xml:space="preserve">
+    <value>ATM üzerinden IP</value>
+  </data>
+  <data name="InterfaceTypeISDN" xml:space="preserve">
+    <value>ISDN</value>
+  </data>
+  <data name="InterfaceTypeLoopback" xml:space="preserve">
+    <value>Geri döngü</value>
+  </data>
+  <data name="InterfaceTypeMultiRateSymmetricDSL" xml:space="preserve">
+    <value>Çok Hızlı Simetrik DSL</value>
+  </data>
+  <data name="InterfaceTypePPP" xml:space="preserve">
+    <value>SAGP</value>
+  </data>
+  <data name="InterfaceTypePrimaryISDN" xml:space="preserve">
+    <value>Birincil ISDN</value>
+  </data>
+  <data name="InterfaceTypeRateAdaptDSL" xml:space="preserve">
+    <value>Hız Uyarlamalı DSL</value>
+  </data>
+  <data name="InterfaceTypeSLIP" xml:space="preserve">
+    <value>KAYMA</value>
+  </data>
+  <data name="InterfaceTypeSymmetricDSL" xml:space="preserve">
+    <value>Simetrik DSL</value>
+  </data>
+  <data name="InterfaceTypeTokenRing" xml:space="preserve">
+    <value>Jetonlu Yüzük</value>
+  </data>
+  <data name="InterfaceTypeTunnel" xml:space="preserve">
+    <value>Tünel</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Bilinmiyor</value>
+  </data>
+  <data name="InterfaceTypeVeryHighSpeedDSL" xml:space="preserve">
+    <value>Çok Yüksek Hızlı DSL</value>
+  </data>
+  <data name="InterfaceTypeWireless80211" xml:space="preserve">
+    <value>Kablosuz 802.11</value>
+  </data>
+  <data name="InterfaceTypeWMAN" xml:space="preserve">
+    <value>WMAN</value>
+  </data>
+  <data name="InterfaceTypeWWANPP" xml:space="preserve">
+    <value>WWANPP</value>
+  </data>
+  <data name="InterfaceTypeWWANPP2" xml:space="preserve">
+    <value>WWANPP2</value>
+  </data>
+  <data name="OperationalStatusDormant" xml:space="preserve">
+    <value>uykuda</value>
+  </data>
+  <data name="OperationalStatusDown" xml:space="preserve">
+    <value>Aşağı</value>
+  </data>
+  <data name="OperationalStatusLowerLayerDown" xml:space="preserve">
+    <value>Alt Katman Aşağı</value>
+  </data>
+  <data name="OperationalStatusNotPresent" xml:space="preserve">
+    <value>Mevcut Değil</value>
+  </data>
+  <data name="OperationalStatusTesting" xml:space="preserve">
+    <value>Test etme</value>
+  </data>
+  <data name="OperationalStatusUp" xml:space="preserve">
+    <value>Yukarı</value>
+  </data>
+</root>

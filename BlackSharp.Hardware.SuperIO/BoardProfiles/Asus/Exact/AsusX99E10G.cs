@@ -1,0 +1,36 @@
+﻿// SPDX-License-Identifier: MPL-2.0
+
+namespace BlackSharp.Hardware.SuperIO.BoardProfiles.Asus.Exact
+{
+    /// <summary>
+    /// Defines the Super I/O sensor profile for the ASUS X99-E-10G mainboard.
+    /// </summary>
+    public sealed class AsusX99E10G : AsusNuvotonExactBoardProfileBase
+    {
+        #region Constructor
+
+        /// <summary>
+        /// Initializes a new instance of the <see cref="AsusX99E10G"/> class.
+        /// </summary>
+        public AsusX99E10G()
+            : base(DisplayName, ProductName)
+        {
+        }
+
+        #endregion
+
+        #region Fields
+
+        /// <summary>
+        /// Defines the fixed display name value used by this component.
+        /// </summary>
+        const string DisplayName = @"X99-E-10G";
+
+        /// <summary>
+        /// Defines the mainboard product name matched by this sensor profile.
+        /// </summary>
+        const string ProductName = @"X99-E-10G";
+
+        #endregion
+    }
+}

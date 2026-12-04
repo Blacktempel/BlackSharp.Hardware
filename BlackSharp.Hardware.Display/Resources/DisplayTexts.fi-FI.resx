@@ -1,0 +1,172 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="CategoryColorGamut" xml:space="preserve">
+    <value>Värivalikoima</value>
+  </data>
+  <data name="CategoryDisplay" xml:space="preserve">
+    <value>Näyttö</value>
+  </data>
+  <data name="CategoryDisplayModes" xml:space="preserve">
+    <value>Näyttötilat</value>
+  </data>
+  <data name="CategoryEDID" xml:space="preserve">
+    <value>EDID</value>
+  </data>
+  <data name="AdvertisedDisplayModes" xml:space="preserve">
+    <value>Mainostetut näyttötilat</value>
+  </data>
+  <data name="BluePrimary" xml:space="preserve">
+    <value>Sininen ensisijainen</value>
+  </data>
+  <data name="ColorBitDepth" xml:space="preserve">
+    <value>Väri Bittisyvyys</value>
+  </data>
+  <data name="ConnectionType" xml:space="preserve">
+    <value>Yhteystyyppi</value>
+  </data>
+  <data name="Connector" xml:space="preserve">
+    <value>Liitin</value>
+  </data>
+  <data name="Coverage" xml:space="preserve">
+    <value>Kattavuus</value>
+  </data>
+  <data name="CurrentDisplayMode" xml:space="preserve">
+    <value>Nykyinen näyttötila</value>
+  </data>
+  <data name="CurrentHorizontalFrequency" xml:space="preserve">
+    <value>Nykyinen vaakataajuus</value>
+  </data>
+  <data name="CurrentVerticalFrequency" xml:space="preserve">
+    <value>Nykyinen pystysuuntainen taajuus</value>
+  </data>
+  <data name="DevicePath" xml:space="preserve">
+    <value>Laitteen polku</value>
+  </data>
+  <data name="DiagonalSize" xml:space="preserve">
+    <value>Diagonaalin koko</value>
+  </data>
+  <data name="EDIDBlockChecksums" xml:space="preserve">
+    <value>EDID-lohkon tarkistussummat</value>
+  </data>
+  <data name="EDIDComplete" xml:space="preserve">
+    <value>EDID valmis</value>
+  </data>
+  <data name="EDIDValid" xml:space="preserve">
+    <value>EDID Voimassa</value>
+  </data>
+  <data name="EDIDVersion" xml:space="preserve">
+    <value>EDID versio</value>
+  </data>
+  <data name="Gamma" xml:space="preserve">
+    <value>Gamma</value>
+  </data>
+  <data name="GreenPrimary" xml:space="preserve">
+    <value>Vihreä ensisijainen</value>
+  </data>
+  <data name="HorizontalFrequency" xml:space="preserve">
+    <value>Vaakataajuus</value>
+  </data>
+  <data name="InternalDisplay" xml:space="preserve">
+    <value>Sisäinen näyttö</value>
+  </data>
+  <data name="ManufactureDate" xml:space="preserve">
+    <value>Valmistuspäivämäärä</value>
+  </data>
+  <data name="ManufacturerID" xml:space="preserve">
+    <value>Valmistajan tunnus</value>
+  </data>
+  <data name="ManufacturerName" xml:space="preserve">
+    <value>Valmistajan nimi</value>
+  </data>
+  <data name="MaximumHorizontalSize" xml:space="preserve">
+    <value>Max. Vaaka koko</value>
+  </data>
+  <data name="MaximumPixelClock" xml:space="preserve">
+    <value>Max. Pikselikello</value>
+  </data>
+  <data name="MaximumVerticalSize" xml:space="preserve">
+    <value>Max. Pysty koko</value>
+  </data>
+  <data name="ModeSingular" xml:space="preserve">
+    <value>-tilassa</value>
+  </data>
+  <data name="ModePlural" xml:space="preserve">
+    <value>tilat</value>
+  </data>
+  <data name="ModelYear" xml:space="preserve">
+    <value>Vuosimalli</value>
+  </data>
+  <data name="MonitorName" xml:space="preserve">
+    <value>Näytön nimi</value>
+  </data>
+  <data name="OperatingSystemDisplayModes" xml:space="preserve">
+    <value>Käyttöjärjestelmän näyttötilat</value>
+  </data>
+  <data name="PanelType" xml:space="preserve">
+    <value>Paneelin tyyppi</value>
+  </data>
+  <data name="PrimaryDisplay" xml:space="preserve">
+    <value>Ensisijainen näyttö</value>
+  </data>
+  <data name="ProductCode" xml:space="preserve">
+    <value>Tuotekoodi</value>
+  </data>
+  <data name="RawEDID" xml:space="preserve">
+    <value>Raaka EDID</value>
+  </data>
+  <data name="RedPrimary" xml:space="preserve">
+    <value>Punainen ensisijainen</value>
+  </data>
+  <data name="SerialNumber" xml:space="preserve">
+    <value>Sarjanumero</value>
+  </data>
+  <data name="VerticalFrequency" xml:space="preserve">
+    <value>Pystysuuntainen taajuus</value>
+  </data>
+  <data name="Week" xml:space="preserve">
+    <value>Viikko</value>
+  </data>
+  <data name="WhitePoint" xml:space="preserve">
+    <value>Valkoinen piste</value>
+  </data>
+  <data name="ComponentVideo" xml:space="preserve">
+    <value>Komponenttivideo</value>
+  </data>
+  <data name="CompositeVideo" xml:space="preserve">
+    <value>Komposiittivideo</value>
+  </data>
+  <data name="CurrentConfiguration" xml:space="preserve">
+    <value>Nykyinen kokoonpano</value>
+  </data>
+  <data name="EmbeddedDisplayPort" xml:space="preserve">
+    <value>Sisäänrakennettu DisplayPort</value>
+  </data>
+  <data name="Internal" xml:space="preserve">
+    <value>Sisäinen</value>
+  </data>
+  <data name="Interlaced" xml:space="preserve">
+    <value>lomitettu</value>
+  </data>
+  <data name="OperatingSystem" xml:space="preserve">
+    <value>Käyttöjärjestelmä</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Tuntematon</value>
+  </data>
+  <data name="Virtual" xml:space="preserve">
+    <value>Virtuaalinen</value>
+  </data>
+  <data name="Wireless" xml:space="preserve">
+    <value>Langaton</value>
+  </data>
+  <data name="VCPBrightness" xml:space="preserve">
+    <value>VCP-kirkkaus</value>
+  </data>
+  <data name="VCPPowerMode" xml:space="preserve">
+    <value>VCP-virtatila</value>
+  </data>
+</root>

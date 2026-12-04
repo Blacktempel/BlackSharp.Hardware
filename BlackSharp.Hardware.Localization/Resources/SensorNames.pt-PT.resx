@@ -1,0 +1,1422 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ActiveProfile" xml:space="preserve">
+    <value>Perfil ativo</value>
+  </data>
+  <data name="AirVolume" xml:space="preserve">
+    <value>Volume de ar</value>
+  </data>
+  <data name="AlarmBuffer1" xml:space="preserve">
+    <value>Buffer de alarme 1</value>
+  </data>
+  <data name="AlarmBuffer2" xml:space="preserve">
+    <value>Buffer de alarme 2</value>
+  </data>
+  <data name="AlarmLevel" xml:space="preserve">
+    <value>Nível de alarme</value>
+  </data>
+  <data name="AlarmState1" xml:space="preserve">
+    <value>Estado de alarme 1</value>
+  </data>
+  <data name="AlarmState2" xml:space="preserve">
+    <value>Estado de alarme 2</value>
+  </data>
+  <data name="AlarmTimer" xml:space="preserve">
+    <value>Temporizador de alarme</value>
+  </data>
+  <data name="AmbientTemperature" xml:space="preserve">
+    <value>Temperatura Ambiente</value>
+  </data>
+  <data name="AtxPowerTotal" xml:space="preserve">
+    <value>Total de potência ATX</value>
+  </data>
+  <data name="AverageActiveCores" xml:space="preserve">
+    <value>Média de núcleos ativos</value>
+  </data>
+  <data name="AverageEffectiveClock" xml:space="preserve">
+    <value>Relógio Efetivo Médio</value>
+  </data>
+  <data name="AverageInputVoltage" xml:space="preserve">
+    <value>Tensão média de entrada</value>
+  </data>
+  <data name="AveragePinVoltage" xml:space="preserve">
+    <value>Tensão média do pino</value>
+  </data>
+  <data name="BalanceCurrentLimit" xml:space="preserve">
+    <value>Limite atual de equilíbrio</value>
+  </data>
+  <data name="BalancePowerLimit" xml:space="preserve">
+    <value>Limite de potência de equilíbrio</value>
+  </data>
+  <data name="BatteryTemperature" xml:space="preserve">
+    <value>Temperatura da bateria</value>
+  </data>
+  <data name="BusClock" xml:space="preserve">
+    <value>Relógio de autocarro</value>
+  </data>
+  <data name="Channel" xml:space="preserve">
+    <value>Canal</value>
+  </data>
+  <data name="ChargeCurrent" xml:space="preserve">
+    <value>Corrente de carga</value>
+  </data>
+  <data name="ChargeDischargeCurrent" xml:space="preserve">
+    <value>Corrente de carga/descarga</value>
+  </data>
+  <data name="ChargeDischargeRate" xml:space="preserve">
+    <value>Taxa de carga/descarga</value>
+  </data>
+  <data name="ChargeLevel" xml:space="preserve">
+    <value>Nível de carga</value>
+  </data>
+  <data name="ChargeLevelEstimated" xml:space="preserve">
+    <value>Nível de carga (estimado)</value>
+  </data>
+  <data name="ChargeRate" xml:space="preserve">
+    <value>Taxa de cobrança</value>
+  </data>
+  <data name="DischargeCurrent" xml:space="preserve">
+    <value>Corrente de descarga</value>
+  </data>
+  <data name="DischargeRate" xml:space="preserve">
+    <value>Taxa de descarga</value>
+  </data>
+  <data name="ChipTemperature" xml:space="preserve">
+    <value>Temperatura do chip</value>
+  </data>
+  <data name="Clock" xml:space="preserve">
+    <value>Relógio</value>
+  </data>
+  <data name="Conductivity" xml:space="preserve">
+    <value>Condutividade</value>
+  </data>
+  <data name="ConfigurationVersion" xml:space="preserve">
+    <value>Versão de configuração</value>
+  </data>
+  <data name="ConnectorInputTemperature" xml:space="preserve">
+    <value>Temperatura de entrada do conector</value>
+  </data>
+  <data name="ConnectorOutputTemperature" xml:space="preserve">
+    <value>Temperatura de saída do conector</value>
+  </data>
+  <data name="ControlMode" xml:space="preserve">
+    <value>Modo de controlo</value>
+  </data>
+  <data name="Core" xml:space="preserve">
+    <value>Núcleo</value>
+  </data>
+  <data name="CoreC3ResidencyNumber" xml:space="preserve">
+    <value>Residência Núcleo {0} C3</value>
+  </data>
+  <data name="CoreC6ResidencyNumber" xml:space="preserve">
+    <value>Residência Núcleo {0} C6</value>
+  </data>
+  <data name="CoreC7ResidencyNumber" xml:space="preserve">
+    <value>Residência Núcleo {0} C7</value>
+  </data>
+  <data name="CoreClockNumber" xml:space="preserve">
+    <value>Relógio central {0}</value>
+  </data>
+  <data name="CoreCriticalTemperatureNumber" xml:space="preserve">
+    <value>Núcleo {0} Temperatura Crítica</value>
+  </data>
+  <data name="CoreDistanceToTjMaxNumber" xml:space="preserve">
+    <value>Distância central {0} até TjMAX</value>
+  </data>
+  <data name="CoreEffectiveClockNumber" xml:space="preserve">
+    <value>Relógio efetivo do núcleo {0}</value>
+  </data>
+  <data name="CoreEnergyNumber" xml:space="preserve">
+    <value>Energia central {0}</value>
+  </data>
+  <data name="CoreMax" xml:space="preserve">
+    <value>Núcleo Máx.</value>
+  </data>
+  <data name="CoreNumber" xml:space="preserve">
+    <value>Núcleo {0}</value>
+  </data>
+  <data name="CorePowerLimitExceededNumber" xml:space="preserve">
+    <value>Núcleo {0} Limite de potência excedido</value>
+  </data>
+  <data name="CorePowerNumber" xml:space="preserve">
+    <value>Núcleo {0} Potência</value>
+  </data>
+  <data name="CoreRatioNumber" xml:space="preserve">
+    <value>Razão central {0}</value>
+  </data>
+  <data name="CoreThermalThrottlingNumber" xml:space="preserve">
+    <value>Núcleo {0} Estrangulamento térmico</value>
+  </data>
+  <data name="CoreUsageNumber" xml:space="preserve">
+    <value>Utilização principal {0}</value>
+  </data>
+  <data name="CoreVoltageNumber" xml:space="preserve">
+    <value>Tensão do núcleo {0}</value>
+  </data>
+  <data name="Counter" xml:space="preserve">
+    <value>Contador</value>
+  </data>
+  <data name="CpuCcd" xml:space="preserve">
+    <value>CCD da CPU</value>
+  </data>
+  <data name="CpuCcdTdieNumber" xml:space="preserve">
+    <value>CCD da CPU{0} (Tdie)</value>
+  </data>
+  <data name="CpuCoresEnergy" xml:space="preserve">
+    <value>Energia dos núcleos da CPU</value>
+  </data>
+  <data name="CpuCoresPower" xml:space="preserve">
+    <value>Potência dos núcleos da CPU</value>
+  </data>
+  <data name="CpuDpcUsage" xml:space="preserve">
+    <value>Utilização de CPU DPC</value>
+  </data>
+  <data name="CpuGraphicsEnergy" xml:space="preserve">
+    <value>Energia gráfica da CPU</value>
+  </data>
+  <data name="CpuInterruptUsage" xml:space="preserve">
+    <value>Utilização de interrupção da CPU</value>
+  </data>
+  <data name="CpuKernelUsage" xml:space="preserve">
+    <value>Utilização do kernel da CPU</value>
+  </data>
+  <data name="CpuPackage" xml:space="preserve">
+    <value>Pacote de CPU</value>
+  </data>
+  <data name="CpuPackageDistanceToTemperatureTarget" xml:space="preserve">
+    <value>Distância do pacote CPU até à temperatura alvo</value>
+  </data>
+  <data name="CpuPackageEnergy" xml:space="preserve">
+    <value>Energia do pacote CPU</value>
+  </data>
+  <data name="CpuPackagePower" xml:space="preserve">
+    <value>Potência do pacote CPU</value>
+  </data>
+  <data name="CpuPackagePowerLimit1" xml:space="preserve">
+    <value>Limite de potência do pacote CPU 1</value>
+  </data>
+  <data name="CpuPackagePowerLimit2" xml:space="preserve">
+    <value>Limite de potência do pacote CPU 2</value>
+  </data>
+  <data name="CpuPower" xml:space="preserve">
+    <value>Potência da CPU</value>
+  </data>
+  <data name="CpuTctl" xml:space="preserve">
+    <value>CPU (Tctl)</value>
+  </data>
+  <data name="CpuTctlTdie" xml:space="preserve">
+    <value>CPU (Tctl/Tdie)</value>
+  </data>
+  <data name="CpuTdie" xml:space="preserve">
+    <value>CPU (Tdie)</value>
+  </data>
+  <data name="CpuUserUsage" xml:space="preserve">
+    <value>Utilização da CPU pelo utilizador</value>
+  </data>
+  <data name="CriticalTemperature" xml:space="preserve">
+    <value>Temperatura Crítica</value>
+  </data>
+  <data name="Current" xml:space="preserve">
+    <value>Atual</value>
+  </data>
+  <data name="CurrentDeviation" xml:space="preserve">
+    <value>Desvio Atual</value>
+  </data>
+  <data name="DataDownloaded" xml:space="preserve">
+    <value>Dados descarregados</value>
+  </data>
+  <data name="DataUploaded" xml:space="preserve">
+    <value>Dados enviados</value>
+  </data>
+  <data name="DedicatedMemoryUsed" xml:space="preserve">
+    <value>Memória dedicada utilizada</value>
+  </data>
+  <data name="DegradationLevel" xml:space="preserve">
+    <value>Nível de degradação</value>
+  </data>
+  <data name="DesignedCapacity" xml:space="preserve">
+    <value>Capacidade Projetada</value>
+  </data>
+  <data name="Dimm" xml:space="preserve">
+    <value>DIMM</value>
+  </data>
+  <data name="DimmNumber" xml:space="preserve">
+    <value>DIMM#{0}</value>
+  </data>
+  <data name="DownloadSpeed" xml:space="preserve">
+    <value>Velocidade de download</value>
+  </data>
+  <data name="DownloadUtilization" xml:space="preserve">
+    <value>Baixar utilização</value>
+  </data>
+  <data name="Efficiency" xml:space="preserve">
+    <value>Eficiência</value>
+  </data>
+  <data name="Energy" xml:space="preserve">
+    <value>Energia</value>
+  </data>
+  <data name="EpsPowerTotal" xml:space="preserve">
+    <value>Total de potência EPS</value>
+  </data>
+  <data name="EstimatedInputPower" xml:space="preserve">
+    <value>Potência de entrada estimada</value>
+  </data>
+  <data name="Ext1" xml:space="preserve">
+    <value>Ext1</value>
+  </data>
+  <data name="Ext2" xml:space="preserve">
+    <value>Ext2</value>
+  </data>
+  <data name="ExternalTemperature" xml:space="preserve">
+    <value>Temperatura Externa</value>
+  </data>
+  <data name="ExternalTemperatureAlarm" xml:space="preserve">
+    <value>Alarme de temperatura exterior</value>
+  </data>
+  <data name="Fan" xml:space="preserve">
+    <value>Ventilador</value>
+  </data>
+  <data name="FanDuty" xml:space="preserve">
+    <value>Ciclo de Trabalho do Ventilador</value>
+  </data>
+  <data name="Fans" xml:space="preserve">
+    <value>Ventiladores</value>
+  </data>
+  <data name="FlowAlarm" xml:space="preserve">
+    <value>Alarme de fluxo</value>
+  </data>
+  <data name="FreeSpace" xml:space="preserve">
+    <value>Espaço livre</value>
+  </data>
+  <data name="FullyChargedCapacity" xml:space="preserve">
+    <value>Capacidade totalmente carregada</value>
+  </data>
+  <data name="GearMode" xml:space="preserve">
+    <value>Modo Gear</value>
+  </data>
+  <data name="Gpu12VHPWRConnectorTotalPower" xml:space="preserve">
+    <value>Potência total do conector 12VHPWR da GPU</value>
+  </data>
+  <data name="Gpu12VHPWRPinCurrentNumber" xml:space="preserve">
+    <value>Pino 12VHPWR da GPU {0}</value>
+  </data>
+  <data name="Gpu12VHPWRPinPowerNumber" xml:space="preserve">
+    <value>Pino 12VHPWR da GPU {0} Alimentação</value>
+  </data>
+  <data name="Gpu12VHPWRPinVoltageNumber" xml:space="preserve">
+    <value>Pino 12VHPWR da GPU {0} Tensão</value>
+  </data>
+  <data name="Gpu3DLoad" xml:space="preserve">
+    <value>Carga 3D da GPU</value>
+  </data>
+  <data name="GpuBoard" xml:space="preserve">
+    <value>Placa da GPU</value>
+  </data>
+  <data name="GpuBoardInputCurrent" xml:space="preserve">
+    <value>Corrente de entrada da placa GPU</value>
+  </data>
+  <data name="GpuBoardPowerNumber" xml:space="preserve">
+    <value>Potência da placa GPU {0}</value>
+  </data>
+  <data name="GpuComputeLoad" xml:space="preserve">
+    <value>Carga de Computação da GPU</value>
+  </data>
+  <data name="GpuCoolerCoolant" xml:space="preserve">
+    <value>Refrigerador da GPU</value>
+  </data>
+  <data name="GpuCopyLoad" xml:space="preserve">
+    <value>Carga de Cópia da GPU</value>
+  </data>
+  <data name="GpuCore" xml:space="preserve">
+    <value>Núcleo da GPU</value>
+  </data>
+  <data name="GpuCoreLoad" xml:space="preserve">
+    <value>Carga do Núcleo da GPU</value>
+  </data>
+  <data name="GpuCoreVID" xml:space="preserve">
+    <value>VID do núcleo da GPU</value>
+  </data>
+  <data name="GpuDispIOTemperature" xml:space="preserve">
+    <value>GPU TS0 (DispIO)</value>
+  </data>
+  <data name="GpuFan" xml:space="preserve">
+    <value>GPU Ventoinha</value>
+  </data>
+  <data name="GpuFanDuty" xml:space="preserve">
+    <value>Curso de serviço da ventoinha GPU</value>
+  </data>
+  <data name="GpuFanDutyNumber" xml:space="preserve">
+    <value>Curso de serviço da ventoinha GPU {0}</value>
+  </data>
+  <data name="GpuFanNumber" xml:space="preserve">
+    <value>Ventoinha GPU {0}</value>
+  </data>
+  <data name="GpuGTUsage" xml:space="preserve">
+    <value>Utilização de GT da GPU</value>
+  </data>
+  <data name="GpuHotSpot" xml:space="preserve">
+    <value>Ponto quente da GPU</value>
+  </data>
+  <data name="GpuHotSpotSensorNumber" xml:space="preserve">
+    <value>Sensor de ponto quente da GPU {0}</value>
+  </data>
+  <data name="GpuLiquid" xml:space="preserve">
+    <value>Refrigeração líquida da GPU</value>
+  </data>
+  <data name="GpuMediaEngineLoad" xml:space="preserve">
+    <value>Motor multimédia da GPU</value>
+  </data>
+  <data name="GpuMemory" xml:space="preserve">
+    <value>Memória da GPU</value>
+  </data>
+  <data name="GpuMemoryJunction" xml:space="preserve">
+    <value>Temperatura de junção da memória GPU</value>
+  </data>
+  <data name="GpuMemoryBandwidth" xml:space="preserve">
+    <value>Largura de banda da memória da GPU</value>
+  </data>
+  <data name="GpuMemoryLoad" xml:space="preserve">
+    <value>Carga da memória da GPU</value>
+  </data>
+  <data name="GpuMemoryRead" xml:space="preserve">
+    <value>Memória da GPU Leitura</value>
+  </data>
+  <data name="GpuMemoryWrite" xml:space="preserve">
+    <value>Gravação de memória da GPU</value>
+  </data>
+  <data name="GpuMemoryChipBackTemperature" xml:space="preserve">
+    <value>Temperatura da memória da GPU {0} (traseira)</value>
+  </data>
+  <data name="GpuMemoryChipTemperature" xml:space="preserve">
+    <value>Temperatura da memória da GPU {0}</value>
+  </data>
+  <data name="GpuMemoryTemperatureNumber" xml:space="preserve">
+    <value>Temperatura {0} da memória da GPU</value>
+  </data>
+  <data name="GpuMeasuredCoreClock" xml:space="preserve">
+    <value>Relógio da GPU (medido)</value>
+  </data>
+  <data name="GpuMeasuredCrossbarClock" xml:space="preserve">
+    <value>Relógio Crossbar da GPU (medido)</value>
+  </data>
+  <data name="GpuMeasuredMemoryClock" xml:space="preserve">
+    <value>Relógio da memória da GPU (medido)</value>
+  </data>
+  <data name="GpuMsvddCurrent" xml:space="preserve">
+    <value>Corrente MSVDD da GPU</value>
+  </data>
+  <data name="GpuNvvddCurrent" xml:space="preserve">
+    <value>Corrente NVVDD da GPU</value>
+  </data>
+  <data name="GpuPackage" xml:space="preserve">
+    <value>Pacote da GPU</value>
+  </data>
+  <data name="GpuPlx" xml:space="preserve">
+    <value>PLX da GPU</value>
+  </data>
+  <data name="GpuPowerLimit" xml:space="preserve">
+    <value>Limite de potência da GPU (ativo)</value>
+  </data>
+  <data name="GpuPowerLimitDefault" xml:space="preserve">
+    <value>Limite de potência da GPU (predefinido)</value>
+  </data>
+  <data name="GpuPowerLimitMaximum" xml:space="preserve">
+    <value>Limite de potência da GPU (máximo configurável)</value>
+  </data>
+  <data name="GpuPowerPolicyNumber" xml:space="preserve">
+    <value>Política de energia da GPU {0}</value>
+  </data>
+  <data name="GpuPowerRailBoard" xml:space="preserve">
+    <value>Placa {0}</value>
+  </data>
+  <data name="GpuPowerRailChannel" xml:space="preserve">
+    <value>{0} (canal {1})</value>
+  </data>
+  <data name="GpuPowerRailConnector" xml:space="preserve">
+    <value>Conector de {0} pinos n.º {1}</value>
+  </data>
+  <data name="GpuPowerRailCore" xml:space="preserve">
+    <value>Núcleo ({0})</value>
+  </data>
+  <data name="GpuPowerRailEstimated" xml:space="preserve">
+    <value>{0} (estimativa)</value>
+  </data>
+  <data name="GpuPowerRailHighVoltage" xml:space="preserve">
+    <value>Alta tensão {0}</value>
+  </data>
+  <data name="GpuPowerRailInput" xml:space="preserve">
+    <value>GPU {0} – entrada: {1}</value>
+  </data>
+  <data name="GpuPowerRailMemory" xml:space="preserve">
+    <value>Memória ({0})</value>
+  </data>
+  <data name="GpuPowerRailMiscellaneous" xml:space="preserve">
+    <value>Outros {0}</value>
+  </data>
+  <data name="GpuPowerRailOutput" xml:space="preserve">
+    <value>GPU {0} – saída: {1}</value>
+  </data>
+  <data name="GpuPowerRailQuantity" xml:space="preserve">
+    <value>GPU {0}: {1}</value>
+  </data>
+  <data name="GpuPowerRailSum" xml:space="preserve">
+    <value>{0} (soma)</value>
+  </data>
+  <data name="GpuPowerRailTotal" xml:space="preserve">
+    <value>Total</value>
+  </data>
+  <data name="GpuPowerRailUnknown" xml:space="preserve">
+    <value>Linha de alimentação da GPU {0}, canal {1}: {2}</value>
+  </data>
+  <data name="GpuPowerTotal" xml:space="preserve">
+    <value>Energia total da GPU</value>
+  </data>
+  <data name="GpuPsu" xml:space="preserve">
+    <value>Fonte de alimentação GPU</value>
+  </data>
+  <data name="GpuPsuFanFault" xml:space="preserve">
+    <value>Falha na ventoinha da fonte de alimentação da GPU</value>
+  </data>
+  <data name="GpuPsuVoltageStatus" xml:space="preserve">
+    <value>Estado da tensão da fonte de alimentação da GPU</value>
+  </data>
+  <data name="GpuRepairStatus" xml:space="preserve">
+    <value>Estado de reparação da GPU</value>
+  </data>
+  <data name="GpuResetReasons" xml:space="preserve">
+    <value>Motivos de reinicialização da GPU</value>
+  </data>
+  <data name="GpuShader" xml:space="preserve">
+    <value>Shader da GPU</value>
+  </data>
+  <data name="GpuSoc" xml:space="preserve">
+    <value>GPU SoC</value>
+  </data>
+  <data name="GpuSocVrm" xml:space="preserve">
+    <value>VRM do SoC da GPU</value>
+  </data>
+  <data name="GpuThermalDiode" xml:space="preserve">
+    <value>Díodo térmico da GPU</value>
+  </data>
+  <data name="GpuThermalLimit" xml:space="preserve">
+    <value>Limite térmico da GPU</value>
+  </data>
+  <data name="GpuVideo" xml:space="preserve">
+    <value>Vídeo da GPU</value>
+  </data>
+  <data name="GpuVramVrm" xml:space="preserve">
+    <value>VRM da VRAM da GPU</value>
+  </data>
+  <data name="GpuVrm" xml:space="preserve">
+    <value>VRM da GPU</value>
+  </data>
+  <data name="GridNoise" xml:space="preserve">
+    <value>Ruído da grelha</value>
+  </data>
+  <data name="GtCoresPower" xml:space="preserve">
+    <value>Potência dos núcleos GT</value>
+  </data>
+  <data name="HotspotTemperature" xml:space="preserve">
+    <value>Temperatura do Hotspot</value>
+  </data>
+  <data name="InfinityFabricClock" xml:space="preserve">
+    <value>Relógio em tecido Infinity (FCLK)</value>
+  </data>
+  <data name="IaCoresPower" xml:space="preserve">
+    <value>Potência dos Núcleos IA</value>
+  </data>
+  <data name="InletTemperature" xml:space="preserve">
+    <value>Temperatura de entrada</value>
+  </data>
+  <data name="InputCurrent" xml:space="preserve">
+    <value>Corrente de entrada</value>
+  </data>
+  <data name="InputPower" xml:space="preserve">
+    <value>Potência de entrada</value>
+  </data>
+  <data name="InputVoltage" xml:space="preserve">
+    <value>Tensão de entrada</value>
+  </data>
+  <data name="InternalSupplyVoltage" xml:space="preserve">
+    <value>Tensão de Alimentação Interna</value>
+  </data>
+  <data name="L3Cache" xml:space="preserve">
+    <value>Cache L3</value>
+  </data>
+  <data name="L3CachePowerNumber" xml:space="preserve">
+    <value>Cache L3 {0} Alimentação</value>
+  </data>
+  <data name="LeakageIndicator" xml:space="preserve">
+    <value>Indicador de Fugas</value>
+  </data>
+  <data name="Liquid" xml:space="preserve">
+    <value>Líquido</value>
+  </data>
+  <data name="LiquidTemperature" xml:space="preserve">
+    <value>Temperatura do líquido</value>
+  </data>
+  <data name="Load" xml:space="preserve">
+    <value>Carga</value>
+  </data>
+  <data name="MaximumHotspotTemperature" xml:space="preserve">
+    <value>Temperatura Máxima do Hotspot</value>
+  </data>
+  <data name="MaximumLinkSpeed" xml:space="preserve">
+    <value>Velocidade Máxima do Link</value>
+  </data>
+  <data name="MaximumTotalCurrent" xml:space="preserve">
+    <value>Corrente total máxima</value>
+  </data>
+  <data name="MaximumTotalPower" xml:space="preserve">
+    <value>Potência total máxima</value>
+  </data>
+  <data name="MemoryClock" xml:space="preserve">
+    <value>Relógio de memória do sistema atual (MCLK)</value>
+  </data>
+  <data name="MemoryController" xml:space="preserve">
+    <value>Controlador de Memória</value>
+  </data>
+  <data name="MemoryControllerClock" xml:space="preserve">
+    <value>Relógio do Controlador de Memória (UCLK)</value>
+  </data>
+  <data name="MemoryControllerRatio" xml:space="preserve">
+    <value>Proporção UCLK</value>
+  </data>
+  <data name="MemoryControllerReferenceClock" xml:space="preserve">
+    <value>Relógio de Referência do Controlador de Memória</value>
+  </data>
+  <data name="MemoryEffectiveClock" xml:space="preserve">
+    <value>Relógio efetivo da memória do sistema atual</value>
+  </data>
+  <data name="MemoryEnergy" xml:space="preserve">
+    <value>Energia da Memória</value>
+  </data>
+  <data name="MemoryRatio" xml:space="preserve">
+    <value>Proporção MCLK</value>
+  </data>
+  <data name="MemoryReferenceClock" xml:space="preserve">
+    <value>Relógio de referência de memória do sistema atual</value>
+  </data>
+  <data name="NetworkUtilization" xml:space="preserve">
+    <value>Utilização da Rede</value>
+  </data>
+  <data name="NominalClock" xml:space="preserve">
+    <value>Relógio Nominal</value>
+  </data>
+  <data name="OutputPower" xml:space="preserve">
+    <value>Potência de saída</value>
+  </data>
+  <data name="OutputQueueLength" xml:space="preserve">
+    <value>Comprimento da fila de saída</value>
+  </data>
+  <data name="PackageRingCriticalTemperature" xml:space="preserve">
+    <value>Temperatura Crítica do Pacote/Anel</value>
+  </data>
+  <data name="PackageRingPowerLimitExceeded" xml:space="preserve">
+    <value>Limite de Potência do Pacote/Anel Excedido</value>
+  </data>
+  <data name="PackageRingThermalThrottling" xml:space="preserve">
+    <value>Estrangulamento Térmico do Pacote/Anel</value>
+  </data>
+  <data name="PacketsReceived" xml:space="preserve">
+    <value>Pacotes Recebidos</value>
+  </data>
+  <data name="PacketsSent" xml:space="preserve">
+    <value>Pacotes Enviados</value>
+  </data>
+  <data name="Pcb1Temperature" xml:space="preserve">
+    <value>Temperatura da placa de circuito impresso 1</value>
+  </data>
+  <data name="Pcb2Temperature" xml:space="preserve">
+    <value>Temperatura da placa de circuito impresso 2</value>
+  </data>
+  <data name="PcbHotspotTemperature" xml:space="preserve">
+    <value>Temperatura do ponto quente da placa de circuito impresso</value>
+  </data>
+  <data name="PcieConnectorPowerTotal" xml:space="preserve">
+    <value>Potência total do conector PCIe</value>
+  </data>
+  <data name="PcieLinkBandwidth" xml:space="preserve">
+    <value>Link PCIe Largura de banda</value>
+  </data>
+  <data name="PcieLinkStatus" xml:space="preserve">
+    <value>Estado do link PCIe</value>
+  </data>
+  <data name="PcieLinkWidth" xml:space="preserve">
+    <value>Largura do link PCIe</value>
+  </data>
+  <data name="PcieRx" xml:space="preserve">
+    <value>PCIe RX</value>
+  </data>
+  <data name="PcieSlotPowerTotal" xml:space="preserve">
+    <value>Potência total do slot PCIe</value>
+  </data>
+  <data name="PcieTx" xml:space="preserve">
+    <value>PCIe TX</value>
+  </data>
+  <data name="PhysicalFree" xml:space="preserve">
+    <value>Memória Física Livre</value>
+  </data>
+  <data name="PhysicalLoad" xml:space="preserve">
+    <value>Memória Física Carregada</value>
+  </data>
+  <data name="PhysicalTotal" xml:space="preserve">
+    <value>Memória Física Total</value>
+  </data>
+  <data name="PhysicalUsed" xml:space="preserve">
+    <value>Memória Física Utilizada</value>
+  </data>
+  <data name="Pin" xml:space="preserve">
+    <value>Pino</value>
+  </data>
+  <data name="PlatformEnergy" xml:space="preserve">
+    <value>Energia da Plataforma</value>
+  </data>
+  <data name="PositiveVoltage12" xml:space="preserve">
+    <value>+12V</value>
+  </data>
+  <data name="PositiveVoltage3Point3" xml:space="preserve">
+    <value>+3,3V</value>
+  </data>
+  <data name="PositiveVoltage5" xml:space="preserve">
+    <value>+5V</value>
+  </data>
+  <data name="Power" xml:space="preserve">
+    <value>Alimentação</value>
+  </data>
+  <data name="PowerCapability" xml:space="preserve">
+    <value>Capacidade de alimentação</value>
+  </data>
+  <data name="PowerLimitExceeded" xml:space="preserve">
+    <value>Limite de energia excedido</value>
+  </data>
+  <data name="Pressure" xml:space="preserve">
+    <value>Pressão</value>
+  </data>
+  <data name="PressureLeakRate1" xml:space="preserve">
+    <value>Taxa de Fugas de Pressão 1</value>
+  </data>
+  <data name="PressureLeakRate2" xml:space="preserve">
+    <value>Taxa de Fugas de Pressão 2</value>
+  </data>
+  <data name="Pump" xml:space="preserve">
+    <value>Bomba</value>
+  </data>
+  <data name="PumpFrequency" xml:space="preserve">
+    <value>Frequência da Bomba</value>
+  </data>
+  <data name="PumpMaxFrequency" xml:space="preserve">
+    <value>Frequência Máxima da Bomba</value>
+  </data>
+  <data name="PumpPressure" xml:space="preserve">
+    <value>Pressão da Bomba</value>
+  </data>
+  <data name="ReceiveDiscards" xml:space="preserve">
+    <value>Descartes de Receção</value>
+  </data>
+  <data name="ReceiveErrors" xml:space="preserve">
+    <value>Erros de Receção</value>
+  </data>
+  <data name="ReceiveLinkSpeed" xml:space="preserve">
+    <value>Velocidade de Link de Receção</value>
+  </data>
+  <data name="RemainingCapacity" xml:space="preserve">
+    <value>Capacidade restante</value>
+  </data>
+  <data name="RemainingLife" xml:space="preserve">
+    <value>Vida restante</value>
+  </data>
+  <data name="RemainingTimeEstimated" xml:space="preserve">
+    <value>Tempo restante (estimado)</value>
+  </data>
+  <data name="Runtime" xml:space="preserve">
+    <value>Tempo de execução</value>
+  </data>
+  <data name="SensorMode" xml:space="preserve">
+    <value>Modo do sensor</value>
+  </data>
+  <data name="SettingsChanged" xml:space="preserve">
+    <value>Configurações alteradas</value>
+  </data>
+  <data name="SharedMemoryUsed" xml:space="preserve">
+    <value>Memória Partilhada Utilizada</value>
+  </data>
+  <data name="SupplyVoltage" xml:space="preserve">
+    <value>Tensão de Alimentação</value>
+  </data>
+  <data name="StorageDevice" xml:space="preserve">
+    <value>Dispositivo de Armazenamento</value>
+  </data>
+  <data name="SystemPowerTotal" xml:space="preserve">
+    <value>Potência Total do Sistema</value>
+  </data>
+  <data name="Temperature" xml:space="preserve">
+    <value>Temperatura</value>
+  </data>
+  <data name="TemperatureIn" xml:space="preserve">
+    <value>Temperatura de Entrada</value>
+  </data>
+  <data name="TemperatureOut" xml:space="preserve">
+    <value>Saída de temperatura</value>
+  </data>
+  <data name="TemperatureSensor1" xml:space="preserve">
+    <value>Sensor de temperatura 1</value>
+  </data>
+  <data name="TemperatureSensor2" xml:space="preserve">
+    <value>Sensor de temperatura 2</value>
+  </data>
+  <data name="ThermalThrottling" xml:space="preserve">
+    <value>Estrangulamento térmico</value>
+  </data>
+  <data name="ThreadDpcUsageNumber" xml:space="preserve">
+    <value>Utilização de DPC da Thread {0}</value>
+  </data>
+  <data name="ThreadInterruptUsageNumber" xml:space="preserve">
+    <value>Utilização de interrupção da Thread {0}</value>
+  </data>
+  <data name="ThreadKernelUsageNumber" xml:space="preserve">
+    <value>Thread {0} Uso do Kernel</value>
+  </data>
+  <data name="ThreadUsageNumber" xml:space="preserve">
+    <value>Utilização da Thread {0}</value>
+  </data>
+  <data name="ThreadUserUsageNumber" xml:space="preserve">
+    <value>Utilização do utilizador da Thread {0}</value>
+  </data>
+  <data name="TotalCpuUsage" xml:space="preserve">
+    <value>Utilização Total da CPU</value>
+  </data>
+  <data name="TotalCurrent" xml:space="preserve">
+    <value>Corrente total</value>
+  </data>
+  <data name="TotalDramPower" xml:space="preserve">
+    <value>Potência total da DRAM</value>
+  </data>
+  <data name="TotalHostReads" xml:space="preserve">
+    <value>Total de leituras do host</value>
+  </data>
+  <data name="TotalHostWrites" xml:space="preserve">
+    <value>Total de gravações do host</value>
+  </data>
+  <data name="TotalPower" xml:space="preserve">
+    <value>Consumo total de energia</value>
+  </data>
+  <data name="TotalPowerLoss" xml:space="preserve">
+    <value>Perda Total de Energia</value>
+  </data>
+  <data name="TotalSystemPower" xml:space="preserve">
+    <value>Energia Total do Sistema</value>
+  </data>
+  <data name="TotalVolume" xml:space="preserve">
+    <value>Volume Total</value>
+  </data>
+  <data name="TransmitDiscards" xml:space="preserve">
+    <value>Transmissão Descartados</value>
+  </data>
+  <data name="TransmitErrors" xml:space="preserve">
+    <value>Erros de Transmissão</value>
+  </data>
+  <data name="TransmitLinkSpeed" xml:space="preserve">
+    <value>Velocidade do Link de Transmissão</value>
+  </data>
+  <data name="UncoreClock" xml:space="preserve">
+    <value>Relógio Uncore</value>
+  </data>
+  <data name="UnknownProtocolPackets" xml:space="preserve">
+    <value>Pacotes de Protocolo Desconhecidos</value>
+  </data>
+  <data name="UploadSpeed" xml:space="preserve">
+    <value>Velocidade de upload</value>
+  </data>
+  <data name="UploadUtilization" xml:space="preserve">
+    <value>Utilização de upload</value>
+  </data>
+  <data name="VideoDecodeLoad" xml:space="preserve">
+    <value>Carregamento da Descodificação de Vídeo</value>
+  </data>
+  <data name="VideoEncodeLoad" xml:space="preserve">
+    <value>Codificação de Vídeo Carga</value>
+  </data>
+  <data name="VirtualFree" xml:space="preserve">
+    <value>Memória Virtual Livre</value>
+  </data>
+  <data name="VirtualLoad" xml:space="preserve">
+    <value>Carga de Memória Virtual</value>
+  </data>
+  <data name="VirtualTotal" xml:space="preserve">
+    <value>Memória Virtual Total</value>
+  </data>
+  <data name="VirtualUsed" xml:space="preserve">
+    <value>Memória Virtual Usada</value>
+  </data>
+  <data name="Voltage" xml:space="preserve">
+    <value>Tensão</value>
+  </data>
+  <data name="Voltage12Current" xml:space="preserve">
+    <value>Corrente 12V</value>
+  </data>
+  <data name="Voltage12Power" xml:space="preserve">
+    <value>Potência 12V</value>
+  </data>
+  <data name="Voltage3Point3Current" xml:space="preserve">
+    <value>Corrente 3,3 V</value>
+  </data>
+  <data name="Voltage3Point3Power" xml:space="preserve">
+    <value>Potência 3,3V</value>
+  </data>
+  <data name="Voltage5Current" xml:space="preserve">
+    <value>Corrente 5V</value>
+  </data>
+  <data name="Voltage5Power" xml:space="preserve">
+    <value>Potência 5V</value>
+  </data>
+  <data name="VolumeChange" xml:space="preserve">
+    <value>Volume Alterar</value>
+  </data>
+  <data name="WaterFlow" xml:space="preserve">
+    <value>Fluxo de água</value>
+  </data>
+  <data name="WaterQuality" xml:space="preserve">
+    <value>Qualidade da Água</value>
+  </data>
+  <data name="WaterQualityAlarm" xml:space="preserve">
+    <value>Alarme de qualidade da água</value>
+  </data>
+  <data name="WaterTemperatureAlarm" xml:space="preserve">
+    <value>Alarme de temperatura da água</value>
+  </data>
+  <data name="WaterVolume" xml:space="preserve">
+    <value>Volume de água</value>
+  </data>
+  <data name="WiFiSignalQuality" xml:space="preserve">
+    <value>Qualidade do sinal Wi-Fi</value>
+  </data>
+  <data name="Auxiliary" xml:space="preserve">
+    <value>Auxiliar</value>
+  </data>
+  <data name="AuxiliaryController" xml:space="preserve">
+    <value>Controlador Auxiliar</value>
+  </data>
+  <data name="AuxiliaryFan" xml:space="preserve">
+    <value>Ventilador Auxiliar</value>
+  </data>
+  <data name="ChassisFan" xml:space="preserve">
+    <value>Ventilador do chassis</value>
+  </data>
+  <data name="Cpu" xml:space="preserve">
+    <value>CPU</value>
+  </data>
+  <data name="CpuFan" xml:space="preserve">
+    <value>Ventilador da CPU</value>
+  </data>
+  <data name="CpuPeci" xml:space="preserve">
+    <value>PECI da CPU</value>
+  </data>
+  <data name="Motherboard" xml:space="preserve">
+    <value>Placa-mãe</value>
+  </data>
+  <data name="Pch" xml:space="preserve">
+    <value>PCH</value>
+  </data>
+  <data name="PcieX16" xml:space="preserve">
+    <value>PCIe x16</value>
+  </data>
+  <data name="System" xml:space="preserve">
+    <value>Sistema</value>
+  </data>
+  <data name="SystemMemory" xml:space="preserve">
+    <value>Memória do Sistema</value>
+  </data>
+  <data name="SystemFan" xml:space="preserve">
+    <value>Ventilador do Sistema</value>
+  </data>
+  <data name="Temp" xml:space="preserve">
+    <value>Temperatura</value>
+  </data>
+  <data name="Vrm" xml:space="preserve">
+    <value>VRM</value>
+  </data>
+  <data name="CpuPackageNumber" xml:space="preserve">
+    <value>Pacote CPU {0}</value>
+  </data>
+  <data name="GridFanNumber" xml:space="preserve">
+    <value>Ventilador GRID nº {0}</value>
+  </data>
+  <data name="GridFanControlNumber" xml:space="preserve">
+    <value>Comando do Ventilador GRID nº {0}</value>
+  </data>
+  <data name="Cta861AmdVendorSpecificDataBlock" xml:space="preserve">
+    <value>Bloco de dados específico do fornecedor AMD CTA-861</value>
+  </data>
+  <data name="DdcCiMonitorConfigurationApi" xml:space="preserve">
+    <value>API de configuração do monitor DDC/CI</value>
+  </data>
+  <data name="DisplayIDDisplayDeviceDataBlock" xml:space="preserve">
+    <value>Bloco de dados do dispositivo de visualização DisplayID</value>
+  </data>
+  <data name="DisplayIDDisplayParametersDataBlock" xml:space="preserve">
+    <value>Bloco de dados de parâmetros de visualização DisplayID</value>
+  </data>
+  <data name="EdidDisplayModel" xml:space="preserve">
+    <value>Modelo de visualização EDID</value>
+  </data>
+  <data name="ChannelCurrentNumber" xml:space="preserve">
+    <value>Canal {0} Atual</value>
+  </data>
+  <data name="ChannelVoltageNumber" xml:space="preserve">
+    <value>Canal {0} Tensão</value>
+  </data>
+  <data name="ChannelInputVoltageNumber" xml:space="preserve">
+    <value>Tensão de entrada do canal {0}</value>
+  </data>
+  <data name="ChannelMosfetResistanceNumber" xml:space="preserve">
+    <value>Canal {0} Resistência MOSFET</value>
+  </data>
+  <data name="ChannelOutputVoltageNumber" xml:space="preserve">
+    <value>Canal {0} Tensão de saída</value>
+  </data>
+  <data name="ChannelPowerLossNumber" xml:space="preserve">
+    <value>Canal {0} Perda de potência</value>
+  </data>
+  <data name="ChannelPowerNumber" xml:space="preserve">
+    <value>Canal {0} Potência</value>
+  </data>
+  <data name="CombinedName" xml:space="preserve">
+    <value>{0} {1}</value>
+  </data>
+  <data name="LimitFormat" xml:space="preserve">
+    <value>Limite: {0}</value>
+  </data>
+  <data name="ControlName" xml:space="preserve">
+    <value>{0} Controlo</value>
+  </data>
+  <data name="ControllerChannelName" xml:space="preserve">
+    <value>Controlador {0} {1}</value>
+  </data>
+  <data name="Coolant" xml:space="preserve">
+    <value>Refrigerante</value>
+  </data>
+  <data name="CoolantTemperature" xml:space="preserve">
+    <value>Temperatura do líquido de refrigeração</value>
+  </data>
+  <data name="CounterNumber" xml:space="preserve">
+    <value>Contador {0}</value>
+  </data>
+  <data name="CpuCoolerCoolant" xml:space="preserve">
+    <value>Refrigerante do cooler da CPU</value>
+  </data>
+  <data name="DissipatedPower" xml:space="preserve">
+    <value>Poder Dissipado</value>
+  </data>
+  <data name="External" xml:space="preserve">
+    <value>Externo</value>
+  </data>
+  <data name="ExternalFan" xml:space="preserve">
+    <value>Ventilador Externo</value>
+  </data>
+  <data name="ExternalFanControl" xml:space="preserve">
+    <value>Controlo de ventilador externo</value>
+  </data>
+  <data name="ExternalFanVrm" xml:space="preserve">
+    <value>Ventilador Externo VRM</value>
+  </data>
+  <data name="ExternalSensor" xml:space="preserve">
+    <value>Sensor Externo</value>
+  </data>
+  <data name="FanControl" xml:space="preserve">
+    <value>Controle do ventilador</value>
+  </data>
+  <data name="FanControlNumber" xml:space="preserve">
+    <value>Ventilador #{0} Controlo</value>
+  </data>
+  <data name="FanNumber" xml:space="preserve">
+    <value>Ventilador #{0}</value>
+  </data>
+  <data name="FanPower" xml:space="preserve">
+    <value>Alimentação do Ventilador</value>
+  </data>
+  <data name="FansControl" xml:space="preserve">
+    <value>Controlo de ventiladores</value>
+  </data>
+  <data name="FaultsLogName" xml:space="preserve">
+    <value>Falhas (Log) - {0}</value>
+  </data>
+  <data name="FaultsStatusName" xml:space="preserve">
+    <value>Falhas (Estado) - {0}</value>
+  </data>
+  <data name="FillLevel" xml:space="preserve">
+    <value>Nível de Preenchimento</value>
+  </data>
+  <data name="Flow" xml:space="preserve">
+    <value>Fluxo</value>
+  </data>
+  <data name="Input" xml:space="preserve">
+    <value>Entrada</value>
+  </data>
+  <data name="InternalWater" xml:space="preserve">
+    <value>Resistência à Água Interna</value>
+  </data>
+  <data name="PinCurrentNumber" xml:space="preserve">
+    <value>Pino {0} Corrente</value>
+  </data>
+  <data name="PinPowerNumber" xml:space="preserve">
+    <value>Pino {0} Alimentação</value>
+  </data>
+  <data name="PinVoltageNumber" xml:space="preserve">
+    <value>Pino {0} Tensão</value>
+  </data>
+  <data name="PositiveVoltage12Voltage" xml:space="preserve">
+    <value>Tensão +12V</value>
+  </data>
+  <data name="PositiveVoltage5Voltage" xml:space="preserve">
+    <value>Tensão +5V</value>
+  </data>
+  <data name="PumpControl" xml:space="preserve">
+    <value>Bomba Controle</value>
+  </data>
+  <data name="PumpPower" xml:space="preserve">
+    <value>Potência da Bomba</value>
+  </data>
+  <data name="PumpVoltage" xml:space="preserve">
+    <value>Tensão da Bomba</value>
+  </data>
+  <data name="RailCurrent" xml:space="preserve">
+    <value>{0} Corrente</value>
+  </data>
+  <data name="RailPower" xml:space="preserve">
+    <value>{0} Potência</value>
+  </data>
+  <data name="RailVoltage" xml:space="preserve">
+    <value>{0} Tensão</value>
+  </data>
+  <data name="TemperatureNumber" xml:space="preserve">
+    <value>Temperatura #{0}</value>
+  </data>
+  <data name="Vcc" xml:space="preserve">
+    <value>VCC</value>
+  </data>
+  <data name="VccUsb" xml:space="preserve">
+    <value>VCC USB</value>
+  </data>
+  <data name="VirtualFlow" xml:space="preserve">
+    <value>Fluxo Virtual</value>
+  </data>
+  <data name="WaterTemperature" xml:space="preserve">
+    <value>Temperatura da água</value>
+  </data>
+  <data name="FanVoltage" xml:space="preserve">
+    <value>Tensão do Ventilador</value>
+  </data>
+  <data name="CpuPump" xml:space="preserve">
+    <value>Bomba de CPU</value>
+  </data>
+  <data name="FanSpaceNumber" xml:space="preserve">
+    <value>Ventilador {0}</value>
+  </data>
+  <data name="FaultsLog" xml:space="preserve">
+    <value>Falhas (Registo)</value>
+  </data>
+  <data name="FaultsStatus" xml:space="preserve">
+    <value>Falhas (Estado)</value>
+  </data>
+  <data name="GpuPump" xml:space="preserve">
+    <value>Bomba da GPU</value>
+  </data>
+  <data name="PumpFan" xml:space="preserve">
+    <value>Ventilador da Bomba</value>
+  </data>
+  <data name="PumpNumber" xml:space="preserve">
+    <value>Bomba{0}</value>
+  </data>
+  <data name="RadiatorFan" xml:space="preserve">
+    <value>Ventilador do radiador</value>
+  </data>
+  <data name="TemperatureLimitExceededSensor" xml:space="preserve">
+    <value>Limite de Temperatura Excedido (Sensor)</value>
+  </data>
+  <data name="TemperatureSensor" xml:space="preserve">
+    <value>Sensor de temperatura</value>
+  </data>
+  <data name="TemperatureLimitExceeded" xml:space="preserve">
+    <value>Limite de Temperatura Excedido</value>
+  </data>
+  <data name="FanNominalSpeedFormat" xml:space="preserve">
+    <value>Velocidade nominal: {0}</value>
+  </data>
+  <data name="FanSpeedToleranceRawFormat" xml:space="preserve">
+    <value>Tolerância de velocidade (valor bruto): {0}</value>
+  </data>
+  <data name="FanNotConnected" xml:space="preserve">
+    <value>Ventilador Desconectado</value>
+  </data>
+  <data name="PumpNotConnected" xml:space="preserve">
+    <value>Bomba Desligada</value>
+  </data>
+  <data name="Fan1NotConnected" xml:space="preserve">
+    <value>Ventilador 1 Desligado</value>
+  </data>
+  <data name="Fan2NotConnected" xml:space="preserve">
+    <value>Ventilador 2 Desligado</value>
+  </data>
+  <data name="Fan3NotConnected" xml:space="preserve">
+    <value>Ventilador 3 Desligado</value>
+  </data>
+  <data name="Fan4NotConnected" xml:space="preserve">
+    <value>Ventilador 4 não ligado</value>
+  </data>
+  <data name="Pump1NotConnected" xml:space="preserve">
+    <value>Bomba 1 Desligada</value>
+  </data>
+  <data name="Pump2NotConnected" xml:space="preserve">
+    <value>Bomba 2 Desligada</value>
+  </data>
+  <data name="Fan1Stalled" xml:space="preserve">
+    <value>Ventilador 1 Travado</value>
+  </data>
+  <data name="Fan2Stalled" xml:space="preserve">
+    <value>Ventilador 2 Travado</value>
+  </data>
+  <data name="Fan3Stalled" xml:space="preserve">
+    <value>Ventilador 3 Travado</value>
+  </data>
+  <data name="Fan4Stalled" xml:space="preserve">
+    <value>Ventilador 4 bloqueado</value>
+  </data>
+  <data name="Pump1Stalled" xml:space="preserve">
+    <value>Bomba 1 Travada</value>
+  </data>
+  <data name="Pump2Stalled" xml:space="preserve">
+    <value>Bomba 2 Travada</value>
+  </data>
+  <data name="Display" xml:space="preserve">
+    <value>Exibição</value>
+  </data>
+  <data name="NetworkInterface" xml:space="preserve">
+    <value>Interface de Rede</value>
+  </data>
+  <data name="SensorNumber" xml:space="preserve">
+    <value>Sensor {0}</value>
+  </data>
+  <data name="TemperatureLimitExceededChip" xml:space="preserve">
+    <value>Limite de temperatura excedido (chip)</value>
+  </data>
+  <data name="OvercurrentLimitExceededTotal" xml:space="preserve">
+    <value>Limite de sobrecorrente excedido (total)</value>
+  </data>
+  <data name="OvercurrentLimitExceededWire" xml:space="preserve">
+    <value>Limite de sobrecorrente excedido (fio)</value>
+  </data>
+  <data name="CurrentImbalance" xml:space="preserve">
+    <value>Desequilíbrio de corrente</value>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>Outro</value>
+  </data>
+  <data name="Ambient" xml:space="preserve">
+    <value>Ambiente</value>
+  </data>
+  <data name="CpuInternal" xml:space="preserve">
+    <value>CPU interna</value>
+  </data>
+  <data name="Chipset" xml:space="preserve">
+    <value>Chipset</value>
+  </data>
+  <data name="Charger" xml:space="preserve">
+    <value>Carregador</value>
+  </data>
+  <data name="Backlight" xml:space="preserve">
+    <value>Retroiluminação</value>
+  </data>
+  <data name="Memory" xml:space="preserve">
+    <value>Memória</value>
+  </data>
+  <data name="TopFan" xml:space="preserve">
+    <value>Ventoinha superior</value>
+  </data>
+  <data name="FrontFan" xml:space="preserve">
+    <value>Ventoinha frontal</value>
+  </data>
+  <data name="DockingFormat" xml:space="preserve">
+    <value>{0} (ancoragem)</value>
+  </data>
+  <data name="DiscreteGpuFan" xml:space="preserve">
+    <value>Ventoinha da dGPU</value>
+  </data>
+  <data name="LiquidCoolerPump" xml:space="preserve">
+    <value>Bomba de refrigeração líquida</value>
+  </data>
+  <data name="ThermalSolutionFan" xml:space="preserve">
+    <value>Ventoinha da solução térmica</value>
+  </data>
+  <data name="InternalAmbient" xml:space="preserve">
+    <value>Ambiente interno</value>
+  </data>
+  <data name="CpuVrm" xml:space="preserve">
+    <value>VRM da CPU</value>
+  </data>
+  <data name="DiscreteGpuVrm" xml:space="preserve">
+    <value>VRM da dGPU</value>
+  </data>
+  <data name="MotherboardAmbientM2" xml:space="preserve">
+    <value>Ambiente da placa principal (M.2)</value>
+  </data>
+  <data name="MotherboardAmbientM2SlotFormat" xml:space="preserve">
+    <value>Ambiente da placa principal (ranhura M.2 {0})</value>
+  </data>
+  <data name="MotherboardAmbientMemory" xml:space="preserve">
+    <value>Ambiente da placa principal (memória)</value>
+  </data>
+  <data name="MotherboardAmbientFanAirVent" xml:space="preserve">
+    <value>Ambiente da placa principal (saída de ar da ventoinha)</value>
+  </data>
+  <data name="BaseboardAmbient" xml:space="preserve">
+    <value>Ambiente da placa base</value>
+  </data>
+  <data name="CpuCoreVoltage" xml:space="preserve">
+    <value>Tensão do núcleo do CPU</value>
+  </data>
+  <data name="CpuFanNumber" xml:space="preserve">
+    <value>Ventoinha do CPU n.º {0}</value>
+  </data>
+  <data name="CpuIo" xml:space="preserve">
+    <value>E/S do CPU</value>
+  </data>
+  <data name="CpuVccin" xml:space="preserve">
+    <value>CPU VCCIN</value>
+  </data>
+  <data name="DirectCurrentInput" xml:space="preserve">
+    <value>Entrada CC</value>
+  </data>
+  <data name="GpuSystemAgent" xml:space="preserve">
+    <value>Agente de sistema da GPU</value>
+  </data>
+  <data name="GpuSystemAgentController" xml:space="preserve">
+    <value>Controlador do agente de sistema da GPU</value>
+  </data>
+  <data name="IntegratedGpu" xml:space="preserve">
+    <value>iGPU</value>
+  </data>
+  <data name="PositiveVoltage3Point3Standby" xml:space="preserve">
+    <value>+3.3V VSB</value>
+  </data>
+  <data name="PositiveVoltage5Standby" xml:space="preserve">
+    <value>+5V VSB</value>
+  </data>
+  <data name="SystemFanNumber" xml:space="preserve">
+    <value>Ventoinha do sistema n.º {0}</value>
+  </data>
+  <data name="WaterLeak" xml:space="preserve">
+    <value>Fuga de água</value>
+  </data>
+  <data name="TemperatureSensorResolution" xml:space="preserve">
+    <value>Resolução do sensor de temperatura</value>
+  </data>
+  <data name="ThermalSensorCriticalHighLimit" xml:space="preserve">
+    <value>Limite crítico superior do sensor térmico</value>
+  </data>
+  <data name="ThermalSensorCriticalLimit" xml:space="preserve">
+    <value>Limite crítico do sensor térmico</value>
+  </data>
+  <data name="ThermalSensorCriticalLowLimit" xml:space="preserve">
+    <value>Limite crítico inferior do sensor térmico</value>
+  </data>
+  <data name="ThermalSensorHighLimit" xml:space="preserve">
+    <value>Limite superior do sensor térmico</value>
+  </data>
+  <data name="ThermalSensorLowLimit" xml:space="preserve">
+    <value>Limite inferior do sensor térmico</value>
+  </data>
+  <data name="LastLevelCacheMisses" xml:space="preserve">
+    <value>Falhas da cache de último nível</value>
+  </data>
+  <data name="OnBattery" xml:space="preserve">
+    <value>Na bateria</value>
+  </data>
+  <data name="OutputVoltage" xml:space="preserve">
+    <value>Tensão de saída</value>
+  </data>
+  <data name="CpuCurrent" xml:space="preserve">
+    <value>Corrente da CPU</value>
+  </data>
+  <data name="ChipsetFan" xml:space="preserve">
+    <value>Ventoinha do chipset</value>
+  </data>
+  <data name="CpuOptionalFan" xml:space="preserve">
+    <value>Ventoinha opcional do CPU</value>
+  </data>
+  <data name="VrmHeatSinkFan" xml:space="preserve">
+    <value>Ventoinha do dissipador VRM</value>
+  </data>
+  <data name="WaterBlockInlet" xml:space="preserve">
+    <value>Entrada do bloco de água</value>
+  </data>
+  <data name="WaterInlet" xml:space="preserve">
+    <value>Entrada de água</value>
+  </data>
+  <data name="WaterOutlet" xml:space="preserve">
+    <value>Saída de água</value>
+  </data>
+  <data name="WaterPump" xml:space="preserve">
+    <value>Bomba de água</value>
+  </data>
+  <data name="CpuLiquidCoolingPumpNumber" xml:space="preserve">
+    <value>Bomba de arrefecimento líquido do CPU {0}</value>
+  </data>
+  <data name="CpuTemperatureNumber" xml:space="preserve">
+    <value>Temperatura do CPU {0}</value>
+  </data>
+  <data name="FrontChassisFanNumber" xml:space="preserve">
+    <value>Ventoinha frontal da caixa {0}</value>
+  </data>
+  <data name="MemoryFanNumber" xml:space="preserve">
+    <value>Ventoinha da memória {0}</value>
+  </data>
+  <data name="RearChassisFanNumber" xml:space="preserve">
+    <value>Ventoinha traseira da caixa {0}</value>
+  </data>
+  <data name="SystemAmbientTemperature" xml:space="preserve">
+    <value>Temperatura ambiente do sistema</value>
+  </data>
+  <data name="SessionRuntime" xml:space="preserve">
+    <value>Tempo de funcionamento desde a ligação</value>
+  </data>
+  <data name="FanActualDuty" xml:space="preserve">
+    <value>Ciclo de trabalho real da ventoinha</value>
+  </data>
+  <data name="FanCalculatedDuty" xml:space="preserve">
+    <value>Ciclo de trabalho calculado da ventoinha</value>
+  </data>
+  <data name="FanRequestedDuty" xml:space="preserve">
+    <value>Ciclo de trabalho solicitado da ventoinha</value>
+  </data>
+  <data name="ZeroFanMode" xml:space="preserve">
+    <value>Modo de paragem da ventoinha</value>
+  </data>
+  <data name="FanModeCode" xml:space="preserve">
+    <value>Código do modo da ventoinha</value>
+  </data>
+  <data name="SafeguardConnectorStatusCode" xml:space="preserve">
+    <value>Código de estado GPU Safeguard+ do conector {0}</value>
+  </data>
+  <data name="OvercurrentFaultName" xml:space="preserve">
+    <value>Falha por sobrecorrente ({0})</value>
+  </data>
+  <data name="FanFailure" xml:space="preserve">
+    <value>Falha da ventoinha</value>
+  </data>
+  <data name="ConnectorPinOvercurrent" xml:space="preserve">
+    <value>Sobrecorrente no pino {1} do conector +12V-2x6 {0}</value>
+  </data>
+</root>

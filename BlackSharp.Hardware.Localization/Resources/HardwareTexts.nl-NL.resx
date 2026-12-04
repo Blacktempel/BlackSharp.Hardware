@@ -1,0 +1,471 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Battery" xml:space="preserve">
+    <value>Batterij</value>
+  </data>
+  <data name="BatteryTag" xml:space="preserve">
+    <value>Batterijlabel</value>
+  </data>
+  <data name="BooleanFalse" xml:space="preserve">
+    <value>Nee</value>
+  </data>
+  <data name="BooleanTrue" xml:space="preserve">
+    <value>Ja</value>
+  </data>
+  <data name="Capabilities" xml:space="preserve">
+    <value>Mogelijkheden</value>
+  </data>
+  <data name="Chemistry" xml:space="preserve">
+    <value>Chemie</value>
+  </data>
+  <data name="ChemistryAlkalineManganese" xml:space="preserve">
+    <value>Oplaadbaar alkalisch mangaan</value>
+  </data>
+  <data name="ChemistryLeadAcid" xml:space="preserve">
+    <value>Loodzuur</value>
+  </data>
+  <data name="ChemistryLithiumIon" xml:space="preserve">
+    <value>Lithium-ion</value>
+  </data>
+  <data name="ChemistryNickelCadmium" xml:space="preserve">
+    <value>Nikkel-cadmium</value>
+  </data>
+  <data name="ChemistryNickelMetalHydride" xml:space="preserve">
+    <value>Nikkel-metaalhydride</value>
+  </data>
+  <data name="ChemistryNickelZinc" xml:space="preserve">
+    <value>Nikkel-Zink</value>
+  </data>
+  <data name="CycleCount" xml:space="preserve">
+    <value>Cyclustelling</value>
+  </data>
+  <data name="IsRechargeable" xml:space="preserve">
+    <value>Is oplaadbaar</value>
+  </data>
+  <data name="None" xml:space="preserve">
+    <value>Geen</value>
+  </data>
+  <data name="RelativeCapacity" xml:space="preserve">
+    <value>Relatieve capaciteit</value>
+  </data>
+  <data name="ShortTerm" xml:space="preserve">
+    <value>Korte termijn</value>
+  </data>
+  <data name="SystemBattery" xml:space="preserve">
+    <value>Systeembatterij</value>
+  </data>
+  <data name="UniqueID" xml:space="preserve">
+    <value>Unieke ID</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Onbekend</value>
+  </data>
+  <data name="BaseCRC" xml:space="preserve">
+    <value>Basis CRC</value>
+  </data>
+  <data name="Capacity" xml:space="preserve">
+    <value>Capaciteit</value>
+  </data>
+  <data name="CASLatenciesSupported" xml:space="preserve">
+    <value>Ondersteunde CAS-latenties</value>
+  </data>
+  <data name="DRAMManufacturer" xml:space="preserve">
+    <value>DRAM-fabrikant</value>
+  </data>
+  <data name="DRAMStepping" xml:space="preserve">
+    <value>DRAM-stappen</value>
+  </data>
+  <data name="FineGranularityRefreshRecoveryTime3DSDifferentLogicalRank" xml:space="preserve">
+    <value>Hersteltijd met fijne granulariteit vernieuwen (3DS, verschillende logische rang)</value>
+  </data>
+  <data name="FineTimeBase" xml:space="preserve">
+    <value>Fijne tijdbasis</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>Algemeen</value>
+  </data>
+  <data name="HasThermalSensor" xml:space="preserve">
+    <value>Heeft thermische sensor</value>
+  </data>
+  <data name="Manufacturing" xml:space="preserve">
+    <value>Productie</value>
+  </data>
+  <data name="MaximumCycleTime" xml:space="preserve">
+    <value>Maximale cyclustijd</value>
+  </data>
+  <data name="MediumTimeBase" xml:space="preserve">
+    <value>Middellange tijdbasis</value>
+  </data>
+  <data name="MemoryType" xml:space="preserve">
+    <value>Geheugentype</value>
+  </data>
+  <data name="MinimumActivateToActivateDelayDifferentBankGroup" xml:space="preserve">
+    <value>Minimale activatie-tot-activeringsvertraging (verschillende bankgroepen)</value>
+  </data>
+  <data name="MinimumActivateToActivateDelaySameBankGroup" xml:space="preserve">
+    <value>Minimale activatie-tot-activeringsvertraging (dezelfde bankgroep)</value>
+  </data>
+  <data name="MinimumActivateToActivateDelayTime" xml:space="preserve">
+    <value>Minimale activatie-tot-activeringsvertragingstijd</value>
+  </data>
+  <data name="MinimumActiveToActiveRefreshDelayTime" xml:space="preserve">
+    <value>Minimale vertragingstijd actief-naar-actief vernieuwen</value>
+  </data>
+  <data name="MinimumActiveToPrechargeDelayTime" xml:space="preserve">
+    <value>Minimale vertragingstijd van actief tot voorladen</value>
+  </data>
+  <data name="MinimumCASLatencyTime" xml:space="preserve">
+    <value>Minimale CAS-latentietijd</value>
+  </data>
+  <data name="MinimumCASToCASDelaySameBankGroup" xml:space="preserve">
+    <value>Minimale CAS-naar-CAS-vertraging (dezelfde bankgroep)</value>
+  </data>
+  <data name="MinimumCycleTime" xml:space="preserve">
+    <value>Minimale cyclustijd</value>
+  </data>
+  <data name="MinimumFourActivateWindowTime" xml:space="preserve">
+    <value>Minimale venstertijd van vier activeringen</value>
+  </data>
+  <data name="MinimumRASToCASDelayTime" xml:space="preserve">
+    <value>Minimale RAS-naar-CAS-vertragingstijd</value>
+  </data>
+  <data name="MinimumReadToPrechargeTime" xml:space="preserve">
+    <value>Minimale tijd van lezen tot voorladen</value>
+  </data>
+  <data name="MinimumRefreshRecoveryDelayTime" xml:space="preserve">
+    <value>Minimale vertragingstijd voor herstelherstel</value>
+  </data>
+  <data name="MinimumRefreshRecoveryDelayTime1" xml:space="preserve">
+    <value>Minimale vertragingstijd voor herstelherstel 1</value>
+  </data>
+  <data name="MinimumRefreshRecoveryDelayTime2" xml:space="preserve">
+    <value>Minimale vertragingstijd voor herstelherstel 2</value>
+  </data>
+  <data name="MinimumRefreshRecoveryDelayTime4" xml:space="preserve">
+    <value>Minimale vertragingstijd voor herstelherstel 4</value>
+  </data>
+  <data name="MinimumRowPrechargeDelayTime" xml:space="preserve">
+    <value>Minimale vertragingstijd voor het voorladen van rijen</value>
+  </data>
+  <data name="MinimumWriteRecoveryTime" xml:space="preserve">
+    <value>Minimale schrijfhersteltijd</value>
+  </data>
+  <data name="MinimumWriteToReadTime" xml:space="preserve">
+    <value>Minimale schrijf-naar-leestijd</value>
+  </data>
+  <data name="MinimumWriteToReadTimeDifferentBankGroup" xml:space="preserve">
+    <value>Minimale schrijf-naar-leestijd (verschillende bankgroepen)</value>
+  </data>
+  <data name="MinimumWriteToReadTimeSameBankGroup" xml:space="preserve">
+    <value>Minimale schrijf-naar-leestijd (dezelfde bankgroep)</value>
+  </data>
+  <data name="Module" xml:space="preserve">
+    <value>Module</value>
+  </data>
+  <data name="ModuleManufacturer" xml:space="preserve">
+    <value>Modulefabrikant</value>
+  </data>
+  <data name="ModuleManufacturingDate" xml:space="preserve">
+    <value>Moduleproductiedatum</value>
+  </data>
+  <data name="ModuleManufacturingLocation" xml:space="preserve">
+    <value>Productielocatie van modules</value>
+  </data>
+  <data name="ModuleMemoryBusWidth" xml:space="preserve">
+    <value>Modulegeheugenbusbreedte</value>
+  </data>
+  <data name="ModuleOrganization" xml:space="preserve">
+    <value>Module Organisatie</value>
+  </data>
+  <data name="ModulePartNumber" xml:space="preserve">
+    <value>Module-onderdeelnummer</value>
+  </data>
+  <data name="ModuleRevisionCode" xml:space="preserve">
+    <value>Modulerevisiecode</value>
+  </data>
+  <data name="ModuleSerialNumber" xml:space="preserve">
+    <value>Moduleserienummer</value>
+  </data>
+  <data name="ModuleType" xml:space="preserve">
+    <value>Moduletype</value>
+  </data>
+  <data name="NominalVoltage" xml:space="preserve">
+    <value>Nominale spanning</value>
+  </data>
+  <data name="NormalRefreshRecoveryTime3DSDifferentLogicalRank" xml:space="preserve">
+    <value>Normale vernieuwingshersteltijd (3DS, verschillende logische rang)</value>
+  </data>
+  <data name="Profile" xml:space="preserve">
+    <value>Profiel</value>
+  </data>
+  <data name="Profiles" xml:space="preserve">
+    <value>Profielen</value>
+  </data>
+  <data name="ProfileVoltages" xml:space="preserve">
+    <value>Profielspanningen</value>
+  </data>
+  <data name="SameBankRefreshRecoveryTime" xml:space="preserve">
+    <value>Hersteltijd voor vernieuwen van dezelfde bank</value>
+  </data>
+  <data name="SameBankRefreshRecoveryTime3DSDifferentLogicalRank" xml:space="preserve">
+    <value>Hersteltijd voor vernieuwing van dezelfde bank (3DS, andere logische rang)</value>
+  </data>
+  <data name="SPD" xml:space="preserve">
+    <value>SPD</value>
+  </data>
+  <data name="SPDLength" xml:space="preserve">
+    <value>SPD-lengte</value>
+  </data>
+  <data name="SPDMemoryType" xml:space="preserve">
+    <value>SPD-geheugentype</value>
+  </data>
+  <data name="SPDRevision" xml:space="preserve">
+    <value>SPD-herziening</value>
+  </data>
+  <data name="Timings" xml:space="preserve">
+    <value>tijdstippen</value>
+  </data>
+  <data name="Voltage" xml:space="preserve">
+    <value>Spanning</value>
+  </data>
+  <data name="Voltages" xml:space="preserve">
+    <value>Spanningen</value>
+  </data>
+  <data name="Endurant" xml:space="preserve">
+    <value>Duurzaam</value>
+  </data>
+  <data name="MemoryController" xml:space="preserve">
+    <value>Geheugencontroller</value>
+  </data>
+  <data name="Nominal" xml:space="preserve">
+    <value>Nominaal</value>
+  </data>
+  <data name="Operable" xml:space="preserve">
+    <value>Bedienbaar</value>
+  </data>
+  <data name="PMICCount" xml:space="preserve">
+    <value>Aantal PMIC's</value>
+  </data>
+  <data name="PMICVoltageStepSize" xml:space="preserve">
+    <value>PMIC-spanningsstapgrootte</value>
+  </data>
+  <data name="Present" xml:space="preserve">
+    <value>Aanwezig</value>
+  </data>
+  <data name="ProfileFlags" xml:space="preserve">
+    <value>Profielvlaggen</value>
+  </data>
+  <data name="SPDByte" xml:space="preserve">
+    <value>SPD-byte</value>
+  </data>
+  <data name="TimingFlags" xml:space="preserve">
+    <value>Tijdvlaggen</value>
+  </data>
+  <data name="VoltageRegulator" xml:space="preserve">
+    <value>Spanningsregelaar</value>
+  </data>
+  <data name="ASCIISignature" xml:space="preserve">
+    <value>ASCII-handtekening</value>
+  </data>
+  <data name="CriticalTemperature" xml:space="preserve">
+    <value>Kritische temperatuur</value>
+  </data>
+  <data name="FirmwareVersion" xml:space="preserve">
+    <value>Firmwareversie</value>
+  </data>
+  <data name="Interface" xml:space="preserve">
+    <value>Interface</value>
+  </data>
+  <data name="SerialNumber" xml:space="preserve">
+    <value>Serienummer</value>
+  </data>
+  <data name="WarningTemperature" xml:space="preserve">
+    <value>Waarschuwing temperatuur</value>
+  </data>
+  <data name="BaseboardCount" xml:space="preserve">
+    <value>Plint tellen</value>
+  </data>
+  <data name="DMIRevision" xml:space="preserve">
+    <value>DMI-revisie</value>
+  </data>
+  <data name="Fields" xml:space="preserve">
+    <value>Velden</value>
+  </data>
+  <data name="Handle" xml:space="preserve">
+    <value>Handvat</value>
+  </data>
+  <data name="Length" xml:space="preserve">
+    <value>Lengte</value>
+  </data>
+  <data name="SMBIOS" xml:space="preserve">
+    <value>SMBIOS</value>
+  </data>
+  <data name="Structure" xml:space="preserve">
+    <value>Structuur</value>
+  </data>
+  <data name="StructureCount" xml:space="preserve">
+    <value>Structuurtelling</value>
+  </data>
+  <data name="StructureType" xml:space="preserve">
+    <value>Structuurtype</value>
+  </data>
+  <data name="TableLength" xml:space="preserve">
+    <value>Tafellengte</value>
+  </data>
+  <data name="Type" xml:space="preserve">
+    <value>Typ</value>
+  </data>
+  <data name="Used20CallingMethod" xml:space="preserve">
+    <value>Gebruikte 2.0 belmethode</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Versie</value>
+  </data>
+  <data name="Strings" xml:space="preserve">
+    <value>Snaren</value>
+  </data>
+  <data name="GenericSuperIO" xml:space="preserve">
+    <value>Generieke SuperIO</value>
+  </data>
+  <data name="Bad" xml:space="preserve">
+    <value>Slecht</value>
+  </data>
+  <data name="Caution" xml:space="preserve">
+    <value>Let op</value>
+  </data>
+  <data name="DriveLetter" xml:space="preserve">
+    <value>Drivebrief</value>
+  </data>
+  <data name="FreeSpace" xml:space="preserve">
+    <value>Vrije ruimte</value>
+  </data>
+  <data name="Good" xml:space="preserve">
+    <value>Goed</value>
+  </data>
+  <data name="HealthDetails" xml:space="preserve">
+    <value>Gezondheidsdetails</value>
+  </data>
+  <data name="HealthStatus" xml:space="preserve">
+    <value>Gezondheidsstatus</value>
+  </data>
+  <data name="Partition" xml:space="preserve">
+    <value>Partitie</value>
+  </data>
+  <data name="Partitions" xml:space="preserve">
+    <value>Partities</value>
+  </data>
+  <data name="PowerOnTime" xml:space="preserve">
+    <value>Inschakeltijd</value>
+  </data>
+  <data name="SmartAttributes" xml:space="preserve">
+    <value>SMART-attributen</value>
+  </data>
+  <data name="Warning" xml:space="preserve">
+    <value>Waarschuwing</value>
+  </data>
+  <data name="PacketUnit" xml:space="preserve">
+    <value>pakketten</value>
+  </data>
+  <data name="LaneUnit" xml:space="preserve">
+    <value>lanes</value>
+  </data>
+  <data name="RatioUnit" xml:space="preserve">
+    <value>verhouding</value>
+  </data>
+  <data name="BooleanUnit" xml:space="preserve">
+    <value>Ja/Nee</value>
+  </data>
+  <data name="FanControlWritesUnavailable" xml:space="preserve">
+    <value>Ondersteuning voor ventilatorregeling van dit apparaat is experimenteel. Schrijfbewerkingen zijn daarom niet beschikbaar.</value>
+  </data>
+  <data name="FanControlWritesLimited" xml:space="preserve">
+    <value>Ondersteuning voor ventilatorregeling van dit apparaat is experimenteel. Alleen de hier weergegeven ondersteunde bewerkingen zijn beschikbaar.</value>
+  </data>
+  <data name="DellGlobalFanControlSafetyNote" xml:space="preserve">
+    <value>De handmatige modus schakelt de BIOS-regeling voor alle ventilatoren uit. Andere gedetecteerde ventilatoren worden eerst op de maximale snelheid ingesteld. De automatische modus herstelt de BIOS-regeling voor alle ventilatoren.</value>
+  </data>
+  <data name="SharedFanControlCommand" xml:space="preserve">
+    <value>Dit kanaal deelt zijn firmwareopdracht met een ander ventilatorkanaal.</value>
+  </data>
+  <data name="FanControlWritesDisabledByOptions" xml:space="preserve">
+    <value>Schrijfbewerkingen voor ventilatorregeling zijn uitgeschakeld in de instellingen.</value>
+  </data>
+  <data name="FanCurveWritesDisabledByOptions" xml:space="preserve">
+    <value>Schrijfbewerkingen voor ventilatorcurves zijn uitgeschakeld in de instellingen.</value>
+  </data>
+  <data name="FanControlConfigurationWritesDisabledByOptions" xml:space="preserve">
+    <value>Schrijfbewerkingen voor de configuratie van ventilatorregeling zijn uitgeschakeld in de instellingen.</value>
+  </data>
+  <data name="UsageValidation" xml:space="preserve">
+    <value>Controle van schijfgebruik</value>
+  </data>
+  <data name="UsageValidationBaseline" xml:space="preserve">
+    <value>Referentie voor bedrijfsuren</value>
+  </data>
+  <data name="UsageValidationDiscrepancy" xml:space="preserve">
+    <value>De schijflogboeken melden meer bedrijfsuren dan de standaardteller.</value>
+  </data>
+  <data name="UsageValidationNoDiscrepancy" xml:space="preserve">
+    <value>Geen afwijking gevonden</value>
+  </data>
+  <data name="UsageValidationFarm" xml:space="preserve">
+    <value>Bedrijfsuren volgens Seagate FARM</value>
+  </data>
+  <data name="UsageValidationStatistics" xml:space="preserve">
+    <value>Bedrijfsuren volgens ATA Device Statistics</value>
+  </data>
+  <data name="UsageValidationUnavailable" xml:space="preserve">
+    <value>Onvoldoende gegevens voor vergelijking</value>
+  </data>
+  <data name="AuthenticityControllerVendor" xml:space="preserve">
+    <value>Fabrikant-ID van de PCI-controller</value>
+  </data>
+  <data name="AuthenticityExpectedControllerVendor" xml:space="preserve">
+    <value>Verwachte PCI-fabrikant-ID</value>
+  </data>
+  <data name="AuthenticityFarmFirmware" xml:space="preserve">
+    <value>FARM-firmware</value>
+  </data>
+  <data name="AuthenticityFarmSerial" xml:space="preserve">
+    <value>FARM-serienummer</value>
+  </data>
+  <data name="AuthenticityReportedFirmware" xml:space="preserve">
+    <value>Gemelde firmware</value>
+  </data>
+  <data name="AuthenticityReportedSerial" xml:space="preserve">
+    <value>Gemeld serienummer</value>
+  </data>
+  <data name="AuthenticityValidation" xml:space="preserve">
+    <value>Echtheid van de schijf</value>
+  </data>
+  <data name="AuthenticityValidationControllerMismatch" xml:space="preserve">
+    <value>De fabrikant van de PCI-controller past niet bij dit SSD-model voor de detailhandel.</value>
+  </data>
+  <data name="AuthenticityValidationIdentityMismatch" xml:space="preserve">
+    <value>De gemelde identiteit wijkt af van het FARM-logboek.</value>
+  </data>
+  <data name="AuthenticityValidationKnownFirmware" xml:space="preserve">
+    <value>Deze combinatie van model en firmware is aangetroffen op vervalste schijven.</value>
+  </data>
+  <data name="AuthenticityValidationNoDiscrepancy" xml:space="preserve">
+    <value>Geen identiteitsverschil gevonden</value>
+  </data>
+  <data name="AuthenticityValidationUnavailable" xml:space="preserve">
+    <value>Onvoldoende gegevens om de echtheid te controleren</value>
+  </data>
+  <data name="LegionFanControlSafetyNote" xml:space="preserve">
+    <value>Experimentele ventilatorregeling. Het gevraagde percentage is gebaseerd op het maximale toerental van de oorspronkelijke curve, niet op de PWM-dutycycle. Het oorspronkelijke curvepunt voor hoge temperaturen blijft actief.</value>
+  </data>
+</root>

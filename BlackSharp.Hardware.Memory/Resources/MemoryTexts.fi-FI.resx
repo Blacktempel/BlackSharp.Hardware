@@ -1,0 +1,186 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CategoryBase" xml:space="preserve">
+    <value>Pohja</value>
+  </data>
+  <data name="CategoryConnector" xml:space="preserve">
+    <value>Liitin</value>
+  </data>
+  <data name="CategoryExtended" xml:space="preserve">
+    <value>Laajennettu</value>
+  </data>
+  <data name="BaseModuleTypeSection" xml:space="preserve">
+    <value>Perusmoduulin tyyppi -osio</value>
+  </data>
+  <data name="CommonModuleParameters" xml:space="preserve">
+    <value>Yleiset moduuliparametrit</value>
+  </data>
+  <data name="ConnectorToSDRAMBitMapping" xml:space="preserve">
+    <value>Liitin SDRAM Bit Mappingiin</value>
+  </data>
+  <data name="CRC" xml:space="preserve">
+    <value>CRC</value>
+  </data>
+  <data name="CRCForBaseConfigurationSection" xml:space="preserve">
+    <value>CRC peruskonfigurointiosalle</value>
+  </data>
+  <data name="CRCForSPDBytes0To509" xml:space="preserve">
+    <value>CRC SPD-tavuille 0-509</value>
+  </data>
+  <data name="DRAMDeviceType" xml:space="preserve">
+    <value>DRAM-laitetyyppi</value>
+  </data>
+  <data name="DRAMManufacturerID" xml:space="preserve">
+    <value>DRAM-valmistajan tunnus</value>
+  </data>
+  <data name="ExtendedFunctionParameterBlock" xml:space="preserve">
+    <value>Laajennettu toimintoparametrilohko</value>
+  </data>
+  <data name="ExtendedModuleType" xml:space="preserve">
+    <value>Laajennettu moduulityyppi</value>
+  </data>
+  <data name="FineTimebaseDividendDivisor" xml:space="preserve">
+    <value>Hieno aikapohjan osinko / jakaja</value>
+  </data>
+  <data name="FineTimingOffsets" xml:space="preserve">
+    <value>Hienot ajoitussiirrot</value>
+  </data>
+  <data name="FirstSDRAMAddressing" xml:space="preserve">
+    <value>Ensimmäinen SDRAM-osoitus</value>
+  </data>
+  <data name="FirstSDRAMBankGroupsAndBanksPerBankGroup" xml:space="preserve">
+    <value>Ensimmäiset SDRAM-pankkiryhmät ja pankit per pankkiryhmä</value>
+  </data>
+  <data name="FirstSDRAMDensityAndPackage" xml:space="preserve">
+    <value>Ensimmäinen SDRAM-tiheys ja -paketti</value>
+  </data>
+  <data name="FirstSDRAMIOWidth" xml:space="preserve">
+    <value>Ensimmäinen SDRAM I/O -leveys</value>
+  </data>
+  <data name="KeyByteHostBusCommandProtocolType" xml:space="preserve">
+    <value>Avaintavu / isäntäväylän komentoprotokollatyyppi</value>
+  </data>
+  <data name="KeyByteModuleType" xml:space="preserve">
+    <value>Näppäintavu / moduulityyppi</value>
+  </data>
+  <data name="MediumTimebaseDividend" xml:space="preserve">
+    <value>Keskipitkä aikaperusteinen osinko</value>
+  </data>
+  <data name="MediumTimebaseDivisor" xml:space="preserve">
+    <value>Keskipitkä aikapohjan jakaja</value>
+  </data>
+  <data name="ModuleManufacturerID" xml:space="preserve">
+    <value>Moduulin valmistajan tunnus</value>
+  </data>
+  <data name="ModuleNominalVoltage" xml:space="preserve">
+    <value>Moduulin nimellisjännite</value>
+  </data>
+  <data name="ModuleThermalSensor" xml:space="preserve">
+    <value>Moduulin lämpöanturi</value>
+  </data>
+  <data name="ModuleTypeSpecificSection" xml:space="preserve">
+    <value>Moduulityyppikohtainen jakso</value>
+  </data>
+  <data name="NumberOfBytesInSPDDeviceAndBetaLevel" xml:space="preserve">
+    <value>Tavujen määrä SPD-laitteella ja beta-tasolla</value>
+  </data>
+  <data name="NumberOfSPDBytesUsedAndSPDDeviceSize" xml:space="preserve">
+    <value>Käytettyjen SPD-tavujen määrä / SPD-laitteen koko</value>
+  </data>
+  <data name="NumberOfSPDBytesWrittenDeviceSizeAndCRCCoverage" xml:space="preserve">
+    <value>Kirjoitettujen SPD-tavujen määrä / SPD-laitteen koko / CRC-peitto</value>
+  </data>
+  <data name="OtherSDRAMOptionalFeatures" xml:space="preserve">
+    <value>Muita valinnaisia SDRAM-ominaisuuksia</value>
+  </data>
+  <data name="RefreshManagementAndAdaptiveRefreshManagement" xml:space="preserve">
+    <value>Refresh Management ja Adaptive Refresh Management</value>
+  </data>
+  <data name="SDRAMActivationCountingFaultHandlingAndTemperatureSense" xml:space="preserve">
+    <value>SDRAM-aktivoinnin laskenta, viankäsittely ja lämpötilan tunnistus</value>
+  </data>
+  <data name="SDRAMAddressing" xml:space="preserve">
+    <value>SDRAM-osoite</value>
+  </data>
+  <data name="SDRAMBL32AndPostPackageRepair" xml:space="preserve">
+    <value>SDRAM BL32 ja Post Package Repair</value>
+  </data>
+  <data name="SDRAMDensityAndBanks" xml:space="preserve">
+    <value>SDRAM-tiheys ja pankit</value>
+  </data>
+  <data name="SDRAMDeviceType" xml:space="preserve">
+    <value>SDRAM-laitetyyppi</value>
+  </data>
+  <data name="SDRAMDutyCycleAdjusterAndPartialArraySelfRefresh" xml:space="preserve">
+    <value>SDRAM Duty Cycle Adjuster ja Osittainen Array Self Refresh</value>
+  </data>
+  <data name="SDRAMMaximumActivateCount" xml:space="preserve">
+    <value>SDRAM-muistin enimmäisaktivointimäärän (MAC) arvo</value>
+  </data>
+  <data name="SDRAMNominalVoltageVDD" xml:space="preserve">
+    <value>SDRAM nimellisjännite, VDD</value>
+  </data>
+  <data name="SDRAMNominalVoltageVDDQ" xml:space="preserve">
+    <value>SDRAM nimellisjännite, VDDQ</value>
+  </data>
+  <data name="SDRAMNominalVoltageVPP" xml:space="preserve">
+    <value>SDRAM nimellisjännite, VPP</value>
+  </data>
+  <data name="SDRAMOptionalFeatures" xml:space="preserve">
+    <value>SDRAM Valinnaiset ominaisuudet</value>
+  </data>
+  <data name="SDRAMPackageType" xml:space="preserve">
+    <value>SDRAM-paketin tyyppi</value>
+  </data>
+  <data name="SDRAMThermalAndRefreshOptions" xml:space="preserve">
+    <value>SDRAM-lämpö- ja päivitysvaihtoehdot</value>
+  </data>
+  <data name="SDRAMTiming" xml:space="preserve">
+    <value>SDRAM-ajoitus</value>
+  </data>
+  <data name="SecondSDRAMAddressing" xml:space="preserve">
+    <value>Toinen SDRAM-osoite</value>
+  </data>
+  <data name="SecondSDRAMBankGroupsAndBanksPerBankGroup" xml:space="preserve">
+    <value>Toinen SDRAM-pankkiryhmä ja pankit per pankkiryhmä</value>
+  </data>
+  <data name="SecondSDRAMDensityAndPackage" xml:space="preserve">
+    <value>Toinen SDRAM-tiheys ja -paketti</value>
+  </data>
+  <data name="SecondSDRAMIOWidth" xml:space="preserve">
+    <value>Toinen SDRAM I/O -leveys</value>
+  </data>
+  <data name="SecondarySDRAMPackageType" xml:space="preserve">
+    <value>Toissijainen SDRAM-pakettityyppi</value>
+  </data>
+  <data name="SecondaryTimingParameters" xml:space="preserve">
+    <value>Toissijaiset ajoitusparametrit</value>
+  </data>
+  <data name="SPDRevisionForBaseConfigurationParameters" xml:space="preserve">
+    <value>SPD-versio peruskonfiguraatioparametreille</value>
+  </data>
+  <data name="SPDRevisionForStandardModuleParameters" xml:space="preserve">
+    <value>SPD-versio vakiomoduuliparametreille</value>
+  </data>
+  <data name="StandardModuleParameters" xml:space="preserve">
+    <value>Vakiomoduuliparametrit</value>
+  </data>
+  <data name="Timebases" xml:space="preserve">
+    <value>Aikapohjat</value>
+  </data>
+  <data name="TRASminAndTRCmin" xml:space="preserve">
+    <value>tRASmin ja tRCmin</value>
+  </data>
+</root>

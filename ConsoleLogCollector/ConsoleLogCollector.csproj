@@ -1,0 +1,57 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationManifest>Resources\app.manifest</ApplicationManifest>
+    <Description>Collects a complete BlackSharp hardware report for diagnostics.</Description>
+    <Copyright>Florian K.</Copyright>
+    <Platforms>x64</Platforms>
+  </PropertyGroup>
+
+  <!-- Publish profiles are imported too late to configure the initial project-reference build. -->
+  <PropertyGroup>
+    <_ConsoleLogCollectorPublishProfilePath Condition="'$(PublishProfileFullPath)' != ''">$(PublishProfileFullPath)</_ConsoleLogCollectorPublishProfilePath>
+    <_ConsoleLogCollectorPublishProfilePath Condition="'$(_ConsoleLogCollectorPublishProfilePath)' == '' and '$(PublishProfile)' != ''">$(PublishProfile)</_ConsoleLogCollectorPublishProfilePath>
+    <_ConsoleLogCollectorPublishProfileName Condition="'$(_ConsoleLogCollectorPublishProfilePath)' != ''">$([System.IO.Path]::GetFileNameWithoutExtension('$(_ConsoleLogCollectorPublishProfilePath)'))</_ConsoleLogCollectorPublishProfileName>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(_ConsoleLogCollectorPublishProfileName)' == 'Normal' or '$(_ConsoleLogCollectorPublishProfileName)' == 'SingleFile'">
+    <Configuration>Release</Configuration>
+    <Platform>x64</Platform>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <PublishSelfContained>true</PublishSelfContained>
+    <SelfContained>true</SelfContained>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(_ConsoleLogCollectorPublishProfileName)' == 'SingleFile'">
+    <PublishSingleFile>true</PublishSingleFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="$(AssemblyName).Tests" />
+    <ProjectReference
+      Include="..\BlackSharp.Hardware\BlackSharp.Hardware.csproj"
+      AdditionalProperties="Configuration=$(Configuration);Platform=$(Platform);PlatformTarget=$(PlatformTarget);RuntimeIdentifier=$(RuntimeIdentifier);SelfContained=$(SelfContained);PublishSelfContained=$(PublishSelfContained)" />
+  </ItemGroup>
+
+  <Target
+    Name="RemoveConsoleLogCollectorSingleFileLooseFiles"
+    AfterTargets="Publish"
+    Condition="'$(PublishSingleFile)' == 'true' and '$(PublishDir)' != ''">
+    <PropertyGroup>
+      <_ConsoleLogCollectorPublishDir>$([MSBuild]::EnsureTrailingSlash($([System.IO.Path]::GetFullPath($([System.IO.Path]::Combine('$(MSBuildProjectDirectory)', '$(PublishDir)'))))))</_ConsoleLogCollectorPublishDir>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <_ConsoleLogCollectorSingleFileLooseFiles
+        Include="$(_ConsoleLogCollectorPublishDir)**\*"
+        Exclude="$(_ConsoleLogCollectorPublishDir)$(AssemblyName).exe" />
+    </ItemGroup>
+
+    <Delete Files="@(_ConsoleLogCollectorSingleFileLooseFiles)" />
+  </Target>
+
+</Project>
