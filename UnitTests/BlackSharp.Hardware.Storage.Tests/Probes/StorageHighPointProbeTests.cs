@@ -9,6 +9,7 @@ using BlackSharp.Hardware.Storage.Probes;
 using Microsoft.Win32.SafeHandles;
 using System.Runtime.InteropServices;
 using System.Text;
+using PlatformOperatingSystem = BlackSharp.Core.Platform.OperatingSystem;
 
 namespace BlackSharp.Hardware.Storage.Tests.Probes
 {
@@ -225,24 +226,42 @@ namespace BlackSharp.Hardware.Storage.Tests.Probes
         }
 
         /// <summary>
-        /// Keeps a working HighPoint miniport path ahead of generic SCSI RAID fallback.
+        /// Verifies that the RAID probe uses the serial number and capacity from a responding HighPoint miniport on Windows.
+        /// Verifies that the probe attempts SCSI pass-through when the miniport is unavailable.
         /// </summary>
+        /// <param name="miniportResponds">Whether the fake I/O backend responds to HighPoint commands.</param>
         [TestMethod]
-        public void RaidDispatchKeepsTheDiscoveredHighPointPath()
+        [DataRow(true)]
+        [DataRow(false)]
+        public void RaidDispatchUsesTheHighPointMiniportWhenAvailable(bool miniportResponds)
         {
             // Arrange
-            var io = new StorageProbeTestIoControl { RawIoControlHandler = HandleHighPointMiniportCommand };
+            var io = new StorageProbeTestIoControl
+            {
+                RawIoControlHandler = miniportResponds ? HandleHighPointMiniportCommand : null
+            };
+
             var device = new StorageDevice
             {
                 DevicePath    = "synthetic-raid-disk",
                 ProbeStrategy = ProbeStrategy.RaidProbe
             };
+
             device.Controller.Family = StorageControllerFamily.RocketRaid;
 
             // Act
             StorageProbeDispatcher.Probe(device, io);
 
             // Assert
+            if (!miniportResponds || !PlatformOperatingSystem.IsWindows())
+            {
+                Assert.AreEqual(string.Empty, device.SerialNumber);
+                Assert.IsFalse(device.ProbePlan.Contains(StorageProbeOperation.HighPointMiniport));
+                Assert.IsTrue(io.ScsiPassThroughCallCount > 0);
+
+                return;
+            }
+
             Assert.AreEqual("TEST-SERIAL", device.SerialNumber);
             Assert.AreEqual(4096ul, device.DiskSizeBytes);
             Assert.IsTrue(device.ProbePlan.Contains(StorageProbeOperation.HighPointMiniport));

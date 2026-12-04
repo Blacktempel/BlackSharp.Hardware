@@ -15,47 +15,47 @@ namespace BlackSharp.Hardware.PSU.Tests.Interop
         #region Public
 
         /// <summary>
-        /// Checks that a failed mutex acquisition returns false with a null guard.
+        /// Verifies that a competing thread fails to acquire an owned mutex.
         /// </summary>
-        /// <returns>A task that completes after contention times out and the owner has released its mutex.</returns>
         [TestMethod]
         [Timeout(10000)]
-        public async Task ContendedCorsairMutexDoesNotReturnAnUnacquiredGuard()
+        public void ContendedCorsairMutexDoesNotReturnAnUnacquiredGuard()
         {
             // Arrange
             var mutexName = "BlackSharp.PSU.Tests." + Guid.NewGuid().ToString("N");
 
+            using var owner     = new WorldMutex(mutexName);
             using var contender = new WorldMutex(mutexName);
-            using var acquired  = new ManualResetEventSlim();
-            using var release   = new ManualResetEventSlim();
 
-            // Hold the named mutex on another thread until the test releases it.
-            var owner = Task.Run(() =>
+            using (var ownerGuard = new WorldMutexGuard(owner))
             {
-                using var mutex = new WorldMutex(mutexName);
-                using var guard = new WorldMutexGuard(mutex);
+                Assert.IsTrue(ownerGuard.IsLockAcquired, "The test could not acquire the owner mutex.");
 
-                Assert.IsTrue(guard.IsLockAcquired);
+                // Run the competing attempt on a separate thread. The owner can reacquire its own mutex.
+                var attempt = Task.Factory.StartNew(() =>
+                {
+                    // Act
+                    var succeeded = PSUAccessMutexes.TryAcquireCorsairLinkAccess(contender, out var guard);
 
-                acquired.Set();
+                    using (guard)
+                    {
+                        // Assert
+                        Assert.IsFalse(succeeded);
+                        Assert.IsNull(guard);
+                    }
+                }, CancellationToken.None, TaskCreationOptions.LongRunning, TaskScheduler.Default);
 
-                Assert.IsTrue(release.Wait(8000));
-            });
-
-            try
-            {
-                Assert.IsTrue(acquired.Wait(3000));
-
-                // Act and assert
-                Assert.IsFalse(PSUAccessMutexes.TryAcquireCorsairLinkAccess(contender, out var guard));
-
-                Assert.IsNull(guard);
+                attempt.GetAwaiter().GetResult();
             }
-            finally
-            {
-                release.Set();
 
-                await owner;
+            // Act
+            var acquiredAfterRelease = PSUAccessMutexes.TryAcquireCorsairLinkAccess(contender, out var releasedGuard);
+
+            using (releasedGuard)
+            {
+                // Assert
+                Assert.IsTrue(acquiredAfterRelease);
+                Assert.IsNotNull(releasedGuard);
             }
         }
 
