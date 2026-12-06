@@ -20,24 +20,50 @@ namespace BlackSharp.Hardware.Tests.Abstractions.Monitoring
         public async Task ConcurrentCallersShareEnumerationAndInvalidationRefreshesIt()
         {
             // Arrange
-            var key              = Guid.NewGuid().ToString("N");
+            const int CallerCount = 8;
+
+            var key     = Guid.NewGuid().ToString("N");
+            var timeout = TimeSpan.FromSeconds(15);
+
+            using var callersStarted     = new CountdownEvent(CallerCount);
+            using var factoryEntered     = new ManualResetEventSlim();
+            using var allowFactoryReturn = new ManualResetEventSlim();
+
             int enumerationCount = 0;
 
             IReadOnlyList<string> Enumerate()
             {
-                Interlocked.Increment(ref enumerationCount);
-                Thread.Sleep(50);
+                if (Interlocked.Increment(ref enumerationCount) == 1)
+                {
+                    factoryEntered.Set();
+                    allowFactoryReturn.Wait();
+                }
 
                 return new[] { "Device" };
             }
 
-            var calls = Enumerable.Range(0, 8)
-                .Select(_ => Task.Run(() =>
-                    HardwareDeviceEnumerationCache.GetOrCreate(key, Enumerate, int.MaxValue)))
+            // Act
+            var calls = Enumerable.Range(0, CallerCount)
+                .Select(_ => Task.Factory.StartNew(
+                    () =>
+                    {
+                        callersStarted.Signal();
+
+                        return HardwareDeviceEnumerationCache.GetOrCreate(key, Enumerate, int.MaxValue);
+                    },
+                    CancellationToken.None, TaskCreationOptions.LongRunning, TaskScheduler.Default))
                 .ToArray();
 
-            // Act
-            await Task.WhenAll(calls);
+            try
+            {
+                Assert.IsTrue(callersStarted.Wait(timeout));
+                Assert.IsTrue(factoryEntered.Wait(timeout));
+            }
+            finally
+            {
+                allowFactoryReturn.Set();
+                await Task.WhenAll(calls);
+            }
 
             // Assert
             Assert.AreEqual(1, enumerationCount);

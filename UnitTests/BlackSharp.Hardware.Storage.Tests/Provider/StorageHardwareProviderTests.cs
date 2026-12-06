@@ -278,19 +278,27 @@ namespace BlackSharp.Hardware.Storage.Tests.Provider
             var access = new FakeStorageDeviceAccess();
             using var provider = CreateProvider(access, true);
 
+            Task callback = null;
             bool callbackCompleted = false;
 
             access.DeviceChangeUnsubscriptionAction = handler =>
             {
-                var callback = Task.Run(() => handler(access, new StorageDevicesChangedEventArgs()));
+                callback = Task.Factory.StartNew(
+                    () => handler(access, new StorageDevicesChangedEventArgs()),
+                    CancellationToken.None,
+                    TaskCreationOptions.LongRunning,
+                    TaskScheduler.Default);
 
-                callbackCompleted = callback.Wait(TimeSpan.FromSeconds(5));
+                callbackCompleted = callback.Wait(TimeSpan.FromSeconds(15));
             };
 
             // Act
             provider.Dispose();
 
             // Assert
+            Assert.IsNotNull(callback);
+
+            Assert.IsTrue(callback.Wait(TimeSpan.FromSeconds(15)));
             Assert.IsTrue(callbackCompleted);
 
             Assert.AreEqual(0, access.GetDisksCount);

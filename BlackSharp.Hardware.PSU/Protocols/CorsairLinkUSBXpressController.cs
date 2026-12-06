@@ -182,7 +182,7 @@ namespace BlackSharp.Hardware.PSU.Protocols
         /// </returns>
         public bool Initialize()
         {
-            if (!PSUAccessMutexes.TryAcquireCorsairLinkAccess(out var guard))
+            if (!PSUAccessMutexes.TryAcquireCorsairLinkAccess(_options.CorsairLinkAccessMutex, out var guard))
             {
                 return false;
             }
@@ -208,7 +208,7 @@ namespace BlackSharp.Hardware.PSU.Protocols
             model = string.Empty;
 
             // Corsair Link devices share a bus-level mutex; the instance lock additionally protects protocol state.
-            if (!PSUAccessMutexes.TryAcquireCorsairLinkAccess(out var guard))
+            if (!PSUAccessMutexes.TryAcquireCorsairLinkAccess(_options.CorsairLinkAccessMutex, out var guard))
             {
                 return false;
             }
@@ -257,7 +257,7 @@ namespace BlackSharp.Hardware.PSU.Protocols
         {
             value = 0;
 
-            if (!PSUAccessMutexes.TryAcquireCorsairLinkAccess(out var guard))
+            if (!PSUAccessMutexes.TryAcquireCorsairLinkAccess(_options.CorsairLinkAccessMutex, out var guard))
             {
                 return false;
             }
@@ -293,7 +293,7 @@ namespace BlackSharp.Hardware.PSU.Protocols
         {
             value = 0;
 
-            if (!PSUAccessMutexes.TryAcquireCorsairLinkAccess(out var guard))
+            if (!PSUAccessMutexes.TryAcquireCorsairLinkAccess(_options.CorsairLinkAccessMutex, out var guard))
             {
                 return false;
             }
@@ -326,7 +326,7 @@ namespace BlackSharp.Hardware.PSU.Protocols
         /// </returns>
         public bool WriteByte(byte register, byte value)
         {
-            if (!PSUAccessMutexes.TryAcquireCorsairLinkAccess(out var guard))
+            if (!PSUAccessMutexes.TryAcquireCorsairLinkAccess(_options.CorsairLinkAccessMutex, out var guard))
             {
                 return false;
             }

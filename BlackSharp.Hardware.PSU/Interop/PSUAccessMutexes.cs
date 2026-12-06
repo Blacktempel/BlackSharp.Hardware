@@ -23,31 +23,17 @@ namespace BlackSharp.Hardware.PSU.Interop
 
         #endregion
 
-        #region Public
+        #region Internal
 
         /// <summary>
         /// Attempts to acquire Corsair Link access.
         /// </summary>
-        /// <param name="guard">Receives the acquired guard on success.</param>
-        /// <returns>Whether exclusive access was acquired.</returns>
-        public static bool TryAcquireCorsairLinkAccess(out IDisposable guard)
-        {
-            return TryAcquireCorsairLinkAccess(s_corsairLinkAccessMutex, out guard);
-        }
-
-        #endregion
-
-        #region Internal
-
-        /// <summary>
-        /// Acquires the supplied mutex and discards the guard if acquisition times out.
-        /// </summary>
-        /// <param name="mutex">The mutex to acquire.</param>
+        /// <param name="mutex">The mutex to acquire, or <see langword="null"/> to acquire the shared Corsair Link mutex.</param>
         /// <param name="guard">Receives the acquired guard, or <see langword="null"/> on failure.</param>
         /// <returns><see langword="true"/> if the mutex was acquired; otherwise, <see langword="false"/>.</returns>
         internal static bool TryAcquireCorsairLinkAccess(WorldMutex mutex, out IDisposable guard)
         {
-            var candidate = new WorldMutexGuard(mutex);
+            var candidate = new WorldMutexGuard(mutex ?? s_corsairLinkAccessMutex);
 
             if (candidate.IsLockAcquired)
             {

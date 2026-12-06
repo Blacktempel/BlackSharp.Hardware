@@ -138,7 +138,7 @@ namespace BlackSharp.Hardware.Storage.Monitoring
                                 SystemStoragePlatform.SignalStorageChange(rescanSignal);
                             }
                             //If we couldn't verify a settled snapshot change, we can still force a rescan if enough time has passed since the last forced rescan.
-                            else if (CanForceRescanForWatcherEvent(ref lastForcedRescanUtc))
+                            else if (CanForceRescanForWatcherEvent(ref lastForcedRescanUtc, DateTime.UtcNow))
                             {
                                 SystemStoragePlatform.SignalStorageChange(rescanSignal);
                             }
@@ -360,23 +360,22 @@ namespace BlackSharp.Hardware.Storage.Monitoring
         }
 
         /// <summary>
-        /// Determines whether force rescan for watcher event.
+        /// Records a forced rescan when the minimum interval has elapsed.
         /// </summary>
-        /// <param name="lastForcedRescanUtc">The last forced rescan utc used by the operation.</param>
+        /// <param name="lastForcedRescanUtc">The UTC time of the last accepted forced rescan.</param>
+        /// <param name="nowUtc">The UTC time of the current event.</param>
         /// <returns>
         /// <see langword="true"/> when the requested condition is satisfied; otherwise, <see langword="false"/>.
         /// </returns>
-        internal static bool CanForceRescanForWatcherEvent(ref DateTime lastForcedRescanUtc)
+        internal static bool CanForceRescanForWatcherEvent(ref DateTime lastForcedRescanUtc, DateTime nowUtc)
         {
-            var now = DateTime.UtcNow;
-
             if (lastForcedRescanUtc != DateTime.MinValue
-             && (now - lastForcedRescanUtc).TotalMilliseconds < ForcedRescanMinimumIntervalMilliseconds)
+             && (nowUtc - lastForcedRescanUtc).TotalMilliseconds < ForcedRescanMinimumIntervalMilliseconds)
             {
                 return false;
             }
 
-            lastForcedRescanUtc = now;
+            lastForcedRescanUtc = nowUtc;
 
             return true;
         }
@@ -973,24 +972,33 @@ namespace BlackSharp.Hardware.Storage.Monitoring
             #region Public
 
             /// <summary>
-            /// Attempts to accept.
+            /// Attempts to accept a signal at the current UTC time.
             /// </summary>
             /// <returns>
             /// <see langword="true"/> when the operation succeeds; otherwise, <see langword="false"/>.
             /// </returns>
-            public bool TryAccept()
-            {
-                var now = DateTime.UtcNow;
+            public bool TryAccept() => TryAccept(DateTime.UtcNow);
 
+            #endregion
+
+            #region Internal
+
+            /// <summary>
+            /// Records a signal when the minimum interval has elapsed.
+            /// </summary>
+            /// <param name="nowUtc">The UTC time of the current signal.</param>
+            /// <returns>Whether the signal was accepted.</returns>
+            internal bool TryAccept(DateTime nowUtc)
+            {
                 lock (_syncRoot)
                 {
                     if (_lastSignalUtc != DateTime.MinValue
-                     && (now - _lastSignalUtc).TotalMilliseconds < WatcherSignalMinimumIntervalMilliseconds)
+                     && (nowUtc - _lastSignalUtc).TotalMilliseconds < WatcherSignalMinimumIntervalMilliseconds)
                     {
                         return false;
                     }
 
-                    _lastSignalUtc = now;
+                    _lastSignalUtc = nowUtc;
 
                     return true;
                 }

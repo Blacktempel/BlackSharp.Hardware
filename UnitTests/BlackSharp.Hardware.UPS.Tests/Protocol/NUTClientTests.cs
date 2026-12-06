@@ -95,8 +95,13 @@ namespace BlackSharp.Hardware.UPS.Tests.Protocol
         {
             // Arrange
             var listener = new TcpListener(IPAddress.Loopback, 0);
+            Task<string> server = null;
 
             listener.Start();
+
+            bool succeeded;
+            IReadOnlyDictionary<string, string> devices;
+            string command = null;
 
             try
             {
@@ -107,41 +112,48 @@ namespace BlackSharp.Hardware.UPS.Tests.Protocol
                     TimeoutMilliseconds = 10_000,
                 });
 
-                var server = Task.Factory.StartNew(
+                var acceptedPeer = listener.AcceptTcpClientAsync();
+
+                server = Task.Factory.StartNew(
                     () =>
                     {
-                        using var peer    = listener.AcceptTcpClient();
+                        using var peer    = acceptedPeer.GetAwaiter().GetResult();
                         using var stream  = peer.GetStream();
                         using var reader  = new StreamReader(stream, Encoding.ASCII, false, 1024, true);
 
                         stream.ReadTimeout  = 10_000;
                         stream.WriteTimeout = 10_000;
 
-                        var command = reader.ReadLine();
+                        var request  = reader.ReadLine();
                         var response = Encoding.ASCII.GetBytes(
                             "BEGIN LIST UPS\r\nUPS fixture \"Lab UPS\"\r\nEND LIST UPS\r\n");
 
                         stream.Write(response, 0, response.Length);
 
-                        return command;
+                        return request;
                     },
                     CancellationToken.None,
                     TaskCreationOptions.LongRunning,
                     TaskScheduler.Default);
 
                 // Act
-                var succeeded = client.TryListUPS(out var devices);
-
-                // Assert
-                Assert.IsTrue(succeeded);
-                Assert.AreEqual("LIST UPS", await server);
-                Assert.HasCount(1, devices);
-                Assert.AreEqual("Lab UPS", devices["fixture"]);
+                succeeded = client.TryListUPS(out devices);
             }
             finally
             {
                 listener.Stop();
+
+                if (server != null)
+                {
+                    command = await server;
+                }
             }
+
+            // Assert
+            Assert.IsTrue(succeeded);
+            Assert.AreEqual("LIST UPS", command);
+            Assert.HasCount(1, devices);
+            Assert.AreEqual("Lab UPS", devices["fixture"]);
         }
 
         /// <summary>

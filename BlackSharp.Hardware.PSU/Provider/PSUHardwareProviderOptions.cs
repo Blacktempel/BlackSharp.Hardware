@@ -1,5 +1,6 @@
 ﻿// SPDX-License-Identifier: MPL-2.0
 
+using BlackSharp.Core.Interop.Windows.Mutexes;
 using BlackSharp.Hardware.PSU.Devices;
 using BlackSharp.IO.HID;
 
@@ -58,6 +59,11 @@ namespace BlackSharp.Hardware.PSU.Provider
         internal IPSUHIDConnectionFactory HIDConnectionFactory { get; set; }
 
         /// <summary>
+        /// Gets or sets the mutex for Corsair Link access. A <see langword="null"/> value selects the shared system mutex.
+        /// </summary>
+        internal WorldMutex CorsairLinkAccessMutex { get; set; }
+
+        /// <summary>
         /// Gets or sets an alternate serial transport source for this provider.
         /// </summary>
         internal ISerialPSUStreamFactory SerialStreamFactory { get; set; }
@@ -95,6 +101,7 @@ namespace BlackSharp.Hardware.PSU.Provider
                 IOTimeoutMilliseconds                       = IOTimeoutMilliseconds,
                 LogFilePath                                 = LogFilePath,
                 HIDConnectionFactory                        = HIDConnectionFactory,
+                CorsairLinkAccessMutex                      = CorsairLinkAccessMutex,
                 SerialStreamFactory                         = SerialStreamFactory,
             };
         }

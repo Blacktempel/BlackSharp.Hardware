@@ -174,7 +174,7 @@ namespace BlackSharp.Hardware.PSU.Protocols
             double? power3V3            = null;
             double? reportedOutputPower = null;
 
-            if (!PSUAccessMutexes.TryAcquireCorsairLinkAccess(out var guard))
+            if (!PSUAccessMutexes.TryAcquireCorsairLinkAccess(Options.CorsairLinkAccessMutex, out var guard))
             {
                 return false;
             }
@@ -557,7 +557,7 @@ namespace BlackSharp.Hardware.PSU.Protocols
         {
             payload = null;
 
-            if (!PSUAccessMutexes.TryAcquireCorsairLinkAccess(out var guard))
+            if (!PSUAccessMutexes.TryAcquireCorsairLinkAccess(Options.CorsairLinkAccessMutex, out var guard))
             {
                 return false;
             }

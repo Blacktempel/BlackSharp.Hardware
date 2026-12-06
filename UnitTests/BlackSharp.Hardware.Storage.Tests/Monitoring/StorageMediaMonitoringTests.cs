@@ -316,10 +316,11 @@ namespace BlackSharp.Hardware.Storage.Tests.Monitoring
             Assert.IsNull(WindowsStorageDeviceChangeMonitor.GetRescanSignal());
 
             var limiter = new LinuxStorageDeviceChangeMonitor.SignalRateLimiter();
+            var nowUtc  = new DateTime(2026, 1, 1, 0, 0, 0, DateTimeKind.Utc);
 
-            Assert.IsTrue(limiter.TryAccept());
-
-            Assert.IsFalse(limiter.TryAccept());
+            Assert.IsTrue(limiter.TryAccept(nowUtc));
+            Assert.IsFalse(limiter.TryAccept(nowUtc.AddMilliseconds(499)));
+            Assert.IsTrue(limiter.TryAccept(nowUtc.AddMilliseconds(500)));
 
             using var signal = new AutoResetEvent(false);
 
@@ -392,10 +393,11 @@ namespace BlackSharp.Hardware.Storage.Tests.Monitoring
             Assert.IsFalse(LinuxStorageDeviceChangeMonitor.ShouldSkipSysBlockDevice("sda"));
 
             var lastForcedRescanUtc = DateTime.MinValue;
+            var nowUtc              = new DateTime(2026, 1, 1, 0, 0, 0, DateTimeKind.Utc);
 
-            Assert.IsTrue(LinuxStorageDeviceChangeMonitor.CanForceRescanForWatcherEvent(ref lastForcedRescanUtc));
-
-            Assert.IsFalse(LinuxStorageDeviceChangeMonitor.CanForceRescanForWatcherEvent(ref lastForcedRescanUtc));
+            Assert.IsTrue(LinuxStorageDeviceChangeMonitor.CanForceRescanForWatcherEvent(ref lastForcedRescanUtc, nowUtc));
+            Assert.IsFalse(LinuxStorageDeviceChangeMonitor.CanForceRescanForWatcherEvent(ref lastForcedRescanUtc, nowUtc.AddMilliseconds(1999)));
+            Assert.IsTrue(LinuxStorageDeviceChangeMonitor.CanForceRescanForWatcherEvent(ref lastForcedRescanUtc, nowUtc.AddMilliseconds(2000)));
 
             using var auto = new AutoResetEvent(true);
 

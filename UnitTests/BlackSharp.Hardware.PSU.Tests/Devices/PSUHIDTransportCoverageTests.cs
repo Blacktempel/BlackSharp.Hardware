@@ -1,5 +1,6 @@
 ﻿// SPDX-License-Identifier: MPL-2.0
 
+using BlackSharp.Core.Interop.Windows.Mutexes;
 using BlackSharp.Hardware.Abstractions.Enums;
 using BlackSharp.Hardware.PSU.Devices;
 using BlackSharp.Hardware.PSU.Interop;
@@ -30,13 +31,13 @@ namespace BlackSharp.Hardware.PSU.Tests.Devices
         public void HIDProtocolsProcessSuccessfulScriptedReports()
         {
             // Arrange
-
-            // Act and assert
+            using var accessMutex = CreateAccessMutex();
             var options = new PSUHardwareProviderOptions
             {
                 HIDConnectionFactory   = new ScriptedConnectionFactory(),
                 EnableFanControlWrites = true,
-                IOTimeoutMilliseconds  = 1
+                IOTimeoutMilliseconds  = 1,
+                CorsairLinkAccessMutex = accessMutex,
             };
 
             var devices = new IPSUDevice[]
@@ -52,11 +53,14 @@ namespace BlackSharp.Hardware.PSU.Tests.Devices
                 new CoolerMasterXPSUDevice (CreateDevice("cooler-master-x"), options)
             };
 
+            // Act and assert
+            // Verify that each protocol opens the scripted transport and reads its telemetry.
             foreach (var device in devices)
             {
                 Assert.IsTrue(device.Initialize(), device.Name);
                 Assert.IsTrue(device.Refresh(), device.GetType().Name);
 
+                // Verify manual duty and mode changes for every available fan control.
                 foreach (var control in device.FanControls)
                 {
                     Assert.IsTrue(device.TrySetManualFanDutyPercent(control, 50));
@@ -107,18 +111,21 @@ namespace BlackSharp.Hardware.PSU.Tests.Devices
         public void CorsairRMiPSURestoresInitialManualFanControlState()
         {
             // Arrange
-            var connection      = new ScriptedPSUHIDConnection("corsair-rmi");
+            var connection = new ScriptedPSUHIDConnection("corsair-rmi");
 
             connection.SetRegister(0xF0, 1);
             connection.SetRegister(0x3B, 37);
 
-            var device = new CorsairRMiPSUDevice(
+            using var accessMutex = CreateAccessMutex();
+
+            using var device      = new CorsairRMiPSUDevice(
                 CreateDevice("corsair-rmi"),
                 new PSUHardwareProviderOptions
                 {
                     HIDConnectionFactory   = new FixedPSUHIDConnectionFactory(connection),
                     EnableFanControlWrites = true,
                     IOTimeoutMilliseconds  = 1,
+                    CorsairLinkAccessMutex = accessMutex,
                 });
 
             Assert.IsTrue(device.Initialize());
@@ -149,11 +156,14 @@ namespace BlackSharp.Hardware.PSU.Tests.Devices
             connection.SetRegister(0xF0, 0xFF);
             connection.SetRegister(0x3B, 37);
 
-            using var device = new CorsairRMiPSUDevice(CreateDevice("corsair-rmi"), new PSUHardwareProviderOptions
+            using var accessMutex = CreateAccessMutex();
+
+            using var device      = new CorsairRMiPSUDevice(CreateDevice("corsair-rmi"), new PSUHardwareProviderOptions
             {
                 HIDConnectionFactory   = new FixedPSUHIDConnectionFactory(connection),
                 EnableFanControlWrites = true,
                 IOTimeoutMilliseconds  = 1,
+                CorsairLinkAccessMutex = accessMutex,
             });
 
             Assert.IsTrue(device.Initialize());
@@ -199,11 +209,14 @@ namespace BlackSharp.Hardware.PSU.Tests.Devices
             connection.SetRegister(0xF0, 1);
             connection.SetRegister(0x3B, 37);
 
-            using var device = new CorsairRMiPSUDevice(CreateDevice("corsair-rmi"), new PSUHardwareProviderOptions
+            using var accessMutex = CreateAccessMutex();
+
+            using var device      = new CorsairRMiPSUDevice(CreateDevice("corsair-rmi"), new PSUHardwareProviderOptions
             {
                 HIDConnectionFactory   = new FixedPSUHIDConnectionFactory(connection),
                 EnableFanControlWrites = true,
                 IOTimeoutMilliseconds  = 10,
+                CorsairLinkAccessMutex = accessMutex,
             });
 
             Assert.IsTrue(device.Initialize());
@@ -324,6 +337,9 @@ namespace BlackSharp.Hardware.PSU.Tests.Devices
                 PSUUSBProductIDs.CorsairAX850i
             };
 
+            using var accessMutex = CreateAccessMutex();
+            options.CorsairLinkAccessMutex = accessMutex;
+
             // Act and assert
             foreach (var productID in products)
             {
@@ -359,6 +375,9 @@ namespace BlackSharp.Hardware.PSU.Tests.Devices
             transport.BridgeStatuses.Enqueue(new byte[] { 0xA8, 0x55, 0x95 });
             transport.BridgeStatuses.Enqueue(new byte[] { 0xA8, 0x55, 0x95 });
             transport.BridgeStatuses.Enqueue(new byte[] { 0xA8 });
+
+            using var accessMutex = CreateAccessMutex();
+            options.CorsairLinkAccessMutex = accessMutex;
 
             using var controller = new CorsairLinkUSBXpressController(info, options, transport, _ => { });
 
@@ -397,6 +416,9 @@ namespace BlackSharp.Hardware.PSU.Tests.Devices
 
             var transport = new ScriptedCorsairUSBXpressTransport { DefaultBridgeStatus = status };
 
+            using var accessMutex = CreateAccessMutex();
+            options.CorsairLinkAccessMutex = accessMutex;
+
             using var controller = new CorsairLinkUSBXpressController(info, options, transport, _ => { });
 
             // Act
@@ -419,6 +441,9 @@ namespace BlackSharp.Hardware.PSU.Tests.Devices
                 "scripted-errors",
                 PSUUSBVendorIDs.Corsair,
                 PSUUSBProductIDs.CorsairLinkUSBComDongleRevision1);
+
+            using var accessMutex = CreateAccessMutex();
+            options.CorsairLinkAccessMutex = accessMutex;
 
             // Act and assert
             Assert.ThrowsExactly<ArgumentNullException>(() => new CorsairLinkUSBXpressController(null, options, null));
@@ -472,6 +497,10 @@ namespace BlackSharp.Hardware.PSU.Tests.Devices
             var info      = new USBXpressDeviceInfo("fixture", PSUUSBVendorIDs.Corsair, PSUUSBProductIDs.CorsairAX850i);
             var options   = new PSUHardwareProviderOptions { IOTimeoutMilliseconds = 1 };
             var transport = new ScriptedCorsairUSBXpressTransport();
+
+            using var accessMutex = CreateAccessMutex();
+            options.CorsairLinkAccessMutex = accessMutex;
+
             using var controller = new CorsairLinkUSBXpressController(info, options, transport, _ => { });
 
             Assert.IsTrue(controller.Initialize());
@@ -512,11 +541,15 @@ namespace BlackSharp.Hardware.PSU.Tests.Devices
         public void CorsairUSBXpressPSUProcessesTelemetryAndFanControl()
         {
             // Arrange
+            using var accessMutex = CreateAccessMutex();
+
             var options = new PSUHardwareProviderOptions
             {
                 EnableFanControlWrites = true,
-                IOTimeoutMilliseconds  = 1
+                IOTimeoutMilliseconds  = 1,
+                CorsairLinkAccessMutex = accessMutex,
             };
+
             var info = new USBXpressDeviceInfo(
                 "scripted-psu",
                 PSUUSBVendorIDs.Corsair,
@@ -563,6 +596,9 @@ namespace BlackSharp.Hardware.PSU.Tests.Devices
             transport.SetRegister(0xF0, 1);
             transport.SetRegister(0x3B, byte.MaxValue);
 
+            using var accessMutex = CreateAccessMutex();
+            options.CorsairLinkAccessMutex = accessMutex;
+
             using var device = new CorsairLinkUSBXpressPSUDevice(info, options, transport, _ => { });
 
             Assert.IsTrue(device.Initialize());
@@ -596,10 +632,13 @@ namespace BlackSharp.Hardware.PSU.Tests.Devices
         public void CorsairUSBXpressPSURestoresInitialManualFanControlState()
         {
             // Arrange
+            using var accessMutex = CreateAccessMutex();
+
             var options = new PSUHardwareProviderOptions
             {
                 EnableFanControlWrites = true,
                 IOTimeoutMilliseconds  = 1,
+                CorsairLinkAccessMutex = accessMutex,
             };
 
             var info = new USBXpressDeviceInfo(
@@ -612,7 +651,7 @@ namespace BlackSharp.Hardware.PSU.Tests.Devices
             transport.SetRegister(0xF0, 1);
             transport.SetRegister(0x3B, 37);
 
-            var device = new CorsairLinkUSBXpressPSUDevice(info, options, transport, _ => { });
+            using var device = new CorsairLinkUSBXpressPSUDevice(info, options, transport, _ => { });
 
             Assert.IsTrue(device.Initialize());
 
@@ -632,16 +671,14 @@ namespace BlackSharp.Hardware.PSU.Tests.Devices
         }
 
         /// <summary>
-        /// Verifies provider discovery, hardware reuse, change tracking, and all enabled transports.
+        /// Verifies that unchanged enumeration reuses the refreshed PSU without raising a hardware change.
         /// </summary>
         [TestMethod]
         public void PSUProviderDiscoversAndReusesDevicesFromInjectedEnumerators()
         {
             // Arrange
-
-            // Act and assert
             var hid = CreateDevice(
-                "provider-corsair",
+                "corsair-rmi",
                 PSUUSBVendorIDs.Corsair,
                 PSUUSBProductIDs.CorsairHX550i);
 
@@ -663,11 +700,14 @@ namespace BlackSharp.Hardware.PSU.Tests.Devices
                 SerialDevices    = new[] { serial },
             };
 
-            using var provider = new PSUHardwareProvider(
+            using var accessMutex = CreateAccessMutex();
+
+            using var provider    = new PSUHardwareProvider(
                 new PSUHardwareProviderOptions
                 {
-                    IOTimeoutMilliseconds = 1,
-                    HIDConnectionFactory = new ScriptedConnectionFactory()
+                    IOTimeoutMilliseconds  = 1,
+                    HIDConnectionFactory   = new ScriptedConnectionFactory(),
+                    CorsairLinkAccessMutex = accessMutex,
                 },
                 enumerator,
                 enumerator,
@@ -677,18 +717,20 @@ namespace BlackSharp.Hardware.PSU.Tests.Devices
 
             provider.HardwareChanged += (_, _) => changeCount++;
 
+            // Act
             var first  = provider.DiscoverPSUHardware();
             var second = provider.DiscoverPSUHardware();
             var common = provider.DiscoverHardware();
 
-            Assert.IsNotEmpty(first);
+            // Assert
+            Assert.HasCount(1, first);
+            Assert.IsTrue(first[0].LastRefreshSucceeded);
 
+            Assert.HasCount(1, second);
             Assert.AreSame(first[0], second[0]);
 
             Assert.AreEqual(second.Count, common.Count);
-
-            Assert.IsTrue(changeCount >= 0);
-
+            Assert.AreEqual(0, changeCount);
             Assert.AreEqual(second.Count, provider.Hardware.Count);
 
             provider.Dispose();
@@ -1069,6 +1111,15 @@ namespace BlackSharp.Hardware.PSU.Tests.Devices
         #endregion
 
         #region Private
+
+        /// <summary>
+        /// Creates a Corsair Link access mutex unique to one test case.
+        /// </summary>
+        /// <returns>The mutex used by the scripted device.</returns>
+        private static WorldMutex CreateAccessMutex()
+        {
+            return new WorldMutex($"BlackSharp.PSU.Tests.{Guid.NewGuid():N}");
+        }
 
         private static HIDDevice CreateDevice(string path)
         {

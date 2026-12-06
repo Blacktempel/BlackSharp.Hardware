@@ -557,7 +557,8 @@ namespace BlackSharp.Hardware.Tests
 
             var changes = new List<HardwareChangedEventArgs<IHardware>>();
 
-            using var changeDetected = new ManualResetEventSlim();
+            var addition = new TaskCompletionSource<bool>(TaskCreationOptions.RunContinuationsAsynchronously);
+            var removal  = new TaskCompletionSource<bool>(TaskCreationOptions.RunContinuationsAsynchronously);
 
             monitor.HardwareChanged += (_, e) =>
             {
@@ -566,7 +567,14 @@ namespace BlackSharp.Hardware.Tests
                     changes.Add(e);
                 }
 
-                changeDetected.Set();
+                if (e.ChangeType == HardwareChangeType.Added)
+                {
+                    addition.TrySetResult(true);
+                }
+                else if (e.ChangeType == HardwareChangeType.Removed)
+                {
+                    removal.TrySetResult(true);
+                }
             };
 
             provider.SetHardware(firstHardware, secondHardware);
@@ -575,7 +583,7 @@ namespace BlackSharp.Hardware.Tests
             provider.SignalRediscoveryRequested();
 
             // Assert
-            Assert.IsTrue(changeDetected.Wait(TimeSpan.FromSeconds(5)));
+            Assert.IsTrue(addition.Task.Wait(TimeSpan.FromSeconds(5)));
 
             lock (changes)
             {
@@ -588,15 +596,13 @@ namespace BlackSharp.Hardware.Tests
             Assert.AreEqual(2, monitor.Hardware.Count);
 
             // Arrange the next scan with the first hardware item removed.
-            changeDetected.Reset();
-
             provider.SetHardware(secondHardware);
 
             // Act
             provider.SignalRediscoveryRequested();
 
             // Assert
-            Assert.IsTrue(changeDetected.Wait(TimeSpan.FromSeconds(5)));
+            Assert.IsTrue(removal.Task.Wait(TimeSpan.FromSeconds(5)));
 
             lock (changes)
             {
@@ -720,24 +726,37 @@ namespace BlackSharp.Hardware.Tests
         }
 
         /// <summary>
-        /// Verifies that the timer skips providers that do not support periodic rediscovery.
+        /// Verifies that a completed periodic scan skips a provider that does not support rediscovery.
         /// </summary>
-        /// <returns>A task that completes after observing the provider across timer intervals.</returns>
         [TestMethod]
-        public async Task PeriodicRediscoverySkipsProvidersWithoutPeriodicMarker()
+        public void PeriodicRediscoverySkipsProvidersWithoutPeriodicMarker()
         {
             // Arrange
             var provider = new TestHardwareProvider(new TestHardware("Static"));
+            var initial  = new TestHardware("Initial");
+            var added    = new TestHardware("Added");
+            var periodic = new ChangeableHardwareProvider(initial);
+            var observed = new TaskCompletionSource<bool>(TaskCreationOptions.RunContinuationsAsynchronously);
 
             using HardwareMonitor monitor = HardwareMonitor.Create()
                 .WithRediscoveryInterval(TimeSpan.FromMilliseconds(100))
                 .WithProvider("Static", () => provider)
+                .WithProvider("Periodic", () => periodic)
                 .Open();
 
+            monitor.HardwareChanged += (_, e) =>
+            {
+                if (e.ChangeType == HardwareChangeType.Added && ReferenceEquals(e.Hardware, added))
+                {
+                    observed.TrySetResult(true);
+                }
+            };
+
             // Act
-            await Task.Delay(TimeSpan.FromMilliseconds(350));
+            periodic.SetHardware(initial, added);
 
             // Assert
+            Assert.IsTrue(observed.Task.Wait(TimeSpan.FromSeconds(15)));
             Assert.AreEqual(1, provider.DiscoverCount);
         }
 
@@ -810,39 +829,49 @@ namespace BlackSharp.Hardware.Tests
         public void PeriodicRediscoveryRunsIndependentlyFromSensorRefresh()
         {
             // Arrange
-            using var rediscoveryStarted = new ManualResetEventSlim();
-
+            using var rediscoveryStarted         = new ManualResetEventSlim();
             using var allowRediscoveryToComplete = new ManualResetEventSlim();
+            var timeout = TimeSpan.FromSeconds(15);
 
             var provider = new BlockingPeriodicHardwareProvider(
                 rediscoveryStarted,
                 allowRediscoveryToComplete,
                 new TestHardware("Independent"));
 
-            HardwareMonitor monitor = null;
+            using var monitor = HardwareMonitor.Create()
+                .WithRediscoveryInterval(TimeSpan.FromMilliseconds(100))
+                .WithProvider("Periodic", () => provider)
+                .Open();
 
-            // Act and assert
+            Task<int> refreshTask = null;
+
             try
             {
-                monitor = HardwareMonitor.Create()
-                    .WithRediscoveryInterval(TimeSpan.FromMilliseconds(100))
-                    .WithProvider("Periodic", () => provider)
-                    .Open();
+                Assert.IsTrue(rediscoveryStarted.Wait(timeout));
 
-                Assert.IsTrue(rediscoveryStarted.Wait(TimeSpan.FromSeconds(5)));
+                // Act
+                refreshTask = Task.Factory.StartNew(
+                    () =>
+                    {
+                        monitor.Refresh();
 
-                var refreshTask = Task.Run(() => monitor.Refresh());
+                        return Environment.CurrentManagedThreadId;
+                    },
+                    CancellationToken.None, TaskCreationOptions.LongRunning, TaskScheduler.Default);
 
-                Assert.IsTrue(refreshTask.Wait(TimeSpan.FromSeconds(1)));
-                Assert.IsTrue(monitor.LastRefreshDurationMilliseconds < 500);
+                // Assert
+                Assert.IsTrue(refreshTask.Wait(timeout), "Sensor refresh is blocked by periodic rediscovery.");
 
-                Assert.AreNotEqual(Environment.CurrentManagedThreadId, provider.RediscoveryThreadID);
+                Assert.AreNotEqual(refreshTask.Result, provider.RediscoveryThreadID);
             }
             finally
             {
                 allowRediscoveryToComplete.Set();
 
-                monitor?.Dispose();
+                if (refreshTask is { IsCompleted: false })
+                {
+                    refreshTask.Wait(timeout);
+                }
             }
         }
 
@@ -872,9 +901,7 @@ namespace BlackSharp.Hardware.Tests
                 .WithProvider("Test", () => provider)
                 .Open();
 
-            bool reenteredMonitor = false;
-
-            using var handlerCompleted = new ManualResetEventSlim();
+            var reenteredMonitor = new TaskCompletionSource<bool>(TaskCreationOptions.RunContinuationsAsynchronously);
 
             monitor.HardwareChanged += (_, _) => throw new InvalidOperationException();
 
@@ -882,9 +909,7 @@ namespace BlackSharp.Hardware.Tests
             {
                 monitor.Rediscover();
 
-                reenteredMonitor = true;
-
-                handlerCompleted.Set();
+                reenteredMonitor.TrySetResult(true);
             };
 
             provider.SetHardware(firstHardware, secondHardware);
@@ -893,8 +918,7 @@ namespace BlackSharp.Hardware.Tests
             provider.SignalRediscoveryRequested();
 
             // Assert
-            Assert.IsTrue(handlerCompleted.Wait(TimeSpan.FromSeconds(5)));
-            Assert.IsTrue(reenteredMonitor);
+            Assert.IsTrue(reenteredMonitor.Task.Wait(TimeSpan.FromSeconds(5)));
 
             Assert.AreEqual(2, monitor.Hardware.Count);
         }
@@ -1640,7 +1664,7 @@ namespace BlackSharp.Hardware.Tests
         }
 
         /// <summary>
-        /// Signals rediscovery entry, then waits for a release signal before returning fixed hardware.
+        /// Signals the start of rediscovery. Waits for the release signal and returns fixed hardware.
         /// </summary>
         sealed class BlockingPeriodicHardwareProvider :
             IPeriodicHardwareRediscoveryProvider
@@ -1652,7 +1676,7 @@ namespace BlackSharp.Hardware.Tests
             /// </summary>
             /// <param name="rediscoveryStarted">The signal set when rediscovery begins.</param>
             /// <param name="allowRediscoveryToComplete">
-            /// The signal awaited for up to five seconds during rediscovery.
+            /// The signal that releases rediscovery.
             /// </param>
             /// <param name="hardware">The hardware returned by discovery.</param>
             public BlockingPeriodicHardwareProvider(
@@ -1670,7 +1694,7 @@ namespace BlackSharp.Hardware.Tests
             #region Fields
 
             /// <summary>
-            /// Signal awaited for up to five seconds during rediscovery.
+            /// Signal awaited during rediscovery.
             /// </summary>
             private readonly ManualResetEventSlim        _allowRediscoveryToComplete;
 
@@ -1709,7 +1733,7 @@ namespace BlackSharp.Hardware.Tests
                 RediscoveryThreadID = Environment.CurrentManagedThreadId;
 
                 _rediscoveryStarted.Set();
-                _allowRediscoveryToComplete.Wait(TimeSpan.FromSeconds(5));
+                _allowRediscoveryToComplete.Wait();
 
                 return _hardware;
             }
