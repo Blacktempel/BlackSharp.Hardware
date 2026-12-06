@@ -121,7 +121,7 @@ namespace BlackSharp.Hardware.SuperIO.FanControl
             target.FanControlTransport         = source.FanControlTransport;
             target.ChannelID                   = source.ChannelID;
             target.SensorID                    = source.SensorID;
-            target.Name                        = source.Name;
+            target.LocalizedName               = source.LocalizedName;
             target.ControlFamily               = source.ControlFamily;
             target.WriteSafetyNote             = source.WriteSafetyNote;
             target.ChannelIndex                = source.ChannelIndex;

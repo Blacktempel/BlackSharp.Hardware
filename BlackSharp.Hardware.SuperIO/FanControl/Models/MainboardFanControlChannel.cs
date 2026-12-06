@@ -12,12 +12,6 @@ namespace BlackSharp.Hardware.SuperIO.FanControl.Models
     /// </summary>
     public sealed class MainboardFanControlChannel : IFanControl
     {
-        #region Fields
-
-        private string _name = string.Empty;
-
-        #endregion
-
         #region Properties
 
         /// <summary>
@@ -91,9 +85,14 @@ namespace BlackSharp.Hardware.SuperIO.FanControl.Models
         /// <inheritdoc/>
         public string Name
         {
-            get => SensorNameTranslation.GetTextByDefaultText(_name);
-            set => _name = value ?? string.Empty;
+            get => LocalizedName?.Text ?? string.Empty;
+            set => LocalizedName = LocalizedSensorName.FromDefaultText(value);
         }
+
+        /// <summary>
+        /// Gets or sets the name reference resolved for the current hardware culture.
+        /// </summary>
+        public LocalizedSensorName LocalizedName { get; set; }
 
         /// <summary>
         /// Gets or sets the control family.

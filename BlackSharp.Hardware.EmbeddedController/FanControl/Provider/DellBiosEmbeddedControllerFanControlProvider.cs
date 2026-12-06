@@ -73,7 +73,7 @@ namespace BlackSharp.Hardware.EmbeddedController.FanControl.Provider
                     ChipName           = chip.Identity.ChipName,
                     ChannelID          = channelID,
                     SensorID           = channelID,
-                    Name               = name,
+                    LocalizedName      = name,
                     ControlFamily      = ControlFamily,
                     WriteSafetyNote    = WriteSafetyNote,
                     ChannelIndex       = fanIndex,

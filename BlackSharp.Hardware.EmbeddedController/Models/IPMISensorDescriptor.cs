@@ -27,7 +27,7 @@ namespace BlackSharp.Hardware.EmbeddedController.Models
         public byte Number { get; set; }
 
         /// <summary>
-        /// Gets the firmware-provided sensor name.
+        /// Gets or sets the firmware-provided sensor name. An empty value indicates an unnamed sensor.
         /// </summary>
         public string Name { get; set; }
 

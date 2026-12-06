@@ -3,6 +3,7 @@
 using BlackSharp.Core.Extensions;
 using BlackSharp.Hardware.Display.Enums;
 using BlackSharp.Hardware.Localization;
+using System.Globalization;
 
 namespace BlackSharp.Hardware.Display.Models
 {
@@ -13,6 +14,7 @@ namespace BlackSharp.Hardware.Display.Models
     {
         #region Fields
 
+        private string _name                      = string.Empty;
         private string _panelTechnologySourceText = string.Empty;
 
         #endregion
@@ -25,9 +27,22 @@ namespace BlackSharp.Hardware.Display.Models
         public string ID { get; set; } = string.Empty;
 
         /// <summary>
-        /// Gets or sets the name.
+        /// Gets or sets the display name. A model code can supply a localized fallback name.
         /// </summary>
-        public string Name { get; set; } = string.Empty;
+        public string Name
+        {
+            get
+            {
+                if (string.IsNullOrWhiteSpace(_name) && FallbackNameModelCode.HasValue)
+                {
+                    return SensorNameTranslation.GetText(SensorNameKey.Display) + " 0x"
+                         + FallbackNameModelCode.Value.ToString("X4", CultureInfo.InvariantCulture);
+                }
+
+                return _name;
+            }
+            set => _name = value;
+        }
 
         /// <summary>
         /// Gets or sets the manufacturer identifier.
@@ -202,6 +217,11 @@ namespace BlackSharp.Hardware.Display.Models
         /// Gets the panel technology source text.
         /// </summary>
         internal string PanelTechnologySourceText => _panelTechnologySourceText;
+
+        /// <summary>
+        /// Gets or sets the model code used to format a fallback display name.
+        /// </summary>
+        internal uint? FallbackNameModelCode { get; set; }
 
         #endregion
 

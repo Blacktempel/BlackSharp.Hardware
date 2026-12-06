@@ -837,6 +837,9 @@
   <data name="UnknownProtocolPackets" xml:space="preserve">
     <value>Paket Protokol Tidak Dikenal</value>
   </data>
+  <data name="UnknownTypeFormat" xml:space="preserve">
+    <value>Tidak diketahui ({0:x})</value>
+  </data>
   <data name="UploadSpeed" xml:space="preserve">
     <value>Kecepatan Unggah</value>
   </data>

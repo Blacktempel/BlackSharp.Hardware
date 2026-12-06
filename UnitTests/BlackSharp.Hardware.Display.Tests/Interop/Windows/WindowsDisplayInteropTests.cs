@@ -10,6 +10,8 @@ using BlackSharp.Hardware.Display.Models;
 using BlackSharp.Hardware.Display.Parsing;
 using BlackSharp.Hardware.Display.Provider;
 using BlackSharp.Hardware.Display.Tests.Parsing;
+using BlackSharp.Hardware.Localization;
+using System.Globalization;
 using System.Runtime.InteropServices;
 
 namespace BlackSharp.Hardware.Display.Tests.Interop.Windows
@@ -328,6 +330,39 @@ namespace BlackSharp.Hardware.Display.Tests.Interop.Windows
             Assert.IsFalse(MacOSDisplayDeviceEnumerator.NullableRatesEqual(60.0, null));
 
             Assert.ThrowsExactly<ArgumentNullException>(() => new MacOSDisplayDeviceEnumerator(null, null));
+        }
+
+        /// <summary>
+        /// Verifies that a generated macOS display name follows the active hardware culture.
+        /// </summary>
+        [TestMethod]
+        [DoNotParallelize]
+        public void MacOSDisplayNameFollowsCultureWithoutEnumeration()
+        {
+            // Arrange
+            var previousCulture = HardwareLocalization.Culture;
+
+            try
+            {
+                HardwareLocalization.Culture = CultureInfo.GetCultureInfo("en-US");
+
+                var enumerator = new MacOSDisplayDeviceEnumerator(
+                    new DisplayHardwareProviderOptions { MaximumDisplays = 4 }, new TestMacOSDisplayApi());
+
+                var display = enumerator.GetDisplays()[0];
+                var name    = display.Name;
+
+                // Act
+                HardwareLocalization.Culture = CultureInfo.GetCultureInfo("de-DE");
+
+                // Assert
+                Assert.AreEqual("Display 0x1234", name);
+                Assert.AreEqual("Anzeige 0x1234", display.Name);
+            }
+            finally
+            {
+                HardwareLocalization.Culture = previousCulture;
+            }
         }
 
         #endregion

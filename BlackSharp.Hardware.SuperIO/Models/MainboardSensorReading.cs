@@ -17,7 +17,7 @@ namespace BlackSharp.Hardware.SuperIO.Models
     {
         #region Fields
 
-        private LocalizedSensorName _name = LocalizedSensorName.FromDefaultText(string.Empty);
+        private string _unit = string.Empty;
 
         #endregion
 
@@ -74,9 +74,14 @@ namespace BlackSharp.Hardware.SuperIO.Models
         /// <inheritdoc/>
         public string Name
         {
-            get => _name.Text;
-            set => _name = LocalizedSensorName.FromDefaultText(value);
+            get => LocalizedName?.Text ?? string.Empty;
+            set => LocalizedName = LocalizedSensorName.FromDefaultText(value);
         }
+
+        /// <summary>
+        /// Gets or sets the name reference resolved for the current hardware culture.
+        /// </summary>
+        public LocalizedSensorName LocalizedName { get; set; }
 
         /// <summary>
         /// Gets or sets the register.
@@ -92,7 +97,20 @@ namespace BlackSharp.Hardware.SuperIO.Models
         public double?              Value       { get; set; }
 
         /// <inheritdoc/>
-        public string               Unit        { get; set; } = string.Empty;
+        public string Unit
+        {
+            get => UnitKey.HasValue ? HardwareTextTranslation.GetText(UnitKey.Value) : _unit;
+            set
+            {
+                _unit   = value;
+                UnitKey = null;
+            }
+        }
+
+        /// <summary>
+        /// Gets or sets the resource key for a translated unit.
+        /// </summary>
+        public HardwareTextKey? UnitKey { get; set; }
 
         /// <inheritdoc/>
         string ISensor.ID => SensorID;
@@ -110,7 +128,7 @@ namespace BlackSharp.Hardware.SuperIO.Models
         /// <param name="chip">The source chip.</param>
         /// <param name="sensorType">The type of measured value.</param>
         /// <param name="sensorID">The stable sensor identifier.</param>
-        /// <param name="name">The display name.</param>
+        /// <param name="name">The name reference for the sensor channel.</param>
         /// <param name="register">The source register or encoded command.</param>
         /// <param name="rawValue">The raw value returned by the chip.</param>
         /// <param name="value">The decoded sensor value.</param>
@@ -120,7 +138,7 @@ namespace BlackSharp.Hardware.SuperIO.Models
             MainboardChipDevice chip,
             MainboardSensorType sensorType,
             string sensorID,
-            string name,
+            LocalizedSensorName name,
             ushort register,
             uint rawValue,
             double? value,
@@ -133,18 +151,18 @@ namespace BlackSharp.Hardware.SuperIO.Models
 
             return new MainboardSensorReading
             {
-                ChipIndex  = chip.Index,
-                Vendor     = chip.Identity.Vendor,
-                Chip       = chip.Identity.Chip,
-                VendorName = chip.Identity.VendorName,
-                ChipName   = chip.Identity.ChipName,
-                SensorType = sensorType,
-                SensorID   = sensorID,
-                Name       = name,
-                Register   = register,
-                RawValue   = rawValue,
-                Value      = value,
-                Unit       = unit,
+                ChipIndex     = chip.Index,
+                Vendor        = chip.Identity.Vendor,
+                Chip          = chip.Identity.Chip,
+                VendorName    = chip.Identity.VendorName,
+                ChipName      = chip.Identity.ChipName,
+                SensorType    = sensorType,
+                SensorID      = sensorID,
+                LocalizedName = name,
+                Register      = register,
+                RawValue      = rawValue,
+                Value         = value,
+                Unit          = unit,
             };
         }
 

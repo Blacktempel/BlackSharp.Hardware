@@ -1208,7 +1208,7 @@ namespace BlackSharp.Hardware.SuperIO.FanControl
 
                 var initialState = CloneFanControlChannel(
                     control,
-                    control.Name,
+                    control.LocalizedName,
                     control.ProfileName,
                     control.BoardVendor,
                     control.BoardName);
@@ -1344,14 +1344,14 @@ namespace BlackSharp.Hardware.SuperIO.FanControl
                 {
                     new MainboardSensorReading
                     {
-                        ChipIndex  = control.ChipIndex,
-                        Vendor     = control.Vendor,
-                        Chip       = control.Chip,
-                        VendorName = control.VendorName,
-                        ChipName   = control.ChipName,
-                        SensorType = MainboardSensorType.Fan,
-                        SensorID   = control.SensorID,
-                        Name       = control.Name,
+                        ChipIndex     = control.ChipIndex,
+                        Vendor        = control.Vendor,
+                        Chip          = control.Chip,
+                        VendorName    = control.VendorName,
+                        ChipName      = control.ChipName,
+                        SensorType    = MainboardSensorType.Fan,
+                        SensorID      = control.SensorID,
+                        LocalizedName = control.LocalizedName,
                     },
                 });
 
@@ -1367,7 +1367,7 @@ namespace BlackSharp.Hardware.SuperIO.FanControl
 
                 var mapped = mappedReadings[0];
 
-                mappedControls.Add(CloneFanControlChannel(control, mapped.Name, mapped.ProfileName, mapped.BoardVendor, mapped.BoardName));
+                mappedControls.Add(CloneFanControlChannel(control, mapped.LocalizedName, mapped.ProfileName, mapped.BoardVendor, mapped.BoardName));
             }
 
             HardwareLog.Debug($"Applied sensor board profile '{profile.GetType().Name}' to fan-control channels for chip #{chip.Index}: input={controls.Count}, output={mappedControls.Count}.");
@@ -1450,7 +1450,7 @@ namespace BlackSharp.Hardware.SuperIO.FanControl
                 FanControlTransport         = channel.FanControlTransport,
                 ChannelID                   = channel.ChannelID,
                 SensorID                    = channel.SensorID,
-                Name                        = channel.Name,
+                LocalizedName               = channel.LocalizedName,
                 ControlFamily               = channel.ControlFamily,
                 WriteSafetyNote             = CreateGuardedWriteSafetyNote(channel),
                 ChannelIndex                = channel.ChannelIndex,
@@ -1636,14 +1636,14 @@ namespace BlackSharp.Hardware.SuperIO.FanControl
         /// Processes clone fan control channel for the super I/O fan control backend component.
         /// </summary>
         /// <param name="channel">The channel used by the operation.</param>
-        /// <param name="name">The human-readable name associated with the target object.</param>
+        /// <param name="name">The name reference for the copied channel.</param>
         /// <param name="profileName">The profile name used by the operation.</param>
         /// <param name="boardVendor">The board vendor used by the operation.</param>
         /// <param name="boardName">The board name used by the operation.</param>
         /// <returns>The value produced by clone fan control channel.</returns>
         private static MainboardFanControlChannel CloneFanControlChannel(
             MainboardFanControlChannel channel,
-            string name,
+            LocalizedSensorName name,
             string profileName,
             string boardVendor,
             string boardName)
@@ -1664,7 +1664,7 @@ namespace BlackSharp.Hardware.SuperIO.FanControl
                 FanControlTransport         = channel.FanControlTransport,
                 ChannelID                   = channel.ChannelID,
                 SensorID                    = channel.SensorID,
-                Name                        = name,
+                LocalizedName               = name,
                 ControlFamily               = channel.ControlFamily,
                 WriteSafetyNote             = channel.WriteSafetyNote,
                 ChannelIndex                = channel.ChannelIndex,

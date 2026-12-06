@@ -5,7 +5,6 @@ using BlackSharp.Hardware.Display.Enums;
 using BlackSharp.Hardware.Display.Models;
 using BlackSharp.Hardware.Display.Parsing;
 using BlackSharp.Hardware.Display.Provider;
-using BlackSharp.Hardware.Localization;
 using System.Globalization;
 
 namespace BlackSharp.Hardware.Display.Enumeration
@@ -156,7 +155,7 @@ namespace BlackSharp.Hardware.Display.Enumeration
             return new DisplayDeviceInfo
             {
                 ID                               = HardwareIDUtilities.CombineSegments("CoreGraphics", displayID.ToString(CultureInfo.InvariantCulture)),
-                Name                             = SensorNameTranslation.GetText(SensorNameKey.Display) + " 0x" + model.ToString("X4"),
+                FallbackNameModelCode            = model,
                 ManufacturerID                   = manufacturerID,
                 ManufacturerName                 = DisplayManufacturerResolver.Resolve(manufacturerID),
                 ProductCode                      = model <= ushort.MaxValue ? (ushort?)model : null,

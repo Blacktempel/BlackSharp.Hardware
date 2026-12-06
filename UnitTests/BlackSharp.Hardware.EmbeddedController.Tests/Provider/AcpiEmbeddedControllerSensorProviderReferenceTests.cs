@@ -513,7 +513,8 @@ namespace BlackSharp.Hardware.EmbeddedController.Tests.Provider
         }
 
         /// <summary>
-        /// Verifies that the German sensor names match the HP Z440 firmware slot order.
+        /// Verifies that the HP Z440 names match the firmware slot order.
+        /// Checks that existing readings follow the active culture.
         /// </summary>
         [TestMethod]
         public void ReadSensors_HpLocalizesNamesInFirmwareSlotOrder()
@@ -567,6 +568,12 @@ namespace BlackSharp.Hardware.EmbeddedController.Tests.Provider
                         "Systemumgebungstemperatur",
                     },
                     readings.Select(reading => reading.Name).ToArray());
+
+                // Act
+                HardwareLocalization.Culture = CultureInfo.GetCultureInfo("en-US");
+
+                // Assert
+                Assert.AreEqual("System Ambient Temperature", readings[15].Name);
             }
             finally
             {

@@ -2183,6 +2183,11 @@ namespace BlackSharp.Hardware.Localization
         UnknownProtocolPackets,
 
         /// <summary>
+        /// Formats a sensor name with an unrecognized hexadecimal channel type.
+        /// </summary>
+        UnknownTypeFormat,
+
+        /// <summary>
         /// Identifies the upload speed sensor name key option.
         /// </summary>
         UploadSpeed,

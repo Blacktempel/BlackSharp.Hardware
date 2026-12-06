@@ -277,11 +277,11 @@ namespace BlackSharp.Hardware.EmbeddedController.Provider
         /// </summary>
         /// <param name="fanIndex">The fan index used by the operation.</param>
         /// <returns>The requested fan name.</returns>
-        internal static string GetFanName(int fanIndex)
+        internal static LocalizedSensorName GetFanName(int fanIndex)
         {
             return fanIndex >= 0 && fanIndex < s_fanNames.Length
-                 ? s_fanNames[fanIndex].Text
-                 : SensorNameTranslation.GetText(SensorNameKey.FanNumber, fanIndex + 1);
+                 ? s_fanNames[fanIndex]
+                 : new LocalizedSensorName(SensorNameKey.FanNumber, fanIndex + 1);
         }
 
         #endregion
@@ -308,7 +308,7 @@ namespace BlackSharp.Hardware.EmbeddedController.Provider
                     chip,
                     MainboardSensorType.Temperature,
                     $"{SensorIDPrefix}.TEMP{index + 1}",
-                    SensorNameTranslation.GetText(SensorNameKey.TemperatureNumber, index + 1),
+                    new LocalizedSensorName(SensorNameKey.TemperatureNumber, index + 1),
                     CreateEncodedRegister(CommandTemperatureRead, index),
                     raw,
                     raw,

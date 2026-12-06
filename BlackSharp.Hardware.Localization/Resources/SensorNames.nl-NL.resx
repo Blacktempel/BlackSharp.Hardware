@@ -837,6 +837,9 @@
   <data name="UnknownProtocolPackets" xml:space="preserve">
     <value>Onbekende protocolpakketten</value>
   </data>
+  <data name="UnknownTypeFormat" xml:space="preserve">
+    <value>Onbekend ({0:x})</value>
+  </data>
   <data name="UploadSpeed" xml:space="preserve">
     <value>Uploadsnelheid</value>
   </data>

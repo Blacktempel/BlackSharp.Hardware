@@ -837,6 +837,9 @@
   <data name="UnknownProtocolPackets" xml:space="preserve">
     <value>Пакеты неизвестного протокола</value>
   </data>
+  <data name="UnknownTypeFormat" xml:space="preserve">
+    <value>Неизвестно ({0:x})</value>
+  </data>
   <data name="UploadSpeed" xml:space="preserve">
     <value>Скорость отправки</value>
   </data>

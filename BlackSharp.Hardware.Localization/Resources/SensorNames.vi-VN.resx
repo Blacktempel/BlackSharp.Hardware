@@ -837,6 +837,9 @@
   <data name="UnknownProtocolPackets" xml:space="preserve">
     <value>Gói giao thức không xác định</value>
   </data>
+  <data name="UnknownTypeFormat" xml:space="preserve">
+    <value>Không xác định ({0:x})</value>
+  </data>
   <data name="UploadSpeed" xml:space="preserve">
     <value>Tốc độ tải lên</value>
   </data>

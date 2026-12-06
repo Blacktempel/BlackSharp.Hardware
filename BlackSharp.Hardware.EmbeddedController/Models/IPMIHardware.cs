@@ -37,19 +37,10 @@ namespace BlackSharp.Hardware.EmbeddedController.Models
 
             ID = HardwareIDUtilities.CombineSegments(HardwareIDSegments.EmbeddedController, "ipmi", index.ToString(CultureInfo.InvariantCulture));
 
-            var category = HardwareTextTranslation.GetText(HardwareTextKey.General);
-
             // The firmware minor revision is BCD; the IPMI revision stores the major number in its low nibble.
-            Information = new IHardwareInformation[]
-            {
-                new HardwareInformation(ID + "/firmware", HardwareTextTranslation.GetText(HardwareTextKey.FirmwareVersion),
-                    category, HardwareInformationKind.Version, (identity[2] & 0x7F).ToString(CultureInfo.InvariantCulture)
-                    + "." + identity[3].ToString("X2", CultureInfo.InvariantCulture)),
-                new HardwareInformation(ID + "/ipmi-version", "IPMI", category, HardwareInformationKind.Version,
-                    (identity[4] & 0x0F).ToString(CultureInfo.InvariantCulture) + "." + (identity[4] >> 4).ToString(CultureInfo.InvariantCulture)),
-                new HardwareInformation(ID + "/device-id", HardwareTextTranslation.GetText(HardwareTextKey.UniqueID),
-                    category, HardwareInformationKind.Identifier, identity[0].ToString("X2", CultureInfo.InvariantCulture)),
-            };
+            _firmwareVersion = (identity[2] & 0x7F).ToString(CultureInfo.InvariantCulture) + "." + identity[3].ToString("X2", CultureInfo.InvariantCulture);
+            _ipmiVersion     = (identity[4] & 0x0F).ToString(CultureInfo.InvariantCulture) + "." + (identity[4] >> 4).ToString(CultureInfo.InvariantCulture);
+            _deviceID        = identity[0].ToString("X2", CultureInfo.InvariantCulture);
 
             Refresh();
         }
@@ -83,6 +74,21 @@ namespace BlackSharp.Hardware.EmbeddedController.Models
         /// </summary>
         private readonly SensorLifecycleCollection _sensors;
 
+        /// <summary>
+        /// Stores the formatted BMC firmware revision.
+        /// </summary>
+        private readonly string _firmwareVersion;
+
+        /// <summary>
+        /// Stores the formatted IPMI protocol revision.
+        /// </summary>
+        private readonly string _ipmiVersion;
+
+        /// <summary>
+        /// Stores the hexadecimal BMC device identifier.
+        /// </summary>
+        private readonly string _deviceID;
+
         #endregion
 
         #region Properties
@@ -106,7 +112,22 @@ namespace BlackSharp.Hardware.EmbeddedController.Models
         public string SerialNumber => string.Empty;
 
         /// <inheritdoc/>
-        public IReadOnlyList<IHardwareInformation> Information { get; }
+        public IReadOnlyList<IHardwareInformation> Information
+        {
+            get
+            {
+                var category = HardwareTextTranslation.GetText(HardwareTextKey.General);
+
+                return new IHardwareInformation[]
+                {
+                    new HardwareInformation(ID + "/firmware", HardwareTextTranslation.GetText(HardwareTextKey.FirmwareVersion),
+                        category, HardwareInformationKind.Version, _firmwareVersion),
+                    new HardwareInformation(ID + "/ipmi-version", "IPMI", category, HardwareInformationKind.Version, _ipmiVersion),
+                    new HardwareInformation(ID + "/device-id", HardwareTextTranslation.GetText(HardwareTextKey.UniqueID),
+                        category, HardwareInformationKind.Identifier, _deviceID),
+                };
+            }
+        }
 
         /// <inheritdoc/>
         public IReadOnlyList<ISensor> Sensors => _sensors.Sensors;
@@ -145,18 +166,22 @@ namespace BlackSharp.Hardware.EmbeddedController.Models
                     // One failed transport stops additional requests this pass; BMC completion errors affect only that sensor.
                     transportAvailable &= _reader.LastTransportSucceeded;
 
+                    var localizedName = string.IsNullOrWhiteSpace(descriptor.Name)
+                        ? new LocalizedSensorName(SensorNameKey.SensorNumber, descriptor.Number)
+                        : LocalizedSensorName.FromDefaultText(descriptor.Name);
+
                     // Preserve unavailable readings as null for the sensor lifecycle state.
                     readings.Add(new MainboardSensorReading
                     {
-                        SensorID   = HardwareIDUtilities.CombineSegments(ID,
-                                       descriptor.Lun.ToString(CultureInfo.InvariantCulture),
-                                       descriptor.Number.ToString(CultureInfo.InvariantCulture)),
-                        Name       = descriptor.Name,
-                        SensorType = descriptor.SensorType,
-                        Register   = descriptor.Number,
-                        RawValue   = raw,
-                        Value      = valid ? value : (double?)null,
-                        Unit       = descriptor.Unit,
+                        SensorID      = HardwareIDUtilities.CombineSegments(ID,
+                                          descriptor.Lun.ToString(CultureInfo.InvariantCulture),
+                                          descriptor.Number.ToString(CultureInfo.InvariantCulture)),
+                        LocalizedName = localizedName,
+                        SensorType    = descriptor.SensorType,
+                        Register      = descriptor.Number,
+                        RawValue      = raw,
+                        Value         = valid ? value : (double?)null,
+                        Unit          = descriptor.Unit,
                     });
                 }
 

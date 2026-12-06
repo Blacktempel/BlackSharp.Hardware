@@ -3,7 +3,6 @@
 using BlackSharp.Core.Converters;
 using BlackSharp.Hardware.Abstractions.Units;
 using BlackSharp.Hardware.EmbeddedController.Models;
-using BlackSharp.Hardware.Localization;
 using BlackSharp.Hardware.SuperIO.Models;
 using System.Text;
 
@@ -75,9 +74,7 @@ namespace BlackSharp.Hardware.EmbeddedController.Reader
                 RecordID       = (ushort)(record[0] | (record[1] << 8)),
                 Lun            = (byte)(record[6] & 3),
                 Number         = record[7],
-                Name           = string.IsNullOrWhiteSpace(name)
-                    ? SensorNameTranslation.GetText(SensorNameKey.SensorNumber, record[7])
-                    : name,
+                Name           = name,
                 SensorType     = sensorType,
                 Unit           = unit,
                 BaseUnit       = (record[20] & 1) != 0 ? (byte)0 : record[21],

@@ -128,7 +128,7 @@ namespace BlackSharp.Hardware.EmbeddedController.Provider
                     descriptors.Add(new AcpiEcDescriptor(
                         fan ? MainboardSensorType.Fan : MainboardSensorType.Temperature,
                         $"{SensorIDPrefix}.{(fan ? "FAN" : "TEMP")}{slot + 1}",
-                        s_hpZ440SensorNames[slot].Text,
+                        s_hpZ440SensorNames[slot],
                         table[offset + 3],
                         table[offset + 2],
                         fan ? AcpiEcDecodeMode.HpZ440Fan : AcpiEcDecodeMode.HpZ440Temperature,

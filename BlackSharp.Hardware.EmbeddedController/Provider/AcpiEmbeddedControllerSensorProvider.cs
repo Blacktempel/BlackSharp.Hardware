@@ -1813,21 +1813,24 @@ namespace BlackSharp.Hardware.EmbeddedController.Provider
 
                 var reading = new MainboardSensorReading
                 {
-                    ChipIndex   = chip.Index,
-                    Vendor      = chip.Identity.Vendor,
-                    Chip        = chip.Identity.Chip,
-                    VendorName  = chip.Identity.VendorName,
-                    ChipName    = chip.Identity.ChipName,
-                    ProfileName = profile.Name,
-                    BoardVendor = mainboard.Manufacturer,
-                    BoardName   = mainboard.ProductName,
-                    SensorType  = descriptor.SensorType,
-                    SensorID    = descriptor.SensorID,
-                    Name        = ResolveDescriptorName(access, options, mainboard, chip, descriptor),
-                    Register    = descriptor.EncodedRegister,
-                    RawValue    = raw,
-                    Value       = value,
-                    Unit        = descriptor.Unit,
+                    ChipIndex     = chip.Index,
+                    Vendor        = chip.Identity.Vendor,
+                    Chip          = chip.Identity.Chip,
+                    VendorName    = chip.Identity.VendorName,
+                    ChipName      = chip.Identity.ChipName,
+                    ProfileName   = profile.Name,
+                    BoardVendor   = mainboard.Manufacturer,
+                    BoardName     = mainboard.ProductName,
+                    SensorType    = descriptor.SensorType,
+                    SensorID      = descriptor.SensorID,
+                    LocalizedName = ResolveDescriptorName(access, options, mainboard, chip, descriptor),
+                    Register      = descriptor.EncodedRegister,
+                    RawValue      = raw,
+                    Value         = value,
+                    Unit          = descriptor.Unit,
+                    UnitKey       = descriptor.DecodeMode == AcpiEcDecodeMode.IntelCs1Gir1WaterLeakStatus
+                        ? HardwareTextKey.BooleanUnit
+                        : (HardwareTextKey?)null,
                 };
 
                 readings.Add(reading);
@@ -1854,7 +1857,7 @@ namespace BlackSharp.Hardware.EmbeddedController.Provider
         /// <param name="chip">The detected hardware chip model.</param>
         /// <param name="descriptor">The descriptor used by the operation.</param>
         /// <returns>The resolved descriptor name value.</returns>
-        private string ResolveDescriptorName(
+        private LocalizedSensorName ResolveDescriptorName(
             IMainboardChipAccess access,
             EmbeddedControllerReaderOptions options,
             MainboardIdentity mainboard,
@@ -1914,7 +1917,7 @@ namespace BlackSharp.Hardware.EmbeddedController.Provider
         /// <param name="temperatureType">The temperature type used by the operation.</param>
         /// <param name="index">The zero-based index of the target entry.</param>
         /// <returns>The requested SMI temperature name.</returns>
-        private static string GetSmiTemperatureName(byte temperatureType, byte index)
+        private static LocalizedSensorName GetSmiTemperatureName(byte temperatureType, byte index)
         {
             // These numeric types are firmware protocol values rather than indices into the descriptor list.
             switch (temperatureType)
@@ -1926,25 +1929,25 @@ namespace BlackSharp.Hardware.EmbeddedController.Provider
                 case 2:
                     return "SODIMM";
                 case 3:
-                    return SensorNameTranslation.GetText(SensorNameKey.Other);
+                    return SensorNameKey.Other;
                 case 4:
-                    return SensorNameTranslation.GetText(SensorNameKey.Ambient);
+                    return SensorNameKey.Ambient;
                 case 5:
                     return "HDD";
                 case 6:
-                    return SensorNameTranslation.GetText(SensorNameKey.CpuInternal);
+                    return SensorNameKey.CpuInternal;
                 case 7:
                     return "SODIMM2";
                 case 8:
-                    return SensorNameTranslation.GetText(SensorNameKey.Chipset);
+                    return SensorNameKey.Chipset;
                 case 9:
-                    return SensorNameTranslation.GetText(SensorNameKey.Charger);
+                    return SensorNameKey.Charger;
                 case 10:
-                    return SensorNameTranslation.GetText(SensorNameKey.Backlight);
+                    return SensorNameKey.Backlight;
                 case 11:
-                    return SensorNameTranslation.GetText(SensorNameKey.Memory);
+                    return SensorNameKey.Memory;
                 default:
-                    return SensorNameTranslation.GetText(SensorNameKey.TemperatureNumber, index);
+                    return new LocalizedSensorName(SensorNameKey.TemperatureNumber, index);
             }
         }
 
@@ -1956,12 +1959,13 @@ namespace BlackSharp.Hardware.EmbeddedController.Provider
         /// <param name="index">The zero-based index of the target entry.</param>
         /// <param name="fallbackName">The fallback name used by the operation.</param>
         /// <returns>The requested SMI fan name.</returns>
-        private static string GetSmiFanName(MainboardIdentity mainboard, byte fanType, byte index, string fallbackName)
+        private static LocalizedSensorName GetSmiFanName(MainboardIdentity mainboard, byte fanType, byte index, LocalizedSensorName fallbackName)
         {
             // SMI fan codes overlap between vendors, so platform identity and channel index refine the firmware label.
             var type = (byte)(fanType & SmiFanTypeMask);
             var isAlienwareAurora = mainboard.ProductName.ContainsAny(StringComparison.OrdinalIgnoreCase, "Alienware Aurora");
-            string name;
+
+            LocalizedSensorName name;
 
             switch (type)
             {
@@ -1971,13 +1975,11 @@ namespace BlackSharp.Hardware.EmbeddedController.Provider
                 } break;
                 case 1:
                 {
-                    name = isAlienwareAurora
-                        ? SensorNameTranslation.GetText(SensorNameKey.TopFan)
-                        : SensorNameTranslation.GetText(SensorNameKey.Motherboard);
+                    name = isAlienwareAurora ? SensorNameKey.TopFan : SensorNameKey.Motherboard;
                 } break;
                 case 2:
                 {
-                    name = isAlienwareAurora ? SensorNameTranslation.GetText(SensorNameKey.FrontFan) : "GPU";
+                    name = isAlienwareAurora ? new LocalizedSensorName(SensorNameKey.FrontFan) : "GPU";
                 } break;
                 case 3:
                 {
@@ -1985,11 +1987,11 @@ namespace BlackSharp.Hardware.EmbeddedController.Provider
                 } break;
                 case 4:
                 {
-                    name = SensorNameTranslation.GetText(SensorNameKey.Chipset);
+                    name = SensorNameKey.Chipset;
                 } break;
                 case 5:
                 {
-                    name = SensorNameTranslation.GetText(SensorNameKey.Memory);
+                    name = SensorNameKey.Memory;
                 } break;
                 case 6:
                 {
@@ -2001,18 +2003,18 @@ namespace BlackSharp.Hardware.EmbeddedController.Provider
                 } break;
                 case 15:
                 {
-                    name = SensorNameTranslation.GetText(SensorNameKey.Other);
+                    name = SensorNameKey.Other;
                 } break;
                 default:
                 {
-                    name = string.IsNullOrWhiteSpace(fallbackName)
-                        ? SensorNameTranslation.GetText(SensorNameKey.FanNumber, index)
+                    name = string.IsNullOrWhiteSpace(fallbackName?.Text)
+                        ? new LocalizedSensorName(SensorNameKey.FanNumber, index)
                         : fallbackName;
                 } break;
             }
 
             return (fanType & SmiFanDockingFlag) != 0
-                 ? SensorNameTranslation.GetText(SensorNameKey.DockingFormat, name)
+                 ? new LocalizedSensorName(SensorNameKey.DockingFormat, name)
                  : name;
         }
 
@@ -2075,25 +2077,25 @@ namespace BlackSharp.Hardware.EmbeddedController.Provider
         /// </summary>
         /// <param name="fanType">The fan type used by the operation.</param>
         /// <returns>The fan name.</returns>
-        private static string GetIntelNucDynamicFanName(byte fanType)
+        private static LocalizedSensorName GetIntelNucDynamicFanName(byte fanType)
         {
             // Map the firmware channel type to its sensor name.
             switch (fanType)
             {
                 case 1:
-                    return SensorNameTranslation.GetText(SensorNameKey.CpuFan);
+                    return SensorNameKey.CpuFan;
                 case 2:
-                    return SensorNameTranslation.GetText(SensorNameKey.DiscreteGpuFan);
+                    return SensorNameKey.DiscreteGpuFan;
                 case 3:
-                    return SensorNameTranslation.GetText(SensorNameKey.SystemFanNumber, 1);
+                    return new LocalizedSensorName(SensorNameKey.SystemFanNumber, 1);
                 case 4:
-                    return SensorNameTranslation.GetText(SensorNameKey.SystemFanNumber, 2);
+                    return new LocalizedSensorName(SensorNameKey.SystemFanNumber, 2);
                 case 5:
-                    return SensorNameTranslation.GetText(SensorNameKey.LiquidCoolerPump);
+                    return SensorNameKey.LiquidCoolerPump;
                 case 6:
-                    return SensorNameTranslation.GetText(SensorNameKey.ThermalSolutionFan);
+                    return SensorNameKey.ThermalSolutionFan;
                 case 7:
-                    return SensorNameTranslation.GetText(SensorNameKey.CpuFanNumber, 2);
+                    return new LocalizedSensorName(SensorNameKey.CpuFanNumber, 2);
                 default:
                     return FormatUnknownType(fanType);
             }
@@ -2105,7 +2107,7 @@ namespace BlackSharp.Hardware.EmbeddedController.Provider
         /// <param name="decodeMode">The decode mode used by the operation.</param>
         /// <param name="temperatureType">The temperature type used by the operation.</param>
         /// <returns>The temperature name.</returns>
-        private static string GetIntelNucDynamicTemperatureName(AcpiEcDecodeMode decodeMode, byte temperatureType)
+        private static LocalizedSensorName GetIntelNucDynamicTemperatureName(AcpiEcDecodeMode decodeMode, byte temperatureType)
         {
             // Select the label for the channel type and controller variant.
             if (decodeMode == AcpiEcDecodeMode.IntelNucDynamicTemperature)
@@ -2114,31 +2116,31 @@ namespace BlackSharp.Hardware.EmbeddedController.Provider
                 {
                     case 1:
 
-                        return SensorNameTranslation.GetText(SensorNameKey.InternalAmbient);
+                        return SensorNameKey.InternalAmbient;
                     case 2:
 
-                        return SensorNameTranslation.GetText(SensorNameKey.CpuVrm);
+                        return SensorNameKey.CpuVrm;
                     case 3:
 
-                        return SensorNameTranslation.GetText(SensorNameKey.DiscreteGpuVrm);
+                        return SensorNameKey.DiscreteGpuVrm;
                     case 4:
 
-                        return SensorNameTranslation.GetText(SensorNameKey.MotherboardAmbientM2);
+                        return SensorNameKey.MotherboardAmbientM2;
                     case 5:
 
-                        return SensorNameTranslation.GetText(SensorNameKey.MotherboardAmbientM2SlotFormat, 3);
+                        return new LocalizedSensorName(SensorNameKey.MotherboardAmbientM2SlotFormat, 3);
                     case 6:
 
-                        return SensorNameTranslation.GetText(SensorNameKey.MotherboardAmbientMemory);
+                        return SensorNameKey.MotherboardAmbientMemory;
                     case 8:
 
-                        return SensorNameTranslation.GetText(SensorNameKey.MotherboardAmbientFanAirVent);
+                        return SensorNameKey.MotherboardAmbientFanAirVent;
                     case 9:
 
-                        return SensorNameTranslation.GetText(SensorNameKey.BaseboardAmbient);
+                        return SensorNameKey.BaseboardAmbient;
                     case 10:
 
-                        return SensorNameTranslation.GetText(SensorNameKey.Motherboard);
+                        return SensorNameKey.Motherboard;
                     default:
 
                         return FormatUnknownType(temperatureType);
@@ -2148,23 +2150,23 @@ namespace BlackSharp.Hardware.EmbeddedController.Provider
             switch (temperatureType)
             {
                 case 1:
-                    return SensorNameTranslation.GetText(SensorNameKey.InternalAmbient);
+                    return SensorNameKey.InternalAmbient;
                 case 2:
-                    return SensorNameTranslation.GetText(SensorNameKey.CpuVrm);
+                    return SensorNameKey.CpuVrm;
                 case 3:
-                    return SensorNameTranslation.GetText(SensorNameKey.DiscreteGpuVrm);
+                    return SensorNameKey.DiscreteGpuVrm;
                 case 4:
-                    return SensorNameTranslation.GetText(SensorNameKey.MotherboardAmbientM2SlotFormat, 1);
+                    return new LocalizedSensorName(SensorNameKey.MotherboardAmbientM2SlotFormat, 1);
                 case 6:
-                    return SensorNameTranslation.GetText(SensorNameKey.MotherboardAmbientMemory);
+                    return SensorNameKey.MotherboardAmbientMemory;
                 case 8:
-                    return SensorNameTranslation.GetText(SensorNameKey.MotherboardAmbientFanAirVent);
+                    return SensorNameKey.MotherboardAmbientFanAirVent;
                 case 9:
-                    return SensorNameTranslation.GetText(SensorNameKey.MotherboardAmbientM2SlotFormat, 2);
+                    return new LocalizedSensorName(SensorNameKey.MotherboardAmbientM2SlotFormat, 2);
                 case 0x10:
-                    return SensorNameTranslation.GetText(SensorNameKey.MotherboardAmbientM2SlotFormat, 3);
+                    return new LocalizedSensorName(SensorNameKey.MotherboardAmbientM2SlotFormat, 3);
                 case 0x11:
-                    return SensorNameTranslation.GetText(SensorNameKey.MotherboardAmbientM2SlotFormat, 4);
+                    return new LocalizedSensorName(SensorNameKey.MotherboardAmbientM2SlotFormat, 4);
                 default:
                     return FormatUnknownType(temperatureType);
             }
@@ -2175,39 +2177,39 @@ namespace BlackSharp.Hardware.EmbeddedController.Provider
         /// </summary>
         /// <param name="voltageType">The voltage type used by the operation.</param>
         /// <returns>The voltage name.</returns>
-        private static string GetIntelNucDynamicVoltageName(byte voltageType)
+        private static LocalizedSensorName GetIntelNucDynamicVoltageName(byte voltageType)
         {
             // The voltage type map is defined by the firmware and is intentionally sparse.
             switch (voltageType)
             {
                 case 1:
-                    return SensorNameTranslation.GetText(SensorNameKey.CpuVccin);
+                    return SensorNameKey.CpuVccin;
                 case 2:
-                    return SensorNameTranslation.GetText(SensorNameKey.CpuIo);
+                    return SensorNameKey.CpuIo;
                 case 3:
-                    return SensorNameTranslation.GetText(SensorNameKey.PositiveVoltage3Point3Standby);
+                    return SensorNameKey.PositiveVoltage3Point3Standby;
                 case 4:
-                    return SensorNameTranslation.GetText(SensorNameKey.PositiveVoltage3Point3);
+                    return SensorNameKey.PositiveVoltage3Point3;
                 case 5:
-                    return SensorNameTranslation.GetText(SensorNameKey.PositiveVoltage5Standby);
+                    return SensorNameKey.PositiveVoltage5Standby;
                 case 6:
-                    return SensorNameTranslation.GetText(SensorNameKey.PositiveVoltage5);
+                    return SensorNameKey.PositiveVoltage5;
                 case 7:
-                    return SensorNameTranslation.GetText(SensorNameKey.Dimm);
+                    return SensorNameKey.Dimm;
                 case 0x0A:
-                    return SensorNameTranslation.GetText(SensorNameKey.DirectCurrentInput);
+                    return SensorNameKey.DirectCurrentInput;
                 case 0x0B:
-                    return SensorNameTranslation.GetText(SensorNameKey.CpuCoreVoltage);
+                    return SensorNameKey.CpuCoreVoltage;
                 case 0x0C:
-                    return SensorNameTranslation.GetText(SensorNameKey.IntegratedGpu);
+                    return SensorNameKey.IntegratedGpu;
                 case 0x0D:
-                    return SensorNameTranslation.GetText(SensorNameKey.GpuCore);
+                    return SensorNameKey.GpuCore;
                 case 0x0E:
-                    return SensorNameTranslation.GetText(SensorNameKey.GpuSystemAgent);
+                    return SensorNameKey.GpuSystemAgent;
                 case 0x0F:
-                    return SensorNameTranslation.GetText(SensorNameKey.GpuSystemAgentController);
+                    return SensorNameKey.GpuSystemAgentController;
                 case 0x10:
-                    return SensorNameTranslation.GetText(SensorNameKey.GpuMemory);
+                    return SensorNameKey.GpuMemory;
                 default:
                     return FormatUnknownType(voltageType);
             }
@@ -2218,9 +2220,9 @@ namespace BlackSharp.Hardware.EmbeddedController.Provider
         /// </summary>
         /// <param name="type">The type used by the operation.</param>
         /// <returns>The formatted unknown type text.</returns>
-        private static string FormatUnknownType(byte type)
+        private static LocalizedSensorName FormatUnknownType(byte type)
         {
-            return HardwareTextTranslation.GetText(HardwareTextKey.Unknown) + $" ({type:x})";
+            return new LocalizedSensorName(SensorNameKey.UnknownTypeFormat, type);
         }
 
         /// <summary>
@@ -5978,13 +5980,13 @@ namespace BlackSharp.Hardware.EmbeddedController.Provider
             return new AcpiEcDescriptor(
                 MainboardSensorType.Other,
                 $"{SensorIDPrefix}.OTHER1",
-                SensorNameTranslation.GetText(SensorNameKey.WaterLeak),
+                SensorNameKey.WaterLeak,
                 (ushort)(IntelCs1Gir1WaterLeakRegisterOffset & 0xFFFF),
                 0,
                 AcpiEcDecodeMode.IntelCs1Gir1WaterLeakStatus,
                 byte.MaxValue,
                 1,
-                HardwareTextTranslation.GetText(HardwareTextKey.BooleanUnit),
+                HardwareUnits.None,
                 0,
                 0,
                 invalidRawValue: null,
@@ -6973,7 +6975,7 @@ namespace BlackSharp.Hardware.EmbeddedController.Provider
             public AcpiEcDescriptor(
                 MainboardSensorType sensorType,
                 string sensorID,
-                string name,
+                LocalizedSensorName name,
                 ushort register,
                 byte index,
                 AcpiEcDecodeMode decodeMode,
@@ -7027,9 +7029,9 @@ namespace BlackSharp.Hardware.EmbeddedController.Provider
             public string SensorID { get; }
 
             /// <summary>
-            /// Gets the name.
+            /// Gets the name reference for the sensor channel.
             /// </summary>
-            public string Name { get; }
+            public LocalizedSensorName Name { get; }
 
             /// <summary>
             /// Gets the register.

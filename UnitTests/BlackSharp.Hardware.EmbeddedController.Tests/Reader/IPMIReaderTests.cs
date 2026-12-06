@@ -5,7 +5,9 @@ using BlackSharp.Hardware.Abstractions.Models;
 using BlackSharp.Hardware.Abstractions.Units;
 using BlackSharp.Hardware.EmbeddedController.Provider;
 using BlackSharp.Hardware.EmbeddedController.Reader;
+using BlackSharp.Hardware.Localization;
 using BlackSharp.Hardware.SuperIO.Identity;
+using System.Globalization;
 
 namespace BlackSharp.Hardware.EmbeddedController.Tests.Reader
 {
@@ -336,6 +338,51 @@ namespace BlackSharp.Hardware.EmbeddedController.Tests.Reader
                 Assert.AreSame(sensors[sensor.ID], sensor);
 
                 Assert.AreEqual(sensor.Unit == HardwareUnits.Celsius ? 50d : 5000d, sensor.Value);
+            }
+        }
+
+        /// <summary>
+        /// Verifies that the BMC firmware label follows the active culture.
+        /// </summary>
+        [TestMethod]
+        [DoNotParallelize]
+        public void ExistingIPMISensorAndInformationFollowTheHardwareCulture()
+        {
+            // Arrange
+            var transport       = new IPMITestTransport();
+            var previousCulture = HardwareLocalization.Culture;
+
+            transport.Records.Clear();
+            transport.Records.Add(IPMITestTransport.CreateRecord(1, 3, name: string.Empty));
+
+            try
+            {
+                HardwareLocalization.Culture = CultureInfo.GetCultureInfo("en-US");
+
+                var provider = new IPMIHardwareProvider(transport, new IPMIHardwareProviderOptions(), MainboardIdentity.Empty);
+                var hardware = provider.DiscoverHardware().Single();
+                var sensor   = hardware.Sensors.Single();
+                var firmware = hardware.Information[0];
+                var name     = sensor.Name;
+
+                // Act
+                HardwareLocalization.Culture = CultureInfo.GetCultureInfo("de-DE");
+
+                // Assert
+                Assert.AreEqual("Sensor 3", name);
+                Assert.AreEqual("Sensor 3", sensor.Name);
+
+                Assert.AreSame(sensor, hardware.Sensors.Single());
+
+                Assert.AreEqual(42d, sensor.Value);
+                Assert.AreEqual("Firmware Version", firmware.Name);
+                Assert.AreEqual("Firmwareversion", hardware.Information[0].Name);
+                Assert.AreEqual(firmware.ID, hardware.Information[0].ID);
+                Assert.AreEqual(firmware.Value, hardware.Information[0].Value);
+            }
+            finally
+            {
+                HardwareLocalization.Culture = previousCulture;
             }
         }
 

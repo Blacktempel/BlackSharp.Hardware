@@ -145,13 +145,13 @@ namespace BlackSharp.Hardware.EmbeddedController.Provider
         {
             var reading = fanReading.Clone();
 
-            reading.SensorType = type;
-            reading.SensorID   = fanReading.SensorID + idSuffix;
-            reading.Name       = SensorNameTranslation.GetText(nameKey, fanReading.Name);
-            reading.Register   = command;
-            reading.RawValue   = value;
-            reading.Value      = value;
-            reading.Unit       = unit;
+            reading.SensorType    = type;
+            reading.SensorID      = fanReading.SensorID + idSuffix;
+            reading.LocalizedName = new LocalizedSensorName(nameKey, fanReading.LocalizedName);
+            reading.Register      = command;
+            reading.RawValue      = value;
+            reading.Value         = value;
+            reading.Unit          = unit;
 
             return reading;
         }
