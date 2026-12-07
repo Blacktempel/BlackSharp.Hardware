@@ -248,26 +248,24 @@ namespace BlackSharp.Hardware.Storage.Tests.Core
             };
             var platform = new StorageTestPlatform { Disks = new List<StorageDevice> { disk }, IoControl = io };
 
-            using var refreshed = new ManualResetEventSlim();
-            using var storage   = new StorageRuntime(platform)
+            var refreshed = new TaskCompletionSource<StorageDevicesChangedEventArgs>(TaskCreationOptions.RunContinuationsAsynchronously);
+
+            using var storage = new StorageRuntime(platform)
             {
                 ExcludeUsbDevices        = true,
                 PartitionRefreshInterval = TimeSpan.FromMilliseconds(25)
             };
-            StorageDevicesChangedEventArgs update = null;
-
             // Act
-            storage.DevicesChanged += (_, args) =>
-            {
-                Interlocked.CompareExchange(ref update, args, null);
-                refreshed.Set();
-            };
+            storage.DevicesChanged += (_, args) => refreshed.TrySetResult(args);
 
-            var notified = refreshed.Wait(TimeSpan.FromSeconds(10));
+            var notified = refreshed.Task.Wait(TimeSpan.FromSeconds(10));
             var current  = storage.CurrentDisks;
 
             // Assert
             Assert.IsTrue(notified, "The scheduled partition refresh did not publish its synthetic layout change.");
+
+            var update = refreshed.Task.Result;
+
             Assert.IsEmpty(update.Added);
             Assert.IsEmpty(update.Removed);
             Assert.AreEqual(disk.DeviceInstanceID, update.Updated.Single().DeviceInstanceID);

@@ -840,13 +840,16 @@ namespace BlackSharp.Hardware.PSU.Tests.Devices
             Assert.IsTrue(device.IsOpen);
             Assert.IsTrue(device.Flush(100));
 
-            var buffer = new byte[4];
+            var buffer        = new byte[4];
+            var bulkTransfers = api.BulkTransferCallCount;
 
-            Assert.IsTrue(device.ReadAtLeast(buffer, buffer.Length, 100, out var bytesRead));
+            Assert.IsTrue(device.ReadAtLeast(buffer, buffer.Length, int.MaxValue, out var bytesRead));
             Assert.AreEqual(buffer.Length, bytesRead);
+            Assert.AreEqual(bulkTransfers + 1, api.BulkTransferCallCount);
 
             Assert.IsTrue(device.Write(new byte[] { 1, 2, 3 }, 100, out var bytesWritten));
             Assert.AreEqual(3, bytesWritten);
+            Assert.AreEqual(bulkTransfers + 2, api.BulkTransferCallCount);
         }
 
         /// <summary>
@@ -898,14 +901,20 @@ namespace BlackSharp.Hardware.PSU.Tests.Devices
 
             Assert.IsNotNull(device);
 
+            var bulkTransfers = bulkFailure.BulkTransferCallCount;
+
             bulkFailure.TransferBulkResult = -1;
 
-            Assert.IsFalse(device.ReadAtLeast(new byte[2], 2, 10, out _));
+            Assert.IsFalse(device.ReadAtLeast(new byte[2], 2, int.MaxValue, out _));
+            Assert.AreEqual(bulkTransfers + 1, bulkFailure.BulkTransferCallCount);
 
             bulkFailure.TransferBulkResult = -7;
 
-            Assert.IsFalse(device.ReadAtLeast(new byte[2], 2, 10, out _));
+            Assert.IsFalse(device.ReadAtLeast(new byte[2], 2, int.MaxValue, out _));
+            Assert.AreEqual(bulkTransfers + 2, bulkFailure.BulkTransferCallCount);
+
             Assert.IsFalse(device.Write(new byte[2], 10, out _));
+            Assert.AreEqual(bulkTransfers + 3, bulkFailure.BulkTransferCallCount);
         }
 
         /// <summary>

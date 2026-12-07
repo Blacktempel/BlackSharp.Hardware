@@ -148,8 +148,6 @@ namespace BlackSharp.Hardware.Storage.Core.Windows
         /// <param name="exception">The exception that describes the reported failure.</param>
         public void Complete(SafeFileHandle result, Exception exception)
         {
-            bool shouldDispose = false;
-
             lock (_syncRoot)
             {
                 // A late worker result belongs to a timed-out request and must never escape to the caller.
@@ -164,24 +162,17 @@ namespace BlackSharp.Hardware.Storage.Core.Windows
                 Exception       = exception;
                 _completedState = true;
 
-                // Dispose the wait handle outside the lock when disposal won the completion race.
-                if (_disposed)
-                {
-                    shouldDispose = true;
-                }
-                else
+                // Signal completion only while the caller owns the wait handle.
+                if (!_disposed)
                 {
                     _completed.Set();
                 }
             }
-
-            if (shouldDispose)
-            {
-                _completed.Dispose();
-            }
         }
 
-        /// <inheritdoc/>
+        /// <summary>
+        /// Closes the request's completion signal.
+        /// </summary>
         public void Dispose()
         {
             lock (_syncRoot)
@@ -192,11 +183,7 @@ namespace BlackSharp.Hardware.Storage.Core.Windows
                 }
 
                 _disposed = true;
-
-                if (_completedState)
-                {
-                    _completed.Dispose();
-                }
+                _completed.Dispose();
             }
         }
 

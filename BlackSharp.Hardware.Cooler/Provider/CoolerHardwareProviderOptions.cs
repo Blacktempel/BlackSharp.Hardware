@@ -1,5 +1,7 @@
 ﻿// SPDX-License-Identifier: MPL-2.0
 
+using BlackSharp.Hardware.Cooler.Devices;
+
 namespace BlackSharp.Hardware.Cooler.Provider
 {
     /// <summary>
@@ -76,6 +78,11 @@ namespace BlackSharp.Hardware.Cooler.Provider
         /// </summary>
         public string LogFilePath { get; set; }
 
+        /// <summary>
+        /// Gets or sets an alternate source of HID report connections.
+        /// </summary>
+        internal ICoolerHIDConnectionFactory HIDConnectionFactory { get; set; }
+
         #endregion
 
         #region Public
@@ -101,6 +108,7 @@ namespace BlackSharp.Hardware.Cooler.Provider
                 EnableFanControlWrites          = EnableFanControlWrites,
                 IOTimeoutMilliseconds           = IOTimeoutMilliseconds,
                 LogFilePath                     = LogFilePath,
+                HIDConnectionFactory            = HIDConnectionFactory,
             };
         }
 

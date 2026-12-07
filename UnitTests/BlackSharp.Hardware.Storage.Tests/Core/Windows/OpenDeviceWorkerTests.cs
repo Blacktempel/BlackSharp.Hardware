@@ -57,6 +57,40 @@ namespace BlackSharp.Hardware.Storage.Tests.Core.Windows
 
             request.Dispose();
             request.Dispose();
+
+            Assert.ThrowsExactly<ObjectDisposedException>(() => request.Wait(0));
+        }
+
+        /// <summary>
+        /// Verifies that disposing a timed-out request closes its completion signal.
+        /// </summary>
+        [TestMethod]
+        public void DisposingTimedOutRequestClosesSignalBeforeLateCompletion()
+        {
+            // Arrange
+            if (!OS.IsWindows())
+            {
+                return;
+            }
+
+            using var request    = new OpenDeviceRequest("fixture-device", DesiredAccess.None, FileShareMode.None, default, FileFlagsAndAttributes.None);
+            using var lateResult = new SafeFileHandle(new IntPtr(1), false);
+
+            Assert.IsTrue(request.MarkTimedOut());
+
+            // Act
+            request.Dispose();
+
+            // Assert
+            Assert.ThrowsExactly<ObjectDisposedException>(() => request.Wait(0));
+
+            // Act
+            request.Complete(lateResult, new InvalidOperationException("late"));
+
+            // Assert
+            Assert.IsTrue(lateResult.IsClosed);
+            Assert.IsNull(request.Result);
+            Assert.IsNull(request.Exception);
         }
 
         /// <summary>
@@ -65,21 +99,22 @@ namespace BlackSharp.Hardware.Storage.Tests.Core.Windows
         [TestMethod]
         public void TimedOutRequestDisposesLateResultAndNeverSignals()
         {
-            // Act
+            // Arrange
             if (!OS.IsWindows())
             {
                 return;
             }
 
-            var request    = new OpenDeviceRequest("timeout", DesiredAccess.None, FileShareMode.None, default, FileFlagsAndAttributes.None);
-            var lateResult = new SafeFileHandle(new IntPtr(1), false);
+            using var request    = new OpenDeviceRequest("timeout", DesiredAccess.None, FileShareMode.None, default, FileFlagsAndAttributes.None);
+            using var lateResult = new SafeFileHandle(new IntPtr(1), false);
 
-            // Assert
             Assert.IsTrue(request.MarkTimedOut());
             Assert.IsTrue(request.MarkTimedOut());
 
+            // Act
             request.Complete(lateResult, new InvalidOperationException("late"));
 
+            // Assert
             Assert.IsTrue(lateResult.IsClosed);
 
             Assert.IsFalse(request.Wait(0));
@@ -88,6 +123,8 @@ namespace BlackSharp.Hardware.Storage.Tests.Core.Windows
             Assert.IsNull(request.Exception);
 
             request.Dispose();
+
+            Assert.ThrowsExactly<ObjectDisposedException>(() => request.Wait(0));
         }
 
         /// <summary>
@@ -110,6 +147,8 @@ namespace BlackSharp.Hardware.Storage.Tests.Core.Windows
 
             request.Dispose();
 
+            Assert.ThrowsExactly<ObjectDisposedException>(() => request.Wait(0));
+
             // Act
             request.Complete(result, failure);
 
@@ -121,46 +160,81 @@ namespace BlackSharp.Hardware.Storage.Tests.Core.Windows
         }
 
         /// <summary>
-        /// Verifies that worker processes one request and stops after being abandoned.
+        /// Verifies that an enqueued open publishes the synthetic result and the worker terminates when abandoned.
         /// </summary>
         [TestMethod]
         public void WorkerProcessesOneRequestAndStopsAfterBeingAbandoned()
         {
-            // Act
+            // Arrange
             if (!OS.IsWindows())
             {
                 return;
             }
 
-            var worker = new OpenDeviceWorker(17);
+            using var handle = new SafeFileHandle(new IntPtr(1), false);
+
+            var io = new StorageProbeTestIoControl
+            {
+                OpenDeviceHandler = _ => handle,
+            };
+
+            var worker = new OpenDeviceWorker(17, io);
 
             using var request = new OpenDeviceRequest(
-                @"\\.\BlackSharpMissingCoverageDevice",
+                "fixture-device",
                 DesiredAccess.None,
                 FileShareMode.ReadWrite,
                 FileCreationDisposition.OpenExisting,
                 FileFlagsAndAttributes.None);
 
-            using var rejected = new OpenDeviceRequest("rejected", DesiredAccess.None, FileShareMode.None, default, FileFlagsAndAttributes.None);
+            // Act and assert
+            try
+            {
+                Assert.AreEqual(17, worker.ID);
+                Assert.IsTrue(worker.CanAcceptWork);
+                Assert.IsTrue(worker.TryEnqueue(request));
+                Assert.IsTrue(request.Wait(10_000));
 
-            // Assert
-            Assert.AreEqual(17, worker.ID);
+                Assert.AreEqual(1, io.OpenDeviceCallCount);
+                Assert.IsNull(request.Exception);
+                Assert.AreSame(handle, request.Result);
+            }
+            finally
+            {
+                worker.MarkAbandoned();
+                Assert.IsTrue(worker.WaitForExit(10_000), "The abandoned worker did not terminate.");
+            }
+        }
 
-            Assert.IsTrue(worker.CanAcceptWork);
-            Assert.IsTrue(worker.TryEnqueue(request));
+        /// <summary>
+        /// Verifies that abandonment wakes an idle worker and permanently rejects new requests.
+        /// </summary>
+        [TestMethod]
+        public void AbandoningIdleWorkerStopsItAndRejectsNewRequests()
+        {
+            // Arrange
+            if (!OS.IsWindows())
+            {
+                return;
+            }
 
+            var io     = new StorageProbeTestIoControl { OpenDeviceSucceeds = false };
+            var worker = new OpenDeviceWorker(18, io);
+
+            using var request = new OpenDeviceRequest("fixture-device", DesiredAccess.None, FileShareMode.None, default, FileFlagsAndAttributes.None);
+
+            // Act
+            worker.MarkAbandoned();
+            var exited = worker.WaitForExit(10_000);
             worker.MarkAbandoned();
 
+            // Assert
+            Assert.IsTrue(exited, "The idle worker did not wake up and terminate.");
             Assert.IsFalse(worker.CanAcceptWork);
-            Assert.IsFalse(worker.TryEnqueue(rejected));
+            Assert.IsFalse(worker.TryEnqueue(request));
+            Assert.IsFalse(request.Wait(0));
 
-            Assert.IsTrue(request.Wait(5000));
-
-            Assert.IsNull(request.Exception);
-
-            Assert.IsNotNull(request.Result);
-
-            Assert.IsTrue(request.Result.IsInvalid);
+            Assert.AreEqual(0, io.OpenDeviceCallCount);
         }
 
         #endregion

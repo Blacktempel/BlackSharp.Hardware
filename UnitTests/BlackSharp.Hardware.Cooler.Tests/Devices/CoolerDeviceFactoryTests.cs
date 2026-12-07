@@ -137,10 +137,10 @@ namespace BlackSharp.Hardware.Cooler.Tests.Devices
         }
 
         /// <summary>
-        /// Verifies every distinct HID protocol implementation through its public initialization and refresh boundary.
+        /// Checks hardware projection for representative HID coolers and platform routing for Asetek.
         /// </summary>
         [TestMethod]
-        public void RepresentativeHIDDevicesExerciseEveryProtocolImplementation()
+        public void RepresentativeCoolersProjectHardwareAndRefreshArctic()
         {
             // Arrange
             var identities = new HidIdentity[]
@@ -167,103 +167,106 @@ namespace BlackSharp.Hardware.Cooler.Tests.Devices
                 new HidIdentity(0x0DB0, 0x6A04),
             };
 
-            var options = new CoolerHardwareProviderOptions
+            var connections = new BufferedCoolerHIDConnectionFactory();
+
+            var options     = new CoolerHardwareProviderOptions
             {
                 EnableFanControlWrites = true,
-                IOTimeoutMilliseconds  = 10,
+                HIDConnectionFactory   = connections,
             };
 
-            var path = Path.GetTempFileName();
-
             // Act and assert
-            try
+            // Project each representative HID cooler and refresh fixtures whose initialization succeeds.
+            foreach (var identity in identities)
             {
-                // Exercise each cooler through the HID factory and refresh the devices it opens.
-                foreach (var identity in identities)
-                {
-                    File.WriteAllBytes(path, CreateProtocolPayload(identity.VendorID, identity.ProductID));
+                connections.Payload = CreateProtocolPayload(identity.VendorID, identity.ProductID);
 
-                    using var device = CoolerDeviceFactory.Create(
-                        HIDDeviceTestFactory.Create(path, identity.VendorID, identity.ProductID),
-                        options);
-
-                    if (!PlatformOperatingSystem.IsWindows()
-                     && AsetekHydroDevice.IsSupported(identity.VendorID, identity.ProductID))
-                    {
-                        Assert.IsNull(device, "Asetek coolers are discovered over USB on Linux.");
-
-                        continue;
-                    }
-
-                    Assert.IsNotNull(device, $"VID {identity.VendorID:X4}, PID {identity.ProductID:X4}");
-
-                    var initialized = device.Initialize();
-
-                    if (initialized)
-                    {
-                        File.WriteAllBytes(path, CreateProtocolPayload(identity.VendorID, identity.ProductID, true));
-                        device.Refresh();
-                    }
-
-                    using var hardware = new CoolerHardware(device);
-
-                    _ = hardware.ID;
-                    _ = hardware.Name;
-                    _ = hardware.Manufacturer;
-                    _ = hardware.Model;
-                    _ = hardware.SerialNumber;
-                    _ = hardware.HardwareVersion;
-                    _ = hardware.FirmwareVersion;
-                    _ = hardware.Protocol;
-                    _ = hardware.Information;
-                    _ = hardware.Sensors;
-                    _ = hardware.FanControls;
-                    _ = hardware.Controls;
-                    _ = hardware.SubHardware;
-
-                    if (initialized)
-                    {
-                        hardware.Refresh();
-                    }
-
-                    hardware.TrySetAutomaticFanControl(null);
-                    hardware.TrySetFanControlMode(null, FanControlMode.Automatic);
-                    hardware.TrySetFanControlMode(null, FanControlMode.ManualDuty);
-                    hardware.TrySetManualFanDutyPercent(null, 50);
-
-                    foreach (var control in hardware.FanControls)
-                    {
-                        hardware.TrySetAutomaticFanControl(control);
-                        hardware.TrySetFanControlMode(control, FanControlMode.Automatic);
-                        hardware.TrySetFanControlMode(control, FanControlMode.ManualDuty);
-                        hardware.TrySetManualFanDutyPercent(control, 50);
-                    }
-                }
-
-                using var serialDevice = CoolerDeviceFactory.Create(
-                    new SerialDeviceInfo
-                    {
-                        HardwareID   = "USB\\VID_0483&PID_5740",
-                        PortName     = string.Empty,
-                        FriendlyName = "EK Loop Control",
-                        Manufacturer = "EK",
-                    },
+                using var device = CoolerDeviceFactory.Create(
+                    HIDDeviceTestFactory.Create("fixture-cooler", identity.VendorID, identity.ProductID),
                     options);
 
-                Assert.IsNotNull(serialDevice);
-                serialDevice.Initialize();
-                serialDevice.Refresh();
-            }
-            finally
-            {
-                try
+                // Asetek uses a dedicated USB transport.
+                // Verify that only Windows routes its HID descriptor through this factory.
+                if (AsetekHydroDevice.IsSupported(identity.VendorID, identity.ProductID))
                 {
-                    File.Delete(path);
+                    if (PlatformOperatingSystem.IsWindows())
+                    {
+                        Assert.IsInstanceOfType<AsetekHydroDevice>(device);
+                    }
+                    else
+                    {
+                        Assert.IsNull(device);
+                    }
+
+                    continue;
                 }
-                catch (IOException)
+
+                Assert.IsNotNull(device, $"VID {identity.VendorID:X4}, PID {identity.ProductID:X4}");
+
+                var initialized = device.Initialize();
+
+                if (initialized)
                 {
+                    connections.Payload = CreateProtocolPayload(identity.VendorID, identity.ProductID, true);
+                    device.Refresh();
+                }
+
+                using var hardware = new CoolerHardware(device);
+
+                Assert.AreEqual(device.Protocol, hardware.Protocol);
+
+                _ = hardware.ID;
+                _ = hardware.Name;
+                _ = hardware.Manufacturer;
+                _ = hardware.Model;
+                _ = hardware.SerialNumber;
+                _ = hardware.HardwareVersion;
+                _ = hardware.FirmwareVersion;
+                _ = hardware.Information;
+                _ = hardware.Sensors;
+                _ = hardware.FanControls;
+                _ = hardware.Controls;
+                _ = hardware.SubHardware;
+
+                if (initialized)
+                {
+                    hardware.Refresh();
+                }
+
+                if (device.Protocol == CoolerProtocol.ArcticFanController)
+                {
+                    Assert.IsTrue(initialized);
+                    Assert.IsTrue(hardware.LastRefreshSucceeded);
+                }
+
+                hardware.TrySetAutomaticFanControl(null);
+                hardware.TrySetFanControlMode(null, FanControlMode.Automatic);
+                hardware.TrySetFanControlMode(null, FanControlMode.ManualDuty);
+                hardware.TrySetManualFanDutyPercent(null, 50);
+
+                // Exercise the control modes and manual duty on the channels exposed by initialization.
+                foreach (var control in hardware.FanControls)
+                {
+                    hardware.TrySetAutomaticFanControl(control);
+                    hardware.TrySetFanControlMode(control, FanControlMode.Automatic);
+                    hardware.TrySetFanControlMode(control, FanControlMode.ManualDuty);
+                    hardware.TrySetManualFanDutyPercent(control, 50);
                 }
             }
+
+            using var serialDevice = CoolerDeviceFactory.Create(
+                new SerialDeviceInfo
+                {
+                    HardwareID   = "USB\\VID_0483&PID_5740",
+                    PortName     = string.Empty,
+                    FriendlyName = "EK Loop Control",
+                    Manufacturer = "EK",
+                },
+                options);
+
+            Assert.IsNotNull(serialDevice);
+            serialDevice.Initialize();
+            serialDevice.Refresh();
         }
 
         /// <summary>
@@ -303,69 +306,50 @@ namespace BlackSharp.Hardware.Cooler.Tests.Devices
         public void ProviderDiscoversInjectedDevicesAndPublishesTopologyChanges()
         {
             // Arrange
-            var path = Path.GetTempFileName();
-
-            try
+            var options = new CoolerHardwareProviderOptions
             {
-                var data = new byte[2048];
-
-                data[0] = 1;
-                File.WriteAllBytes(path, data);
-
-                var options = new CoolerHardwareProviderOptions
+                HIDConnectionFactory = new BufferedCoolerHIDConnectionFactory
                 {
-                    IncludeHIDDevices     = true,
-                    IncludeSerialDevices  = true,
-                    IOTimeoutMilliseconds = 25,
-                };
+                    Payload = CreateProtocolPayload(0x3904, 0xF001),
+                },
+            };
 
-                var enumerator = new ScriptedCoolerDeviceEnumerator
-                {
-                    HIDDevices = new[]
-                    {
-                        HIDDeviceTestFactory.Create(path, 0x3904, 0xF001),
-                        HIDDeviceTestFactory.Create(path, 0xFFFF, 0xFFFF),
-                    },
-                    SerialDevices = new[]
-                    {
-                        new SerialDeviceInfo
-                        {
-                            HardwareID = "USB\\VID_0483&PID_5740",
-                            PortName   = string.Empty
-                        },
-                    },
-                };
-
-                using var provider = new CoolerHardwareProvider(options, enumerator, enumerator);
-
-                int rediscoveryCount = 0;
-
-                provider.RediscoveryRequested += (_, _) => ++rediscoveryCount;
-
-                // Act
-                var discoveredHardware = provider.DiscoverHardware();
-                provider.OnDeviceListChanged(null, EventArgs.Empty);
-                provider.Dispose();
-                provider.Dispose();
-                provider.OnDeviceListChanged(null, EventArgs.Empty);
-
-                // Assert
-                Assert.HasCount(1, discoveredHardware);
-
-                Assert.AreSame(discoveredHardware[0], provider.Hardware[0]);
-
-                Assert.AreEqual(1, rediscoveryCount);
-            }
-            finally
+            var enumerator = new ScriptedCoolerDeviceEnumerator
             {
-                try
+                HIDDevices = new[]
                 {
-                    File.Delete(path);
-                }
-                catch (IOException)
+                    HIDDeviceTestFactory.Create("fixture-arctic" , 0x3904, 0xF001),
+                    HIDDeviceTestFactory.Create("fixture-unknown", 0xFFFF, 0xFFFF),
+                },
+                SerialDevices = new[]
                 {
-                }
-            }
+                    new SerialDeviceInfo
+                    {
+                        HardwareID = "USB\\VID_0483&PID_5740",
+                        PortName   = string.Empty
+                    },
+                },
+            };
+
+            using var provider = new CoolerHardwareProvider(options, enumerator, enumerator);
+
+            int rediscoveryCount = 0;
+
+            provider.RediscoveryRequested += (_, _) => ++rediscoveryCount;
+
+            // Act
+            var discoveredHardware = provider.DiscoverHardware();
+            provider.OnDeviceListChanged(null, EventArgs.Empty);
+            provider.Dispose();
+            provider.Dispose();
+            provider.OnDeviceListChanged(null, EventArgs.Empty);
+
+            // Assert
+            Assert.HasCount(1, discoveredHardware);
+            Assert.AreSame(discoveredHardware[0], provider.Hardware[0]);
+            Assert.IsTrue(provider.Hardware[0].LastRefreshSucceeded);
+
+            Assert.AreEqual(1, rediscoveryCount);
         }
 
         /// <summary>

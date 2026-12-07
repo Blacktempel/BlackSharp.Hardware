@@ -14,6 +14,11 @@ namespace BlackSharp.Hardware.PSU.Tests.Interop
         #region Properties
 
         /// <summary>
+        /// Gets the number of bulk transfers requested by the device.
+        /// </summary>
+        internal int BulkTransferCallCount { get; private set; }
+
+        /// <summary>
         /// Gets or sets the result of claiming an interface.
         /// </summary>
         internal int ClaimInterfaceResult { get; set; }
@@ -187,10 +192,13 @@ namespace BlackSharp.Hardware.PSU.Tests.Interop
         /// <inheritdoc/>
         public int TransferBulk(IntPtr handle, byte endpoint, byte[] data, int length, out int transferred, uint timeout)
         {
+            ++BulkTransferCallCount;
+
             transferred = TransferredByteCount ?? (TransferBulkResult < 0 ? 0 : length);
 
             if (endpoint == 0x81 && TransferBulkResult >= 0)
             {
+                // Fill each byte returned by the fake input endpoint with its one-based position.
                 for (int index = 0; index < transferred; ++index)
                 {
                     data[index] = checked((byte)(index + 1));

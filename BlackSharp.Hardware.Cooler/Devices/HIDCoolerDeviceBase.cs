@@ -22,7 +22,7 @@ namespace BlackSharp.Hardware.Cooler.Devices
         /// <param name="manufacturer">The manufacturer used by the operation.</param>
         /// <param name="model">The model used by the operation.</param>
         /// <param name="protocol">The protocol used by the operation.</param>
-        /// <param name="connection">The report connection, or null to open the enumerated device.</param>
+        /// <param name="connection">The report connection. A <see langword="null"/> value uses the configured factory or the default HID connection.</param>
         protected HIDCoolerDeviceBase(
             HIDDevice device,
             CoolerHardwareProviderOptions options,
@@ -41,7 +41,7 @@ namespace BlackSharp.Hardware.Cooler.Devices
         /// <param name="options">The options that control the operation.</param>
         /// <param name="protocol">The protocol used by the operation.</param>
         /// <param name="metadata">The metadata used by the operation.</param>
-        /// <param name="connection">The report connection, or null to open the enumerated device.</param>
+        /// <param name="connection">The report connection. A <see langword="null"/> value uses the configured factory or the default HID connection.</param>
         /// <exception cref="ArgumentNullException">
         /// Thrown when <paramref name="device"/> is <see langword="null"/>.
         /// </exception>
@@ -63,7 +63,9 @@ namespace BlackSharp.Hardware.Cooler.Devices
             Options = options ?? throw new ArgumentNullException(nameof(options));
 
             IOTimeoutMilliseconds = options.IOTimeoutMilliseconds;
-            Connection            = connection ?? new HIDDeviceConnection(device, IOTimeoutMilliseconds);
+            Connection            = connection
+                                  ?? options.HIDConnectionFactory?.Create(device, IOTimeoutMilliseconds)
+                                  ?? new HIDDeviceConnection(device, IOTimeoutMilliseconds);
             InputReportLength     = Connection.InputReportLength;
             OutputReportLength    = Connection.OutputReportLength;
         }

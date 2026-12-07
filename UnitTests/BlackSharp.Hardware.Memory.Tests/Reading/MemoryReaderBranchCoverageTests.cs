@@ -185,6 +185,7 @@ namespace BlackSharp.Hardware.Memory.Tests.Reading
         /// Verifies memory hardware naming, localization refresh, sensor invalidation, and constructor guards.
         /// </summary>
         [TestMethod]
+        [DoNotParallelize]
         public void MemoryHardware_LifecycleAndLocalizedInformation_AreMaintained()
         {
             // Act and assert

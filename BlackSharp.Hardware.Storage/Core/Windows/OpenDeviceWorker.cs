@@ -15,16 +15,18 @@ namespace BlackSharp.Hardware.Storage.Core.Windows
         /// <summary>
         /// Initializes a new instance of the <see cref="OpenDeviceWorker"/> class.
         /// </summary>
-        /// <param name="id">The stable identifier associated with the target object.</param>
-        /// <exception cref="PlatformNotSupportedException">Thrown when the operation cannot be completed.</exception>
-        public OpenDeviceWorker(int id)
+        /// <param name="id">The worker identifier.</param>
+        /// <param name="ioControl">The device opener, or <see langword="null"/> to use the native Windows device opener.</param>
+        /// <exception cref="PlatformNotSupportedException">Thrown outside Windows.</exception>
+        public OpenDeviceWorker(int id, IStorageIoControl ioControl = null)
         {
             if (!OS.IsWindows())
             {
                 throw new PlatformNotSupportedException();
             }
 
-            ID = id;
+            ID         = id;
+            _ioControl = ioControl;
 
             _thread = new Thread(ProcessRequests)
             {
@@ -48,6 +50,11 @@ namespace BlackSharp.Hardware.Storage.Core.Windows
         /// Stores the request available state associated with this instance.
         /// </summary>
         private readonly AutoResetEvent _requestAvailable = new(false);
+
+        /// <summary>
+        /// Stores the optional device opener used by the worker.
+        /// </summary>
+        private readonly IStorageIoControl _ioControl;
 
         /// <summary>
         /// Stores the thread state associated with this instance.
@@ -114,14 +121,32 @@ namespace BlackSharp.Hardware.Storage.Core.Windows
         }
 
         /// <summary>
-        /// Processes mark abandoned for the open device worker component.
+        /// Marks the worker as abandoned, preventing further work from being accepted and allowing the worker to terminate.
         /// </summary>
         public void MarkAbandoned()
         {
             lock (_syncRoot)
             {
-                _abandoned = true;
+                if (!_abandoned)
+                {
+                    _abandoned = true;
+                    _requestAvailable.Set();
+                }
             }
+        }
+
+        #endregion
+
+        #region Internal
+
+        /// <summary>
+        /// Waits for the worker thread to terminate.
+        /// </summary>
+        /// <param name="timeoutMilliseconds">The wait limit in milliseconds.</param>
+        /// <returns>Whether the worker terminated within the wait limit.</returns>
+        internal bool WaitForExit(int timeoutMilliseconds)
+        {
+            return _thread.Join(timeoutMilliseconds);
         }
 
         #endregion
@@ -164,22 +189,37 @@ namespace BlackSharp.Hardware.Storage.Core.Windows
             }
             finally
             {
-                _requestAvailable.Dispose();
+                lock (_syncRoot)
+                {
+                    _abandoned = true;
+                    _requestAvailable.Dispose();
+                }
             }
         }
 
         /// <summary>
-        /// Processes process request for the open device worker component.
+        /// Opens the requested device and completes the request with its result.
         /// </summary>
-        /// <param name="request">The request used by the operation.</param>
-        private static void ProcessRequest(OpenDeviceRequest request)
+        /// <param name="request">The queued device open request.</param>
+        private void ProcessRequest(OpenDeviceRequest request)
         {
             SafeFileHandle result    = null;
             Exception      exception = null;
 
             try
             {
-                result = WindowsStorageIoControl.OpenDeviceCore(request.Path, request.DesiredAccess, request.ShareMode, request.CreationDisposition, request.FlagsAndAttributes);
+                result = _ioControl == null
+                    ? WindowsStorageIoControl.OpenDeviceCore(
+                        request.Path,
+                        request.DesiredAccess,
+                        request.ShareMode,
+                        request.CreationDisposition,
+                        request.FlagsAndAttributes)
+                    : _ioControl.OpenDevice(request.Path,
+                        request.DesiredAccess,
+                        request.ShareMode,
+                        request.CreationDisposition,
+                        request.FlagsAndAttributes);
             }
             catch (Exception ex)
             {
