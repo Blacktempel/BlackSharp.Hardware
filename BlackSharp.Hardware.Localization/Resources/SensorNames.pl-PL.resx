@@ -1422,4 +1422,7 @@
   <data name="ConnectorPinOvercurrent" xml:space="preserve">
     <value>Przetężenie na styku {1} złącza +12V-2x6 nr {0}</value>
   </data>
+  <data name="UsedSpace" xml:space="preserve">
+    <value>Zajęte miejsce</value>
+  </data>
 </root>

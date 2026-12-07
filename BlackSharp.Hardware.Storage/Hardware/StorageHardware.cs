@@ -74,6 +74,7 @@ namespace BlackSharp.Hardware.Storage.Hardware
             _temperature = CreateSensor("Temperature", SensorNameKey.Temperature    , SensorType.Temperature, HardwareUnits.Celsius);
             _health      = CreateSensor("Health"     , SensorNameKey.RemainingLife  , SensorType.Level      , HardwareUnits.Percent);
             _freeSpace   = CreateSensor("FreeSpace"  , SensorNameKey.FreeSpace      , SensorType.Capacity   , HardwareUnits.Bytes  );
+            _usedSpace   = CreateSensor("UsedSpace"  , SensorNameKey.UsedSpace      , SensorType.Load       , HardwareUnits.Percent);
             _hostReads   = CreateSensor("HostReads"  , SensorNameKey.TotalHostReads , SensorType.Data       , HardwareUnits.Bytes  );
             _hostWrites  = CreateSensor("HostWrites" , SensorNameKey.TotalHostWrites, SensorType.Data       , HardwareUnits.Bytes  );
 
@@ -82,6 +83,7 @@ namespace BlackSharp.Hardware.Storage.Hardware
                 _temperature,
                 _health,
                 _freeSpace,
+                _usedSpace,
                 _hostReads,
                 _hostWrites,
             };
@@ -163,6 +165,11 @@ namespace BlackSharp.Hardware.Storage.Hardware
         /// Stores the temperature state associated with this instance.
         /// </summary>
         private readonly StorageSensor                       _temperature;
+
+        /// <summary>
+        /// Holds the sensor for used partition capacity as a percentage.
+        /// </summary>
+        private readonly StorageSensor                       _usedSpace;
 
         /// <summary>
         /// Stores the device state associated with this instance.
@@ -511,6 +518,7 @@ namespace BlackSharp.Hardware.Storage.Hardware
             _health.Value      = _device.Health;
 
             _freeSpace.Value   = _device.TotalPartitionFreeSpaceBytes;
+            _usedSpace.Value   = _device.GetUsedSpacePercent();
             _hostReads.Value   = _device.HostReads;
             _hostWrites.Value  = _device.HostWrites;
 

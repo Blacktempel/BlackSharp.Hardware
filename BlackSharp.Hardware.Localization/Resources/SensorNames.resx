@@ -846,6 +846,9 @@
   <data name="UploadUtilization" xml:space="preserve">
     <value>Upload Utilization</value>
   </data>
+  <data name="UsedSpace" xml:space="preserve">
+    <value>Used Space</value>
+  </data>
   <data name="VideoDecodeLoad" xml:space="preserve">
     <value>Video Decode Load</value>
   </data>

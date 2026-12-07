@@ -1422,4 +1422,7 @@
   <data name="ConnectorPinOvercurrent" xml:space="preserve">
     <value>+12V-2x6 コネクター {0} のピン {1} の過電流</value>
   </data>
+  <data name="UsedSpace" xml:space="preserve">
+    <value>使用済み領域</value>
+  </data>
 </root>

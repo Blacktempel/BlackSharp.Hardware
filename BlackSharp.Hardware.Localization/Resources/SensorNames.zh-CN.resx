@@ -1422,4 +1422,7 @@
   <data name="ConnectorPinOvercurrent" xml:space="preserve">
     <value>+12V-2x6 接口 {0} 的引脚 {1} 过流</value>
   </data>
+  <data name="UsedSpace" xml:space="preserve">
+    <value>已用空间</value>
+  </data>
 </root>

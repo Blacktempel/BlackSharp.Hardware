@@ -1422,4 +1422,7 @@
   <data name="ConnectorPinOvercurrent" xml:space="preserve">
     <value>Ylivirta +12V-2x6-liittimen {0} koskettimessa {1}</value>
   </data>
+  <data name="UsedSpace" xml:space="preserve">
+    <value>Käytetty tila</value>
+  </data>
 </root>

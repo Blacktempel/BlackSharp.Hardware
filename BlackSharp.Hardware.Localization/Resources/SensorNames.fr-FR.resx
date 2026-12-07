@@ -1422,4 +1422,7 @@
   <data name="ConnectorPinOvercurrent" xml:space="preserve">
     <value>Surintensité sur la broche {1} du connecteur +12V-2x6 nº {0}</value>
   </data>
+  <data name="UsedSpace" xml:space="preserve">
+    <value>Espace utilisé</value>
+  </data>
 </root>

@@ -1422,4 +1422,7 @@
   <data name="ConnectorPinOvercurrent" xml:space="preserve">
     <value>Overstrøm på pinne {1} i +12V-2x6-kontakt {0}</value>
   </data>
+  <data name="UsedSpace" xml:space="preserve">
+    <value>Brukt plass</value>
+  </data>
 </root>

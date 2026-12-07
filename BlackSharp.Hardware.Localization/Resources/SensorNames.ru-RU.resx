@@ -1422,4 +1422,7 @@
   <data name="ConnectorPinOvercurrent" xml:space="preserve">
     <value>Сверхток на контакте {1} разъёма +12V-2x6 № {0}</value>
   </data>
+  <data name="UsedSpace" xml:space="preserve">
+    <value>Занятое пространство</value>
+  </data>
 </root>

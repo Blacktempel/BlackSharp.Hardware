@@ -206,8 +206,9 @@ namespace BlackSharp.Hardware.Storage.Partitions
                         // several extents, potentially on different disks.
                         if (extent.DiskNumber == diskNumber && extent.StartingOffset == partition.StartingOffset)
                         {
-                            partition.DriveLetter = driveLetter;
-                            partition.VolumePath  = $@"{driveLetter}:\";
+                            partition.DriveLetter            = driveLetter;
+                            partition.VolumePath             = $@"{driveLetter}:\";
+                            partition.HasSharedVolumeExtents = extents.Count > 1;
 
                             // Query free space only after the partition has a usable volume path.
                             if (volumeExtents.TryGetAvailableFreeSpace(partition.VolumePath, out var freeBytes))

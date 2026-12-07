@@ -1422,4 +1422,7 @@
   <data name="ConnectorPinOvercurrent" xml:space="preserve">
     <value>Quá dòng ở chân {1} của đầu nối +12V-2x6 số {0}</value>
   </data>
+  <data name="UsedSpace" xml:space="preserve">
+    <value>Dung lượng đã sử dụng</value>
+  </data>
 </root>

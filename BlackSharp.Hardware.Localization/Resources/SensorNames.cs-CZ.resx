@@ -1422,4 +1422,7 @@
   <data name="ConnectorPinOvercurrent" xml:space="preserve">
     <value>Nadproud na pinu {1} konektoru +12V-2x6 č. {0}</value>
   </data>
+  <data name="UsedSpace" xml:space="preserve">
+    <value>Využitý prostor</value>
+  </data>
 </root>

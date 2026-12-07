@@ -1422,4 +1422,7 @@
   <data name="ConnectorPinOvercurrent" xml:space="preserve">
     <value>Sobrecorrente no pino {1} do conector +12V-2x6 {0}</value>
   </data>
+  <data name="UsedSpace" xml:space="preserve">
+    <value>Espaço utilizado</value>
+  </data>
 </root>

@@ -1422,4 +1422,7 @@
   <data name="ConnectorPinOvercurrent" xml:space="preserve">
     <value>กระแสเกินที่ขา {1} ของขั้วต่อ +12V-2x6 {0}</value>
   </data>
+  <data name="UsedSpace" xml:space="preserve">
+    <value>พื้นที่ที่ใช้</value>
+  </data>
 </root>

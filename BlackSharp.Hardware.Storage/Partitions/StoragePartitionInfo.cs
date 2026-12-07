@@ -144,6 +144,11 @@ namespace BlackSharp.Hardware.Storage.Partitions
             }
         }
 
+        /// <summary>
+        /// Gets or sets whether the volume's free-space reading belongs to multiple disk extents.
+        /// </summary>
+        internal bool HasSharedVolumeExtents { get; set; }
+
         #endregion
 
         #region Operators

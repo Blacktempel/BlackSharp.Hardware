@@ -1422,4 +1422,7 @@
   <data name="ConnectorPinOvercurrent" xml:space="preserve">
     <value>Overstroom op pin {1} van +12V-2x6-aansluiting {0}</value>
   </data>
+  <data name="UsedSpace" xml:space="preserve">
+    <value>Gebruikte ruimte</value>
+  </data>
 </root>

@@ -1422,4 +1422,7 @@
   <data name="ConnectorPinOvercurrent" xml:space="preserve">
     <value>+12V-2x6 커넥터 {0}의 핀 {1} 과전류</value>
   </data>
+  <data name="UsedSpace" xml:space="preserve">
+    <value>사용 중인 공간</value>
+  </data>
 </root>

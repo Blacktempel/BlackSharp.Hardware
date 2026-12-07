@@ -1422,4 +1422,7 @@
   <data name="ConnectorPinOvercurrent" xml:space="preserve">
     <value>Надструм на контакті {1} роз’єму +12V-2x6 № {0}</value>
   </data>
+  <data name="UsedSpace" xml:space="preserve">
+    <value>Зайнятий простір</value>
+  </data>
 </root>

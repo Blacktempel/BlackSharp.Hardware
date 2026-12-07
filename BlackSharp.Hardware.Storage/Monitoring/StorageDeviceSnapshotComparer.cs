@@ -137,6 +137,7 @@ namespace BlackSharp.Hardware.Storage.Monitoring
                     Append(builder, partition.DriveLetter            );
                     Append(builder, partition.VolumePath             );
                     Append(builder, partition.AvailableFreeSpaceBytes);
+                    Append(builder, partition.HasSharedVolumeExtents );
                 }
             }
 

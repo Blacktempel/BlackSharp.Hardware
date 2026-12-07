@@ -2198,6 +2198,11 @@ namespace BlackSharp.Hardware.Localization
         UploadUtilization,
 
         /// <summary>
+        /// Names the percentage of storage partition capacity in use.
+        /// </summary>
+        UsedSpace,
+
+        /// <summary>
         /// Identifies the vcc sensor name key option.
         /// </summary>
         Vcc,

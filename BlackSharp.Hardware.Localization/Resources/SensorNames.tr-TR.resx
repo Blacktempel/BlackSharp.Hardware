@@ -1422,4 +1422,7 @@
   <data name="ConnectorPinOvercurrent" xml:space="preserve">
     <value>+12V-2x6 bağlayıcı {0}, pin {1} aşırı akımı</value>
   </data>
+  <data name="UsedSpace" xml:space="preserve">
+    <value>Kullanılan Alan</value>
+  </data>
 </root>

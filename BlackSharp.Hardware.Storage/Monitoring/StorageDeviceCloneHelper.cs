@@ -210,6 +210,7 @@ namespace BlackSharp.Hardware.Storage.Monitoring
                         DriveLetter             = item.DriveLetter,
                         VolumePath              = item.VolumePath,
                         AvailableFreeSpaceBytes = item.AvailableFreeSpaceBytes,
+                        HasSharedVolumeExtents  = item.HasSharedVolumeExtents,
                         MbrPartitionType        = item.MbrPartitionType,
                         MbrBootIndicator        = item.MbrBootIndicator,
                         MbrRecognizedPartition  = item.MbrRecognizedPartition,

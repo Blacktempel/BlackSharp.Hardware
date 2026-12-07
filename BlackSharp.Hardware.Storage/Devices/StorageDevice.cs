@@ -540,5 +540,60 @@ namespace BlackSharp.Hardware.Storage.Devices
         }
 
         #endregion
+
+        #region Internal
+
+        /// <summary>
+        /// Calculates the percentage of used space across all partitions on the disk,
+        /// based on the most recent partition information available.
+        /// </summary>
+        /// <returns>The used percentage, or <see langword="null"/> if no current measurement is available.</returns>
+        internal double? GetUsedSpacePercent()
+        {
+            if (PartitionsAreStale || Partitions == null || Partitions.Count == 0 || IsOtherOperatingSystemDisk)
+            {
+                return null;
+            }
+
+            var mounted = new Dictionary<string, StoragePartitionInfo>(StringComparer.Ordinal);
+
+            // Mark mounts associated with multiple partitions as ambiguous.
+            foreach (var partition in Partitions)
+            {
+                if (string.IsNullOrWhiteSpace(partition?.VolumePath))
+                {
+                    continue;
+                }
+
+                mounted[partition.VolumePath] = mounted.ContainsKey(partition.VolumePath) ? null : partition;
+            }
+
+            decimal capacityBytes = 0;
+            decimal usedBytes     = 0;
+
+            // Count capacity only when the same partition also supplies a valid free-space measurement.
+            foreach (var partition in mounted.Values)
+            {
+                if (partition == null
+                 || partition.IsServicePartition
+                 || partition.IsDynamicDiskPartition
+                 || partition.HasSharedVolumeExtents
+                 || partition.PartitionLength <= 0
+                 || !partition.AvailableFreeSpaceBytes.HasValue
+                 || partition.AvailableFreeSpaceBytes.Value > (ulong)partition.PartitionLength)
+                {
+                    continue;
+                }
+
+                var partitionBytes = (ulong)partition.PartitionLength;
+
+                capacityBytes += partitionBytes;
+                usedBytes     += partitionBytes - partition.AvailableFreeSpaceBytes.Value;
+            }
+
+            return capacityBytes == 0 ? null : (double)(usedBytes / capacityBytes * 100);
+        }
+
+        #endregion
     }
 }

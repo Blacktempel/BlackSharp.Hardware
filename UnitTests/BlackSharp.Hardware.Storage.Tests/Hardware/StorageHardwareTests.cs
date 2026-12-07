@@ -266,7 +266,7 @@ namespace BlackSharp.Hardware.Storage.Tests.Hardware
             // Assert
             Assert.IsFalse(hardware.LastRefreshSucceeded);
 
-            Assert.AreEqual(5, hardware.Sensors.Count);
+            Assert.AreEqual(6, hardware.Sensors.Count);
 
             Assert.IsTrue(hardware.Sensors.All(sensor => !sensor.Value.HasValue));
 
@@ -280,7 +280,7 @@ namespace BlackSharp.Hardware.Storage.Tests.Hardware
 
             Assert.IsTrue(hardware.LastRefreshSucceeded);
 
-            Assert.AreEqual(5, hardware.Sensors.Count);
+            Assert.AreEqual(6, hardware.Sensors.Count);
 
             Assert.IsTrue(hardware.Sensors.All(sensor => sensor.Value.HasValue));
         }
