@@ -22,18 +22,26 @@ namespace BlackSharp.Hardware.Tests.Localization
         [DoNotParallelize]
         public void TranslationAPIsResolveKeysFallbacksAndComposedNames()
         {
+            // Arrange
             var previousCulture = HardwareLocalization.Culture;
+            var germanCulture   = CultureInfo.GetCultureInfo("de-DE");
 
             try
             {
-                HardwareLocalization.Culture = CultureInfo.GetCultureInfo("de-DE");
+                // Act and assert
+                SensorNameTranslation.Culture = germanCulture;
 
+                Assert.AreEqual(germanCulture, SensorNameTranslation.Culture);
+                Assert.AreEqual(germanCulture, HardwareLocalization.Culture);
+
+                // Resolve each hardware text key in German and invariant English.
                 foreach (HardwareTextKey key in Enum.GetValues(typeof(HardwareTextKey)))
                 {
                     Assert.IsFalse(string.IsNullOrWhiteSpace(HardwareTextTranslation.GetText(key)));
                     Assert.IsFalse(string.IsNullOrWhiteSpace(HardwareTextTranslation.GetInvariantText(key)));
                 }
 
+                // Resolve each sensor name key in German and invariant English.
                 foreach (SensorNameKey key in Enum.GetValues(typeof(SensorNameKey)))
                 {
                     Assert.IsFalse(string.IsNullOrWhiteSpace(SensorNameTranslation.GetText(key)));
@@ -43,12 +51,22 @@ namespace BlackSharp.Hardware.Tests.Localization
                 Assert.IsFalse(string.IsNullOrWhiteSpace(HardwareTextTranslation.GetBoolean(true )));
                 Assert.IsFalse(string.IsNullOrWhiteSpace(HardwareTextTranslation.GetBoolean(false)));
 
+                Assert.AreEqual("Lüfter #7", SensorNameTranslation.GetText(SensorNameKey.FanNumber, 7));
+                Assert.AreEqual("Fan #7"   , SensorNameTranslation.GetInvariantText(SensorNameKey.FanNumber, 7));
+                Assert.AreEqual("Temperatur", SensorNameTranslation.GetText(SensorNameKey.Temperature, Array.Empty<object>()));
+
                 Assert.AreEqual(string.Empty, SensorNameTranslation.GetTextByDefaultText(null));
+                Assert.AreEqual(string.Empty, SensorNameTranslation.GetTextByDefaultText(" "));
+                Assert.AreEqual("Temperatur", SensorNameTranslation.GetTextByDefaultText("Temperature"));
+                Assert.AreEqual("Lüfter #12", SensorNameTranslation.GetTextByDefaultText("Fan #12"));
+                Assert.AreEqual("Kern12 Temperatur", SensorNameTranslation.GetTextByDefaultText("Core12 Temperature"));
 
                 Assert.IsFalse(string.IsNullOrWhiteSpace(SensorNameTranslation.GetTextByDefaultText("Fan #1")));
                 Assert.IsFalse(string.IsNullOrWhiteSpace(SensorNameTranslation.GetTextByDefaultText("CPU CCD1")));
 
                 Assert.AreEqual("Unmapped 1", SensorNameTranslation.GetTextByDefaultText("Unmapped 1"));
+                Assert.AreEqual("Unknown #12 Suffix", SensorNameTranslation.GetTextByDefaultText("Unknown #12 Suffix"));
+                Assert.AreEqual("Completely unknown", SensorNameTranslation.GetTextByDefaultText("Completely unknown"));
 
                 LocalizedSensorName byKey     = SensorNameKey.Fan;
                 LocalizedSensorName byDefault = "Fan #2";
@@ -58,9 +76,16 @@ namespace BlackSharp.Hardware.Tests.Localization
                     SensorNameKey.Temperature,
                     3);
 
-                Assert.IsFalse(string.IsNullOrWhiteSpace(byKey.Text));
-                Assert.IsFalse(string.IsNullOrWhiteSpace(byDefault.ToString()));
+                Assert.AreEqual("Lüfter", byKey.Text);
+                Assert.AreEqual(byKey.Text, byKey.ToString());
+                Assert.AreEqual("Lüfter #2", byDefault.Text);
+                Assert.AreEqual(byDefault.Text, byDefault.ToString());
                 Assert.IsFalse(string.IsNullOrWhiteSpace(composed.Text));
+                Assert.AreEqual(string.Empty, LocalizedSensorName.FromDefaultText(null).Text);
+
+                var combined = new LocalizedSensorName(SensorNameKey.CombinedName, byKey, SensorNameKey.Temperature);
+
+                Assert.AreEqual("Lüfter Temperatur", combined.Text);
 
                 var missing = new ResourceManager(
                     "BlackSharp.Hardware.Localization.Resources.HardwareTexts",
