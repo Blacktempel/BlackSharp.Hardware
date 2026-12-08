@@ -660,13 +660,15 @@ namespace BlackSharp.Hardware.EmbeddedController.Tests.Provider
         /// <summary>
         /// Verifies that failed or unfinished HP mailbox transactions do not publish stale data.
         /// </summary>
-        /// <param name="busy">Whether the mailbox reports a busy state for the write.</param>
+        /// <param name="busy">Whether the mailbox stays busy.</param>
         [TestMethod]
         [DataRow(true )]
         [DataRow(false)]
         public void ReadSensors_HpRejectsBusyOrFailedMailbox(bool busy)
         {
             // Arrange
+            var delay  = new RecordedMailboxPollDelay();
+
             var access = new TestNotebookProfileAccess
             {
                 MailboxBusy    = busy,
@@ -677,8 +679,19 @@ namespace BlackSharp.Hardware.EmbeddedController.Tests.Provider
             access.SetHpSlot(0xCBED0000, 0, 0, true, 0x2D, 0x30);
             access.Smbus[new SmbusRegister(0x2D, 0x30)] = 0xB8;
 
-            // Act and assert
-            Assert.AreEqual(0, ReadReferenceProfile(access, 0xF0EC0C01).Count);
+            // Act
+            var readings = ReadReferenceProfile(access, 0xF0EC0C01, hpMailboxPollDelay: delay);
+
+            // Assert
+            int expectedPolls = busy ? 200 : 0;
+
+            Assert.IsEmpty(readings);
+
+            Assert.AreEqual(expectedPolls, access.ExternalReads.Count(read =>
+                read.Kind == AcpiEmbeddedControllerExternalAccessKind.PortIo && read.Register == 0x8F0));
+            Assert.AreEqual(expectedPolls, delay.Intervals.Count);
+
+            Assert.IsTrue(delay.Intervals.All(interval => interval == 1));
             Assert.IsFalse(access.ExternalReads.Any(read =>
                 read.Kind == AcpiEmbeddedControllerExternalAccessKind.PortIo && read.Register == 0x8E8));
         }
@@ -792,20 +805,23 @@ namespace BlackSharp.Hardware.EmbeddedController.Tests.Provider
         /// <param name="vendor">The manufacturer used for profile selection.</param>
         /// <param name="product">The product identity used for profile selection.</param>
         /// <param name="accessLocks">Optional test locks for register sequences.</param>
+        /// <param name="hpMailboxPollDelay">The optional wait implementation for HP mailbox polling.</param>
         /// <returns>The sensor readings returned by the selected profile.</returns>
         private static IReadOnlyList<MainboardSensorReading> ReadReferenceProfile(
             TestNotebookProfileAccess access,
             uint profile,
             string vendor = "",
             string product = "",
-            IEmbeddedControllerAccessLocks accessLocks = null)
+            IEmbeddedControllerAccessLocks accessLocks = null,
+            IEmbeddedControllerPollDelay hpMailboxPollDelay = null)
         {
             var options = new EmbeddedControllerReaderOptions
             {
                 ExternalAccess = access,
             };
 
-            var provider = new AcpiEmbeddedControllerSensorProvider(accessLocks ?? new TestEmbeddedControllerAccessLocks());
+            var provider = new AcpiEmbeddedControllerSensorProvider(
+                accessLocks ?? new TestEmbeddedControllerAccessLocks(), hpMailboxPollDelay);
 
             return provider.ReadSensors(
                 access,
@@ -817,6 +833,31 @@ namespace BlackSharp.Hardware.EmbeddedController.Tests.Provider
         #endregion
 
         #region Nested Types
+
+        /// <summary>
+        /// Records the intervals requested by mailbox polling.
+        /// </summary>
+        private sealed class RecordedMailboxPollDelay : IEmbeddedControllerPollDelay
+        {
+            #region Properties
+
+            /// <summary>
+            /// Gets the requested wait intervals in milliseconds.
+            /// </summary>
+            public List<int> Intervals { get; } = new();
+
+            #endregion
+
+            #region Public
+
+            /// <inheritdoc/>
+            public void Wait(int milliseconds)
+            {
+                Intervals.Add(milliseconds);
+            }
+
+            #endregion
+        }
 
         /// <summary>
         /// Identifies a fixture indexed port register.

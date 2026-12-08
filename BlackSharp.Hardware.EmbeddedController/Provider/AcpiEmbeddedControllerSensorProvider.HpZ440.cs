@@ -21,17 +21,32 @@ namespace BlackSharp.Hardware.EmbeddedController.Provider
         /// <summary>
         /// Defines the primary physical address of the HP Z440 firmware sensor table.
         /// </summary>
-        private const uint HpZ440PrimaryTableAddress  = 0xCBED0000;
+        private const uint HpZ440PrimaryTableAddress           = 0xCBED0000;
 
         /// <summary>
         /// Defines the alternative table address used when the primary header is zero.
         /// </summary>
-        private const uint HpZ440FallbackTableAddress = 0xCBEF2000;
+        private const uint HpZ440FallbackTableAddress          = 0xCBEF2000;
 
         /// <summary>
         /// Defines the number of bytes required for the complete firmware sensor table.
         /// </summary>
-        private const int  HpZ440TableLength          = 0xDD;
+        private const int  HpZ440TableLength                    = 0xDD;
+
+        /// <summary>
+        /// Defines the number of status reads allowed for one mailbox request.
+        /// </summary>
+        private const int  HpZ440MailboxPollLimit              = 200;
+
+        /// <summary>
+        /// Defines the delay in milliseconds after a busy mailbox status.
+        /// </summary>
+        private const int  HpZ440MailboxPollDelayMilliseconds  = 1;
+
+        /// <summary>
+        /// Stores the optional wait implementation for HP mailbox polling.
+        /// </summary>
+        private readonly IEmbeddedControllerPollDelay _hpMailboxPollDelay;
 
         /// <summary>
         /// Stores the sensor name references in HP Z440 firmware slot order.
@@ -264,7 +279,7 @@ namespace BlackSharp.Hardware.EmbeddedController.Provider
         /// <param name="register">The byte register to read.</param>
         /// <param name="value">When this method returns, contains the sensor byte.</param>
         /// <returns><see langword="true"/> when the operation succeeds; otherwise, <see langword="false"/>.</returns>
-        private static bool TryReadHpZ440SensorByte(
+        private bool TryReadHpZ440SensorByte(
             IAcpiEmbeddedControllerExternalAccess access,
             MainboardChipDevice chip,
             AcpiEcDescriptor descriptor,
@@ -325,7 +340,7 @@ namespace BlackSharp.Hardware.EmbeddedController.Provider
         /// <param name="register">The SMBus register to read.</param>
         /// <param name="value">When this method returns, contains the completed mailbox response byte.</param>
         /// <returns><see langword="true"/> when the operation succeeds; otherwise, <see langword="false"/>.</returns>
-        private static bool TryReadHpZ440SmbusByte(
+        private bool TryReadHpZ440SmbusByte(
             IAcpiEmbeddedControllerExternalAccess access,
             MainboardChipDevice chip,
             byte address,
@@ -343,7 +358,8 @@ namespace BlackSharp.Hardware.EmbeddedController.Provider
                 return false;
             }
 
-            for (int attempt = 0; attempt < 200; ++attempt)
+            // Read the mailbox status until it signals completion or the polling limit is reached.
+            for (int attempt = 0; attempt < HpZ440MailboxPollLimit; ++attempt)
             {
                 if (!TryReadHpZ440BankByte(access, chip, 0, 0xF0, out var status))
                 {
@@ -355,8 +371,14 @@ namespace BlackSharp.Hardware.EmbeddedController.Provider
                     return TryReadHpZ440BankByte(access, chip, 0, 0xE8, out value);
                 }
 
-                //Re-check later
-                Thread.Sleep(1);
+                if (_hpMailboxPollDelay == null)
+                {
+                    Thread.Sleep(HpZ440MailboxPollDelayMilliseconds);
+                }
+                else
+                {
+                    _hpMailboxPollDelay.Wait(HpZ440MailboxPollDelayMilliseconds);
+                }
             }
 
             // An unfinished mailbox transaction may still contain a stale result.

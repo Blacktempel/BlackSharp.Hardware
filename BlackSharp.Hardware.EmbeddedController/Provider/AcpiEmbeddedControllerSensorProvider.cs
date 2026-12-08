@@ -34,10 +34,12 @@ namespace BlackSharp.Hardware.EmbeddedController.Provider
         /// Initializes the provider with the supplied access locks.
         /// </summary>
         /// <param name="accessLocks">The provider of embedded-controller and ISA bus access guards.</param>
+        /// <param name="hpMailboxPollDelay">The HP mailbox poll delay. A <see langword="null"/> value uses a thread sleep.</param>
         /// <exception cref="ArgumentNullException"><paramref name="accessLocks"/> is <see langword="null"/>.</exception>
-        internal AcpiEmbeddedControllerSensorProvider(IEmbeddedControllerAccessLocks accessLocks)
+        internal AcpiEmbeddedControllerSensorProvider(IEmbeddedControllerAccessLocks accessLocks, IEmbeddedControllerPollDelay hpMailboxPollDelay = null)
         {
-            _accessLocks = accessLocks ?? throw new ArgumentNullException(nameof(accessLocks));
+            _accessLocks        = accessLocks ?? throw new ArgumentNullException(nameof(accessLocks));
+            _hpMailboxPollDelay = hpMailboxPollDelay;
         }
 
         #endregion

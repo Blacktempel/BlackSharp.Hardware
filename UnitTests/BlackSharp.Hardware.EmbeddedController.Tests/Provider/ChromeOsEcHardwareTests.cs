@@ -172,9 +172,10 @@ namespace BlackSharp.Hardware.EmbeddedController.Tests.Provider
 
             var options = new EmbeddedControllerHardwareProviderOptions
             {
-                MainboardIdentityProvider = new FixtureMainboardIdentityProvider(FrameworkBoard()),
-                ChromeOsEcAccess          = access,
-                LinuxHwmonPath            = Path.Combine(Path.GetTempPath(), Guid.NewGuid().ToString("N")),
+                MainboardIdentityProvider        = new FixtureMainboardIdentityProvider(FrameworkBoard()),
+                ChromeOsEcAccess                 = access,
+                LinuxHwmonPath                   = Path.Combine(Path.GetTempPath(), Guid.NewGuid().ToString("N")),
+                IncludeSuperIOFanControlFallback = false,
             };
 
             // The direct discovery path also needs a chip inventory, even when all sensors come from the ChromeOS transport.

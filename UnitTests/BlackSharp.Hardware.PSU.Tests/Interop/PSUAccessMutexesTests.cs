@@ -9,7 +9,6 @@ namespace BlackSharp.Hardware.PSU.Tests.Interop
     /// Verifies the Corsair Link access guard when another thread owns the named mutex.
     /// </summary>
     [TestClass]
-    [DoNotParallelize]
     public sealed class PSUAccessMutexesTests
     {
         #region Public
@@ -31,11 +30,11 @@ namespace BlackSharp.Hardware.PSU.Tests.Interop
             {
                 Assert.IsTrue(ownerGuard.IsLockAcquired, "The test could not acquire the owner mutex.");
 
-                // Run the competing attempt on a separate thread. The owner can reacquire its own mutex.
+                // Attempt acquisition on a separate thread as the owner can reacquire its own mutex.
                 var attempt = Task.Factory.StartNew(() =>
                 {
                     // Act
-                    var succeeded = PSUAccessMutexes.TryAcquireCorsairLinkAccess(contender, out var guard);
+                    var succeeded = PSUAccessMutexes.TryAcquireCorsairLinkAccess(contender, out var guard, 0);
 
                     using (guard)
                     {
@@ -57,6 +56,22 @@ namespace BlackSharp.Hardware.PSU.Tests.Interop
                 Assert.IsTrue(acquiredAfterRelease);
                 Assert.IsNotNull(releasedGuard);
             }
+
+            // Act
+            var reacquisition = Task.Factory.StartNew(() =>
+            {
+                var acquired = owner.Lock(0);
+
+                if (acquired)
+                {
+                    owner.Unlock();
+                }
+
+                return acquired;
+            }, CancellationToken.None, TaskCreationOptions.LongRunning, TaskScheduler.Default);
+
+            // Assert
+            Assert.IsTrue(reacquisition.GetAwaiter().GetResult(), "Disposing the guard must release the mutex for another thread.");
         }
 
         #endregion

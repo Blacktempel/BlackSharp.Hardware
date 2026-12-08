@@ -11,6 +11,28 @@ namespace BlackSharp.Hardware.Storage.Tests.Smart
     [TestClass]
     public sealed class SmartAttributeProfileResolverTests
     {
+        #region Fields
+
+        /// <summary>
+        /// Indexes the explicit profile cases by name.
+        /// </summary>
+        private static readonly IReadOnlyDictionary<string, ResolverCase> s_explicitCases =
+            ExplicitProfileCases().ToDictionary(testCase => testCase.Name, StringComparer.Ordinal);
+
+        /// <summary>
+        /// Indexes the automatic detection cases by name.
+        /// </summary>
+        private static readonly IReadOnlyDictionary<string, ResolverCase> s_automaticCases =
+            AutomaticDetectionCases().ToDictionary(testCase => testCase.Name, StringComparer.Ordinal);
+
+        /// <summary>
+        /// Indexes the boundary and precedence cases by name.
+        /// </summary>
+        private static readonly IReadOnlyDictionary<string, ResolverCase> s_boundaryCases =
+            BoundaryAndPrecedenceCases().ToDictionary(testCase => testCase.Name, StringComparer.Ordinal);
+
+        #endregion
+
         #region Public
 
         /// <summary>
@@ -24,54 +46,39 @@ namespace BlackSharp.Hardware.Storage.Tests.Smart
         }
 
         /// <summary>
-        /// Verifies that resolve preserves every explicit profile.
+        /// Verifies that the resolver preserves each explicit profile.
         /// </summary>
-        /// <param name="caseName">The case name used by the operation.</param>
-        /// <param name="expected">The expected used by the operation.</param>
-        /// <param name="device">The device involved in the operation.</param>
+        /// <param name="caseName">The name of the explicit profile case.</param>
         [TestMethod]
         [DynamicData(nameof(GetExplicitProfileCases))]
-        public void Resolve_PreservesEveryExplicitProfile(
-            string caseName,
-            SmartAttributeProfile expected,
-            StorageDevice device)
+        public void Resolve_PreservesEveryExplicitProfile(string caseName)
         {
             // Act and assert
-            Assert.AreEqual(expected, SmartAttributeProfileResolver.Resolve(device), caseName);
+            AssertResolvedProfile(s_explicitCases[caseName]);
         }
 
         /// <summary>
-        /// Verifies that resolve covers every automatic detection variant.
+        /// Verifies the profile selected for each automatic detection case.
         /// </summary>
-        /// <param name="caseName">The case name used by the operation.</param>
-        /// <param name="expected">The expected used by the operation.</param>
-        /// <param name="device">The device involved in the operation.</param>
+        /// <param name="caseName">The name of the automatic detection case.</param>
         [TestMethod]
         [DynamicData(nameof(GetAutomaticDetectionCases))]
-        public void Resolve_CoversEveryAutomaticDetectionVariant(
-            string caseName,
-            SmartAttributeProfile expected,
-            StorageDevice device)
+        public void Resolve_CoversEveryAutomaticDetectionVariant(string caseName)
         {
             // Act and assert
-            Assert.AreEqual(expected, SmartAttributeProfileResolver.Resolve(device), caseName);
+            AssertResolvedProfile(s_automaticCases[caseName]);
         }
 
         /// <summary>
-        /// Verifies that resolve honors boundaries and rule precedence.
+        /// Verifies the selected profile at rule boundaries and when rules overlap.
         /// </summary>
-        /// <param name="caseName">The case name used by the operation.</param>
-        /// <param name="expected">The expected used by the operation.</param>
-        /// <param name="device">The device involved in the operation.</param>
+        /// <param name="caseName">The name of the boundary or precedence case.</param>
         [TestMethod]
         [DynamicData(nameof(GetBoundaryAndPrecedenceCases))]
-        public void Resolve_HonorsBoundariesAndRulePrecedence(
-            string caseName,
-            SmartAttributeProfile expected,
-            StorageDevice device)
+        public void Resolve_HonorsBoundariesAndRulePrecedence(string caseName)
         {
             // Act and assert
-            Assert.AreEqual(expected, SmartAttributeProfileResolver.Resolve(device), caseName);
+            AssertResolvedProfile(s_boundaryCases[caseName]);
         }
 
         /// <summary>
@@ -90,7 +97,7 @@ namespace BlackSharp.Hardware.Storage.Tests.Smart
                 .ToArray();
 
             // Act
-            var actual = AutomaticDetectionCases()
+            var actual = s_automaticCases.Values
                 .Select(testCase => testCase.Expected)
                 .Distinct()
                 .Select(profile => profile.ToString())
@@ -102,170 +109,30 @@ namespace BlackSharp.Hardware.Storage.Tests.Smart
         }
 
         /// <summary>
-        /// Verifies that get explicit profile cases.
+        /// Lists the names of the explicit profile cases.
         /// </summary>
-        /// <returns>The requested explicit profile cases entries.</returns>
+        /// <returns>One test row per case name.</returns>
         public static IEnumerable<object[]> GetExplicitProfileCases()
         {
-            // Yield one override case for every selectable SMART profile except the unknown sentinel.
-            foreach (var profile in Enum
-                .GetValues(typeof(SmartAttributeProfile))
-                .Cast<SmartAttributeProfile>()
-                .Where(profile => profile != SmartAttributeProfile.Unknown))
-            {
-                var device = CreateDevice(
-                    "Samsung SSD",
-                    busType: StorageBusType.Nvme,
-                    transportKind: StorageTransportKind.Nvme);
-
-                device.Nvme.SmartLogData = new byte[] { 0x01 };
-
-                device.SmartAttributeProfile = profile;
-
-                yield return ToData(new ResolverCase("Explicit_" + profile, profile, device));
-            }
+            return GetCaseNames(s_explicitCases);
         }
 
         /// <summary>
-        /// Verifies that get automatic detection cases.
+        /// Lists the names of the automatic detection cases.
         /// </summary>
-        /// <returns>The requested automatic detection cases entries.</returns>
+        /// <returns>One test row per case name.</returns>
         public static IEnumerable<object[]> GetAutomaticDetectionCases()
         {
-            return AutomaticDetectionCases().Select(ToData);
+            return GetCaseNames(s_automaticCases);
         }
 
         /// <summary>
-        /// Verifies that get boundary and precedence cases.
+        /// Lists the names of the boundary and precedence cases.
         /// </summary>
-        /// <returns>The requested boundary and precedence cases entries.</returns>
+        /// <returns>One test row per case name.</returns>
         public static IEnumerable<object[]> GetBoundaryAndPrecedenceCases()
         {
-            var nullAttributes = CreateDevice();
-
-            nullAttributes.SmartAttributes = null;
-
-            var ignoredNullAttribute = CreateDevice();
-
-            ignoredNullAttribute.SmartAttributes.Add(null);
-            ignoredNullAttribute.SmartAttributes.Add(
-                new SmartAttributeEntry { ID = 0xBB });
-
-            var emptyNvmeLog = CreateDevice();
-
-            emptyNvmeLog.Nvme.SmartLogData = Array.Empty<byte>();
-
-            return new[]
-            {
-                ToData(new ResolverCase("Empty_device_uses_generic_SMART", SmartAttributeProfile.Smart, CreateDevice())),
-                ToData(new ResolverCase(
-                    "Unknown_explicit_profile_does_not_short_circuit",
-                    SmartAttributeProfile.Samsung,
-                    CreateDevice("Samsung SSD 860 EVO"))),
-                ToData(new ResolverCase("Empty_NVMe_log_is_not_NVMe_evidence", SmartAttributeProfile.Smart, emptyNvmeLog)),
-                ToData(new ResolverCase(
-                    "Null_SMART_attribute_collection_is_supported",
-                    SmartAttributeProfile.Smart,
-                    nullAttributes)),
-                ToData(new ResolverCase("Null_SMART_entries_are_ignored", SmartAttributeProfile.Mtron, ignoredNullAttribute)),
-                ToData(new ResolverCase(
-                    "Short_SMART_prefix_does_not_match",
-                    SmartAttributeProfile.Smart,
-                    CreateDevice(smartIDs: new byte[]
-                    {
-                        0x0C, 0x09, 0xC2, 0xE5, 0xE8,
-                    }))),
-                ToData(new ResolverCase(
-                    "SMART_prefix_order_is_significant",
-                    SmartAttributeProfile.Smart,
-                    CreateDevice(smartIDs: new byte[]
-                    {
-                        0x09, 0x0C, 0xC2, 0xE5, 0xE8, 0xE9,
-                    }))),
-                ToData(new ResolverCase(
-                    "SMART_prefix_may_have_trailing_attributes",
-                    SmartAttributeProfile.JMicron60x,
-                    CreateDevice(smartIDs: new byte[]
-                    {
-                        0x0C, 0x09, 0xC2, 0xE5, 0xE8, 0xE9, 0xFF,
-                    }))),
-                ToData(new ResolverCase(
-                    "Intel_signature_requires_a_known_tail",
-                    SmartAttributeProfile.Smart,
-                    CreateDevice(smartIDs: new byte[]
-                    {
-                        0x03, 0x04, 0x05, 0x09, 0x0C, 0xC0, 0xE8, 0xEA,
-                    }))),
-                ToData(new ResolverCase(
-                    "Samsung_name_without_SSD_evidence_is_not_Samsung",
-                    SmartAttributeProfile.Smart,
-                    CreateDevice("Samsung HDD"))),
-                ToData(new ResolverCase(
-                    "Toshiba_name_without_SSD_evidence_is_not_Toshiba",
-                    SmartAttributeProfile.Smart,
-                    CreateDevice("Toshiba HDD"))),
-                ToData(new ResolverCase(
-                    "Western_Digital_name_without_SSD_evidence_is_not_WDC",
-                    SmartAttributeProfile.Smart,
-                    CreateDevice("Western Digital HDD"))),
-                ToData(new ResolverCase(
-                    "Seagate_name_without_SSD_evidence_is_not_Seagate",
-                    SmartAttributeProfile.Smart,
-                    CreateDevice("Seagate HDD"))),
-                ToData(new ResolverCase(
-                    "Hynix_name_without_SSD_evidence_is_not_SK_hynix",
-                    SmartAttributeProfile.Smart,
-                    CreateDevice("Hynix HDD"))),
-                ToData(new ResolverCase(
-                    "STT_model_is_excluded_from_Seagate_ST_rule",
-                    SmartAttributeProfile.SSD,
-                    CreateDevice("STT SSD"))),
-                ToData(new ResolverCase(
-                    "C500_firmware_starting_with_H_is_excluded_from_Micron",
-                    SmartAttributeProfile.Smart,
-                    CreateDevice("C500", firmware: "H123"))),
-                ToData(new ResolverCase(
-                    "MTFD_with_MU01_bypasses_MU03_but_remains_Micron",
-                    SmartAttributeProfile.Micron,
-                    CreateDevice("MTFDABCD", firmware: "MU01"))),
-                ToData(new ResolverCase(
-                    "HANYE_Q55_is_excluded_from_Marvell_and_resolved_as_Maxiotek",
-                    SmartAttributeProfile.Maxiotek,
-                    CreateDevice(
-                        "HANYE-Q55",
-                        smartIDs: new byte[]
-                        {
-                            0x05, 0x09, 0x0C, 0xA4, 0xA5, 0xA6, 0xA7,
-                        }))),
-                ToData(new ResolverCase(
-                    "Extended_SandForce_signature_is_claimed_by_earlier_JMicron66x_rule",
-                    SmartAttributeProfile.JMicron66x,
-                    CreateDevice(smartIDs: new byte[]
-                    {
-                        0x01, 0x02, 0x03, 0x05, 0x07, 0x08, 0x09, 0x0A,
-                        0x0C, 0xA7, 0xA8, 0xA9, 0xAA, 0xAD, 0xAF, 0xB1,
-                    }))),
-                ToData(new ResolverCase(
-                    "OCZ_VECTOR_text_is_claimed_by_earlier_OCZ_rule",
-                    SmartAttributeProfile.Ocz,
-                    CreateDevice("OCZ VECTOR 150"))),
-                ToData(new ResolverCase(
-                    "Adata_industrial_precedes_conflicting_SanDisk_text",
-                    SmartAttributeProfile.AdataIndustrial,
-                    CreateDevice("ADATA_IM2S", vendorName: "SanDisk"))),
-                ToData(new ResolverCase(
-                    "SanDisk_precedes_conflicting_WDC_text",
-                    SmartAttributeProfile.SanDiskGb,
-                    CreateDevice("SanDisk Extreme", vendorName: "WDC"))),
-                ToData(new ResolverCase(
-                    "WDC_precedes_conflicting_Seagate_text",
-                    SmartAttributeProfile.WDC,
-                    CreateDevice("WDS100T2B0A SSD", vendorName: "Seagate"))),
-                ToData(new ResolverCase(
-                    "NVMe_evidence_precedes_all_model_rules",
-                    SmartAttributeProfile.NVMe,
-                    CreateDevice("Samsung SSD", busType: StorageBusType.Nvme))),
-            };
+            return GetCaseNames(s_boundaryCases);
         }
 
         #endregion
@@ -273,17 +140,186 @@ namespace BlackSharp.Hardware.Storage.Tests.Smart
         #region Private
 
         /// <summary>
-        /// Verifies that automatic detection cases.
+        /// Converts case names to individual MSTest rows.
         /// </summary>
-        /// <returns>The automatic detection cases entries.</returns>
+        /// <param name="cases">The cases indexed by name.</param>
+        /// <returns>One test row per case name.</returns>
+        private static IEnumerable<object[]> GetCaseNames(IReadOnlyDictionary<string, ResolverCase> cases)
+        {
+            return cases.Keys.Select(name => new object[] { name });
+        }
+
+        /// <summary>
+        /// Verifies the resolved profile for the supplied case.
+        /// </summary>
+        /// <param name="testCase">The expected profile and device input.</param>
+        private static void AssertResolvedProfile(ResolverCase testCase)
+        {
+            // Arrange
+            var device = testCase.Input.CreateDevice();
+
+            // Act
+            var actual = SmartAttributeProfileResolver.Resolve(device);
+
+            // Assert
+            Assert.AreEqual(testCase.Expected, actual, testCase.Name);
+        }
+
+        /// <summary>
+        /// Defines an NVMe device with an explicit override for each known profile.
+        /// </summary>
+        /// <returns>The explicit profile cases.</returns>
+        private static IEnumerable<ResolverCase> ExplicitProfileCases()
+        {
+            // Yield one override case for every selectable SMART profile except the unknown sentinel.
+            foreach (var profile in Enum
+                .GetValues(typeof(SmartAttributeProfile))
+                .Cast<SmartAttributeProfile>()
+                .Where(profile => profile != SmartAttributeProfile.Unknown))
+            {
+                var input = new ResolverInput(
+                    "Samsung SSD",
+                    busType: StorageBusType.Nvme,
+                    transportKind: StorageTransportKind.Nvme,
+                    hasNvmeSmartLog: true,
+                    profile: profile);
+
+                yield return new ResolverCase("Explicit_" + profile, profile, input);
+            }
+        }
+
+        /// <summary>
+        /// Defines cases for rule boundaries and precedence between overlapping rules.
+        /// </summary>
+        /// <returns>The boundary and precedence cases.</returns>
+        private static IEnumerable<ResolverCase> BoundaryAndPrecedenceCases()
+        {
+            return new[]
+            {
+                new ResolverCase("Empty_device_uses_generic_SMART", SmartAttributeProfile.Smart, new ResolverInput()),
+                new ResolverCase(
+                    "Unknown_explicit_profile_does_not_short_circuit",
+                    SmartAttributeProfile.Samsung,
+                    new ResolverInput("Samsung SSD 860 EVO")),
+                new ResolverCase("Empty_NVMe_log_is_not_NVMe_evidence", SmartAttributeProfile.Smart, new ResolverInput()),
+                new ResolverCase(
+                    "Null_SMART_attribute_collection_is_supported",
+                    SmartAttributeProfile.Smart,
+                    new ResolverInput(hasNullSmartCollection: true)),
+                new ResolverCase("Null_SMART_entries_are_ignored", SmartAttributeProfile.Mtron,
+                    new ResolverInput(smartIDs: new byte[] { 0xBB }, hasNullSmartEntry: true)),
+                new ResolverCase(
+                    "Short_SMART_prefix_does_not_match",
+                    SmartAttributeProfile.Smart,
+                    new ResolverInput(smartIDs: new byte[]
+                    {
+                        0x0C, 0x09, 0xC2, 0xE5, 0xE8,
+                    })),
+                new ResolverCase(
+                    "SMART_prefix_order_is_significant",
+                    SmartAttributeProfile.Smart,
+                    new ResolverInput(smartIDs: new byte[]
+                    {
+                        0x09, 0x0C, 0xC2, 0xE5, 0xE8, 0xE9,
+                    })),
+                new ResolverCase(
+                    "SMART_prefix_may_have_trailing_attributes",
+                    SmartAttributeProfile.JMicron60x,
+                    new ResolverInput(smartIDs: new byte[]
+                    {
+                        0x0C, 0x09, 0xC2, 0xE5, 0xE8, 0xE9, 0xFF,
+                    })),
+                new ResolverCase(
+                    "Intel_signature_requires_a_known_tail",
+                    SmartAttributeProfile.Smart,
+                    new ResolverInput(smartIDs: new byte[]
+                    {
+                        0x03, 0x04, 0x05, 0x09, 0x0C, 0xC0, 0xE8, 0xEA,
+                    })),
+                new ResolverCase(
+                    "Samsung_name_without_SSD_evidence_is_not_Samsung",
+                    SmartAttributeProfile.Smart,
+                    new ResolverInput("Samsung HDD")),
+                new ResolverCase(
+                    "Toshiba_name_without_SSD_evidence_is_not_Toshiba",
+                    SmartAttributeProfile.Smart,
+                    new ResolverInput("Toshiba HDD")),
+                new ResolverCase(
+                    "Western_Digital_name_without_SSD_evidence_is_not_WDC",
+                    SmartAttributeProfile.Smart,
+                    new ResolverInput("Western Digital HDD")),
+                new ResolverCase(
+                    "Seagate_name_without_SSD_evidence_is_not_Seagate",
+                    SmartAttributeProfile.Smart,
+                    new ResolverInput("Seagate HDD")),
+                new ResolverCase(
+                    "Hynix_name_without_SSD_evidence_is_not_SK_hynix",
+                    SmartAttributeProfile.Smart,
+                    new ResolverInput("Hynix HDD")),
+                new ResolverCase(
+                    "STT_model_is_excluded_from_Seagate_ST_rule",
+                    SmartAttributeProfile.SSD,
+                    new ResolverInput("STT SSD")),
+                new ResolverCase(
+                    "C500_firmware_starting_with_H_is_excluded_from_Micron",
+                    SmartAttributeProfile.Smart,
+                    new ResolverInput("C500", firmware: "H123")),
+                new ResolverCase(
+                    "MTFD_with_MU01_bypasses_MU03_but_remains_Micron",
+                    SmartAttributeProfile.Micron,
+                    new ResolverInput("MTFDABCD", firmware: "MU01")),
+                new ResolverCase(
+                    "HANYE_Q55_is_excluded_from_Marvell_and_resolved_as_Maxiotek",
+                    SmartAttributeProfile.Maxiotek,
+                    new ResolverInput(
+                        "HANYE-Q55",
+                        smartIDs: new byte[]
+                        {
+                            0x05, 0x09, 0x0C, 0xA4, 0xA5, 0xA6, 0xA7,
+                        })),
+                new ResolverCase(
+                    "Extended_SandForce_signature_is_claimed_by_earlier_JMicron66x_rule",
+                    SmartAttributeProfile.JMicron66x,
+                    new ResolverInput(smartIDs: new byte[]
+                    {
+                        0x01, 0x02, 0x03, 0x05, 0x07, 0x08, 0x09, 0x0A,
+                        0x0C, 0xA7, 0xA8, 0xA9, 0xAA, 0xAD, 0xAF, 0xB1,
+                    })),
+                new ResolverCase(
+                    "OCZ_VECTOR_text_is_claimed_by_earlier_OCZ_rule",
+                    SmartAttributeProfile.Ocz,
+                    new ResolverInput("OCZ VECTOR 150")),
+                new ResolverCase(
+                    "Adata_industrial_precedes_conflicting_SanDisk_text",
+                    SmartAttributeProfile.AdataIndustrial,
+                    new ResolverInput("ADATA_IM2S", vendorName: "SanDisk")),
+                new ResolverCase(
+                    "SanDisk_precedes_conflicting_WDC_text",
+                    SmartAttributeProfile.SanDiskGb,
+                    new ResolverInput("SanDisk Extreme", vendorName: "WDC")),
+                new ResolverCase(
+                    "WDC_precedes_conflicting_Seagate_text",
+                    SmartAttributeProfile.WDC,
+                    new ResolverInput("WDS100T2B0A SSD", vendorName: "Seagate")),
+                new ResolverCase(
+                    "NVMe_evidence_precedes_all_model_rules",
+                    SmartAttributeProfile.NVMe,
+                    new ResolverInput("Samsung SSD", busType: StorageBusType.Nvme)),
+            };
+        }
+
+        /// <summary>
+        /// Defines the devices used to exercise automatic SMART profile detection.
+        /// </summary>
+        /// <returns>The automatic detection cases.</returns>
         private static IEnumerable<ResolverCase> AutomaticDetectionCases()
         {
-            yield return new ResolverCase("NVMe_nonempty_SMART_log", SmartAttributeProfile.NVMe, CreateNvmeLogDevice());
+            yield return new ResolverCase("NVMe_nonempty_SMART_log", SmartAttributeProfile.NVMe, new ResolverInput(hasNvmeSmartLog: true));
             yield return new ResolverCase(
                 "NVMe_transport",
                 SmartAttributeProfile.NVMe,
-                CreateDevice(transportKind: StorageTransportKind.Nvme));
-            yield return new ResolverCase("NVMe_bus", SmartAttributeProfile.NVMe, CreateDevice(busType: StorageBusType.Nvme));
+                new ResolverInput(transportKind: StorageTransportKind.Nvme));
+            yield return new ResolverCase("NVMe_bus", SmartAttributeProfile.NVMe, new ResolverInput(busType: StorageBusType.Nvme));
 
             // Cover every ADATA Industrial model prefix recognized by the resolver.
             foreach (var model in new[]
@@ -302,7 +338,7 @@ namespace BlackSharp.Hardware.Storage.Tests.Smart
             yield return new ResolverCase(
                 "AdataIndustrial_combined_text",
                 SmartAttributeProfile.AdataIndustrial,
-                CreateDevice("Industrial Drive", vendorName: "adata industrial"));
+                new ResolverInput("Industrial Drive", vendorName: "adata industrial"));
 
             yield return ModelCase("SanDisk_X600_2280_default", SmartAttributeProfile.SanDiskGb, "SanDisk X600 2280");
             yield return ModelCase(
@@ -383,11 +419,11 @@ namespace BlackSharp.Hardware.Storage.Tests.Smart
                 new ResolverCase(
                     "SanDisk_combined_vendor_gate",
                     SmartAttributeProfile.SanDiskGb,
-                    CreateDevice("Generic Drive", vendorName: "SanDisk")),
+                    new ResolverInput("Generic Drive", vendorName: "SanDisk")),
                 new ResolverCase(
                     "SanDisk_combined_display_SDLF1_gate",
                     SmartAttributeProfile.SanDiskGb,
-                    CreateDevice("Generic Drive", "SDLF1 Generic")),
+                    new ResolverInput("Generic Drive", "SDLF1 Generic")),
             })
             {
                 yield return testCase;
@@ -411,11 +447,11 @@ namespace BlackSharp.Hardware.Storage.Tests.Smart
             yield return new ResolverCase(
                 "WDC_combined_WD_SSD",
                 SmartAttributeProfile.WDC,
-                CreateDevice("Generic Drive", vendorName: "WD SSD"));
+                new ResolverInput("Generic Drive", vendorName: "WD SSD"));
             yield return new ResolverCase(
                 "WDC_Western_Digital_with_SSD_evidence",
                 SmartAttributeProfile.WDC,
-                CreateDevice("Generic SSD", vendorName: "Western Digital"));
+                new ResolverInput("Generic SSD", vendorName: "Western Digital"));
 
             yield return SignatureCase(
                 "Seagate_IronWolf_signature",
@@ -432,19 +468,19 @@ namespace BlackSharp.Hardware.Storage.Tests.Smart
             yield return new ResolverCase(
                 "Seagate_BarraCuda_combined",
                 SmartAttributeProfile.SeagateBarraCuda,
-                CreateDevice("Generic Drive", vendorName: "BarraCuda"));
+                new ResolverInput("Generic Drive", vendorName: "BarraCuda"));
             yield return ModelCase("Seagate_IronWolf_model", SmartAttributeProfile.SeagateIronWolf, "IronWolf");
             yield return new ResolverCase(
                 "Seagate_IronWolf_combined",
                 SmartAttributeProfile.SeagateIronWolf,
-                CreateDevice("Generic Drive", vendorName: "IronWolf"));
+                new ResolverInput("Generic Drive", vendorName: "IronWolf"));
             yield return ModelCase("Seagate_model_prefix", SmartAttributeProfile.Seagate, "Seagate SATA SSD");
             yield return ModelCase("Seagate_ST_model_prefix", SmartAttributeProfile.Seagate, "ST1000 SSD");
             yield return ModelCase("Seagate_ZA_model", SmartAttributeProfile.Seagate, "ZA1000 SSD");
             yield return new ResolverCase(
                 "Seagate_combined_vendor",
                 SmartAttributeProfile.Seagate,
-                CreateDevice("Generic SSD", vendorName: "Seagate"));
+                new ResolverInput("Generic SSD", vendorName: "Seagate"));
 
             yield return ModelCase("Mtron_model", SmartAttributeProfile.Mtron, "MTRON MSP");
             yield return SignatureCase("Mtron_single_BB_attribute", SmartAttributeProfile.Mtron, 0xBB);
@@ -467,7 +503,7 @@ namespace BlackSharp.Hardware.Storage.Tests.Smart
             yield return new ResolverCase(
                 "Toshiba_combined_with_SSD_evidence",
                 SmartAttributeProfile.Toshiba,
-                CreateDevice("Generic SSD", vendorName: "Toshiba"));
+                new ResolverInput("Generic SSD", vendorName: "Toshiba"));
 
             yield return SignatureCase(
                 "JMicron66x_signature",
@@ -500,11 +536,11 @@ namespace BlackSharp.Hardware.Storage.Tests.Smart
             yield return new ResolverCase(
                 "Intel_DC_combined_SSD_DC",
                 SmartAttributeProfile.IntelDc,
-                CreateDevice("Generic Drive", vendorName: "Intel SSD DC"));
+                new ResolverInput("Generic Drive", vendorName: "Intel SSD DC"));
             yield return new ResolverCase(
                 "Intel_DC_combined_INTEL_DC",
                 SmartAttributeProfile.IntelDc,
-                CreateDevice("Generic Drive", vendorName: "Intel DC"));
+                new ResolverInput("Generic Drive", vendorName: "Intel DC"));
 
             yield return SignatureCase(
                 "Intel_signature_C0_E8_E9",
@@ -521,11 +557,11 @@ namespace BlackSharp.Hardware.Storage.Tests.Smart
             yield return new ResolverCase(
                 "Intel_combined_text",
                 SmartAttributeProfile.Intel,
-                CreateDevice("Generic Drive", vendorName: "Intel"));
+                new ResolverInput("Generic Drive", vendorName: "Intel"));
             yield return new ResolverCase(
                 "Intel_Solidigm_combined_text",
                 SmartAttributeProfile.Intel,
-                CreateDevice("Generic Drive", vendorName: "Solidigm"));
+                new ResolverInput("Generic Drive", vendorName: "Solidigm"));
             yield return ModelCase("Intel_model_prefix", SmartAttributeProfile.Intel, "INTEL SSD");
 
             yield return SignatureCase(
@@ -550,7 +586,7 @@ namespace BlackSharp.Hardware.Storage.Tests.Smart
             yield return new ResolverCase(
                 "Samsung_combined_with_SSD_evidence",
                 SmartAttributeProfile.Samsung,
-                CreateDevice("Generic SSD", vendorName: "Samsung"));
+                new ResolverInput("Generic SSD", vendorName: "Samsung"));
             yield return ModelCase("Samsung_case_insensitive_and_trimmed", SmartAttributeProfile.Samsung, " samsung ssd 860 evo\0 ");
 
             // Cover every Micron MU03 firmware-family model spelling recognized by the resolver.
@@ -586,21 +622,21 @@ namespace BlackSharp.Hardware.Storage.Tests.Smart
             yield return new ResolverCase(
                 "Micron_MU03_MTFD_without_MU01",
                 SmartAttributeProfile.MicronMU03,
-                CreateDevice("MTFDABCD", firmware: "MU02"));
+                new ResolverInput("MTFDABCD", firmware: "MU02"));
             yield return new ResolverCase(
                 "Micron_MU03_combined_M600",
                 SmartAttributeProfile.MicronMU03,
-                CreateDevice("Generic Drive", vendorName: "Micron M600"));
+                new ResolverInput("Generic Drive", vendorName: "Micron M600"));
             yield return new ResolverCase(
                 "Micron_MU03_combined_M550",
                 SmartAttributeProfile.MicronMU03,
-                CreateDevice("Generic Drive", vendorName: "Micron M550"));
+                new ResolverInput("Generic Drive", vendorName: "Micron M550"));
 
             yield return ModelCase("Micron_MU02_model", SmartAttributeProfile.MicronMU02, "Drive MU02");
             yield return new ResolverCase(
                 "Micron_MU02_combined",
                 SmartAttributeProfile.MicronMU02,
-                CreateDevice("Generic Drive", vendorName: "Micron MU02"));
+                new ResolverInput("Generic Drive", vendorName: "Micron MU02"));
 
             yield return SignatureCase(
                 "Micron_signature",
@@ -636,19 +672,19 @@ namespace BlackSharp.Hardware.Storage.Tests.Smart
             yield return new ResolverCase(
                 "Micron_C500_without_H_firmware",
                 SmartAttributeProfile.Micron,
-                CreateDevice("C500"));
+                new ResolverInput("C500"));
             yield return new ResolverCase(
                 "Micron_C500_H_not_at_start",
                 SmartAttributeProfile.Micron,
-                CreateDevice("C500", firmware: "1H23"));
+                new ResolverInput("C500", firmware: "1H23"));
             yield return new ResolverCase(
                 "Micron_CT_with_SSD_evidence",
                 SmartAttributeProfile.Micron,
-                CreateDevice("CT1000", "CT1000 SSD"));
+                new ResolverInput("CT1000", "CT1000 SSD"));
             yield return new ResolverCase(
                 "Micron_MTFD_with_MU01",
                 SmartAttributeProfile.Micron,
-                CreateDevice("MTFDABCD", firmware: "MU01"));
+                new ResolverInput("MTFDABCD", firmware: "MU01"));
 
             yield return SignatureCase(
                 "SandForce_signature_0D",
@@ -661,7 +697,7 @@ namespace BlackSharp.Hardware.Storage.Tests.Smart
             yield return new ResolverCase(
                 "SandForce_combined_text",
                 SmartAttributeProfile.SandForce,
-                CreateDevice("Generic Drive", vendorName: "SandForce"));
+                new ResolverInput("Generic Drive", vendorName: "SandForce"));
             yield return ModelCase("SandForce_model_text", SmartAttributeProfile.SandForce, "SandForce Controller");
 
             yield return ModelCase("OCZ_TRION_model", SmartAttributeProfile.Ocz, "OCZ-TRION100");
@@ -673,7 +709,7 @@ namespace BlackSharp.Hardware.Storage.Tests.Smart
             yield return new ResolverCase(
                 "OCZ_combined_text",
                 SmartAttributeProfile.Ocz,
-                CreateDevice("Generic Drive", vendorName: "OCZ"));
+                new ResolverInput("Generic Drive", vendorName: "OCZ"));
 
             yield return ModelCase("OCZ_Vector_Radeon_R7", SmartAttributeProfile.OczVector, "RADEON R7");
             yield return SignatureCase(
@@ -698,7 +734,7 @@ namespace BlackSharp.Hardware.Storage.Tests.Smart
             yield return new ResolverCase(
                 "SSSTC_combined_text",
                 SmartAttributeProfile.Ssstc,
-                CreateDevice("Generic Drive", vendorName: "SSSTC"));
+                new ResolverInput("Generic Drive", vendorName: "SSSTC"));
 
             yield return SignatureCase(
                 "Plextor_signature",
@@ -721,7 +757,7 @@ namespace BlackSharp.Hardware.Storage.Tests.Smart
             yield return new ResolverCase(
                 "Plextor_combined_text",
                 SmartAttributeProfile.Plextor,
-                CreateDevice("Generic Drive", vendorName: "Plextor"));
+                new ResolverInput("Generic Drive", vendorName: "Plextor"));
 
             yield return ModelCase("Kingston_KC600", SmartAttributeProfile.KingstonKC600, "KINGSTON KC600");
             yield return ModelCase("Kingston_DC500", SmartAttributeProfile.KingstonDC500, "KINGSTON DC500");
@@ -747,13 +783,13 @@ namespace BlackSharp.Hardware.Storage.Tests.Smart
             yield return new ResolverCase(
                 "Kingston_combined_text",
                 SmartAttributeProfile.Kingston,
-                CreateDevice("Generic Drive", vendorName: "Kingston"));
+                new ResolverInput("Generic Drive", vendorName: "Kingston"));
 
             yield return ModelCase("Corsair_model", SmartAttributeProfile.Corsair, "Corsair MP510");
             yield return new ResolverCase(
                 "Corsair_combined_text",
                 SmartAttributeProfile.Corsair,
-                CreateDevice("Generic Drive", vendorName: "Corsair"));
+                new ResolverInput("Generic Drive", vendorName: "Corsair"));
 
             yield return SignatureCase(
                 "Realtek_signature",
@@ -773,27 +809,27 @@ namespace BlackSharp.Hardware.Storage.Tests.Smart
             yield return new ResolverCase(
                 "SK_hynix_combined_spaced",
                 SmartAttributeProfile.SKhynix,
-                CreateDevice("Generic Drive", vendorName: "SK HYNIX"));
+                new ResolverInput("Generic Drive", vendorName: "SK HYNIX"));
             yield return new ResolverCase(
                 "SK_hynix_combined_compact",
                 SmartAttributeProfile.SKhynix,
-                CreateDevice("Generic Drive", vendorName: "SKHYNIX"));
+                new ResolverInput("Generic Drive", vendorName: "SKHYNIX"));
             yield return new ResolverCase(
                 "SK_hynix_combined_with_SSD_evidence",
                 SmartAttributeProfile.SKhynix,
-                CreateDevice("Generic SSD", vendorName: "Hynix"));
+                new ResolverInput("Generic SSD", vendorName: "Hynix"));
 
             yield return new ResolverCase(
                 "Kioxia_combined_text",
                 SmartAttributeProfile.Kioxia,
-                CreateDevice("Generic Drive", vendorName: "Kioxia"));
+                new ResolverInput("Generic Drive", vendorName: "Kioxia"));
             yield return ModelCase("Kioxia_model", SmartAttributeProfile.Kioxia, "KIOXIA Drive");
 
             yield return ModelCase("SiliconMotion_CVC_model", SmartAttributeProfile.SiliconMotionCVC, "CVC-Drive");
             yield return new ResolverCase(
                 "SiliconMotion_CVC_combined_text",
                 SmartAttributeProfile.SiliconMotionCVC,
-                CreateDevice("Generic Drive", vendorName: "CVC-Controller"));
+                new ResolverInput("Generic Drive", vendorName: "CVC-Controller"));
 
             // Cover every accepted Silicon Motion attribute signature and its expected profile precedence.
             foreach (var signature in new[]
@@ -831,14 +867,14 @@ namespace BlackSharp.Hardware.Storage.Tests.Smart
                     "SiliconMotion_signature_" +
                         string.Join("_", signature.Select(value => value.ToString("X2"))),
                     SmartAttributeProfile.SiliconMotion,
-                    CreateDevice(smartIDs: signature));
+                    new ResolverInput(smartIDs: signature));
             }
 
             yield return ModelCase("SiliconMotion_ADATA_SX950", SmartAttributeProfile.SiliconMotion, "ADATA SX950");
             yield return new ResolverCase(
                 "SiliconMotion_combined_with_SSD_evidence",
                 SmartAttributeProfile.SiliconMotion,
-                CreateDevice("Generic SSD", vendorName: "Silicon Motion"));
+                new ResolverInput("Generic SSD", vendorName: "Silicon Motion"));
 
             yield return SignatureCase(
                 "Phison_signature_with_temperature",
@@ -864,7 +900,7 @@ namespace BlackSharp.Hardware.Storage.Tests.Smart
             yield return new ResolverCase(
                 "Maxiotek_HANYE_Q55_signature",
                 SmartAttributeProfile.Maxiotek,
-                CreateDevice(
+                new ResolverInput(
                     "HANYE-Q55",
                     smartIDs: new byte[]
                     {
@@ -883,31 +919,31 @@ namespace BlackSharp.Hardware.Storage.Tests.Smart
                 yield return new ResolverCase(
                     "Apacer_firmware_" + firmware,
                     SmartAttributeProfile.Apacer,
-                    CreateDevice("Generic Drive", firmware: firmware));
+                    new ResolverInput("Generic Drive", firmware: firmware));
             }
 
             yield return new ResolverCase(
                 "Apacer_combined_text",
                 SmartAttributeProfile.Apacer,
-                CreateDevice("Generic Drive", vendorName: "Apacer"));
+                new ResolverInput("Generic Drive", vendorName: "Apacer"));
 
             yield return ModelCase("YMTC_ZHITAI_model", SmartAttributeProfile.Ymtc, "ZHITAI Drive");
             yield return new ResolverCase(
                 "YMTC_combined_text",
                 SmartAttributeProfile.Ymtc,
-                CreateDevice("Generic Drive", vendorName: "YMTC"));
+                new ResolverInput("Generic Drive", vendorName: "YMTC"));
 
             yield return ModelCase("SCY_model", SmartAttributeProfile.Scy, "SCY Drive");
             yield return new ResolverCase(
                 "SCY_display_name_fallback",
                 SmartAttributeProfile.Scy,
-                CreateDevice("  ", "SCY Display Drive"));
+                new ResolverInput("  ", "SCY Display Drive"));
 
             yield return ModelCase("Recadata_model", SmartAttributeProfile.Recadata, "RECADATA Drive");
             yield return new ResolverCase(
                 "Recadata_combined_text",
                 SmartAttributeProfile.Recadata,
-                CreateDevice("Generic Drive", "Recadata Display"));
+                new ResolverInput("Generic Drive", "Recadata Display"));
 
             // Cover generic SSD model patterns that should select the fallback SSD profile.
             foreach (var model in new[]
@@ -930,104 +966,36 @@ namespace BlackSharp.Hardware.Storage.Tests.Smart
             yield return new ResolverCase(
                 "Generic_SMART_fallback",
                 SmartAttributeProfile.Smart,
-                CreateDevice("Generic HDD"));
+                new ResolverInput("Generic HDD"));
             yield return new ResolverCase(
                 "Vendor_name_primary_model_fallback",
                 SmartAttributeProfile.Maxiotek,
-                CreateDevice(" ", "\0", "MAXIO Vendor Drive"));
+                new ResolverInput(" ", "\0", "MAXIO Vendor Drive"));
         }
 
         /// <summary>
-        /// Verifies that create device.
+        /// Defines a case with a device model and optional SMART attributes.
         /// </summary>
-        /// <param name="productName">The product name used by the operation.</param>
-        /// <param name="displayName">The display name used by the operation.</param>
-        /// <param name="vendorName">The display name of the hardware vendor.</param>
-        /// <param name="firmware">The firmware used by the operation.</param>
-        /// <param name="busType">The bus type used by the operation.</param>
-        /// <param name="transportKind">The transport kind used by the operation.</param>
-        /// <param name="smartIDs">The SMART IDs used by the operation.</param>
-        /// <returns>A new device instance.</returns>
-        private static StorageDevice CreateDevice(
-            string productName = null,
-            string displayName = null,
-            string vendorName = null,
-            string firmware = null,
-            StorageBusType busType = StorageBusType.Unknown,
-            StorageTransportKind transportKind = StorageTransportKind.Unknown,
-            byte[] smartIDs = null)
-        {
-            var device = new StorageDevice
-            {
-                ProductName     = productName ?? string.Empty,
-                DisplayName     = displayName ?? string.Empty,
-                VendorName      = vendorName ?? string.Empty,
-                ProductRevision = firmware ?? string.Empty,
-                BusType         = busType,
-                TransportKind   = transportKind,
-            };
-
-            if (smartIDs != null)
-            {
-                device.SmartAttributes = smartIDs
-                    .Select(id => new SmartAttributeEntry { ID = id })
-                    .ToList();
-            }
-
-            return device;
-        }
-
-        /// <summary>
-        /// Verifies that create NVMe log device.
-        /// </summary>
-        /// <returns>A new NVMe log device instance.</returns>
-        private static StorageDevice CreateNvmeLogDevice()
-        {
-            var device = CreateDevice();
-
-            device.Nvme.SmartLogData = new byte[] { 0x01 };
-
-            return device;
-        }
-
-        /// <summary>
-        /// Verifies that model case.
-        /// </summary>
-        /// <param name="name">The human-readable name associated with the target object.</param>
-        /// <param name="expected">The expected used by the operation.</param>
-        /// <param name="model">The model used by the operation.</param>
-        /// <param name="smartIDs">The SMART IDs used by the operation.</param>
+        /// <param name="name">The unique case name.</param>
+        /// <param name="expected">The expected profile.</param>
+        /// <param name="model">The product name reported by the device.</param>
+        /// <param name="smartIDs">The SMART attribute IDs in device order.</param>
         /// <returns>The fixture case for the supplied model.</returns>
         private static ResolverCase ModelCase(string name, SmartAttributeProfile expected, string model, params byte[] smartIDs)
         {
-            return new ResolverCase(name, expected, CreateDevice(model, smartIDs: smartIDs));
+            return new ResolverCase(name, expected, new ResolverInput(model, smartIDs: smartIDs));
         }
 
         /// <summary>
-        /// Verifies that signature case.
+        /// Defines a case with an ordered SMART signature.
         /// </summary>
-        /// <param name="name">The human-readable name associated with the target object.</param>
-        /// <param name="expected">The expected used by the operation.</param>
-        /// <param name="smartIDs">The SMART IDs used by the operation.</param>
+        /// <param name="name">The unique case name.</param>
+        /// <param name="expected">The expected profile.</param>
+        /// <param name="smartIDs">The SMART attribute IDs in device order.</param>
         /// <returns>The fixture case for the supplied SMART attribute IDs.</returns>
         private static ResolverCase SignatureCase(string name, SmartAttributeProfile expected, params byte[] smartIDs)
         {
-            return new ResolverCase(name, expected, CreateDevice(smartIDs: smartIDs));
-        }
-
-        /// <summary>
-        /// Verifies that to data.
-        /// </summary>
-        /// <param name="testCase">The test case used by the operation.</param>
-        /// <returns>The to data entries.</returns>
-        private static object[] ToData(ResolverCase testCase)
-        {
-            return new object[]
-            {
-                testCase.Name,
-                testCase.Expected,
-                testCase.Device,
-            };
+            return new ResolverCase(name, expected, new ResolverInput(smartIDs: smartIDs));
         }
 
         #endregion
@@ -1035,23 +1003,23 @@ namespace BlackSharp.Hardware.Storage.Tests.Smart
         #region Nested Types
 
         /// <summary>
-        /// Provides the resolver case implementation used by the hardware monitoring system.
+        /// Stores the expected profile and device input for one named case.
         /// </summary>
-        sealed class ResolverCase
+        private sealed class ResolverCase
         {
             #region Constructor
 
             /// <summary>
-            /// Initializes a new instance of the <see cref="ResolverCase"/> class.
+            /// Initializes the named resolver case.
             /// </summary>
-            /// <param name="name">The human-readable name associated with the target object.</param>
-            /// <param name="expected">The expected used by the operation.</param>
-            /// <param name="device">The device involved in the operation.</param>
-            public ResolverCase(string name, SmartAttributeProfile expected, StorageDevice device)
+            /// <param name="name">The unique case name.</param>
+            /// <param name="expected">The expected profile.</param>
+            /// <param name="input">The data used to create the device.</param>
+            public ResolverCase(string name, SmartAttributeProfile expected, ResolverInput input)
             {
                 Name     = name;
                 Expected = expected;
-                Device   = device;
+                Input    = input;
             }
 
             #endregion
@@ -1059,19 +1027,175 @@ namespace BlackSharp.Hardware.Storage.Tests.Smart
             #region Properties
 
             /// <summary>
-            /// Gets the device.
+            /// Gets the unique case name.
             /// </summary>
-            public StorageDevice Device { get; }
+            public string Name { get; }
 
             /// <summary>
-            /// Gets the expected.
+            /// Gets the expected profile.
             /// </summary>
             public SmartAttributeProfile Expected { get; }
 
             /// <summary>
-            /// Gets the name.
+            /// Gets the data used to create the device.
             /// </summary>
-            public string Name { get; }
+            public ResolverInput Input { get; }
+
+            #endregion
+        }
+
+        /// <summary>
+        /// Describes the device state used by a resolver case.
+        /// </summary>
+        private sealed class ResolverInput
+        {
+            #region Constructor
+
+            /// <summary>
+            /// Stores the values reported by the fixture device.
+            /// </summary>
+            /// <param name="productName">The product name reported by the device.</param>
+            /// <param name="displayName">The fallback display name.</param>
+            /// <param name="vendorName">The display name of the hardware vendor.</param>
+            /// <param name="firmware">The product revision reported by the device.</param>
+            /// <param name="busType">The device bus type.</param>
+            /// <param name="transportKind">The device transport.</param>
+            /// <param name="smartIDs">The SMART attribute IDs in device order.</param>
+            /// <param name="hasNvmeSmartLog">Whether the NVMe SMART log contains data.</param>
+            /// <param name="profile">The explicitly selected profile.</param>
+            /// <param name="hasNullSmartCollection">Whether the SMART attributes are unavailable.</param>
+            /// <param name="hasNullSmartEntry">Whether the SMART attributes start with a null entry.</param>
+            public ResolverInput(
+                string productName = null,
+                string displayName = null,
+                string vendorName = null,
+                string firmware = null,
+                StorageBusType busType = StorageBusType.Unknown,
+                StorageTransportKind transportKind = StorageTransportKind.Unknown,
+                IReadOnlyList<byte> smartIDs = null,
+                bool hasNvmeSmartLog = false,
+                SmartAttributeProfile profile = SmartAttributeProfile.Unknown,
+                bool hasNullSmartCollection = false,
+                bool hasNullSmartEntry = false)
+            {
+                _productName            = productName ?? string.Empty;
+                _displayName            = displayName ?? string.Empty;
+                _vendorName             = vendorName ?? string.Empty;
+                _firmware               = firmware ?? string.Empty;
+                _busType                = busType;
+                _transportKind          = transportKind;
+                _smartIDs               = smartIDs ?? Array.Empty<byte>();
+                _hasNvmeSmartLog        = hasNvmeSmartLog;
+                _profile                = profile;
+                _hasNullSmartCollection = hasNullSmartCollection;
+                _hasNullSmartEntry      = hasNullSmartEntry;
+            }
+
+            #endregion
+
+            #region Fields
+
+            /// <summary>
+            /// Stores the product name reported by the device.
+            /// </summary>
+            private readonly string _productName;
+
+            /// <summary>
+            /// Stores the fallback display name.
+            /// </summary>
+            private readonly string _displayName;
+
+            /// <summary>
+            /// Stores the display name of the hardware vendor.
+            /// </summary>
+            private readonly string _vendorName;
+
+            /// <summary>
+            /// Stores the product revision reported by the device.
+            /// </summary>
+            private readonly string _firmware;
+
+            /// <summary>
+            /// Stores the device bus type.
+            /// </summary>
+            private readonly StorageBusType _busType;
+
+            /// <summary>
+            /// Stores the device transport.
+            /// </summary>
+            private readonly StorageTransportKind _transportKind;
+
+            /// <summary>
+            /// Stores the SMART attribute IDs in device order.
+            /// </summary>
+            private readonly IReadOnlyList<byte> _smartIDs;
+
+            /// <summary>
+            /// Indicates whether the NVMe SMART log contains data.
+            /// </summary>
+            private readonly bool _hasNvmeSmartLog;
+
+            /// <summary>
+            /// Stores the explicitly selected profile.
+            /// </summary>
+            private readonly SmartAttributeProfile _profile;
+
+            /// <summary>
+            /// Indicates whether the SMART attributes are unavailable.
+            /// </summary>
+            private readonly bool _hasNullSmartCollection;
+
+            /// <summary>
+            /// Indicates whether the SMART attributes start with a null entry.
+            /// </summary>
+            private readonly bool _hasNullSmartEntry;
+
+            #endregion
+
+            #region Public
+
+            /// <summary>
+            /// Creates a device with fresh SMART attributes and NVMe data.
+            /// </summary>
+            /// <returns>The device passed to the resolver.</returns>
+            public StorageDevice CreateDevice()
+            {
+                var device = new StorageDevice
+                {
+                    ProductName           = _productName,
+                    DisplayName           = _displayName,
+                    VendorName            = _vendorName,
+                    ProductRevision       = _firmware,
+                    BusType               = _busType,
+                    TransportKind         = _transportKind,
+                    SmartAttributeProfile = _profile,
+                };
+
+                if (_hasNvmeSmartLog)
+                {
+                    device.Nvme.SmartLogData = new byte[] { 0x01 };
+                }
+
+                if (_hasNullSmartCollection)
+                {
+                    device.SmartAttributes = null;
+                }
+                else
+                {
+                    if (_hasNullSmartEntry)
+                    {
+                        device.SmartAttributes.Add(null);
+                    }
+
+                    // Copy each ID into a new SMART attribute in the specified order.
+                    foreach (var id in _smartIDs)
+                    {
+                        device.SmartAttributes.Add(new SmartAttributeEntry { ID = id });
+                    }
+                }
+
+                return device;
+            }
 
             #endregion
         }
