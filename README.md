@@ -7,8 +7,6 @@
 [![Windows](https://img.shields.io/badge/Windows-x64-0078D4?logo=windows)](#supported-platforms)
 [![Linux](https://img.shields.io/badge/Linux-x64-FCC624?logo=linux&logoColor=black)](#supported-platforms)
 [![Build](https://img.shields.io/github/actions/workflow/status/Blacktempel/BlackSharp.Hardware/build.yml?branch=master&label=Build&logo=githubactions&logoColor=white)](https://github.com/Blacktempel/BlackSharp.Hardware/actions/workflows/build.yml)
-[![NuGet](https://img.shields.io/nuget/v/BlackSharp.Hardware?label=NuGet&color=AD1800&logo=nuget&logoColor=white)](https://www.nuget.org/packages/BlackSharp.Hardware/)
-[![NuGet downloads](https://img.shields.io/nuget/dt/BlackSharp.Hardware?label=Downloads&color=AD1800&logo=nuget&logoColor=white)](https://www.nuget.org/packages/BlackSharp.Hardware/)
 [![.NET Framework](https://img.shields.io/badge/Framework-4.7.2%20%7C%204.8.1-512BD4?logo=dotnet&logoColor=white&labelColor=555555)](#supported-net-versions)
 [![.NET](https://img.shields.io/badge/8%20%7C%209%20%7C%2010%20%7C%2011-912BD4?logo=dotnet&logoColor=white&labelColor=555555)](#supported-net-versions)
 [![GitHub Sponsors](https://img.shields.io/badge/GitHub%20Sponsors-Sponsor-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Blacktempel)
