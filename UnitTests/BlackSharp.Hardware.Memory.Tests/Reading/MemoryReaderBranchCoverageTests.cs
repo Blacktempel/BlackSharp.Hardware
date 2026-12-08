@@ -3,7 +3,6 @@
 using BlackSharp.Driver.Backends;
 using BlackSharp.Driver.Devices;
 using BlackSharp.Driver.Models;
-using BlackSharp.Hardware.Localization;
 using BlackSharp.Hardware.Memory.Access;
 using BlackSharp.Hardware.Memory.Enums;
 using BlackSharp.Hardware.Memory.Hardware;
@@ -185,7 +184,6 @@ namespace BlackSharp.Hardware.Memory.Tests.Reading
         /// Verifies memory hardware naming, localization refresh, sensor invalidation, and constructor guards.
         /// </summary>
         [TestMethod]
-        [DoNotParallelize]
         public void MemoryHardware_LifecycleAndLocalizedInformation_AreMaintained()
         {
             // Act and assert
@@ -205,17 +203,20 @@ namespace BlackSharp.Hardware.Memory.Tests.Reading
             Assert.AreEqual(0         , hardware.Controls.Count   );
             Assert.AreEqual(0         , hardware.SubHardware.Count);
 
-            var originalCulture = HardwareLocalization.Culture;
+            var originalCulture = CultureInfo.CurrentUICulture;
 
             try
             {
-                _                            = hardware.Information;
-                HardwareLocalization.Culture = CultureInfo.GetCultureInfo("de-DE");
-                _                            = hardware.Information;
+                CultureInfo.CurrentUICulture = CultureInfo.GetCultureInfo("en-US");
+                var originalInformation = hardware.Information;
+
+                CultureInfo.CurrentUICulture = CultureInfo.GetCultureInfo("de-DE");
+
+                Assert.AreNotSame(originalInformation, hardware.Information);
             }
             finally
             {
-                HardwareLocalization.Culture = originalCulture;
+                CultureInfo.CurrentUICulture = originalCulture;
             }
 
             hardware.Refresh();
