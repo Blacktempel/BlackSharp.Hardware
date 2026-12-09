@@ -20,7 +20,7 @@ capacity, health, S.M.A.R.T. and live telemetry data.
 - S.M.A.R.T. attributes
 - Discrepancy and counterfeit drive detection on supported devices
 - NVMe health information
-- Temperature and activity readings
+- Temperature and live read/write throughput
 - Remaining-life and failure indicators
 - Hardware-change monitoring
 

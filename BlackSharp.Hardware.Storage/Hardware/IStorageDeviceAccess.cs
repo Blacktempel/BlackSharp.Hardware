@@ -38,6 +38,12 @@ namespace BlackSharp.Hardware.Storage.Hardware
         /// </returns>
         bool Refresh(StorageDevice device, bool refreshProbeData, bool refreshPartitions, bool refreshSmartData);
 
+        /// <summary>
+        /// Creates a reader for the operating system's disk transfer counters.
+        /// </summary>
+        /// <returns>The counter reader, or <see langword="null"/> if counters are unavailable.</returns>
+        IStorageTransferCounterReader CreateTransferCounterReader();
+
         #endregion
 
         #region Events

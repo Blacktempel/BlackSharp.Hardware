@@ -759,6 +759,12 @@
   <data name="StorageDevice" xml:space="preserve">
     <value>Tallennuslaite</value>
   </data>
+  <data name="StorageReadRate" xml:space="preserve">
+    <value>Lukunopeus</value>
+  </data>
+  <data name="StorageWriteRate" xml:space="preserve">
+    <value>Kirjoitusnopeus</value>
+  </data>
   <data name="SystemPowerTotal" xml:space="preserve">
     <value>Järjestelmän kokonaisteho</value>
   </data>

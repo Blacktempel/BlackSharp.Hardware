@@ -1953,6 +1953,16 @@ namespace BlackSharp.Hardware.Localization
         StorageDevice,
 
         /// <summary>
+        /// Names the storage read rate.
+        /// </summary>
+        StorageReadRate,
+
+        /// <summary>
+        /// Names the storage write rate.
+        /// </summary>
+        StorageWriteRate,
+
+        /// <summary>
         /// Identifies the supply voltage sensor name key option.
         /// </summary>
         SupplyVoltage,

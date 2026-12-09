@@ -2,6 +2,7 @@
 
 using BlackSharp.Hardware.Storage.Core;
 using BlackSharp.Hardware.Storage.Devices;
+using BlackSharp.Hardware.Storage.Monitoring;
 
 namespace BlackSharp.Hardware.Storage.Tests
 {
@@ -60,6 +61,12 @@ namespace BlackSharp.Hardware.Storage.Tests
         public IStorageIoControl CreateIoControl()
         {
             return IoControl ?? throw new AssertFailedException("The operation unexpectedly requested storage I/O.");
+        }
+
+        /// <inheritdoc/>
+        public IStorageTransferCounterReader CreateTransferCounterReader()
+        {
+            return null;
         }
 
         /// <inheritdoc/>

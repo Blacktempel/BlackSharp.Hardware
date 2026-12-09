@@ -759,6 +759,12 @@
   <data name="StorageDevice" xml:space="preserve">
     <value>Устройство хранения данных</value>
   </data>
+  <data name="StorageReadRate" xml:space="preserve">
+    <value>Скорость чтения</value>
+  </data>
+  <data name="StorageWriteRate" xml:space="preserve">
+    <value>Скорость записи</value>
+  </data>
   <data name="SystemPowerTotal" xml:space="preserve">
     <value>Общая мощность системы</value>
   </data>

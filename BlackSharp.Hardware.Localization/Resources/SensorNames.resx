@@ -759,6 +759,12 @@
   <data name="StorageDevice" xml:space="preserve">
     <value>Storage Device</value>
   </data>
+  <data name="StorageReadRate" xml:space="preserve">
+    <value>Read Rate</value>
+  </data>
+  <data name="StorageWriteRate" xml:space="preserve">
+    <value>Write Rate</value>
+  </data>
   <data name="SystemPowerTotal" xml:space="preserve">
     <value>System Power Total</value>
   </data>

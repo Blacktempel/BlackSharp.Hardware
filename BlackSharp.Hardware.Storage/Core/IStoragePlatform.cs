@@ -1,6 +1,7 @@
 ﻿// SPDX-License-Identifier: MPL-2.0
 
 using BlackSharp.Hardware.Storage.Devices;
+using BlackSharp.Hardware.Storage.Monitoring;
 
 namespace BlackSharp.Hardware.Storage.Core
 {
@@ -23,6 +24,12 @@ namespace BlackSharp.Hardware.Storage.Core
         /// </summary>
         /// <returns>The storage I/O access.</returns>
         IStorageIoControl CreateIoControl();
+
+        /// <summary>
+        /// Creates a reader for a disk's operating-system transfer counters.
+        /// </summary>
+        /// <returns>The counter reader, or <see langword="null"/> if counters are unavailable on this platform.</returns>
+        IStorageTransferCounterReader CreateTransferCounterReader();
 
         /// <summary>
         /// Determines whether to poll the presence of media in the device.

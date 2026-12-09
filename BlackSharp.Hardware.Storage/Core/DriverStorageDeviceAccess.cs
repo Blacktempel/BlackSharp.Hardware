@@ -67,6 +67,12 @@ namespace BlackSharp.Hardware.Storage.Core
         }
 
         /// <inheritdoc/>
+        public IStorageTransferCounterReader CreateTransferCounterReader()
+        {
+            return Runtime.CreateTransferCounterReader();
+        }
+
+        /// <inheritdoc/>
         public event EventHandler<StorageDevicesChangedEventArgs> DevicesChanged
         {
             add    => Runtime.DevicesChanged += value;

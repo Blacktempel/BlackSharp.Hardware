@@ -498,6 +498,12 @@ namespace BlackSharp.Hardware.Storage.Core
             return Refresh(device, refreshProbeData, refreshPartitions, refreshSmartData, null);
         }
 
+        /// <inheritdoc/>
+        public IStorageTransferCounterReader CreateTransferCounterReader()
+        {
+            return _platform.CreateTransferCounterReader();
+        }
+
         /// <summary>
         /// Refreshes the requested parts of a device snapshot.
         /// </summary>

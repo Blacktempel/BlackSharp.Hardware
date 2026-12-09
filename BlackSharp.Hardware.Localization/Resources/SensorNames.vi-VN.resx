@@ -759,6 +759,12 @@
   <data name="StorageDevice" xml:space="preserve">
     <value>Thiết bị lưu trữ</value>
   </data>
+  <data name="StorageReadRate" xml:space="preserve">
+    <value>Tốc độ đọc</value>
+  </data>
+  <data name="StorageWriteRate" xml:space="preserve">
+    <value>Tốc độ ghi</value>
+  </data>
   <data name="SystemPowerTotal" xml:space="preserve">
     <value>Tổng công suất hệ thống</value>
   </data>

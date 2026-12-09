@@ -35,6 +35,11 @@ namespace BlackSharp.Hardware.Storage.Constants
         public const uint IOCTL_DISK_GET_DRIVE_LAYOUT_EX = 0x00070050;
 
         /// <summary>
+        /// Identifies the control code that queries disk performance counters.
+        /// </summary>
+        public const uint IOCTL_DISK_PERFORMANCE = 0x00070020;
+
+        /// <summary>
         /// Identifies the VOLUME GET VOLUME DISK EXTENTS device I/O control code.
         /// </summary>
         public const uint IOCTL_VOLUME_GET_VOLUME_DISK_EXTENTS = 0x00560000;

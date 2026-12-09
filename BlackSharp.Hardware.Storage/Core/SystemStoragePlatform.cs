@@ -84,6 +84,22 @@ namespace BlackSharp.Hardware.Storage.Core
         }
 
         /// <inheritdoc/>
+        public IStorageTransferCounterReader CreateTransferCounterReader()
+        {
+            if (OS.IsWindows())
+            {
+                return new WindowsStorageTransferCounterReader(CreateIoControl());
+            }
+
+            if (OS.IsLinux())
+            {
+                return new LinuxStorageTransferCounterReader();
+            }
+
+            return null;
+        }
+
+        /// <inheritdoc/>
         public bool IsMediaWatchCandidate(StorageDevice device)
         {
             return StorageMediaPresenceMonitor.IsMediaWatchCandidate(device);

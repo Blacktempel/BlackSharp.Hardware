@@ -378,6 +378,11 @@ namespace BlackSharp.Hardware.Storage.Tests
         /// </summary>
         public Action<EventHandler<StorageDevicesChangedEventArgs>> DeviceChangeUnsubscriptionAction { get; set; }
 
+        /// <summary>
+        /// Gets or sets the synthetic source of disk transfer counters.
+        /// </summary>
+        public IStorageTransferCounterReader TransferCounterReader { get; set; }
+
         #endregion
 
         #region Public
@@ -417,6 +422,12 @@ namespace BlackSharp.Hardware.Storage.Tests
             RefreshAction?.Invoke(device, call);
 
             return true;
+        }
+
+        /// <inheritdoc/>
+        public IStorageTransferCounterReader CreateTransferCounterReader()
+        {
+            return TransferCounterReader;
         }
 
         /// <summary>

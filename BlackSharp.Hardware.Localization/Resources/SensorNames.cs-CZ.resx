@@ -759,6 +759,12 @@
   <data name="StorageDevice" xml:space="preserve">
     <value>Úložné zařízení</value>
   </data>
+  <data name="StorageReadRate" xml:space="preserve">
+    <value>Rychlost čtení</value>
+  </data>
+  <data name="StorageWriteRate" xml:space="preserve">
+    <value>Rychlost zápisu</value>
+  </data>
   <data name="SystemPowerTotal" xml:space="preserve">
     <value>Celkový výkon systému</value>
   </data>

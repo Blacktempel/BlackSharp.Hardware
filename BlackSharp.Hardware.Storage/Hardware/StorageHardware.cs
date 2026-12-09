@@ -71,12 +71,21 @@ namespace BlackSharp.Hardware.Storage.Hardware
             _information            = StorageHardwareInformationFactory.Create(_id, device);
             _informationCultureName = HardwareLocalization.CurrentCulture.Name;
 
-            _temperature = CreateSensor("Temperature", SensorNameKey.Temperature    , SensorType.Temperature, HardwareUnits.Celsius);
-            _health      = CreateSensor("Health"     , SensorNameKey.RemainingLife  , SensorType.Level      , HardwareUnits.Percent);
-            _freeSpace   = CreateSensor("FreeSpace"  , SensorNameKey.FreeSpace      , SensorType.Capacity   , HardwareUnits.Bytes  );
-            _usedSpace   = CreateSensor("UsedSpace"  , SensorNameKey.UsedSpace      , SensorType.Load       , HardwareUnits.Percent);
-            _hostReads   = CreateSensor("HostReads"  , SensorNameKey.TotalHostReads , SensorType.Data       , HardwareUnits.Bytes  );
-            _hostWrites  = CreateSensor("HostWrites" , SensorNameKey.TotalHostWrites, SensorType.Data       , HardwareUnits.Bytes  );
+            _temperature = CreateSensor("Temperature", SensorNameKey.Temperature     , SensorType.Temperature, HardwareUnits.Celsius       );
+            _health      = CreateSensor("Health"     , SensorNameKey.RemainingLife   , SensorType.Level      , HardwareUnits.Percent       );
+            _freeSpace   = CreateSensor("FreeSpace"  , SensorNameKey.FreeSpace       , SensorType.Capacity   , HardwareUnits.Bytes         );
+            _usedSpace   = CreateSensor("UsedSpace"  , SensorNameKey.UsedSpace       , SensorType.Load       , HardwareUnits.Percent       );
+            _hostReads   = CreateSensor("HostReads"  , SensorNameKey.TotalHostReads  , SensorType.Data       , HardwareUnits.Bytes         );
+            _hostWrites  = CreateSensor("HostWrites" , SensorNameKey.TotalHostWrites , SensorType.Data       , HardwareUnits.Bytes         );
+            _readRate    = CreateSensor("ReadRate"   , SensorNameKey.StorageReadRate , SensorType.Throughput , HardwareUnits.BytesPerSecond);
+            _writeRate   = CreateSensor("WriteRate"  , SensorNameKey.StorageWriteRate, SensorType.Throughput , HardwareUnits.BytesPerSecond);
+
+            var transferCounterReader = _deviceAccess.CreateTransferCounterReader();
+
+            if (transferCounterReader != null)
+            {
+                _transferRateSampler = new StorageTransferRateSampler(transferCounterReader);
+            }
 
             _sensorCandidates = new ISensor[]
             {
@@ -86,6 +95,8 @@ namespace BlackSharp.Hardware.Storage.Hardware
                 _usedSpace,
                 _hostReads,
                 _hostWrites,
+                _readRate,
+                _writeRate,
             };
 
             ApplySnapshot(device, true);
@@ -142,6 +153,11 @@ namespace BlackSharp.Hardware.Storage.Hardware
         private readonly StorageHardwareProviderOptions      _options;
 
         /// <summary>
+        /// Holds the read throughput sensor in bytes per second.
+        /// </summary>
+        private readonly StorageSensor                       _readRate;
+
+        /// <summary>
         /// Stores the sensor lifecycle state associated with this instance.
         /// </summary>
         private readonly SensorLifecycleCollection           _sensorLifecycle;
@@ -167,9 +183,19 @@ namespace BlackSharp.Hardware.Storage.Hardware
         private readonly StorageSensor                       _temperature;
 
         /// <summary>
+        /// Tracks the disk's operating-system I/O counters when available.
+        /// </summary>
+        private readonly StorageTransferRateSampler          _transferRateSampler;
+
+        /// <summary>
         /// Holds the sensor for used partition capacity as a percentage.
         /// </summary>
         private readonly StorageSensor                       _usedSpace;
+
+        /// <summary>
+        /// Holds the write throughput sensor in bytes per second.
+        /// </summary>
+        private readonly StorageSensor                       _writeRate;
 
         /// <summary>
         /// Stores the device state associated with this instance.
@@ -389,6 +415,7 @@ namespace BlackSharp.Hardware.Storage.Hardware
                         UpdateState(GetStateCultureName());
                     }
 
+                    UpdateTransferRates();
                     UpdateSensorValues();
 
                     LastRefreshSucceeded = true;
@@ -402,6 +429,9 @@ namespace BlackSharp.Hardware.Storage.Hardware
                 {
                     // Keep the hardware instance alive but mark existing sensors missing until the device responds again.
                     LastRefreshSucceeded = false;
+
+                    _transferRateSampler?.Reset();
+                    ClearTransferRates();
 
                     _sensorLifecycle.MarkAllMissing();
                 }
@@ -453,6 +483,11 @@ namespace BlackSharp.Hardware.Storage.Hardware
 
             lock (_syncRoot)
             {
+                if (_transferRateSampler?.ResetIfSourceChanged(device) == true)
+                {
+                    ClearTransferRates();
+                }
+
                 // Clone under the state lock so probe threads cannot mutate the snapshot exposed to readers.
                 _device = StorageDeviceCloneHelper.Clone(device);
 
@@ -507,6 +542,31 @@ namespace BlackSharp.Hardware.Storage.Hardware
         {
             _state            = StorageHardwareStateFactory.Create(_id, _device);
             _stateCultureName = cultureName;
+        }
+
+        /// <summary>
+        /// Updates throughput from the latest operating-system counter sample.
+        /// </summary>
+        private void UpdateTransferRates()
+        {
+            if (_transferRateSampler != null && _transferRateSampler.TrySample(_device, out var readRate, out var writeRate))
+            {
+                _readRate .Value = readRate;
+                _writeRate.Value = writeRate;
+            }
+            else
+            {
+                ClearTransferRates();
+            }
+        }
+
+        /// <summary>
+        /// Clears the current read and write throughput readings.
+        /// </summary>
+        private void ClearTransferRates()
+        {
+            _readRate .Value = null;
+            _writeRate.Value = null;
         }
 
         /// <summary>

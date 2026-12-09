@@ -759,6 +759,12 @@
   <data name="StorageDevice" xml:space="preserve">
     <value>Dispositivo di archiviazione</value>
   </data>
+  <data name="StorageReadRate" xml:space="preserve">
+    <value>Velocità di lettura</value>
+  </data>
+  <data name="StorageWriteRate" xml:space="preserve">
+    <value>Velocità di scrittura</value>
+  </data>
   <data name="SystemPowerTotal" xml:space="preserve">
     <value>Potenza totale del sistema</value>
   </data>

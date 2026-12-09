@@ -759,6 +759,12 @@
   <data name="StorageDevice" xml:space="preserve">
     <value>Perangkat Penyimpanan</value>
   </data>
+  <data name="StorageReadRate" xml:space="preserve">
+    <value>Kecepatan Baca</value>
+  </data>
+  <data name="StorageWriteRate" xml:space="preserve">
+    <value>Kecepatan Tulis</value>
+  </data>
   <data name="SystemPowerTotal" xml:space="preserve">
     <value>Total Daya Sistem</value>
   </data>

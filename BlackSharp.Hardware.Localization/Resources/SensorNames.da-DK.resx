@@ -759,6 +759,12 @@
   <data name="StorageDevice" xml:space="preserve">
     <value>Opbevaringsenhed</value>
   </data>
+  <data name="StorageReadRate" xml:space="preserve">
+    <value>Læsehastighed</value>
+  </data>
+  <data name="StorageWriteRate" xml:space="preserve">
+    <value>Skrivehastighed</value>
+  </data>
   <data name="SystemPowerTotal" xml:space="preserve">
     <value>Systemeffekt i alt</value>
   </data>

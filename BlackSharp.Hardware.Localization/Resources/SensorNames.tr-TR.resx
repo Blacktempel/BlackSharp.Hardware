@@ -759,6 +759,12 @@
   <data name="StorageDevice" xml:space="preserve">
     <value>Depolama Cihazı</value>
   </data>
+  <data name="StorageReadRate" xml:space="preserve">
+    <value>Okuma hızı</value>
+  </data>
+  <data name="StorageWriteRate" xml:space="preserve">
+    <value>Yazma hızı</value>
+  </data>
   <data name="SystemPowerTotal" xml:space="preserve">
     <value>Sistem Gücü Toplamı</value>
   </data>

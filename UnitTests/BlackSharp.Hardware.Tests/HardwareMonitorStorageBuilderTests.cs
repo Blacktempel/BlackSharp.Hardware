@@ -124,6 +124,12 @@ namespace BlackSharp.Hardware.Tests
                 return false;
             }
 
+            /// <inheritdoc/>
+            public IStorageTransferCounterReader CreateTransferCounterReader()
+            {
+                return null;
+            }
+
             #endregion
 
             #region Events

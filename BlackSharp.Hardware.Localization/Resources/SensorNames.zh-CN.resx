@@ -759,6 +759,12 @@
   <data name="StorageDevice" xml:space="preserve">
     <value>存储设备</value>
   </data>
+  <data name="StorageReadRate" xml:space="preserve">
+    <value>读取速率</value>
+  </data>
+  <data name="StorageWriteRate" xml:space="preserve">
+    <value>写入速率</value>
+  </data>
   <data name="SystemPowerTotal" xml:space="preserve">
     <value>系统总功率</value>
   </data>
