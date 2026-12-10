@@ -4,6 +4,7 @@ using BlackSharp.Hardware.Storage.Constants;
 using BlackSharp.Hardware.Storage.Devices;
 using BlackSharp.Hardware.Storage.Probes;
 using BlackSharp.Hardware.Storage.Smart;
+using BlackSharp.Hardware.Storage.Utilities;
 
 namespace BlackSharp.Hardware.Storage.Core
 {
@@ -111,7 +112,12 @@ namespace BlackSharp.Hardware.Storage.Core
             // Normalize data assembled by different protocols only after the selected chain has finished.
             ProbeGlueLogic.FinalizeDevice(device);
 
-            StorageUsageValidationProbe.Refresh(device, ioControl);
+            // Validation probes could block USB mass storage devices.
+            // Skip them when the transport is known to be USB.
+            if (!UsbStorageDeviceIdentifier.IsUsbDevice(device))
+            {
+                StorageUsageValidationProbe.Refresh(device, ioControl);
+            }
 
             if (device.ProbeStrategy == ProbeStrategy.PciNvmeProbe)
             {

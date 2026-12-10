@@ -68,6 +68,11 @@ namespace BlackSharp.Hardware.Storage.Probes
         private const byte SmartReadThresholdSubcommand = 0xD1;
 
         /// <summary>
+        /// Identifies the ATA SMART ENABLE OPERATIONS subcommand.
+        /// </summary>
+        private const byte SmartEnableOperationsSubcommand = 0xD8;
+
+        /// <summary>
         /// Defines the fixed SMART cylinder low value used by this component.
         /// </summary>
         private const byte SmartCylinderLow = 0x4F;
@@ -363,7 +368,7 @@ namespace BlackSharp.Hardware.Storage.Probes
 
                     if (!smartOk)
                     {
-                        if (SendAtaCommand(handle, ioControl, phy, SmartCommand, 0xD8, 0x00, 0, out smartData))
+                        if (SendAtaCommand(handle, ioControl, phy, SmartCommand, SmartEnableOperationsSubcommand, 0x00, 0, out _))
                         {
                             smartOk = SendAtaCommand(handle, ioControl, phy, SmartCommand, SmartReadDataSubcommand     , 0x00, AtaProtocolConstants.SectorSize, out smartData)
                                    && SendAtaCommand(handle, ioControl, phy, SmartCommand, SmartReadThresholdSubcommand, 0x00, AtaProtocolConstants.SectorSize, out smartThresholds);
@@ -751,8 +756,10 @@ namespace BlackSharp.Hardware.Storage.Probes
             Array.Copy(phy.Attached.bSASAddress, request.Parameters.bDestinationSASAddress, Math.Min(phy.Attached.bSASAddress.Length, request.Parameters.bDestinationSASAddress.Length));
 
             request.Parameters.bConnectionRate = (byte)CsmiLinkRateNegotiated;
-            request.Parameters.uFlags          = main == 0xEF ? CsmiStpUnspecified : (CsmiStpPio | CsmiStpRead);
             request.Parameters.uDataLength     = (uint)Math.Max(0, dataLength);
+
+            // Encode the PIO transfer direction from the payload length.
+            request.Parameters.uFlags = CsmiStpPio | (dataLength > 0 ? CsmiStpRead : CsmiStpUnspecified);
 
             request.Parameters.bCommandFIS[0]  = 0x27;
             request.Parameters.bCommandFIS[1]  = 0x80;

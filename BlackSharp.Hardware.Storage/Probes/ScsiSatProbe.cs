@@ -24,9 +24,14 @@ namespace BlackSharp.Hardware.Storage.Probes
         private const byte SmartEnableCommand = 0xD8;
 
         /// <summary>
-        /// Defines the fixed SMART disable command value used by this component.
+        /// Identifies a SCSI request without data transfer.
         /// </summary>
-        private const byte SmartDisableCommand = 0xD9;
+        private const byte ScsiDataUnspecified = 2;
+
+        /// <summary>
+        /// Identifies successful completion of a SCSI command.
+        /// </summary>
+        private const byte ScsiStatusGood = 0;
 
         /// <summary>
         /// Defines the fixed SMART command value used by this component.
@@ -498,7 +503,7 @@ namespace BlackSharp.Hardware.Storage.Probes
             request.Spt.DataBufferOffset   = (uint)Marshal.OffsetOf<SCSI_PASS_THROUGH_WITH_BUFFERS>(nameof(SCSI_PASS_THROUGH_WITH_BUFFERS.DataBuf)).ToInt32();
             request.Spt.SenseInfoOffset    = (uint)Marshal.OffsetOf<SCSI_PASS_THROUGH_WITH_BUFFERS>(nameof(SCSI_PASS_THROUGH_WITH_BUFFERS.SenseBuf)).ToInt32();
 
-            BuildSmartCdb(ref request.Spt, target, flavor, feature, true);
+            BuildSmartCdb(ref request.Spt, target, flavor, feature);
 
             var buffer = MarshalExtensions.GetBytes(request);
 
@@ -517,12 +522,12 @@ namespace BlackSharp.Hardware.Storage.Probes
         }
 
         /// <summary>
-        /// Attempts to enable SMART on handle.
+        /// Sends a SMART ENABLE OPERATIONS request to the drive.
         /// </summary>
         /// <param name="ioControl">The I/O control used by the operation.</param>
         /// <param name="handle">The native handle used by the operation.</param>
-        /// <param name="target">The logical processor targeted by the operation.</param>
-        /// <param name="flavor">The flavor used by the operation.</param>
+        /// <param name="target">The ATA device register value.</param>
+        /// <param name="flavor">The bridge's ATA pass-through layout.</param>
         /// <returns><see langword="true"/> when the operation succeeds; otherwise, <see langword="false"/>.</returns>
         private static bool TryEnableSmartOnHandle(IStorageIoControl ioControl, SafeFileHandle handle, byte target, SatPassThroughFlavor flavor)
         {
@@ -530,17 +535,187 @@ namespace BlackSharp.Hardware.Storage.Probes
 
             request.Spt.Length             = (ushort)Marshal.SizeOf<SCSI_PASS_THROUGH>();
             request.Spt.SenseInfoLength    = 24;
-            request.Spt.DataIn             = 0;
+            request.Spt.DataIn             = ScsiDataUnspecified;
             request.Spt.DataTransferLength = 0;
             request.Spt.TimeOutValue       = 2;
             request.Spt.DataBufferOffset   = (uint)Marshal.OffsetOf<SCSI_PASS_THROUGH_WITH_BUFFERS>(nameof(SCSI_PASS_THROUGH_WITH_BUFFERS.DataBuf)).ToInt32();
             request.Spt.SenseInfoOffset    = (uint)Marshal.OffsetOf<SCSI_PASS_THROUGH_WITH_BUFFERS>(nameof(SCSI_PASS_THROUGH_WITH_BUFFERS.SenseBuf)).ToInt32();
 
-            BuildSmartCdb(ref request.Spt, target, flavor, SmartEnableCommand, false);
+            BuildSmartEnableCdb(ref request.Spt, target, SmartEnableCommand, flavor);
 
             var buffer = MarshalExtensions.GetBytes(request);
 
-            return ioControl.TryScsiPassThrough(handle, buffer, buffer, out var bytesReturned);
+            if (!ioControl.TryScsiPassThrough(handle, buffer, buffer, out var bytesReturned)
+             || bytesReturned < request.Spt.Length)
+            {
+                return false;
+            }
+
+            var response = MarshalExtensions.FromBytes<SCSI_PASS_THROUGH_WITH_BUFFERS>(buffer);
+
+            // The port can return a SCSI error status in a successful IOCTL response.
+            return response.Spt.ScsiStatus == ScsiStatusGood;
+        }
+
+        /// <summary>
+        /// Builds a SMART ENABLE OPERATIONS CDB with the bridge's enable-specific fields.
+        /// </summary>
+        /// <param name="spt">The pass-through header containing the CDB to fill.</param>
+        /// <param name="target">The ATA device register value.</param>
+        /// <param name="command">The ATA SMART subcommand byte.</param>
+        /// <param name="flavor">The bridge's ATA pass-through layout.</param>
+        private static void BuildSmartEnableCdb(ref SCSI_PASS_THROUGH spt, byte target, byte command, SatPassThroughFlavor flavor)
+        {
+            Array.Clear(spt.Cdb, 0, spt.Cdb.Length);
+
+            switch (flavor)
+            {
+                case SatPassThroughFlavor.Asm1352R:
+                    spt.CdbLength = 12;
+
+                    spt.Cdb[0] = 0xA1;
+                    spt.Cdb[1] = (0xE << 1);
+                    spt.Cdb[2] = ((1 << 3) | (1 << 2) | 2);
+                    spt.Cdb[3] = command;
+                    spt.Cdb[4] = 0;
+                    spt.Cdb[5] = 0x01;
+                    spt.Cdb[6] = SmartCylinderLow;
+                    spt.Cdb[7] = SmartCylinderHigh;
+                    spt.Cdb[8] = target;
+                    spt.Cdb[9] = SmartCommand;
+                    break;
+                case SatPassThroughFlavor.Realtek9220DP:
+                    spt.CdbLength = 12;
+
+                    spt.Cdb[0] = 0xA1;
+                    spt.Cdb[1] = (3 << 1);
+                    spt.Cdb[2] = ((1 << 3) | (1 << 2) | 2);
+                    spt.Cdb[3] = command;
+                    spt.Cdb[4] = 0;
+                    spt.Cdb[5] = 0x01;
+                    spt.Cdb[6] = SmartCylinderLow;
+                    spt.Cdb[7] = SmartCylinderHigh;
+                    spt.Cdb[8] = target;
+                    spt.Cdb[9] = SmartCommand;
+                    break;
+                case SatPassThroughFlavor.Sunplus:
+                    spt.CdbLength = 12;
+
+                    spt.Cdb[0] = 0xF8;
+                    spt.Cdb[1] = 0;
+                    spt.Cdb[2] = 0x22;
+                    spt.Cdb[3] = 0x10;
+                    spt.Cdb[4] = 0x01;
+                    spt.Cdb[5] = command;
+                    spt.Cdb[6] = 0x01;
+                    spt.Cdb[7] = 0;
+                    spt.Cdb[8] = SmartCylinderLow;
+                    spt.Cdb[9] = SmartCylinderHigh;
+                    spt.Cdb[10] = target;
+                    spt.Cdb[11] = SmartCommand;
+                    break;
+                case SatPassThroughFlavor.IoData:
+                    spt.CdbLength = 12;
+
+                    spt.Cdb[0] = 0xE3;
+                    spt.Cdb[1] = 0;
+                    spt.Cdb[2] = command;
+                    spt.Cdb[3] = 0;
+                    spt.Cdb[4] = 0;
+                    spt.Cdb[5] = SmartCylinderLow;
+                    spt.Cdb[6] = SmartCylinderHigh;
+                    spt.Cdb[7] = target;
+                    spt.Cdb[8] = SmartCommand;
+                    spt.Cdb[9] = 0;
+                    spt.Cdb[10] = 0;
+                    spt.Cdb[11] = 0;
+                    break;
+                case SatPassThroughFlavor.Logitech:
+                    spt.CdbLength = 10;
+
+                    spt.Cdb[0] = 0xE0;
+                    spt.Cdb[1] = 0;
+                    spt.Cdb[2] = command;
+                    spt.Cdb[3] = 0;
+                    spt.Cdb[4] = 0;
+                    spt.Cdb[5] = SmartCylinderLow;
+                    spt.Cdb[6] = SmartCylinderHigh;
+                    spt.Cdb[7] = target;
+                    spt.Cdb[8] = SmartCommand;
+                    spt.Cdb[9] = 0x4C;
+                    break;
+                case SatPassThroughFlavor.Prolific:
+                    spt.CdbLength = 16;
+
+                    spt.Cdb[0] = 0xD8;
+                    spt.Cdb[1] = 0x15;
+                    spt.Cdb[2] = 0;
+                    spt.Cdb[3] = command;
+                    spt.Cdb[4] = 0x06;
+                    spt.Cdb[5] = 0x7B;
+                    spt.Cdb[6] = 0;
+                    spt.Cdb[7] = 0;
+                    spt.Cdb[8] = 0x02;
+                    spt.Cdb[9] = 0;
+                    spt.Cdb[10] = 0x01;
+                    spt.Cdb[11] = 0;
+                    spt.Cdb[12] = SmartCylinderLow;
+                    spt.Cdb[13] = SmartCylinderHigh;
+                    spt.Cdb[14] = target;
+                    spt.Cdb[15] = SmartCommand;
+                    break;
+                case SatPassThroughFlavor.JMicron:
+                    spt.CdbLength = 12;
+
+                    spt.Cdb[0] = 0xDF;
+                    spt.Cdb[1] = 0x10;
+                    spt.Cdb[2] = 0;
+                    spt.Cdb[3] = 0x02;
+                    spt.Cdb[4] = 0;
+                    spt.Cdb[5] = command;
+                    spt.Cdb[6] = 0x01;
+                    spt.Cdb[7] = 0x01;
+                    spt.Cdb[8] = SmartCylinderLow;
+                    spt.Cdb[9] = SmartCylinderHigh;
+                    spt.Cdb[10] = target;
+                    spt.Cdb[11] = SmartCommand;
+                    break;
+                case SatPassThroughFlavor.Cypress:
+                    spt.CdbLength = 16;
+
+                    spt.Cdb[0] = 0x24;
+                    spt.Cdb[1] = 0x24;
+                    spt.Cdb[2] = 0;
+                    spt.Cdb[3] = 0xBE;
+                    spt.Cdb[4] = 0;
+                    spt.Cdb[5] = 0;
+                    spt.Cdb[6] = command;
+                    spt.Cdb[7] = 0;
+                    spt.Cdb[8] = 0;
+                    spt.Cdb[9] = SmartCylinderLow;
+                    spt.Cdb[10] = SmartCylinderHigh;
+                    spt.Cdb[11] = target;
+                    spt.Cdb[12] = SmartCommand;
+                    spt.Cdb[13] = 0;
+                    spt.Cdb[14] = 0;
+                    spt.Cdb[15] = 0;
+                    break;
+                case SatPassThroughFlavor.GenericSat:
+                default:
+                    spt.CdbLength = 12;
+
+                    spt.Cdb[0] = 0xA1;
+                    spt.Cdb[1] = (4 << 1);
+                    spt.Cdb[2] = ((1 << 3) | (1 << 2) | 2);
+                    spt.Cdb[3] = command;
+                    spt.Cdb[4] = 0;
+                    spt.Cdb[5] = 1;
+                    spt.Cdb[6] = SmartCylinderLow;
+                    spt.Cdb[7] = SmartCylinderHigh;
+                    spt.Cdb[8] = target;
+                    spt.Cdb[9] = SmartCommand;
+                    break;
+            }
         }
 
         /// <summary>
@@ -750,19 +925,17 @@ namespace BlackSharp.Hardware.Storage.Probes
         }
 
         /// <summary>
-        /// Builds SMART cdb.
+        /// Builds a SMART CDB using the bridge's data-read layout.
         /// </summary>
-        /// <param name="spt">The spt used by the operation.</param>
-        /// <param name="target">The logical processor targeted by the operation.</param>
-        /// <param name="flavor">The flavor used by the operation.</param>
-        /// <param name="feature">The feature used by the operation.</param>
-        /// <param name="hasDataTransfer">The has data transfer used by the operation.</param>
+        /// <param name="spt">The pass-through header containing the CDB to fill.</param>
+        /// <param name="target">The ATA device register value.</param>
+        /// <param name="flavor">The bridge's ATA pass-through layout.</param>
+        /// <param name="feature">The ATA SMART feature byte.</param>
         private static void BuildSmartCdb(
             ref SCSI_PASS_THROUGH spt,
             byte target,
             SatPassThroughFlavor flavor,
-            byte feature,
-            bool hasDataTransfer)
+            byte feature)
         {
             Array.Clear(spt.Cdb, 0, spt.Cdb.Length);
 
@@ -789,10 +962,10 @@ namespace BlackSharp.Hardware.Storage.Probes
                     spt.CdbLength = 12;
 
                     spt.Cdb[0] = 0xA1;
-                    spt.Cdb[1] = (byte)((hasDataTransfer ? 4 : 3) << 1);
+                    spt.Cdb[1] = (4 << 1);
                     spt.Cdb[2] = ((1 << 3) | (1 << 2) | 2);
                     spt.Cdb[3] = feature;
-                    spt.Cdb[4] = hasDataTransfer ? (byte)0x01 : (byte)0;
+                    spt.Cdb[4] = 0x01;
                     spt.Cdb[5] = 0x01;
                     spt.Cdb[6] = SmartCylinderLow;
                     spt.Cdb[7] = SmartCylinderHigh;
@@ -807,7 +980,7 @@ namespace BlackSharp.Hardware.Storage.Probes
                     spt.Cdb[1]  = 0;
                     spt.Cdb[2]  = 0x22;
                     spt.Cdb[3]  = 0x10;
-                    spt.Cdb[4]  = hasDataTransfer ? (byte)0x01 : (byte)0;
+                    spt.Cdb[4]  = 0x01;
                     spt.Cdb[5]  = feature;
                     spt.Cdb[6]  = 0x01;
                     spt.Cdb[7]  = 0;
@@ -894,7 +1067,7 @@ namespace BlackSharp.Hardware.Storage.Probes
                     spt.Cdb[1]  = 0x24;
                     spt.Cdb[2]  = 0;
                     spt.Cdb[3]  = 0xBE;
-                    spt.Cdb[4]  = hasDataTransfer ? (byte)0x01 : (byte)0;
+                    spt.Cdb[4]  = 0x01;
                     spt.Cdb[5]  = 0;
                     spt.Cdb[6]  = feature;
                     spt.Cdb[7]  = 0;
@@ -916,7 +1089,7 @@ namespace BlackSharp.Hardware.Storage.Probes
                     spt.Cdb[1] = (4 << 1);
                     spt.Cdb[2] = ((1 << 3) | (1 << 2) | 2);
                     spt.Cdb[3] = feature;
-                    spt.Cdb[4] = hasDataTransfer ? (byte)1 : (byte)0;
+                    spt.Cdb[4] = 0x01;
                     spt.Cdb[5] = 1;
                     spt.Cdb[6] = SmartCylinderLow;
                     spt.Cdb[7] = SmartCylinderHigh;

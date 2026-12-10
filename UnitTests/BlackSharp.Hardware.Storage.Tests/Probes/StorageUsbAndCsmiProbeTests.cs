@@ -372,6 +372,81 @@ namespace BlackSharp.Hardware.Storage.Tests.Probes
         }
 
         /// <summary>
+        /// Verifies the FIS features and payload directions were sent during SMART ENABLE recovery.
+        /// Checks the recovered attribute and threshold.
+        /// </summary>
+        [TestMethod]
+        public void CsmiAtaProbeEnablesSmartWithNoDataTransfer()
+        {
+            // Arrange
+            const uint StpPassThrough = 25;
+            const uint PioDataIn      = 0x11;
+            const uint PioNonData     = 0x14;
+            const byte SmartReadData  = 0xD0;
+            const byte SmartEnable    = 0xD8;
+
+            var requests      = new List<CSMI_SAS_STP_PASSTHRU>();
+            bool smartEnabled = false;
+            var device        = new StorageDevice();
+            var io            = new StorageProbeTestIoControl();
+
+            device.Scsi.PortNumber = 2;
+
+            io.ScsiMiniportHandler = (
+                SafeFileHandle handle,
+                byte[] request,
+                byte[] response,
+                out int bytesReturned) =>
+            {
+                var header = MarshalExtensions.FromBytes<SRB_IO_CONTROL>(request);
+
+                if (header.ControlCode == StpPassThrough)
+                {
+                    var parameters = MarshalExtensions.FromBytes<CSMI_SAS_STP_PASSTHRU_BUFFER>(request).Parameters;
+                    var feature    = parameters.bCommandFIS[3];
+
+                    requests.Add(parameters);
+
+                    if (feature == SmartEnable)
+                    {
+                        smartEnabled  = true;
+                        bytesReturned = response.Length;
+
+                        return true;
+                    }
+
+                    if (!smartEnabled && feature == SmartReadData)
+                    {
+                        bytesReturned = 0;
+
+                        return false;
+                    }
+                }
+
+                return HandleCsmiAta(handle, request, response, out bytesReturned);
+            };
+
+            // Act
+            bool succeeded = CsmiProbe.TryPopulateAtaData(device, io);
+
+            // Assert
+            Assert.IsTrue(succeeded);
+            Assert.IsTrue(device.SupportsSmart);
+
+            CollectionAssert.AreEqual(new byte[] { 0xEC, 0xB0, 0xB0, 0xB0, 0xB0 },
+                requests.Select(request => request.bCommandFIS[2]).ToArray());
+            CollectionAssert.AreEqual(new byte[] { 0x00, SmartReadData, SmartEnable, SmartReadData, 0xD1 },
+                requests.Select(request => request.bCommandFIS[3]).ToArray());
+            CollectionAssert.AreEqual(new uint[] { PioDataIn, PioDataIn, PioNonData, PioDataIn, PioDataIn },
+                requests.Select(request => request.uFlags).ToArray());
+            CollectionAssert.AreEqual(new uint[] { 512, 512, 0, 512, 512 },
+                requests.Select(request => request.uDataLength).ToArray());
+
+            Assert.AreEqual(99ul    , device.SmartAttributes.Single().RawValue      );
+            Assert.AreEqual((byte)20, device.SmartAttributes.Single().ThresholdValue);
+        }
+
+        /// <summary>
         /// Verifies that csmi probe rejects invalid inputs and non ATA phys.
         /// </summary>
         [TestMethod]

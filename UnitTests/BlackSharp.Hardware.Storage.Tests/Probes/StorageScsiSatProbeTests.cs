@@ -124,77 +124,178 @@ namespace BlackSharp.Hardware.Storage.Tests.Probes
         }
 
         /// <summary>
-        /// Verifies that sat SMART enable builds every flavor before retrying reads.
+        /// Verifies the complete SMART ENABLE CDB and its declared length for both ATA targets.
+        /// Checks that the subsequent read supplies the attribute data and threshold.
         /// </summary>
+        /// <param name="vendorID">The bridge vendor ID used to select the SAT flavor.</param>
+        /// <param name="cdbLength">The expected command length in bytes.</param>
+        /// <param name="targetIndex">The byte offset of the ATA device register in the CDB.</param>
+        /// <param name="expectedCdb">The expected 16-byte command buffer, including padding.</param>
         [TestMethod]
-        public void SatSmartEnableBuildsEveryFlavorBeforeRetryingReads()
+        [DataRow((ushort)0                 , (byte)12,  8, new byte[] { 0xA1, 0x08, 0x0E, 0xD8,    0,    1, 0x4F, 0xC2, 0xA0, 0xB0,    0,    0,    0,    0,    0,    0 })]
+        [DataRow(VendorIDConstants.Asmedia , (byte)12,  8, new byte[] { 0xA1, 0x1C, 0x0E, 0xD8,    0,    1, 0x4F, 0xC2, 0xA0, 0xB0,    0,    0,    0,    0,    0,    0 })]
+        [DataRow(VendorIDConstants.Realtek , (byte)12,  8, new byte[] { 0xA1, 0x06, 0x0E, 0xD8,    0,    1, 0x4F, 0xC2, 0xA0, 0xB0,    0,    0,    0,    0,    0,    0 })]
+        [DataRow(VendorIDConstants.Sunplus , (byte)12, 10, new byte[] { 0xF8,    0, 0x22, 0x10,    1, 0xD8,    1,    0, 0x4F, 0xC2, 0xA0, 0xB0,    0,    0,    0,    0 })]
+        [DataRow(VendorIDConstants.IoData  , (byte)12,  7, new byte[] { 0xE3,    0, 0xD8,    0,    0, 0x4F, 0xC2, 0xA0, 0xB0,    0,    0,    0,    0,    0,    0,    0 })]
+        [DataRow(VendorIDConstants.Logitec , (byte)10,  7, new byte[] { 0xE0,    0, 0xD8,    0,    0, 0x4F, 0xC2, 0xA0, 0xB0, 0x4C,    0,    0,    0,    0,    0,    0 })]
+        [DataRow(VendorIDConstants.Prolific, (byte)16, 14, new byte[] { 0xD8, 0x15,    0, 0xD8, 0x06, 0x7B,    0,    0, 0x02,    0,    1,    0, 0x4F, 0xC2, 0xA0, 0xB0 })]
+        [DataRow(VendorIDConstants.JMicron , (byte)12, 10, new byte[] { 0xDF, 0x10,    0, 0x02,    0, 0xD8,    1,    1, 0x4F, 0xC2, 0xA0, 0xB0,    0,    0,    0,    0 })]
+        [DataRow(VendorIDConstants.Cypress , (byte)16, 11, new byte[] { 0x24, 0x24,    0, 0xBE,    0,    0, 0xD8,    0,    0, 0x4F, 0xC2, 0xA0, 0xB0,    0,    0,    0 })]
+        public void SatSmartEnableBuildsEveryFlavorBeforeRetryingReads(ushort vendorID, byte cdbLength, int targetIndex, byte[] expectedCdb)
         {
-            // Act and assert
-            foreach (var mapping in GetVendorOpcodes())
+            // Arrange
+            int failedReads          = 0;
+            int successfulReads      = 0;
+            var enableRequests       = new List<SCSI_PASS_THROUGH>();
+            var expectedAlternateCdb = (byte[])expectedCdb.Clone();
+            var io                   = new StorageProbeTestIoControl();
+
+            expectedAlternateCdb[targetIndex] = 0xB0;
+
+            io.ScsiPassThroughHandler = (
+                SafeFileHandle handle,
+                byte[] request,
+                byte[] response,
+                out int bytesReturned) =>
             {
-                bool enabled      = false;
-                int failedReads   = 0;
-                byte enableOpcode = 0;
-                var io            = new StorageProbeTestIoControl();
+                var packet = MarshalExtensions.FromBytes<SCSI_PASS_THROUGH_WITH_BUFFERS>(request);
 
-                io.ScsiPassThroughHandler = (
-                    SafeFileHandle handle,
-                    byte[] request,
-                    byte[] response,
-                    out int bytesReturned) =>
+                if (packet.Spt.DataTransferLength == 0)
                 {
-                    var packet =
-                        MarshalExtensions.FromBytes<SCSI_PASS_THROUGH_WITH_BUFFERS>(request);
+                    enableRequests.Add(packet.Spt);
+                    bytesReturned = StorageTestData.CopyStructure(packet, response);
 
-                    if (packet.Spt.DataTransferLength == 0)
+                    return true;
+                }
+
+                // Supply SMART pages only after the second ATA target has been enabled.
+                if (enableRequests.Count < 2)
+                {
+                    failedReads++;
+                    bytesReturned = 0;
+
+                    return false;
+                }
+
+                var page = ++successfulReads == 1
+                    ? StorageTestData.CreateSmartDataPage(0x05, 4)
+                    : StorageTestData.CreateThresholdPage(0x05, 10);
+
+                Buffer.BlockCopy(page, 0, packet.DataBuf, 0, page.Length);
+                bytesReturned = StorageTestData.CopyStructure(packet, response);
+
+                return true;
+            };
+
+            var device = CreateDevice(vendorID);
+
+            using var handle = new SafeFileHandle(new IntPtr(1), false);
+
+            // Act
+            bool success = ScsiSatProbe.TryPopulateSmartDataFromHandle(device, io, handle);
+
+            // Assert
+            Assert.IsTrue(success);
+
+            Assert.AreEqual(5, failedReads);
+            Assert.AreEqual(2, enableRequests.Count);
+            Assert.AreEqual(2, successfulReads);
+            Assert.AreEqual(cdbLength, enableRequests[0].CdbLength);
+            Assert.AreEqual(cdbLength, enableRequests[1].CdbLength);
+            Assert.AreEqual((byte)2  , enableRequests[0].DataIn);
+            Assert.AreEqual((byte)2  , enableRequests[1].DataIn);
+
+            CollectionAssert.AreEqual(expectedCdb         , enableRequests[0].Cdb);
+            CollectionAssert.AreEqual(expectedAlternateCdb, enableRequests[1].Cdb);
+
+            Assert.AreEqual((byte)0xB0, device.ProbePlan.SatSmartTarget);
+            Assert.AreEqual(4ul     , device.SmartAttributes.Single().RawValue      );
+            Assert.AreEqual((byte)10, device.SmartAttributes.Single().ThresholdValue);
+        }
+
+        /// <summary>
+        /// Verifies that a failed ENABLE response skips the SMART read on that target.
+        /// Checks that a valid response on the alternate target is accepted.
+        /// </summary>
+        /// <param name="firstIoctlSucceeded">Whether the first ENABLE transport call reports success.</param>
+        /// <param name="firstScsiStatus">The SCSI status of the first ENABLE response.</param>
+        /// <param name="firstResponseTruncated">Whether the first response omits part of its header.</param>
+        [TestMethod]
+        [DataRow(false, (byte)0, false)]
+        [DataRow(true , (byte)2, false)]
+        [DataRow(true , (byte)0, true )]
+        public void SatSmartEnableRetriesTheOtherTargetAfterAnInvalidResponse(
+            bool firstIoctlSucceeded, byte firstScsiStatus, bool firstResponseTruncated)
+        {
+            // Arrange
+            var enableTargets = new List<byte>();
+            var readTargets   = new List<byte>();
+            var io            = new StorageProbeTestIoControl();
+
+            io.ScsiPassThroughHandler = (
+                SafeFileHandle handle,
+                byte[] request,
+                byte[] response,
+                out int bytesReturned) =>
+            {
+                var packet = MarshalExtensions.FromBytes<SCSI_PASS_THROUGH_WITH_BUFFERS>(request);
+                var target = packet.Spt.Cdb[8];
+
+                if (packet.Spt.DataTransferLength == 0)
+                {
+                    enableTargets.Add(target);
+
+                    if (enableTargets.Count == 1)
                     {
-                        enableOpcode  = packet.Spt.Cdb[0];
-                        enabled       = true;
-                        bytesReturned = response.Length;
+                        packet.Spt.ScsiStatus = firstScsiStatus;
+                        bytesReturned        = StorageTestData.CopyStructure(packet, response);
 
-                        return true;
+                        if (firstResponseTruncated)
+                        {
+                            bytesReturned = packet.Spt.Length - 1;
+                        }
+
+                        return firstIoctlSucceeded;
                     }
-
-                    if (!enabled)
-                    {
-                        failedReads++;
-                        bytesReturned = 0;
-
-                        return false;
-                    }
-
-                    var page = packet.Spt.DataIn == 1 && io.ScsiPassThroughCallCount % 2 == 0
-                        ? StorageTestData.CreateSmartDataPage(0x05, 4)
-                        : StorageTestData.CreateThresholdPage(0x05, 10);
-
-                    if (io.ScsiPassThroughCallCount == failedReads + 2)
-                    {
-                        page = StorageTestData.CreateSmartDataPage(0x05, 4);
-                    }
-                    else if (io.ScsiPassThroughCallCount == failedReads + 3)
-                    {
-                        page = StorageTestData.CreateThresholdPage(0x05, 10);
-                    }
-
-                    Buffer.BlockCopy(page, 0, packet.DataBuf, 0, page.Length);
 
                     bytesReturned = StorageTestData.CopyStructure(packet, response);
 
                     return true;
-                };
+                }
 
-                var device = CreateDevice(mapping.Key);
+                if (enableTargets.Count == 0)
+                {
+                    bytesReturned = 0;
 
-                using var handle = new SafeFileHandle(new IntPtr(1), false);
+                    return false;
+                }
 
-                Assert.IsTrue(ScsiSatProbe.TryPopulateSmartDataFromHandle(device, io, handle), mapping.Key.ToString("X4"));
-                Assert.IsTrue(enabled);
+                readTargets.Add(target);
 
-                Assert.AreEqual(4, failedReads);
-                Assert.AreEqual(mapping.Value, enableOpcode, mapping.Key.ToString("X4"));
-                Assert.AreEqual((ulong)4, device.SmartAttributes.Single().RawValue      );
-                Assert.AreEqual((byte)10, device.SmartAttributes.Single().ThresholdValue);
-            }
+                var page = readTargets.Count == 1
+                    ? StorageTestData.CreateSmartDataPage(0x05, 4)
+                    : StorageTestData.CreateThresholdPage(0x05, 10);
+
+                Buffer.BlockCopy(page, 0, packet.DataBuf, 0, page.Length);
+                bytesReturned = StorageTestData.CopyStructure(packet, response);
+
+                return true;
+            };
+
+            var device = CreateDevice(VendorIDConstants.Asmedia);
+
+            using var handle = new SafeFileHandle(new IntPtr(1), false);
+
+            // Act
+            bool success = ScsiSatProbe.TryPopulateSmartDataFromHandle(device, io, handle);
+
+            // Assert
+            Assert.IsTrue(success);
+
+            CollectionAssert.AreEqual(new byte[] { 0xA0, 0xB0 }, enableTargets);
+            CollectionAssert.AreEqual(new byte[] { 0xB0, 0xB0 }, readTargets);
+
+            Assert.AreEqual((byte)0xB0, device.ProbePlan.SatSmartTarget);
         }
 
         /// <summary>
