@@ -6,7 +6,6 @@ using BlackSharp.Hardware.SuperIO.Access;
 using BlackSharp.Hardware.SuperIO.FanControl.Models;
 using BlackSharp.Hardware.SuperIO.Identity;
 using BlackSharp.Hardware.SuperIO.Provider;
-using System.Diagnostics;
 using MainboardBoardAwareFanControlProvider = BlackSharp.Hardware.SuperIO.FanControl.Interfaces.IMainboardBoardAwareFanControlProvider<BlackSharp.Hardware.SuperIO.Access.IMainboardChipAccess, BlackSharp.Hardware.SuperIO.Identity.MainboardIdentity, BlackSharp.Hardware.SuperIO.Access.MainboardChipDevice>;
 using MainboardFanControlModeProvider = BlackSharp.Hardware.SuperIO.FanControl.Interfaces.IMainboardFanControlModeProvider<BlackSharp.Hardware.SuperIO.Access.IMainboardChipAccess, BlackSharp.Hardware.SuperIO.Access.MainboardChipDevice>;
 using MainboardFanControlProvider = BlackSharp.Hardware.SuperIO.FanControl.Interfaces.IMainboardFanControlProvider<BlackSharp.Hardware.SuperIO.Access.IMainboardChipAccess, BlackSharp.Hardware.SuperIO.Access.MainboardChipDevice>;
@@ -22,6 +21,28 @@ namespace BlackSharp.Hardware.SuperIO.FanControl.Provider
         MainboardFanControlModeProvider,
         MainboardBoardAwareFanControlProvider
     {
+        #region Constructor
+
+        /// <summary>
+        /// Creates a fan control provider with a system clock.
+        /// </summary>
+        public NuvotonNct6687DFanControlProvider()
+            : this(new NuvotonFanControlClock())
+        {
+        }
+
+        /// <summary>
+        /// Creates a fan control provider with the supplied clock.
+        /// </summary>
+        /// <param name="clock">The clock used for fan controller delays and polling timeouts.</param>
+        /// <exception cref="ArgumentNullException">Thrown when <paramref name="clock"/> is <see langword="null"/>.</exception>
+        internal NuvotonNct6687DFanControlProvider(NuvotonFanControlClock clock)
+        {
+            _clock = clock ?? throw new ArgumentNullException(nameof(clock));
+        }
+
+        #endregion
+
         #region Fields
 
         /// <summary>
@@ -155,6 +176,11 @@ namespace BlackSharp.Hardware.SuperIO.FanControl.Provider
         private const int    Nct6687DRFanConfigurationTimeoutMilliseconds     = 1000;
 
         /// <summary>
+        /// Specifies the delay between NCT6687DR status reads in milliseconds.
+        /// </summary>
+        private const int    Nct6687DRFanConfigurationPollDelayMilliseconds   = 1;
+
+        /// <summary>
         /// Defines the fixed fan control write delay milliseconds value used by this component.
         /// </summary>
         private const int    FanControlWriteDelayMilliseconds                 = 2;
@@ -185,6 +211,11 @@ namespace BlackSharp.Hardware.SuperIO.FanControl.Provider
         /// Stores the known NCT6687DR fan control descriptors entries used by this component.
         /// </summary>
         private static readonly FanControlDescriptor[] s_nct6687DRFanControlDescriptors = CreateNct6687DRFanControlDescriptors();
+
+        /// <summary>
+        /// Supplies elapsed time and delays for fan controller commands.
+        /// </summary>
+        private readonly NuvotonFanControlClock _clock;
 
         #endregion
 
@@ -392,7 +423,7 @@ namespace BlackSharp.Hardware.SuperIO.FanControl.Provider
                     return false;
                 }
 
-                Thread.Sleep(FanControlWriteDelayMilliseconds);
+                _clock.Sleep(FanControlWriteDelayMilliseconds);
 
                 return WriteRuntimeRegister(access, chip.Index, descriptor.ManualDutyRegister, duty)
                     && WriteRuntimeRegister(access, chip.Index, descriptor.RequestRegister, FanControlConfigurationDoneValue);
@@ -922,7 +953,7 @@ namespace BlackSharp.Hardware.SuperIO.FanControl.Provider
         /// <param name="descriptor">The descriptor used by the operation.</param>
         /// <param name="duty">The duty used by the operation.</param>
         /// <returns><see langword="true"/> when the operation succeeds; otherwise, <see langword="false"/>.</returns>
-        private static bool TrySetNct6687DClassicManualFanDuty(
+        private bool TrySetNct6687DClassicManualFanDuty(
             IMainboardChipAccess access,
             MainboardChipDevice chip,
             FanControlDescriptor descriptor,
@@ -947,7 +978,7 @@ namespace BlackSharp.Hardware.SuperIO.FanControl.Provider
                         return false;
                     }
 
-                    Thread.Sleep(Nct6687DClassicFanConfigurationDelayMilliseconds);
+                    _clock.Sleep(Nct6687DClassicFanConfigurationDelayMilliseconds);
 
                     if (!WriteRuntimeRegister(access, chip.Index, descriptor.ManualDutyRegister, duty)
                      || !WriteRuntimeRegister(access, chip.Index, descriptor.RequestRegister, FanControlConfigurationDoneValue))
@@ -955,7 +986,7 @@ namespace BlackSharp.Hardware.SuperIO.FanControl.Provider
                         return false;
                     }
 
-                    Thread.Sleep(Nct6687DClassicFanConfigurationDelayMilliseconds);
+                    _clock.Sleep(Nct6687DClassicFanConfigurationDelayMilliseconds);
                 }
 
                 return true;
@@ -973,7 +1004,7 @@ namespace BlackSharp.Hardware.SuperIO.FanControl.Provider
         /// <param name="chip">The detected hardware chip model.</param>
         /// <param name="descriptor">The descriptor used by the operation.</param>
         /// <returns><see langword="true"/> when the operation succeeds; otherwise, <see langword="false"/>.</returns>
-        private static bool TrySetNct6687DClassicAutomaticFanControl(
+        private bool TrySetNct6687DClassicAutomaticFanControl(
             IMainboardChipAccess access,
             MainboardChipDevice chip,
             FanControlDescriptor descriptor)
@@ -997,14 +1028,14 @@ namespace BlackSharp.Hardware.SuperIO.FanControl.Provider
                         return false;
                     }
 
-                    Thread.Sleep(Nct6687DClassicFanConfigurationDelayMilliseconds);
+                    _clock.Sleep(Nct6687DClassicFanConfigurationDelayMilliseconds);
 
                     if (!WriteRuntimeRegister(access, chip.Index, descriptor.RequestRegister, FanControlConfigurationDoneValue))
                     {
                         return false;
                     }
 
-                    Thread.Sleep(Nct6687DClassicFanConfigurationDelayMilliseconds);
+                    _clock.Sleep(Nct6687DClassicFanConfigurationDelayMilliseconds);
                 }
 
                 return true;
@@ -1023,7 +1054,7 @@ namespace BlackSharp.Hardware.SuperIO.FanControl.Provider
         /// <param name="descriptor">The descriptor used by the operation.</param>
         /// <param name="duty">The duty used by the operation.</param>
         /// <returns><see langword="true"/> when the operation succeeds; otherwise, <see langword="false"/>.</returns>
-        private static bool TrySetNct6687DRManualFanDuty(
+        private bool TrySetNct6687DRManualFanDuty(
             IMainboardChipAccess access,
             MainboardChipDevice chip,
             FanControlDescriptor descriptor,
@@ -1076,7 +1107,7 @@ namespace BlackSharp.Hardware.SuperIO.FanControl.Provider
         /// <param name="chip">The detected hardware chip model.</param>
         /// <param name="descriptor">The descriptor used by the operation.</param>
         /// <returns><see langword="true"/> when the operation succeeds; otherwise, <see langword="false"/>.</returns>
-        private static bool TrySetNct6687DRAutomaticFanControl(
+        private bool TrySetNct6687DRAutomaticFanControl(
             IMainboardChipAccess access,
             MainboardChipDevice chip,
             FanControlDescriptor descriptor)
@@ -1194,7 +1225,7 @@ namespace BlackSharp.Hardware.SuperIO.FanControl.Provider
         /// <param name="chipIndex">The chip index used by the operation.</param>
         /// <param name="descriptor">The descriptor used by the operation.</param>
         /// <returns><see langword="true"/> when the operation succeeds; otherwise, <see langword="false"/>.</returns>
-        private static bool TryStartNct6687DRFanConfiguration(
+        private bool TryStartNct6687DRFanConfiguration(
             IMainboardChipAccess access,
             uint chipIndex,
             FanControlDescriptor descriptor)
@@ -1207,11 +1238,11 @@ namespace BlackSharp.Hardware.SuperIO.FanControl.Provider
                 return true;
             }
 
-            var stopwatch = Stopwatch.StartNew();
+            var startedAt = _clock.Elapsed;
             bool requestAllowed = false;
 
             // Wait for an idle engine with no pending configuration request.
-            while (stopwatch.ElapsedMilliseconds < Nct6687DRFanConfigurationTimeoutMilliseconds)
+            while ((_clock.Elapsed - startedAt).TotalMilliseconds < Nct6687DRFanConfigurationTimeoutMilliseconds)
             {
                 engineStatus = ReadRuntimeRegister(access, chipIndex, Nct6687DRFanEngineStatusRegister);
 
@@ -1226,7 +1257,7 @@ namespace BlackSharp.Hardware.SuperIO.FanControl.Provider
                     }
                 }
 
-                Thread.Sleep(1);
+                _clock.Sleep(Nct6687DRFanConfigurationPollDelayMilliseconds);
             }
 
             if (!requestAllowed
@@ -1240,12 +1271,12 @@ namespace BlackSharp.Hardware.SuperIO.FanControl.Provider
                 return false;
             }
 
-            Thread.Sleep(Nct6687DRFanConfigurationDelayMilliseconds);
+            _clock.Sleep(Nct6687DRFanConfigurationDelayMilliseconds);
 
-            stopwatch.Restart();
+            startedAt = _clock.Elapsed;
 
             // Poll until the controller enters the unlocked configuration phase requested above.
-            while (stopwatch.ElapsedMilliseconds < Nct6687DRFanConfigurationTimeoutMilliseconds)
+            while ((_clock.Elapsed - startedAt).TotalMilliseconds < Nct6687DRFanConfigurationTimeoutMilliseconds)
             {
                 engineStatus = ReadRuntimeRegister(access, chipIndex, Nct6687DRFanEngineStatusRegister);
 
@@ -1254,7 +1285,7 @@ namespace BlackSharp.Hardware.SuperIO.FanControl.Provider
                     return true;
                 }
 
-                Thread.Sleep(1);
+                _clock.Sleep(Nct6687DRFanConfigurationPollDelayMilliseconds);
             }
 
             return false;
@@ -1270,7 +1301,7 @@ namespace BlackSharp.Hardware.SuperIO.FanControl.Provider
         /// <see langword="true"/> when the engine reports a completed check with the invalid bit clear.
         /// Otherwise, <see langword="false"/>.
         /// </returns>
-        private static bool TryCompleteNct6687DRFanConfiguration(
+        private bool TryCompleteNct6687DRFanConfiguration(
             IMainboardChipAccess access,
             uint chipIndex,
             FanControlDescriptor descriptor)
@@ -1293,12 +1324,12 @@ namespace BlackSharp.Hardware.SuperIO.FanControl.Provider
                 return false;
             }
 
-            Thread.Sleep(Nct6687DRFanConfigurationDelayMilliseconds);
+            _clock.Sleep(Nct6687DRFanConfigurationDelayMilliseconds);
 
-            var stopwatch = Stopwatch.StartNew();
+            var startedAt = _clock.Elapsed;
 
             // Poll for a completed check. Read the invalid bit from the same status sample.
-            while (stopwatch.ElapsedMilliseconds < Nct6687DRFanConfigurationTimeoutMilliseconds)
+            while ((_clock.Elapsed - startedAt).TotalMilliseconds < Nct6687DRFanConfigurationTimeoutMilliseconds)
             {
                 if (ReadRuntimeRegister(access, chipIndex, Nct6687DRFanEngineStatusRegister) is byte status
                  && (status & Nct6687DRFanConfigurationCheckDoneMask) != 0)
@@ -1306,7 +1337,7 @@ namespace BlackSharp.Hardware.SuperIO.FanControl.Provider
                     return (status & Nct6687DRFanConfigurationInvalidMask) == 0;
                 }
 
-                Thread.Sleep(1);
+                _clock.Sleep(Nct6687DRFanConfigurationPollDelayMilliseconds);
             }
 
             return false;

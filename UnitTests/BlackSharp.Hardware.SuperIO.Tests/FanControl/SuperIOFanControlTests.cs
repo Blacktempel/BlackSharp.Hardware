@@ -407,23 +407,27 @@ namespace BlackSharp.Hardware.SuperIO.Tests.FanControl
             // Arrange
             var chip     = CreateNuvotonChip(MainboardChipModel.NuvotonNCT6687DR);
             var access   = new TestMainboardChipAccess(chip);
-            var provider = new NuvotonNct6687DFanControlProvider();
+            var clock    = new ManualNuvotonFanControlClock();
+            var provider = new NuvotonNct6687DFanControlProvider(clock);
 
             access.SetRuntimeRegister(0xA00, 0xA0);
             access.SetRuntimeRegister(0xA01, 0x12);
-
-            // Act
             ConfigureNct6687DREngineStatusTransitions(access);
 
+            // Act
+            var result = provider.TrySetManualFanDuty(access, chip, "NCT6687DR.PWM1", 0x80);
+
             // Assert
-            Assert.IsTrue(provider.TrySetManualFanDuty(access, chip, "NCT6687DR.PWM1", 0x80));
+            Assert.IsTrue(result);
 
             CollectionAssert.AreEqual(
                 new ushort[] { 0xA01, 0xA00, 0xA28, 0xA01 },
                 access.RuntimeRegisterWrites.Select(write => write.Key).ToArray());
+
             Assert.AreEqual(0xD2, access.GetRuntimeRegister(0xA01));
             Assert.AreEqual(0xA1, access.GetRuntimeRegister(0xA00));
             Assert.AreEqual(0x80, access.GetRuntimeRegister(0xA28));
+            Assert.AreEqual(TimeSpan.FromMilliseconds(20), clock.Elapsed);
         }
 
         /// <summary>
@@ -440,7 +444,8 @@ namespace BlackSharp.Hardware.SuperIO.Tests.FanControl
             // Arrange
             var chip     = CreateNuvotonChip(MainboardChipModel.NuvotonNCT6687DR);
             var access   = new TestMainboardChipAccess(chip);
-            var provider = new NuvotonNct6687DFanControlProvider();
+            var clock    = new ManualNuvotonFanControlClock();
+            var provider = new NuvotonNct6687DFanControlProvider(clock);
 
             access.SetRuntimeRegister(0xCF8, 0x08);
 
@@ -463,6 +468,9 @@ namespace BlackSharp.Hardware.SuperIO.Tests.FanControl
             Assert.IsNull(access.NextRejectedRuntimeReadRegister);
 
             Assert.IsTrue(access.RuntimeRegisterWrites.Any(write => write.Key == 0xA01 && (write.Value & 0x40) != 0));
+
+            // A failed read adds one poll delay. A missing completion status consumes the full timeout.
+            Assert.AreEqual(TimeSpan.FromMilliseconds(status == 0 ? 1010 : 11), clock.Elapsed);
         }
 
         /// <summary>
@@ -474,7 +482,8 @@ namespace BlackSharp.Hardware.SuperIO.Tests.FanControl
             // Arrange
             var chip     = CreateNuvotonChip(MainboardChipModel.NuvotonNCT6687DR);
             var access   = new TestMainboardChipAccess(chip) { RejectedRuntimeReadRegister = 0xCF8 };
-            var provider = new NuvotonNct6687DFanControlProvider();
+            var clock    = new ManualNuvotonFanControlClock();
+            var provider = new NuvotonNct6687DFanControlProvider(clock);
 
             // Act
             var result = provider.TrySetManualFanDuty(access, chip, "NCT6687DR.PWM1", 0x80);
@@ -483,6 +492,31 @@ namespace BlackSharp.Hardware.SuperIO.Tests.FanControl
             Assert.IsFalse(result);
 
             Assert.IsEmpty(access.RuntimeRegisterWrites);
+
+            Assert.AreEqual(TimeSpan.FromSeconds(1), clock.Elapsed);
+        }
+
+        /// <summary>
+        /// Verifies that an engine that stays idle after the configuration request prevents the duty write.
+        /// </summary>
+        [TestMethod]
+        public void Nct6687DRStartTimesOutWhenEngineDoesNotEnterConfiguration()
+        {
+            // Arrange
+            var chip     = CreateNuvotonChip(MainboardChipModel.NuvotonNCT6687DR);
+            var access   = new TestMainboardChipAccess(chip);
+            var clock    = new ManualNuvotonFanControlClock();
+            var provider = new NuvotonNct6687DFanControlProvider(clock);
+
+            // Act
+            var result = provider.TrySetManualFanDuty(access, chip, "NCT6687DR.PWM1", 0x80);
+
+            // Assert
+            Assert.IsFalse(result);
+
+            CollectionAssert.AreEqual(new ushort[] { 0xA01 }, access.RuntimeRegisterWrites.Select(write => write.Key).ToArray());
+            Assert.AreEqual((byte)0x80, access.GetRuntimeRegister(0xA01));
+            Assert.AreEqual(TimeSpan.FromMilliseconds(1010), clock.Elapsed);
         }
 
         /// <summary>
@@ -494,17 +528,18 @@ namespace BlackSharp.Hardware.SuperIO.Tests.FanControl
             // Arrange
             var chip     = CreateNuvotonChip(MainboardChipModel.NuvotonNCT6687DR);
             var access   = new TestMainboardChipAccess(chip);
-            var provider = new NuvotonNct6687DFanControlProvider();
+            var provider = new NuvotonNct6687DFanControlProvider(new ManualNuvotonFanControlClock());
 
             access.SetRuntimeRegister(0xA00, 0xA0);
             access.SetRuntimeRegister(0xA01, 0x12);
             access.SetRuntimeRegister(0xA28, 0x66);
-
-            // Act
             ConfigureNct6687DREngineStatusTransitions(access);
 
+            // Act
+            var result = provider.TrySetFanControlMode(access, chip, "NCT6687DR.PWM1", MainboardFanControlMode.ManualDuty);
+
             // Assert
-            Assert.IsTrue(provider.TrySetFanControlMode(access, chip, "NCT6687DR.PWM1", MainboardFanControlMode.ManualDuty));
+            Assert.IsTrue(result);
 
             CollectionAssert.AreEqual(
                 new ushort[] { 0xA01, 0xA00, 0xA28, 0xA01 },
@@ -1039,16 +1074,17 @@ namespace BlackSharp.Hardware.SuperIO.Tests.FanControl
             // Arrange
             var chip     = CreateNuvotonChip(MainboardChipModel.NuvotonNCT6687DR);
             var access   = new TestMainboardChipAccess(chip);
-            var provider = new NuvotonNct6687DFanControlProvider();
+            var provider = new NuvotonNct6687DFanControlProvider(new ManualNuvotonFanControlClock());
 
             access.SetRuntimeRegister(0x80F, 0xFF);
             access.SetRuntimeRegister(0xA01, 0x03);
-
-            // Act
             ConfigureNct6687DREngineStatusTransitions(access);
 
+            // Act
+            var result = provider.TrySetAutomaticFanControl(access, chip, "NCT6687DR.PWM11");
+
             // Assert
-            Assert.IsTrue(provider.TrySetAutomaticFanControl(access, chip, "NCT6687DR.PWM11"));
+            Assert.IsTrue(result);
 
             CollectionAssert.AreEqual(
                 new ushort[] { 0xA01, 0x80F, 0xA01 },
@@ -1063,6 +1099,7 @@ namespace BlackSharp.Hardware.SuperIO.Tests.FanControl
         [TestMethod]
         public void ClassicNct668xAutomaticMode_RestoresOriginalModeBit()
         {
+            // Check manual and automatic timing for each chip that uses the classic configuration registers.
             foreach (var model in new[]
             {
                 MainboardChipModel.NuvotonNCT6683DT,
@@ -1073,7 +1110,8 @@ namespace BlackSharp.Hardware.SuperIO.Tests.FanControl
                 // Arrange
                 var chip     = CreateNuvotonChip(model);
                 var access   = new TestMainboardChipAccess(chip);
-                var provider = new NuvotonNct6687DFanControlProvider();
+                var clock    = new ManualNuvotonFanControlClock();
+                var provider = new NuvotonNct6687DFanControlProvider(clock);
 
                 access.SetRuntimeRegister(0x160, 0x80);
                 access.SetRuntimeRegister(0xA00, 0xA4);
@@ -1081,15 +1119,23 @@ namespace BlackSharp.Hardware.SuperIO.Tests.FanControl
                 var control = provider.GetFanControls(access, chip)
                     .Single(item => item.ChannelID == "NCT6687D.PWM1");
 
-                // Act and assert
+                // Act
+                var manual = provider.TrySetManualFanDuty(access, chip, control.ChannelID, 0x70);
+
+                // Assert
                 Assert.IsTrue(control.CanSetManualDuty, model.ToString());
                 Assert.IsTrue(control.CanSetAutomaticMode, model.ToString());
-
-                Assert.IsTrue(provider.TrySetManualFanDuty(access, chip, control.ChannelID, 0x70), model.ToString());
+                Assert.IsTrue(manual, model.ToString());
                 Assert.AreEqual(0xA5, access.GetRuntimeRegister(0xA00), model.ToString());
+                Assert.AreEqual(TimeSpan.FromMilliseconds(100), clock.Elapsed, model.ToString());
 
-                Assert.IsTrue(provider.TrySetAutomaticFanControl(access, chip, control.ChannelID), model.ToString());
+                // Act
+                var automatic = provider.TrySetAutomaticFanControl(access, chip, control.ChannelID);
+
+                // Assert
+                Assert.IsTrue(automatic, model.ToString());
                 Assert.AreEqual(0xA4, access.GetRuntimeRegister(0xA00), model.ToString());
+                Assert.AreEqual(TimeSpan.FromMilliseconds(200), clock.Elapsed, model.ToString());
             }
         }
 
@@ -1531,7 +1577,15 @@ namespace BlackSharp.Hardware.SuperIO.Tests.FanControl
         /// <returns>A new MSIB650FAN control backend instance.</returns>
         private static SuperIOFanControlBackend CreateMsiB650FanControlBackend(TestMainboardChipAccess access)
         {
-            return new SuperIOFanControlBackend(access, new ISuperIOSensorProvider[] { new NuvotonNct6687DFanControlProvider() }, new SuperIOFanControlOptions { EnableFanControlWrites = true, Mainboard = new MainboardIdentity("Micro-Star International Co., Ltd.", "MAG B650 TOMAHAWK WIFI (MS-7D75)"), BoardProfiles = new ISuperIOBoardProfile[] { new MsiMagB650TomahawkWifi() }, });
+            return new SuperIOFanControlBackend(
+                access,
+                new ISuperIOSensorProvider[] { new NuvotonNct6687DFanControlProvider(new ManualNuvotonFanControlClock()) },
+                new SuperIOFanControlOptions
+                {
+                    EnableFanControlWrites = true,
+                    Mainboard              = new MainboardIdentity("Micro-Star International Co., Ltd.", "MAG B650 TOMAHAWK WIFI (MS-7D75)"),
+                    BoardProfiles          = new ISuperIOBoardProfile[] { new MsiMagB650TomahawkWifi() },
+                });
         }
 
         /// <summary>
