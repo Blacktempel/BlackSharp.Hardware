@@ -89,7 +89,8 @@ jobs:
     permissions:
       contents: read
     with:
-      upload_build_artifacts: true
+      upload_nuget_packages: true
+      upload_console_log_collector: true
 
   create_draft_release:
     name: Create draft GitHub release

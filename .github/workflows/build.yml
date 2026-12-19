@@ -7,14 +7,23 @@ on:
     branches: ['master']
   workflow_dispatch:
     inputs:
-      upload_build_artifacts:
-        description: Create and upload NuGet packages and ConsoleLogCollector
+      upload_nuget_packages:
+        description: Create and upload NuGet packages
+        required: false
+        default: false
+        type: boolean
+      upload_console_log_collector:
+        description: Create and upload ConsoleLogCollector
         required: false
         default: false
         type: boolean
   workflow_call:
     inputs:
-      upload_build_artifacts:
+      upload_nuget_packages:
+        required: false
+        default: false
+        type: boolean
+      upload_console_log_collector:
         required: false
         default: false
         type: boolean
@@ -161,7 +170,7 @@ jobs:
           }
 
       - name: Pack NuGet packages
-        if: ${{ inputs.upload_build_artifacts }}
+        if: ${{ inputs.upload_nuget_packages }}
         shell: pwsh
         env:
           NUGET_OUTPUT_DIRECTORY: ${{ runner.temp }}\NuGet
@@ -184,14 +193,14 @@ jobs:
           }
 
       - name: Compress NuGet package candidates
-        if: ${{ inputs.upload_build_artifacts }}
+        if: ${{ inputs.upload_nuget_packages }}
         shell: pwsh
         working-directory: ${{ runner.temp }}
         run: |
           & "$env:ProgramFiles\7-Zip\7z.exe" a -t7z -mx=9 -m0=LZMA2 -ms=on BlackSharp.Hardware-NuGet.7z 'NuGet/*.nupkg'
 
       - name: Upload NuGet package candidates
-        if: ${{ inputs.upload_build_artifacts }}
+        if: ${{ inputs.upload_nuget_packages }}
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:
           path: ${{ runner.temp }}/BlackSharp.Hardware-NuGet.7z
@@ -200,7 +209,7 @@ jobs:
           archive: false
 
       - name: Publish ConsoleLogCollector
-        if: ${{ inputs.upload_build_artifacts }}
+        if: ${{ inputs.upload_console_log_collector }}
         shell: pwsh
         env:
           PUBLISH_DIRECTORY: ${{ runner.temp }}\ConsoleLogCollector
@@ -223,14 +232,14 @@ jobs:
             --property:GeneratePackageOnBuild=false
 
       - name: Compress ConsoleLogCollector release candidate
-        if: ${{ inputs.upload_build_artifacts }}
+        if: ${{ inputs.upload_console_log_collector }}
         shell: pwsh
         working-directory: ${{ runner.temp }}
         run: |
           & "$env:ProgramFiles\7-Zip\7z.exe" a -t7z -mx=9 -m0=LZMA2 -ms=on ConsoleLogCollector.7z ConsoleLogCollector
 
       - name: Upload ConsoleLogCollector release candidate
-        if: ${{ inputs.upload_build_artifacts }}
+        if: ${{ inputs.upload_console_log_collector }}
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:
           path: ${{ runner.temp }}/ConsoleLogCollector.7z
