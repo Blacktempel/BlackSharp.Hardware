@@ -115,7 +115,7 @@
     <value>SDRAM-adressering</value>
   </data>
   <data name="SDRAMBL32AndPostPackageRepair" xml:space="preserve">
-    <value>SDRAM BL32 en postpakketreparatie</value>
+    <value>SDRAM: BL32 en reparatie na inkapseling (PPR)</value>
   </data>
   <data name="SDRAMDensityAndBanks" xml:space="preserve">
     <value>SDRAM-dichtheid en banken</value>

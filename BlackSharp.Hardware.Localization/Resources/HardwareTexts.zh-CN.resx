@@ -226,7 +226,7 @@
     <value>SPD</value>
   </data>
   <data name="SPDLength" xml:space="preserve">
-    <value>浪涌保护器长度</value>
+    <value>SPD 长度</value>
   </data>
   <data name="SPDMemoryType" xml:space="preserve">
     <value>SPD内存类型</value>
@@ -268,7 +268,7 @@
     <value>配置文件标志</value>
   </data>
   <data name="SPDByte" xml:space="preserve">
-    <value>防雷字节</value>
+    <value>SPD 字节</value>
   </data>
   <data name="TimingFlags" xml:space="preserve">
     <value>计时标志</value>

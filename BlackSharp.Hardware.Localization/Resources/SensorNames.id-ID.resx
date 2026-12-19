@@ -85,7 +85,7 @@
     <value>Tingkat daya (perkiraan)</value>
   </data>
   <data name="ChargeRate" xml:space="preserve">
-    <value>Tarif Biaya</value>
+    <value>Laju pengisian daya</value>
   </data>
   <data name="DischargeCurrent" xml:space="preserve">
     <value>Debit Saat Ini</value>
@@ -289,7 +289,7 @@
     <value>Penggemar</value>
   </data>
   <data name="FanDuty" xml:space="preserve">
-    <value>Tugas Penggemar</value>
+    <value>Siklus kerja kipas</value>
   </data>
   <data name="Fans" xml:space="preserve">
     <value>Penggemar</value>
@@ -724,7 +724,7 @@
     <value>Tekanan Pompa</value>
   </data>
   <data name="ReceiveDiscards" xml:space="preserve">
-    <value>Terima Pembuangan</value>
+    <value>Paket masuk yang dibuang</value>
   </data>
   <data name="ReceiveErrors" xml:space="preserve">
     <value>Terima Kesalahan</value>

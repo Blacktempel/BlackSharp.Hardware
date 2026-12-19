@@ -17,7 +17,7 @@
     <value>EDID</value>
   </data>
   <data name="AdvertisedDisplayModes" xml:space="preserve">
-    <value>광고 디스플레이 모드</value>
+    <value>디스플레이가 보고한 표시 모드</value>
   </data>
   <data name="BluePrimary" xml:space="preserve">
     <value>블루 프라이머리</value>

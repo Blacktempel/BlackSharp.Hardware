@@ -481,7 +481,7 @@
     <value>啟動重試次數</value>
   </data>
   <data name="Smart.Attribute.SpinUpTime" xml:space="preserve">
-    <value>啟動時間時間</value>
+    <value>主軸加速時間</value>
   </data>
   <data name="Smart.Attribute.StartStopCount" xml:space="preserve">
     <value>啟動/停止計數</value>

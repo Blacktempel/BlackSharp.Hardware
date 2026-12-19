@@ -17,7 +17,7 @@
     <value>EDID</value>
   </data>
   <data name="AdvertisedDisplayModes" xml:space="preserve">
-    <value>Inzerované režimy zobrazení</value>
+    <value>Režimy hlášené monitorem</value>
   </data>
   <data name="BluePrimary" xml:space="preserve">
     <value>Modré primární</value>

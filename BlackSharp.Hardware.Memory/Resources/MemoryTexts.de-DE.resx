@@ -124,7 +124,7 @@
     <value>SDRAM-Gerätetyp</value>
   </data>
   <data name="SDRAMDutyCycleAdjusterAndPartialArraySelfRefresh" xml:space="preserve">
-    <value>SDRAM-Tastgradanpassung und Teilarray-Selbstaktualisierung</value>
+    <value>SDRAM-Tastgradanpassung und Selbstauffrischung eines Teilbereichs (PASR)</value>
   </data>
   <data name="SDRAMMaximumActivateCount" xml:space="preserve">
     <value>Maximale SDRAM-Aktivierungsanzahl (MAC)</value>

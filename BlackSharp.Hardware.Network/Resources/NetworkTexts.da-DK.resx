@@ -85,10 +85,10 @@
     <value>Skjult eller Filtergrænseflade</value>
   </data>
   <data name="InterfaceID" xml:space="preserve">
-    <value>Interface ID</value>
+    <value>Grænsefladens ID</value>
   </data>
   <data name="InterfaceType" xml:space="preserve">
-    <value>Interface Type</value>
+    <value>Grænsefladetype</value>
   </data>
   <data name="IPAddresses" xml:space="preserve">
     <value>IP-adresser</value>
@@ -121,16 +121,16 @@
     <value>PnP enheds-id</value>
   </data>
   <data name="ReceiveBufferSize" xml:space="preserve">
-    <value>Modtag bufferstørrelse</value>
+    <value>Modtagebufferens størrelse</value>
   </data>
   <data name="ReceiveOnly" xml:space="preserve">
-    <value>Kun modtag</value>
+    <value>Kun modtagelse</value>
   </data>
   <data name="SignalQuality" xml:space="preserve">
     <value>Signalkvalitet</value>
   </data>
   <data name="SubsystemDeviceID" xml:space="preserve">
-    <value>Subsystem Device ID</value>
+    <value>Undersystemets enheds-ID</value>
   </data>
   <data name="SubsystemVendorID" xml:space="preserve">
     <value>Undersystemleverandør-id</value>

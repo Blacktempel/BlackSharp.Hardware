@@ -22,10 +22,10 @@
     <value>Espace réservé disponible</value>
   </data>
   <data name="Smart.Attribute.AvailableSpare" xml:space="preserve">
-    <value>Pièces de rechange disponibles</value>
+    <value>Capacité de réserve disponible</value>
   </data>
   <data name="Smart.Attribute.AvailableSpareThreshold" xml:space="preserve">
-    <value>Seuil de rechange disponible</value>
+    <value>Seuil de capacité de réserve disponible</value>
   </data>
   <data name="Smart.Attribute.AverageEraseCount" xml:space="preserve">
     <value>Nombre moyen d'effacements</value>
@@ -40,7 +40,7 @@
     <value>Cycles P/E moyens</value>
   </data>
   <data name="Smart.Attribute.BackgroundProgramPageCount" xml:space="preserve">
-    <value>Nombre de pages du programme d'arrière-plan</value>
+    <value>Nombre de pages programmées en arrière-plan</value>
   </data>
   <data name="Smart.Attribute.BadBlockCount" xml:space="preserve">
     <value>Nombre initial de blocs défectueux</value>
@@ -358,7 +358,7 @@
     <value>Nombre de récupérations RAID</value>
   </data>
   <data name="Smart.Attribute.RAIDUncorrectableCount" xml:space="preserve">
-    <value>Nombre de RAID non corrigibles</value>
+    <value>Nombre d’erreurs RAID non corrigibles</value>
   </data>
   <data name="Smart.Attribute.RAISEECCCorrectableCount" xml:space="preserve">
     <value>AUGMENTER le nombre corrigible ECC</value>
@@ -529,7 +529,7 @@
     <value>Nombre de transitions de la température de gestion thermique 2</value>
   </data>
   <data name="Smart.Attribute.ThermalThrottleStatus" xml:space="preserve">
-    <value>État du régulateur thermique</value>
+    <value>État de la limitation thermique</value>
   </data>
   <data name="Smart.Attribute.ThrottleStatistics" xml:space="preserve">
     <value>Statistiques de limitation</value>
@@ -661,7 +661,7 @@
     <value>Vibration pendant l'écriture</value>
   </data>
   <data name="Smart.Attribute.WarningCompositeTemperatureTime" xml:space="preserve">
-    <value>Avertissement Température composite Temps</value>
+    <value>Durée passée au seuil d’avertissement de la température composite ou au-dessus</value>
   </data>
   <data name="Smart.Attribute.WearLevelingCount" xml:space="preserve">
     <value>Nombre de niveaux d'usure</value>
@@ -688,7 +688,7 @@
     <value>Écrire l’indicateur d’activation de limitation</value>
   </data>
   <data name="HealthStatus.Reason.NvmeAvailableSpareBelowThreshold" xml:space="preserve">
-    <value>La pièce de rechange disponible est tombée en dessous du seuil ({0}% &lt; {1}%).</value>
+    <value>La capacité de réserve disponible est passée sous le seuil ({0}% &lt; {1}%).</value>
   </data>
   <data name="HealthStatus.Reason.NvmeTemperatureError" xml:space="preserve">
     <value>Une erreur de température a été signalée (surchauffe ou sous-refroidissement).</value>
@@ -706,7 +706,7 @@
     <value>La région de mémoire persistante est devenue en lecture seule.</value>
   </data>
   <data name="HealthStatus.Reason.NvmeAvailableSpareAtThreshold" xml:space="preserve">
-    <value>La pièce de rechange disponible a atteint le seuil ({0}% = {1}%).</value>
+    <value>La capacité de réserve disponible a atteint le seuil ({0}% = {1}%).</value>
   </data>
   <data name="HealthStatus.Reason.AttributeBelowThreshold" xml:space="preserve">
     <value>L'attribut {0} ({1}) est inférieur à son seuil ({2} &lt; {3}).</value>

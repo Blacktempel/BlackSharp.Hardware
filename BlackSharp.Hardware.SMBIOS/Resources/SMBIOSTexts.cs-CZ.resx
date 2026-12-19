@@ -94,7 +94,7 @@
     <value>Charakteristika</value>
   </data>
   <data name="FieldChassisHandle" xml:space="preserve">
-    <value>Rukojeť podvozku</value>
+    <value>Odkaz na záznam o skříni</value>
   </data>
   <data name="FieldComponentHandle" xml:space="preserve">
     <value>Komponentní rukojeť</value>
@@ -226,7 +226,7 @@
     <value>Chybová operace</value>
   </data>
   <data name="FieldErrorResolution" xml:space="preserve">
-    <value>Rozlišení chyb</value>
+    <value>Rozsah adres chyby</value>
   </data>
   <data name="FieldErrorStatus" xml:space="preserve">
     <value>Stav chyby</value>
@@ -274,10 +274,10 @@
     <value>Vlastnosti firmwaru</value>
   </data>
   <data name="FieldFirmwareCharacteristicsExtensionByte1" xml:space="preserve">
-    <value>Firmware Characteristics Extension Byte 1</value>
+    <value>Rozšiřující bajt 1 vlastností firmwaru</value>
   </data>
   <data name="FieldFirmwareCharacteristicsExtensionByte2" xml:space="preserve">
-    <value>Firmware Characteristics Extension Byte 2</value>
+    <value>Rozšiřující bajt 2 vlastností firmwaru</value>
   </data>
   <data name="FieldFirmwareComponentName" xml:space="preserve">
     <value>Název součásti firmwaru</value>
@@ -646,7 +646,7 @@
     <value>Typ procesoru</value>
   </data>
   <data name="FieldProcessorUpgrade" xml:space="preserve">
-    <value>Upgrade procesoru</value>
+    <value>Typ patice či montáže procesoru</value>
   </data>
   <data name="FieldProcessorVersion" xml:space="preserve">
     <value>Verze procesoru</value>
@@ -736,7 +736,7 @@
     <value>Typ slotu</value>
   </data>
   <data name="FieldSocketDesignation" xml:space="preserve">
-    <value>Označení zásuvky</value>
+    <value>Označení patice</value>
   </data>
   <data name="FieldSpecificationRevision" xml:space="preserve">
     <value>Revize specifikace</value>
@@ -835,7 +835,7 @@
     <value>ID dodavatele</value>
   </data>
   <data name="FieldVendorSyndrome" xml:space="preserve">
-    <value>Syndrom dodavatele</value>
+    <value>Údaje ECC/CRC specifické pro výrobce</value>
   </data>
   <data name="FieldVersion" xml:space="preserve">
     <value>Verze</value>
@@ -871,7 +871,7 @@
     <value>Systémové informace</value>
   </data>
   <data name="StructureTypeBaseboardOrModuleInformation" xml:space="preserve">
-    <value>Základní deska nebo informace o modulu</value>
+    <value>Informace o základní desce nebo modulu</value>
   </data>
   <data name="StructureTypeSystemEnclosureOrChassis" xml:space="preserve">
     <value>Kryt systému nebo šasi</value>

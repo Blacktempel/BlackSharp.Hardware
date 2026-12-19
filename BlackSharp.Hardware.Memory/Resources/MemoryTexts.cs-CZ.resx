@@ -115,7 +115,7 @@
     <value>SDRAM adresování</value>
   </data>
   <data name="SDRAMBL32AndPostPackageRepair" xml:space="preserve">
-    <value>SDRAM BL32 a oprava po balení</value>
+    <value>SDRAM: BL32 a oprava po zapouzdření (PPR)</value>
   </data>
   <data name="SDRAMDensityAndBanks" xml:space="preserve">
     <value>Hustota SDRAM a banky</value>

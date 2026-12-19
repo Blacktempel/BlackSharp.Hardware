@@ -55,10 +55,10 @@
     <value>Gemiddelde pinspanning</value>
   </data>
   <data name="BalanceCurrentLimit" xml:space="preserve">
-    <value>Saldo huidige limiet</value>
+    <value>Stroomlimiet voor balancering</value>
   </data>
   <data name="BalancePowerLimit" xml:space="preserve">
-    <value>Saldo vermogenslimiet</value>
+    <value>Vermogenslimiet voor balancering</value>
   </data>
   <data name="BatteryTemperature" xml:space="preserve">
     <value>Batterijtemperatuur</value>
@@ -85,7 +85,7 @@
     <value>Laadniveau (geschat)</value>
   </data>
   <data name="ChargeRate" xml:space="preserve">
-    <value>Kostentarief</value>
+    <value>Laadvermogen</value>
   </data>
   <data name="DischargeCurrent" xml:space="preserve">
     <value>Ontlaadstroom</value>
@@ -118,13 +118,13 @@
     <value>Kern</value>
   </data>
   <data name="CoreC3ResidencyNumber" xml:space="preserve">
-    <value>Kern {0} C3-residentie</value>
+    <value>Kern {0}: Tijd in C3</value>
   </data>
   <data name="CoreC6ResidencyNumber" xml:space="preserve">
-    <value>Kern {0} C6-residentie</value>
+    <value>Kern {0}: Tijd in C6</value>
   </data>
   <data name="CoreC7ResidencyNumber" xml:space="preserve">
-    <value>Kern {0} C7-residentie</value>
+    <value>Kern {0}: Tijd in C7</value>
   </data>
   <data name="CoreClockNumber" xml:space="preserve">
     <value>Kern {0} Klok</value>
@@ -292,7 +292,7 @@
     <value>Fan plicht</value>
   </data>
   <data name="Fans" xml:space="preserve">
-    <value>Fans</value>
+    <value>Ventilatoren</value>
   </data>
   <data name="FlowAlarm" xml:space="preserve">
     <value>Stroomalarm</value>
@@ -355,10 +355,10 @@
     <value>GPU-ventilator</value>
   </data>
   <data name="GpuFanDuty" xml:space="preserve">
-    <value>GPU-ventilatorbelasting</value>
+    <value>Aansturing van de GPU-ventilator</value>
   </data>
   <data name="GpuFanDutyNumber" xml:space="preserve">
-    <value>GPU-ventilator {0} Duty</value>
+    <value>Aansturing van GPU-ventilator {0}</value>
   </data>
   <data name="GpuFanNumber" xml:space="preserve">
     <value>GPU-ventilator {0}</value>
@@ -532,7 +532,7 @@
     <value>Hotspot-temperatuur</value>
   </data>
   <data name="InfinityFabricClock" xml:space="preserve">
-    <value>Infinity stoffen klok (FCLK)</value>
+    <value>Klokfrequentie van Infinity Fabric (FCLK)</value>
   </data>
   <data name="IaCoresPower" xml:space="preserve">
     <value>IA kernkracht</value>
@@ -811,10 +811,10 @@
     <value>Totaal DRAM-vermogen</value>
   </data>
   <data name="TotalHostReads" xml:space="preserve">
-    <value>Totaal aantal host-lezingen</value>
+    <value>Totale hoeveelheid door de host gelezen gegevens</value>
   </data>
   <data name="TotalHostWrites" xml:space="preserve">
-    <value>Totaal aantal host-schrijfbewerkingen</value>
+    <value>Totale hoeveelheid door de host geschreven gegevens</value>
   </data>
   <data name="TotalPower" xml:space="preserve">
     <value>Totaal vermogen</value>
@@ -892,7 +892,7 @@
     <value>5V vermogen</value>
   </data>
   <data name="VolumeChange" xml:space="preserve">
-    <value>Volumeverandering</value>
+    <value>Volumeverandering per uur</value>
   </data>
   <data name="WaterFlow" xml:space="preserve">
     <value>Waterstroom</value>

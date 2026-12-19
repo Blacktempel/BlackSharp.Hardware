@@ -130,13 +130,13 @@
     <value>Максимальне значення кількості активацій SDRAM (MAC).</value>
   </data>
   <data name="SDRAMNominalVoltageVDD" xml:space="preserve">
-    <value>SDRAM Nominal Voltage, VDD</value>
+    <value>Номінальна напруга SDRAM (VDD)</value>
   </data>
   <data name="SDRAMNominalVoltageVDDQ" xml:space="preserve">
-    <value>SDRAM Nominal Voltage, VDDQ</value>
+    <value>Номінальна напруга SDRAM (VDDQ)</value>
   </data>
   <data name="SDRAMNominalVoltageVPP" xml:space="preserve">
-    <value>SDRAM Nominal Voltage, VPP</value>
+    <value>Номінальна напруга SDRAM (VPP)</value>
   </data>
   <data name="SDRAMOptionalFeatures" xml:space="preserve">
     <value>Додаткові функції SDRAM</value>
@@ -145,7 +145,7 @@
     <value>Тип упаковки SDRAM</value>
   </data>
   <data name="SDRAMThermalAndRefreshOptions" xml:space="preserve">
-    <value>SDRAM Thermal and Refresh Options</value>
+    <value>Параметри температурного режиму й регенерації SDRAM</value>
   </data>
   <data name="SDRAMTiming" xml:space="preserve">
     <value>Хронометраж SDRAM</value>
@@ -169,10 +169,10 @@
     <value>Параметри вторинної синхронізації</value>
   </data>
   <data name="SPDRevisionForBaseConfigurationParameters" xml:space="preserve">
-    <value>SPD Revision for Base Configuration Parameters</value>
+    <value>Версія SPD для параметрів базової конфігурації</value>
   </data>
   <data name="SPDRevisionForStandardModuleParameters" xml:space="preserve">
-    <value>SPD Revision for Standard Module Parameters</value>
+    <value>Версія SPD для стандартних параметрів модуля</value>
   </data>
   <data name="StandardModuleParameters" xml:space="preserve">
     <value>Стандартні параметри модуля</value>

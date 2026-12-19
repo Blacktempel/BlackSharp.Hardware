@@ -124,7 +124,7 @@
     <value>Vastaanottopuskurin koko</value>
   </data>
   <data name="ReceiveOnly" xml:space="preserve">
-    <value>Vastaanota vain</value>
+    <value>Vain vastaanotto</value>
   </data>
   <data name="SignalQuality" xml:space="preserve">
     <value>Signaalin laatu</value>

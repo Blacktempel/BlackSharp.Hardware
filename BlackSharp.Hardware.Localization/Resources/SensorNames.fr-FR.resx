@@ -64,7 +64,7 @@
     <value>Température de la batterie</value>
   </data>
   <data name="BusClock" xml:space="preserve">
-    <value>Horloge de bus</value>
+    <value>Fréquence du bus</value>
   </data>
   <data name="Channel" xml:space="preserve">
     <value>Chaîne</value>
@@ -97,7 +97,7 @@
     <value>Température des copeaux</value>
   </data>
   <data name="Clock" xml:space="preserve">
-    <value>Horloge</value>
+    <value>Fréquence</value>
   </data>
   <data name="Conductivity" xml:space="preserve">
     <value>Conductivité</value>
@@ -127,7 +127,7 @@
     <value>Noyau {0} Résidence C7</value>
   </data>
   <data name="CoreClockNumber" xml:space="preserve">
-    <value>Noyau {0} Horloge</value>
+    <value>Fréquence du cœur {0}</value>
   </data>
   <data name="CoreCriticalTemperatureNumber" xml:space="preserve">
     <value>Noyau {0} Température critique</value>
@@ -136,7 +136,7 @@
     <value>Noyau {0} Distance à TjMAX</value>
   </data>
   <data name="CoreEffectiveClockNumber" xml:space="preserve">
-    <value>Noyau {0} Horloge effective</value>
+    <value>Fréquence effective du cœur {0}</value>
   </data>
   <data name="CoreEnergyNumber" xml:space="preserve">
     <value>Noyau {0} Énergie</value>
@@ -229,10 +229,10 @@
     <value>Température critique</value>
   </data>
   <data name="Current" xml:space="preserve">
-    <value>Actuel</value>
+    <value>Courant</value>
   </data>
   <data name="CurrentDeviation" xml:space="preserve">
-    <value>Déviation actuelle</value>
+    <value>Écart de courant</value>
   </data>
   <data name="DataDownloaded" xml:space="preserve">
     <value>Données téléchargées</value>
@@ -289,7 +289,7 @@
     <value>Ventilateur</value>
   </data>
   <data name="FanDuty" xml:space="preserve">
-    <value>Devoir des fans</value>
+    <value>Rapport cyclique du ventilateur</value>
   </data>
   <data name="Fans" xml:space="preserve">
     <value>Ventilateurs</value>
@@ -355,10 +355,10 @@
     <value>Ventilateur GPU</value>
   </data>
   <data name="GpuFanDuty" xml:space="preserve">
-    <value>Service de ventilateur GPU</value>
+    <value>Rapport cyclique du ventilateur du GPU</value>
   </data>
   <data name="GpuFanDutyNumber" xml:space="preserve">
-    <value>Ventilateur GPU {0} Devoir</value>
+    <value>Rapport cyclique du ventilateur {0} du GPU</value>
   </data>
   <data name="GpuFanNumber" xml:space="preserve">
     <value>Ventilateur GPU {0}</value>
@@ -568,7 +568,7 @@
     <value>Température du liquide</value>
   </data>
   <data name="Load" xml:space="preserve">
-    <value>Charger</value>
+    <value>Charge</value>
   </data>
   <data name="MaximumHotspotTemperature" xml:space="preserve">
     <value>Température maximale du point chaud</value>
@@ -583,7 +583,7 @@
     <value>Puissance totale maximale</value>
   </data>
   <data name="MemoryClock" xml:space="preserve">
-    <value>Horloge de la mémoire système actuelle (MCLK)</value>
+    <value>Fréquence actuelle de la mémoire système (MCLK)</value>
   </data>
   <data name="MemoryController" xml:space="preserve">
     <value>Contrôleur de mémoire</value>
@@ -682,7 +682,7 @@
     <value>Épingle</value>
   </data>
   <data name="PlatformEnergy" xml:space="preserve">
-    <value>Plateforme Énergie</value>
+    <value>Énergie de la plateforme</value>
   </data>
   <data name="PositiveVoltage12" xml:space="preserve">
     <value>+12V</value>
@@ -730,7 +730,7 @@
     <value>Recevoir des erreurs</value>
   </data>
   <data name="ReceiveLinkSpeed" xml:space="preserve">
-    <value>Vitesse de liaison de réception</value>
+    <value>Vitesse de réception de la liaison</value>
   </data>
   <data name="RemainingCapacity" xml:space="preserve">
     <value>Capacité restante</value>
@@ -835,7 +835,7 @@
     <value>Erreurs de transmission</value>
   </data>
   <data name="TransmitLinkSpeed" xml:space="preserve">
-    <value>Vitesse de liaison de transmission</value>
+    <value>Vitesse d’émission de la liaison</value>
   </data>
   <data name="UncoreClock" xml:space="preserve">
     <value>Horloge Uncore</value>

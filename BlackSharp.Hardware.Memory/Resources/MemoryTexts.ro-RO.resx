@@ -115,7 +115,7 @@
     <value>Adresare SDRAM</value>
   </data>
   <data name="SDRAMBL32AndPostPackageRepair" xml:space="preserve">
-    <value>SDRAM BL32 și reparație post pachet</value>
+    <value>SDRAM: BL32 și reparare după încapsulare (PPR)</value>
   </data>
   <data name="SDRAMDensityAndBanks" xml:space="preserve">
     <value>Densitatea SDRAM și băncile</value>

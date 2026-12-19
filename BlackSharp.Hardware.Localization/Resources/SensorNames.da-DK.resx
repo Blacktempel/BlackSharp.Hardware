@@ -40,7 +40,7 @@
     <value>Omgivelsestemperatur</value>
   </data>
   <data name="AtxPowerTotal" xml:space="preserve">
-    <value>ATX Power Total</value>
+    <value>Samlet ATX-effekt</value>
   </data>
   <data name="AverageActiveCores" xml:space="preserve">
     <value>Gennemsnitlige aktive kerner</value>
@@ -55,10 +55,10 @@
     <value>Gennemsnitlig benspænding</value>
   </data>
   <data name="BalanceCurrentLimit" xml:space="preserve">
-    <value>Balance Strømgrænse</value>
+    <value>Strømgrænse ved balancering</value>
   </data>
   <data name="BalancePowerLimit" xml:space="preserve">
-    <value>Balance Power Limit</value>
+    <value>Effektgrænse ved balancering</value>
   </data>
   <data name="BatteryTemperature" xml:space="preserve">
     <value>Batteritemperatur</value>
@@ -85,7 +85,7 @@
     <value>Ladeniveau (estimeret)</value>
   </data>
   <data name="ChargeRate" xml:space="preserve">
-    <value>Opladningssats</value>
+    <value>Opladningseffekt</value>
   </data>
   <data name="DischargeCurrent" xml:space="preserve">
     <value>Udledningsstrøm</value>
@@ -118,13 +118,13 @@
     <value>Kerne</value>
   </data>
   <data name="CoreC3ResidencyNumber" xml:space="preserve">
-    <value>Core {0} C3-ophold</value>
+    <value>Kerne {0}: Tid i C3</value>
   </data>
   <data name="CoreC6ResidencyNumber" xml:space="preserve">
-    <value>Core {0} C6-residency</value>
+    <value>Kerne {0}: Tid i C6</value>
   </data>
   <data name="CoreC7ResidencyNumber" xml:space="preserve">
-    <value>Core {0} C7-ophold</value>
+    <value>Kerne {0}: Tid i C7</value>
   </data>
   <data name="CoreClockNumber" xml:space="preserve">
     <value>Core {0} Ur</value>
@@ -178,7 +178,7 @@
     <value>CPU Cores Energi</value>
   </data>
   <data name="CpuCoresPower" xml:space="preserve">
-    <value>CPU Cores Power</value>
+    <value>CPU-kernernes effekt</value>
   </data>
   <data name="CpuDpcUsage" xml:space="preserve">
     <value>CPU DPC-brug</value>
@@ -211,7 +211,7 @@
     <value>CPU-pakke Power Limit 2</value>
   </data>
   <data name="CpuPower" xml:space="preserve">
-    <value>CPU Power</value>
+    <value>CPU-effekt</value>
   </data>
   <data name="CpuTctl" xml:space="preserve">
     <value>CPU (Tctl)</value>
@@ -268,7 +268,7 @@
     <value>Energi</value>
   </data>
   <data name="EpsPowerTotal" xml:space="preserve">
-    <value>EPS Power Total</value>
+    <value>Samlet EPS-effekt</value>
   </data>
   <data name="EstimatedInputPower" xml:space="preserve">
     <value>Anslået indgangseffekt</value>
@@ -286,13 +286,13 @@
     <value>Ekstern temperaturalarm</value>
   </data>
   <data name="Fan" xml:space="preserve">
-    <value>Fan</value>
+    <value>Blæser</value>
   </data>
   <data name="FanDuty" xml:space="preserve">
     <value>Fanpligt</value>
   </data>
   <data name="Fans" xml:space="preserve">
-    <value>Fans</value>
+    <value>Blæsere</value>
   </data>
   <data name="FlowAlarm" xml:space="preserve">
     <value>Flow alarm</value>
@@ -307,7 +307,7 @@
     <value>Geartilstand</value>
   </data>
   <data name="Gpu12VHPWRConnectorTotalPower" xml:space="preserve">
-    <value>GPU 12VHPWR Connector Total Power</value>
+    <value>Samlet effekt fra GPU’ens 12VHPWR-stik</value>
   </data>
   <data name="Gpu12VHPWRPinCurrentNumber" xml:space="preserve">
     <value>GPU 12VHPWR Pin {0} Aktuel</value>
@@ -337,7 +337,7 @@
     <value>GPU køler kølevæske</value>
   </data>
   <data name="GpuCopyLoad" xml:space="preserve">
-    <value>GPU Copy Load</value>
+    <value>Belastning ved GPU-kopiering</value>
   </data>
   <data name="GpuCore" xml:space="preserve">
     <value>GPU kerne</value>
@@ -355,10 +355,10 @@
     <value>GPU blæser</value>
   </data>
   <data name="GpuFanDuty" xml:space="preserve">
-    <value>GPU Fan Duty</value>
+    <value>GPU-blæserens styringsprocent</value>
   </data>
   <data name="GpuFanDutyNumber" xml:space="preserve">
-    <value>GPU-blæser {0} Duty</value>
+    <value>Styringsprocent for GPU-blæser {0}</value>
   </data>
   <data name="GpuFanNumber" xml:space="preserve">
     <value>GPU blæser {0}</value>
@@ -481,7 +481,7 @@
     <value>GPU-forsyningslinje {0}, kanal {1}: {2}</value>
   </data>
   <data name="GpuPowerTotal" xml:space="preserve">
-    <value>GPU Power Total</value>
+    <value>Samlet GPU-effekt</value>
   </data>
   <data name="GpuPsu" xml:space="preserve">
     <value>GPU PSU</value>
@@ -526,16 +526,16 @@
     <value>GRID Støj</value>
   </data>
   <data name="GtCoresPower" xml:space="preserve">
-    <value>GT Cores Power</value>
+    <value>GT-kernernes effekt</value>
   </data>
   <data name="HotspotTemperature" xml:space="preserve">
     <value>Hotspot temperatur</value>
   </data>
   <data name="InfinityFabricClock" xml:space="preserve">
-    <value>Infinity Fabric Clock (FCLK)</value>
+    <value>Infinity Fabric-frekvens (FCLK)</value>
   </data>
   <data name="IaCoresPower" xml:space="preserve">
-    <value>IA Cores Power</value>
+    <value>IA-kernernes effekt</value>
   </data>
   <data name="InletTemperature" xml:space="preserve">
     <value>Indløbstemperatur</value>
@@ -589,7 +589,7 @@
     <value>Hukommelsescontroller</value>
   </data>
   <data name="MemoryControllerClock" xml:space="preserve">
-    <value>Memory Controller Clock (UCLK)</value>
+    <value>Hukommelsescontrollerens klokfrekvens (UCLK)</value>
   </data>
   <data name="MemoryControllerRatio" xml:space="preserve">
     <value>UCLK-forhold</value>
@@ -661,7 +661,7 @@
     <value>PCIe RX</value>
   </data>
   <data name="PcieSlotPowerTotal" xml:space="preserve">
-    <value>PCIe Slot Power Total</value>
+    <value>Samlet effekt fra PCIe-stikket</value>
   </data>
   <data name="PcieTx" xml:space="preserve">
     <value>PCIe TX</value>
@@ -811,10 +811,10 @@
     <value>Samlet DRAM Power</value>
   </data>
   <data name="TotalHostReads" xml:space="preserve">
-    <value>Total Host Reads</value>
+    <value>Samlet datamængde læst af værten</value>
   </data>
   <data name="TotalHostWrites" xml:space="preserve">
-    <value>Total vært skriver</value>
+    <value>Samlet datamængde skrevet af værten</value>
   </data>
   <data name="TotalPower" xml:space="preserve">
     <value>Samlet kraft</value>
@@ -823,7 +823,7 @@
     <value>Totalt strømtab</value>
   </data>
   <data name="TotalSystemPower" xml:space="preserve">
-    <value>Total System Power</value>
+    <value>Samlet systemeffekt</value>
   </data>
   <data name="TotalVolume" xml:space="preserve">
     <value>Samlet volumen</value>
@@ -856,7 +856,7 @@
     <value>Videoafkodningsindlæsning</value>
   </data>
   <data name="VideoEncodeLoad" xml:space="preserve">
-    <value>Video Encode Load</value>
+    <value>Belastning ved videokodning</value>
   </data>
   <data name="VirtualFree" xml:space="preserve">
     <value>Gratis virtuel hukommelse</value>
@@ -892,7 +892,7 @@
     <value>5V effekt</value>
   </data>
   <data name="VolumeChange" xml:space="preserve">
-    <value>Ændring af lydstyrke</value>
+    <value>Volumenændring pr. time</value>
   </data>
   <data name="WaterFlow" xml:space="preserve">
     <value>Vandflow</value>
@@ -916,7 +916,7 @@
     <value>Hjælpe</value>
   </data>
   <data name="AuxiliaryController" xml:space="preserve">
-    <value>Auxiliary Controller</value>
+    <value>Hjælpecontroller</value>
   </data>
   <data name="AuxiliaryFan" xml:space="preserve">
     <value>Hjælpe ventilator</value>
@@ -979,7 +979,7 @@
     <value>DisplayID Display-parametre Datablok</value>
   </data>
   <data name="EdidDisplayModel" xml:space="preserve">
-    <value>EDID display model</value>
+    <value>Skærmmodel fra EDID</value>
   </data>
   <data name="ChannelCurrentNumber" xml:space="preserve">
     <value>Kanal {0} Aktuel</value>
@@ -1054,7 +1054,7 @@
     <value>Ventilator nr.{0}</value>
   </data>
   <data name="FanPower" xml:space="preserve">
-    <value>Fan Power</value>
+    <value>Blæserens effekt</value>
   </data>
   <data name="FansControl" xml:space="preserve">
     <value>Ventilatorkontrol</value>

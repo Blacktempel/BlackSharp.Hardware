@@ -100,7 +100,7 @@
     <value>Pergeseran Disk</value>
   </data>
   <data name="Smart.Attribute.DriveLifeProtectionStatus" xml:space="preserve">
-    <value>Mendorong Status Perlindungan Jiwa</value>
+    <value>Status perlindungan umur drive</value>
   </data>
   <data name="Smart.Attribute.ECCBitCorrectionCount" xml:space="preserve">
     <value>Jumlah Koreksi Bit ECC Kumulatif</value>
@@ -481,7 +481,7 @@
     <value>Putar Hitung Coba Lagi</value>
   </data>
   <data name="Smart.Attribute.SpinUpTime" xml:space="preserve">
-    <value>Waktu Pemutaran</value>
+    <value>Waktu mencapai putaran operasi</value>
   </data>
   <data name="Smart.Attribute.StartStopCount" xml:space="preserve">
     <value>Mulai/Hentikan Hitungan</value>

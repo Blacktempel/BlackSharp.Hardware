@@ -31,7 +31,7 @@
     <value>地址</value>
   </data>
   <data name="BusAddress" xml:space="preserve">
-    <value>巴士地址</value>
+    <value>总线地址</value>
   </data>
   <data name="CurrentReceiveLinkSpeed" xml:space="preserve">
     <value>当前接收链路速度</value>
@@ -70,7 +70,7 @@
     <value>司机</value>
   </data>
   <data name="DriverDate" xml:space="preserve">
-    <value>司机日期</value>
+    <value>驱动程序日期</value>
   </data>
   <data name="DriverVersion" xml:space="preserve">
     <value>驱动版本</value>

@@ -22,10 +22,10 @@
     <value>Spazio riservato disponibile</value>
   </data>
   <data name="Smart.Attribute.AvailableSpare" xml:space="preserve">
-    <value>Pezzi di ricambio disponibili</value>
+    <value>Capacità di riserva disponibile</value>
   </data>
   <data name="Smart.Attribute.AvailableSpareThreshold" xml:space="preserve">
-    <value>Soglia di riserva disponibile</value>
+    <value>Soglia della capacità di riserva disponibile</value>
   </data>
   <data name="Smart.Attribute.AverageEraseCount" xml:space="preserve">
     <value>Conteggio medio delle cancellazioni</value>
@@ -40,7 +40,7 @@
     <value>Cicli P/E medi</value>
   </data>
   <data name="Smart.Attribute.BackgroundProgramPageCount" xml:space="preserve">
-    <value>Conteggio pagine del programma in background</value>
+    <value>Numero di pagine programmate in background</value>
   </data>
   <data name="Smart.Attribute.BadBlockCount" xml:space="preserve">
     <value>Conteggio iniziale dei blocchi danneggiati</value>
@@ -100,7 +100,7 @@
     <value>Spostamento del disco</value>
   </data>
   <data name="Smart.Attribute.DriveLifeProtectionStatus" xml:space="preserve">
-    <value>Stato di protezione dalla durata dell'unità</value>
+    <value>Stato della protezione della vita utile dell’unità</value>
   </data>
   <data name="Smart.Attribute.ECCBitCorrectionCount" xml:space="preserve">
     <value>Conteggio cumulativo della correzione dei bit ECC</value>
@@ -223,7 +223,7 @@
     <value>Conteggio voci PS4 a vita</value>
   </data>
   <data name="Smart.Attribute.LifetimeUsed" xml:space="preserve">
-    <value>Percentuale di utilizzo nel corso della vita</value>
+    <value>Percentuale di vita utile consumata</value>
   </data>
   <data name="Smart.Attribute.LoadFriction" xml:space="preserve">
     <value>Carico di attrito</value>
@@ -358,7 +358,7 @@
     <value>Conteggio ripristino RAID</value>
   </data>
   <data name="Smart.Attribute.RAIDUncorrectableCount" xml:space="preserve">
-    <value>Conteggio RAID non correggibile</value>
+    <value>Numero di errori RAID non correggibili</value>
   </data>
   <data name="Smart.Attribute.RAISEECCCorrectableCount" xml:space="preserve">
     <value>AUMENTA Conteggio correggibile ECC</value>
@@ -370,7 +370,7 @@
     <value>Leggi il margine del canale</value>
   </data>
   <data name="Smart.Attribute.ReadErrorRate" xml:space="preserve">
-    <value>Leggi il tasso di errore</value>
+    <value>Tasso di errori di lettura</value>
   </data>
   <data name="Smart.Attribute.ReadErrorRetryRate" xml:space="preserve">
     <value>Percentuale di tentativi di errore di lettura</value>
@@ -469,7 +469,7 @@
     <value>Tasso di errore di lettura soft stab</value>
   </data>
   <data name="Smart.Attribute.SpareBlocksAvailable" xml:space="preserve">
-    <value>Blocchi di ricambio disponibili</value>
+    <value>Blocchi di riserva disponibili</value>
   </data>
   <data name="Smart.Attribute.SpinBuzz" xml:space="preserve">
     <value>Fai girare il ronzio</value>
@@ -529,10 +529,10 @@
     <value>Conteggio transizione temperatura gestione termica 2</value>
   </data>
   <data name="Smart.Attribute.ThermalThrottleStatus" xml:space="preserve">
-    <value>Stato dell'acceleratore termico</value>
+    <value>Stato della limitazione termica</value>
   </data>
   <data name="Smart.Attribute.ThrottleStatistics" xml:space="preserve">
-    <value>Statistiche sull'acceleratore</value>
+    <value>Statistiche sulla limitazione delle prestazioni</value>
   </data>
   <data name="Smart.Attribute.ThroughputPerformance" xml:space="preserve">
     <value>Prestazioni di rendimento</value>
@@ -661,7 +661,7 @@
     <value>Vibrazioni durante la scrittura</value>
   </data>
   <data name="Smart.Attribute.WarningCompositeTemperatureTime" xml:space="preserve">
-    <value>Tempo di avvertenza temperatura composita</value>
+    <value>Tempo a partire dalla soglia di avviso della temperatura composita</value>
   </data>
   <data name="Smart.Attribute.WearLevelingCount" xml:space="preserve">
     <value>Conteggio livellamento usura</value>
@@ -691,7 +691,7 @@
     <value>La riserva disponibile è scesa al di sotto della soglia ({0}% &lt; {1}%).</value>
   </data>
   <data name="HealthStatus.Reason.NvmeTemperatureError" xml:space="preserve">
-    <value>È stato segnalato un errore di temperatura (surriscaldamento o raffreddamento insufficiente).</value>
+    <value>È stato segnalato un errore di temperatura (temperatura troppo alta o troppo bassa).</value>
   </data>
   <data name="HealthStatus.Reason.NvmeSubsystemReliabilityDegraded" xml:space="preserve">
     <value>L'affidabilità del sottosistema NVM è stata ridotta.</value>

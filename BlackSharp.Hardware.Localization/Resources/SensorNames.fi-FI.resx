@@ -55,10 +55,10 @@
     <value>Keskimääräinen nastajännite</value>
   </data>
   <data name="BalanceCurrentLimit" xml:space="preserve">
-    <value>Tasapainon nykyinen raja</value>
+    <value>Tasapainotuksen virtaraja</value>
   </data>
   <data name="BalancePowerLimit" xml:space="preserve">
-    <value>Tasapainon tehoraja</value>
+    <value>Tasapainotuksen tehoraja</value>
   </data>
   <data name="BatteryTemperature" xml:space="preserve">
     <value>Akun lämpötila</value>
@@ -85,7 +85,7 @@
     <value>Varaustaso (arvio)</value>
   </data>
   <data name="ChargeRate" xml:space="preserve">
-    <value>Maksuprosentti</value>
+    <value>Latausteho</value>
   </data>
   <data name="DischargeCurrent" xml:space="preserve">
     <value>Purkausvirta</value>
@@ -115,16 +115,16 @@
     <value>Ohjaustila</value>
   </data>
   <data name="Core" xml:space="preserve">
-    <value>Core</value>
+    <value>Ydin</value>
   </data>
   <data name="CoreC3ResidencyNumber" xml:space="preserve">
-    <value>Core {0} C3 -residenssi</value>
+    <value>Ydin {0}: Aika C3-tilassa</value>
   </data>
   <data name="CoreC6ResidencyNumber" xml:space="preserve">
-    <value>Core {0} C6 -residenssi</value>
+    <value>Ydin {0}: Aika C6-tilassa</value>
   </data>
   <data name="CoreC7ResidencyNumber" xml:space="preserve">
-    <value>Core {0} C7 -residenssi</value>
+    <value>Ydin {0}: Aika C7-tilassa</value>
   </data>
   <data name="CoreClockNumber" xml:space="preserve">
     <value>Ydinkello {0}</value>
@@ -142,7 +142,7 @@
     <value>Ydinenergia {0}</value>
   </data>
   <data name="CoreMax" xml:space="preserve">
-    <value>Core Max</value>
+    <value>Ytimien enimmäislämpötila</value>
   </data>
   <data name="CoreNumber" xml:space="preserve">
     <value>Ydin {0}</value>
@@ -355,10 +355,10 @@
     <value>GPU tuuletin</value>
   </data>
   <data name="GpuFanDuty" xml:space="preserve">
-    <value>GPU Fan Duty</value>
+    <value>GPU-tuulettimen ohjausaste</value>
   </data>
   <data name="GpuFanDutyNumber" xml:space="preserve">
-    <value>GPU-tuuletin {0} Tehtävä</value>
+    <value>GPU-tuulettimen {0} ohjausaste</value>
   </data>
   <data name="GpuFanNumber" xml:space="preserve">
     <value>GPU-tuuletin {0}</value>
@@ -526,16 +526,16 @@
     <value>GRID Melu</value>
   </data>
   <data name="GtCoresPower" xml:space="preserve">
-    <value>GT Cores Power</value>
+    <value>GT-ytimien teho</value>
   </data>
   <data name="HotspotTemperature" xml:space="preserve">
     <value>Hotspotin lämpötila</value>
   </data>
   <data name="InfinityFabricClock" xml:space="preserve">
-    <value>Infinity Fabric Clock (FCLK)</value>
+    <value>Infinity Fabric -kellotaajuus (FCLK)</value>
   </data>
   <data name="IaCoresPower" xml:space="preserve">
-    <value>IA Cores Power</value>
+    <value>IA-ytimien teho</value>
   </data>
   <data name="InletTemperature" xml:space="preserve">
     <value>Tulolämpötila</value>
@@ -811,10 +811,10 @@
     <value>DRAM-teho yhteensä</value>
   </data>
   <data name="TotalHostReads" xml:space="preserve">
-    <value>Isäntälukemat yhteensä</value>
+    <value>Isännän lukema datamäärä yhteensä</value>
   </data>
   <data name="TotalHostWrites" xml:space="preserve">
-    <value>Isäntäkirjoituksia yhteensä</value>
+    <value>Isännän kirjoittama datamäärä yhteensä</value>
   </data>
   <data name="TotalPower" xml:space="preserve">
     <value>Kokonaisteho</value>
@@ -892,7 +892,7 @@
     <value>5V teho</value>
   </data>
   <data name="VolumeChange" xml:space="preserve">
-    <value>Äänenvoimakkuuden muutos</value>
+    <value>Tilavuuden muutosnopeus</value>
   </data>
   <data name="WaterFlow" xml:space="preserve">
     <value>Veden virtaus</value>
@@ -973,10 +973,10 @@
     <value>DDC/CI Monitor Configuration API</value>
   </data>
   <data name="DisplayIDDisplayDeviceDataBlock" xml:space="preserve">
-    <value>DisplayID Display Device Data Block</value>
+    <value>DisplayID:n näyttölaitetietojen lohko</value>
   </data>
   <data name="DisplayIDDisplayParametersDataBlock" xml:space="preserve">
-    <value>DisplayID Display Parameters Data Block</value>
+    <value>DisplayID:n näyttöparametrien tietolohko</value>
   </data>
   <data name="EdidDisplayModel" xml:space="preserve">
     <value>EDID näyttömalli</value>

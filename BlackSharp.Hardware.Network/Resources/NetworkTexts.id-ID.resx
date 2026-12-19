@@ -16,7 +16,7 @@
     <value>Adaptor</value>
   </data>
   <data name="CategoryAddressing" xml:space="preserve">
-    <value>Mengatasi</value>
+    <value>Pengalamatan</value>
   </data>
   <data name="CategoryConnection" xml:space="preserve">
     <value>Koneksi</value>
@@ -70,7 +70,7 @@
     <value>Sopir</value>
   </data>
   <data name="DriverDate" xml:space="preserve">
-    <value>Tanggal Pengemudi</value>
+    <value>Tanggal driver</value>
   </data>
   <data name="DriverVersion" xml:space="preserve">
     <value>Versi Pengemudi</value>

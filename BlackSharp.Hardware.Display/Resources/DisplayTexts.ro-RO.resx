@@ -17,7 +17,7 @@
     <value>EDID</value>
   </data>
   <data name="AdvertisedDisplayModes" xml:space="preserve">
-    <value>Moduri de afișare anunțate</value>
+    <value>Moduri de afișare raportate de monitor</value>
   </data>
   <data name="BluePrimary" xml:space="preserve">
     <value>Primar albastru</value>

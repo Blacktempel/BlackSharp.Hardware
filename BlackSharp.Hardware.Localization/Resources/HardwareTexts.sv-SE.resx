@@ -346,7 +346,7 @@
     <value>Observera</value>
   </data>
   <data name="DriveLetter" xml:space="preserve">
-    <value>Drive Letter</value>
+    <value>Enhetsbeteckning</value>
   </data>
   <data name="FreeSpace" xml:space="preserve">
     <value>Ledigt utrymme</value>

@@ -115,7 +115,7 @@
     <value>Adresowanie SDRAM-u</value>
   </data>
   <data name="SDRAMBL32AndPostPackageRepair" xml:space="preserve">
-    <value>Naprawa SDRAM BL32 i pakietu pocztowego</value>
+    <value>SDRAM: BL32 i naprawa po obudowaniu układu (PPR)</value>
   </data>
   <data name="SDRAMDensityAndBanks" xml:space="preserve">
     <value>Gęstość i banki SDRAM-u</value>

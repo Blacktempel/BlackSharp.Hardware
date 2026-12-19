@@ -196,10 +196,10 @@
     <value>Schreibvorgänge bei hoher Flughöhe</value>
   </data>
   <data name="Smart.Attribute.HostDataRead" xml:space="preserve">
-    <value>Gesamte Host-Lesevorgänge</value>
+    <value>Vom Host gelesene Datenmenge</value>
   </data>
   <data name="Smart.Attribute.HostDataWritten" xml:space="preserve">
-    <value>Gesamte Host-Schreibvorgänge</value>
+    <value>Vom Host geschriebene Datenmenge</value>
   </data>
   <data name="Smart.Attribute.HostProgramPageCount" xml:space="preserve">
     <value>Host-Programmierseitenanzahl</value>
@@ -226,16 +226,16 @@
     <value>Prozent der Lebensdauer verbraucht</value>
   </data>
   <data name="Smart.Attribute.LoadFriction" xml:space="preserve">
-    <value>Ladereibung</value>
+    <value>Reibung beim Ausparken der Schreib-/Leseköpfe</value>
   </data>
   <data name="Smart.Attribute.LoadInTime" xml:space="preserve">
-    <value>Ladeeinzugszeit</value>
+    <value>Zeit zum Ausparken der Schreib-/Leseköpfe</value>
   </data>
   <data name="Smart.Attribute.LoadUnloadCycleCount" xml:space="preserve">
-    <value>Anzahl der Lade-/Entladezyklen</value>
+    <value>Auspark- und Parkzyklen der Schreib-/Leseköpfe</value>
   </data>
   <data name="Smart.Attribute.LoadedHours" xml:space="preserve">
-    <value>Geladene Stunden</value>
+    <value>Betriebsstunden mit ausgeparkten Köpfen</value>
   </data>
   <data name="Smart.Attribute.MAMRHealthMonitor" xml:space="preserve">
     <value>MAMR-Zustandsüberwachung</value>
@@ -244,7 +244,7 @@
     <value>Maximale Löschanzahl laut Spezifikation</value>
   </data>
   <data name="Smart.Attribute.MaxRatedPECounts" xml:space="preserve">
-    <value>Maximal bewertete PE-Zyklen</value>
+    <value>Maximal spezifizierte P/E-Zyklen</value>
   </data>
   <data name="Smart.Attribute.MaximumBadBlocksPerDie" xml:space="preserve">
     <value>Maximale fehlerhafte Blöcke pro Die</value>
@@ -634,7 +634,7 @@
     <value>Unerwarteter Stromverlust</value>
   </data>
   <data name="Smart.Attribute.UnsafeShutdownCount" xml:space="preserve">
-    <value>Unsichere Abschaltungen</value>
+    <value>Nicht ordnungsgemäße Abschaltungen</value>
   </data>
   <data name="Smart.Attribute.UnusedReservedBlockCount" xml:space="preserve">
     <value>Anzahl ungenutzter Reserveblöcke (gesamt)</value>

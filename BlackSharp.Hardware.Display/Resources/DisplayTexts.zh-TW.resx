@@ -74,7 +74,7 @@
     <value>內部顯示</value>
   </data>
   <data name="ManufactureDate" xml:space="preserve">
-    <value>製造商日期</value>
+    <value>製造日期</value>
   </data>
   <data name="ManufacturerID" xml:space="preserve">
     <value>製造商 ID</value>

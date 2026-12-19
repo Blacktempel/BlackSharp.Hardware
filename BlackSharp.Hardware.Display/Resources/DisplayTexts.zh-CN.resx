@@ -17,7 +17,7 @@
     <value>EDID</value>
   </data>
   <data name="AdvertisedDisplayModes" xml:space="preserve">
-    <value>广告显示模式</value>
+    <value>显示器报告的显示模式</value>
   </data>
   <data name="BluePrimary" xml:space="preserve">
     <value>蓝色原色</value>

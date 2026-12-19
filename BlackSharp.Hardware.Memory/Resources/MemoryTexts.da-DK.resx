@@ -34,7 +34,7 @@
     <value>CRC</value>
   </data>
   <data name="CRCForBaseConfigurationSection" xml:space="preserve">
-    <value>CRC for Base Configuration Section</value>
+    <value>CRC for grundkonfigurationsafsnittet</value>
   </data>
   <data name="CRCForSPDBytes0To509" xml:space="preserve">
     <value>CRC for SPD-bytes 0~509</value>
@@ -79,7 +79,7 @@
     <value>Medium tidsbase udbytte</value>
   </data>
   <data name="MediumTimebaseDivisor" xml:space="preserve">
-    <value>Medium Timebase Divisor</value>
+    <value>Divisor for den mellemlange tidsbase</value>
   </data>
   <data name="ModuleManufacturerID" xml:space="preserve">
     <value>Modulproducent-id</value>
@@ -115,7 +115,7 @@
     <value>SDRAM-adressering</value>
   </data>
   <data name="SDRAMBL32AndPostPackageRepair" xml:space="preserve">
-    <value>SDRAM BL32 og postpakkereparation</value>
+    <value>SDRAM: BL32 og reparation efter indkapsling (PPR)</value>
   </data>
   <data name="SDRAMDensityAndBanks" xml:space="preserve">
     <value>SDRAM-densitet og banker</value>
@@ -148,7 +148,7 @@
     <value>SDRAM termiske og opdateringsmuligheder</value>
   </data>
   <data name="SDRAMTiming" xml:space="preserve">
-    <value>SDRAM Timing</value>
+    <value>SDRAM-tidsparametre</value>
   </data>
   <data name="SecondSDRAMAddressing" xml:space="preserve">
     <value>Anden SDRAM-adressering</value>

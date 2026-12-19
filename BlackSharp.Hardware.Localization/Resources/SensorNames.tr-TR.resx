@@ -64,7 +64,7 @@
     <value>Pil Sıcaklığı</value>
   </data>
   <data name="BusClock" xml:space="preserve">
-    <value>Otobüs Saati</value>
+    <value>Veri yolu frekansı</value>
   </data>
   <data name="Channel" xml:space="preserve">
     <value>Kanal</value>
@@ -97,7 +97,7 @@
     <value>Çip Sıcaklığı</value>
   </data>
   <data name="Clock" xml:space="preserve">
-    <value>Saat</value>
+    <value>Saat frekansı</value>
   </data>
   <data name="Conductivity" xml:space="preserve">
     <value>İletkenlik</value>
@@ -127,7 +127,7 @@
     <value>Çekirdek {0} C7 Uzmanlığı</value>
   </data>
   <data name="CoreClockNumber" xml:space="preserve">
-    <value>Çekirdek {0} Saat</value>
+    <value>Çekirdek {0} frekansı</value>
   </data>
   <data name="CoreCriticalTemperatureNumber" xml:space="preserve">
     <value>Çekirdek {0} Kritik Sıcaklık</value>
@@ -136,7 +136,7 @@
     <value>Çekirdek {0} TjMAX'a Uzaklık</value>
   </data>
   <data name="CoreEffectiveClockNumber" xml:space="preserve">
-    <value>Çekirdek {0} Etkin Saat</value>
+    <value>Çekirdek {0} etkin frekansı</value>
   </data>
   <data name="CoreEnergyNumber" xml:space="preserve">
     <value>Çekirdek {0} Enerji</value>
@@ -229,7 +229,7 @@
     <value>Kritik Sıcaklık</value>
   </data>
   <data name="Current" xml:space="preserve">
-    <value>Mevcut</value>
+    <value>Akım</value>
   </data>
   <data name="CurrentDeviation" xml:space="preserve">
     <value>Akım Sapması</value>
@@ -289,7 +289,7 @@
     <value>hayran</value>
   </data>
   <data name="FanDuty" xml:space="preserve">
-    <value>Fan Görevi</value>
+    <value>Fan görev döngüsü</value>
   </data>
   <data name="Fans" xml:space="preserve">
     <value>Hayranlar</value>
@@ -355,10 +355,10 @@
     <value>GPU Fanı</value>
   </data>
   <data name="GpuFanDuty" xml:space="preserve">
-    <value>GPU Fan Görevi</value>
+    <value>GPU fanının görev döngüsü</value>
   </data>
   <data name="GpuFanDutyNumber" xml:space="preserve">
-    <value>GPU Fanı {0} Görevi</value>
+    <value>GPU fanı {0}: görev döngüsü</value>
   </data>
   <data name="GpuFanNumber" xml:space="preserve">
     <value>GPU Fanı {0}</value>
@@ -583,7 +583,7 @@
     <value>Maksimum Toplam Güç</value>
   </data>
   <data name="MemoryClock" xml:space="preserve">
-    <value>Geçerli Sistem Bellek Saati (MCLK)</value>
+    <value>Geçerli sistem belleği frekansı (MCLK)</value>
   </data>
   <data name="MemoryController" xml:space="preserve">
     <value>Bellek Denetleyicisi</value>
@@ -730,7 +730,7 @@
     <value>Hata Alma</value>
   </data>
   <data name="ReceiveLinkSpeed" xml:space="preserve">
-    <value>Bağlantı Hızını Alın</value>
+    <value>Bağlantının alım hızı</value>
   </data>
   <data name="RemainingCapacity" xml:space="preserve">
     <value>Kalan Kapasite</value>
@@ -835,7 +835,7 @@
     <value>İletim Hataları</value>
   </data>
   <data name="TransmitLinkSpeed" xml:space="preserve">
-    <value>İletim Bağlantı Hızı</value>
+    <value>Bağlantının gönderim hızı</value>
   </data>
   <data name="UncoreClock" xml:space="preserve">
     <value>Çekirdeksiz Saat</value>

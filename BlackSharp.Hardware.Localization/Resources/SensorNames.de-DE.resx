@@ -223,7 +223,7 @@
     <value>CPU (Tdie)</value>
   </data>
   <data name="CpuUserUsage" xml:space="preserve">
-    <value>CPU-Benutzerauslastung</value>
+    <value>CPU-Auslastung im Benutzermodus</value>
   </data>
   <data name="CriticalTemperature" xml:space="preserve">
     <value>Kritische Temperatur</value>
@@ -289,7 +289,7 @@
     <value>Lüfter</value>
   </data>
   <data name="FanDuty" xml:space="preserve">
-    <value>Lüfterauslastung</value>
+    <value>Lüfteransteuerung</value>
   </data>
   <data name="Fans" xml:space="preserve">
     <value>Lüfter</value>
@@ -355,10 +355,10 @@
     <value>GPU-Lüfter</value>
   </data>
   <data name="GpuFanDuty" xml:space="preserve">
-    <value>GPU-Lüfterleistung</value>
+    <value>GPU-Lüfteransteuerung</value>
   </data>
   <data name="GpuFanDutyNumber" xml:space="preserve">
-    <value>GPU-Lüfter {0}: Leistung</value>
+    <value>GPU-Lüfter {0}: Ansteuerung</value>
   </data>
   <data name="GpuFanNumber" xml:space="preserve">
     <value>GPU-Lüfter {0}</value>
@@ -532,7 +532,7 @@
     <value>Hotspot-Temperatur</value>
   </data>
   <data name="InfinityFabricClock" xml:space="preserve">
-    <value>Infinity-Fabric-Takt</value>
+    <value>Infinity-Fabric-Takt (FCLK)</value>
   </data>
   <data name="IaCoresPower" xml:space="preserve">
     <value>IA-Kernleistung</value>
@@ -799,7 +799,7 @@
     <value>Thread {0}: Auslastung</value>
   </data>
   <data name="ThreadUserUsageNumber" xml:space="preserve">
-    <value>Thread {0}: Benutzerauslastung</value>
+    <value>Thread {0}: Auslastung im Benutzermodus</value>
   </data>
   <data name="TotalCpuUsage" xml:space="preserve">
     <value>CPU-Gesamtauslastung</value>
@@ -811,10 +811,10 @@
     <value>DRAM-Gesamtleistung</value>
   </data>
   <data name="TotalHostReads" xml:space="preserve">
-    <value>Gesamte Host-Lesevorgänge</value>
+    <value>Vom Host gelesene Datenmenge</value>
   </data>
   <data name="TotalHostWrites" xml:space="preserve">
-    <value>Gesamte Host-Schreibvorgänge</value>
+    <value>Vom Host geschriebene Datenmenge</value>
   </data>
   <data name="TotalPower" xml:space="preserve">
     <value>Gesamtleistung</value>
@@ -895,7 +895,7 @@
     <value>5-V-Leistung</value>
   </data>
   <data name="VolumeChange" xml:space="preserve">
-    <value>Volumenänderung</value>
+    <value>Volumenänderungsrate</value>
   </data>
   <data name="WaterFlow" xml:space="preserve">
     <value>Wasserdurchfluss</value>

@@ -145,7 +145,7 @@
     <value>Laiteohjelmiston versiotiedot</value>
   </data>
   <data name="Smart.Attribute.FlashReadSectorCount" xml:space="preserve">
-    <value>Flash Read Sector Count</value>
+    <value>Flash-muistista luettujen sektoreiden määrä</value>
   </data>
   <data name="Smart.Attribute.FlashWriteSectorCount" xml:space="preserve">
     <value>Flash-kirjoitussektorien määrä</value>
@@ -175,7 +175,7 @@
     <value>Hyvä Block Count, System Block Count</value>
   </data>
   <data name="Smart.Attribute.GrownBadBlocks" xml:space="preserve">
-    <value>Kasvaneet huonot lohkot</value>
+    <value>Myöhemmin vioittuneet lohkot</value>
   </data>
   <data name="Smart.Attribute.HaltSystemIDFlashID" xml:space="preserve">
     <value>Pysäytä järjestelmätunnus, Flash-tunnus</value>
@@ -196,10 +196,10 @@
     <value>High Fly kirjoittaa</value>
   </data>
   <data name="Smart.Attribute.HostDataRead" xml:space="preserve">
-    <value>Isäntälukemat yhteensä</value>
+    <value>Isännän lukema datamäärä yhteensä</value>
   </data>
   <data name="Smart.Attribute.HostDataWritten" xml:space="preserve">
-    <value>Isäntäkirjoituksia yhteensä</value>
+    <value>Isännän kirjoittama datamäärä yhteensä</value>
   </data>
   <data name="Smart.Attribute.HostProgramPageCount" xml:space="preserve">
     <value>Isäntäohjelman sivumäärä</value>
@@ -226,25 +226,25 @@
     <value>Prosentti käyttöiän käytetty</value>
   </data>
   <data name="Smart.Attribute.LoadFriction" xml:space="preserve">
-    <value>Kuormituskitka</value>
+    <value>Luku- ja kirjoituspäiden siirron kitka</value>
   </data>
   <data name="Smart.Attribute.LoadInTime" xml:space="preserve">
-    <value>Lataa ajoissa</value>
+    <value>Luku- ja kirjoituspäiden siirtoaika käyttöasentoon</value>
   </data>
   <data name="Smart.Attribute.LoadUnloadCycleCount" xml:space="preserve">
-    <value>Lataus/purkujaksojen määrä</value>
+    <value>Luku- ja kirjoituspäiden siirto- ja pysäköintijaksot</value>
   </data>
   <data name="Smart.Attribute.LoadedHours" xml:space="preserve">
-    <value>Ladatut tunnit</value>
+    <value>Käyttötunnit luku- ja kirjoituspäiden ollessa käyttöasennossa</value>
   </data>
   <data name="Smart.Attribute.MAMRHealthMonitor" xml:space="preserve">
     <value>MAMR terveysmonitori</value>
   </data>
   <data name="Smart.Attribute.MaxEraseCountOfSpec" xml:space="preserve">
-    <value>Max Erase Count of Spec</value>
+    <value>Tyhjennyskertojen enimmäismäärä (määrityksen mukaan)</value>
   </data>
   <data name="Smart.Attribute.MaxRatedPECounts" xml:space="preserve">
-    <value>Suurin sallittu PE-määrä</value>
+    <value>P/E-jaksojen määritetty enimmäismäärä</value>
   </data>
   <data name="Smart.Attribute.MaximumBadBlocksPerDie" xml:space="preserve">
     <value>Enimmäismäärä huonoja lohkoja per nosto</value>
@@ -325,7 +325,7 @@
     <value>Käytetty prosenttiosuus</value>
   </data>
   <data name="Smart.Attribute.PowerCycleCount" xml:space="preserve">
-    <value>Power Cycle Count</value>
+    <value>Virrankytkentäjaksojen määrä</value>
   </data>
   <data name="Smart.Attribute.PowerFailBackupHealth" xml:space="preserve">
     <value>Virtakatkos Varmuuskopion kunto</value>
@@ -337,7 +337,7 @@
     <value>Virran katkaisun vetäytymislaskenta</value>
   </data>
   <data name="Smart.Attribute.PowerOnHours" xml:space="preserve">
-    <value>Käynnistysajat</value>
+    <value>Käyttötunnit</value>
   </data>
   <data name="Smart.Attribute.ProgramFailCount" xml:space="preserve">
     <value>Ohjelmavirheiden määrä</value>
@@ -370,7 +370,7 @@
     <value>Lue Kanavan marginaali</value>
   </data>
   <data name="Smart.Attribute.ReadErrorRate" xml:space="preserve">
-    <value>Lue virheprosentti</value>
+    <value>Lukuvirheiden osuus</value>
   </data>
   <data name="Smart.Attribute.ReadErrorRetryRate" xml:space="preserve">
     <value>Lue virheiden uudelleenyritysprosentti</value>
@@ -412,7 +412,7 @@
     <value>Runtime Bad Block (yhteensä)</value>
   </data>
   <data name="Smart.Attribute.SATADownshiftCount" xml:space="preserve">
-    <value>SATA Downshift Count</value>
+    <value>SATA-linkin nopeuden laskukerrat</value>
   </data>
   <data name="Smart.Attribute.SATAPhysicalErrorCount" xml:space="preserve">
     <value>SATA PHY -virheiden määrä</value>
@@ -634,7 +634,7 @@
     <value>Odottamaton tehon menetys</value>
   </data>
   <data name="Smart.Attribute.UnsafeShutdownCount" xml:space="preserve">
-    <value>Turvattomat sammutukset</value>
+    <value>Virheelliset sammutukset</value>
   </data>
   <data name="Smart.Attribute.UnusedReservedBlockCount" xml:space="preserve">
     <value>Käyttämätön varattu lohkomäärä (yhteensä)</value>

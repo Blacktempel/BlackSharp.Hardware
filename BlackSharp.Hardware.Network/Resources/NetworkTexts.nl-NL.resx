@@ -121,7 +121,7 @@
     <value>PnP-apparaat-ID</value>
   </data>
   <data name="ReceiveBufferSize" xml:space="preserve">
-    <value>Buffergrootte ontvangen</value>
+    <value>Grootte van de ontvangstbuffer</value>
   </data>
   <data name="ReceiveOnly" xml:space="preserve">
     <value>Alleen ontvangen</value>

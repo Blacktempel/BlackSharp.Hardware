@@ -358,7 +358,7 @@
     <value>Recuento de recuperaciones RAID</value>
   </data>
   <data name="Smart.Attribute.RAIDUncorrectableCount" xml:space="preserve">
-    <value>Recuento RAID no corregible</value>
+    <value>Número de errores RAID no corregibles</value>
   </data>
   <data name="Smart.Attribute.RAISEECCCorrectableCount" xml:space="preserve">
     <value>Recuento corregible RAISE ECC</value>
@@ -661,7 +661,7 @@
     <value>Vibración durante escritura</value>
   </data>
   <data name="Smart.Attribute.WarningCompositeTemperatureTime" xml:space="preserve">
-    <value>Tiempo de temperatura compuesta de advertencia</value>
+    <value>Tiempo en el umbral de advertencia de temperatura compuesta o por encima</value>
   </data>
   <data name="Smart.Attribute.WearLevelingCount" xml:space="preserve">
     <value>Recuento de nivelación de desgaste</value>

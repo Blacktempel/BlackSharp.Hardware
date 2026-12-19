@@ -85,7 +85,7 @@
     <value>电量（估计）</value>
   </data>
   <data name="ChargeRate" xml:space="preserve">
-    <value>收费率</value>
+    <value>充电功率</value>
   </data>
   <data name="DischargeCurrent" xml:space="preserve">
     <value>放电电流</value>
@@ -118,13 +118,13 @@
     <value>核心</value>
   </data>
   <data name="CoreC3ResidencyNumber" xml:space="preserve">
-    <value>核心 {0} C3 驻场实习</value>
+    <value>核心 {0} 的 C3 状态时间占比</value>
   </data>
   <data name="CoreC6ResidencyNumber" xml:space="preserve">
-    <value>核心 {0} C6 驻场实习</value>
+    <value>核心 {0} 的 C6 状态时间占比</value>
   </data>
   <data name="CoreC7ResidencyNumber" xml:space="preserve">
-    <value>核心 {0} C7 驻场实习</value>
+    <value>核心 {0} 的 C7 状态时间占比</value>
   </data>
   <data name="CoreClockNumber" xml:space="preserve">
     <value>核心 {0} 时钟</value>
@@ -229,7 +229,7 @@
     <value>临界温度</value>
   </data>
   <data name="Current" xml:space="preserve">
-    <value>当前</value>
+    <value>电流</value>
   </data>
   <data name="CurrentDeviation" xml:space="preserve">
     <value>电流偏差</value>
@@ -289,7 +289,7 @@
     <value>风扇</value>
   </data>
   <data name="FanDuty" xml:space="preserve">
-    <value>粉丝职责</value>
+    <value>风扇占空比</value>
   </data>
   <data name="Fans" xml:space="preserve">
     <value>粉丝</value>
@@ -724,7 +724,7 @@
     <value>泵压力</value>
   </data>
   <data name="ReceiveDiscards" xml:space="preserve">
-    <value>接收丢弃物</value>
+    <value>接收时丢弃的数据包数</value>
   </data>
   <data name="ReceiveErrors" xml:space="preserve">
     <value>接收错误</value>

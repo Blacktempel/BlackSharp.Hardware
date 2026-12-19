@@ -46,7 +46,7 @@
     <value>은행 연결</value>
   </data>
   <data name="FieldBankLocator" xml:space="preserve">
-    <value>은행 찾기</value>
+    <value>메모리 뱅크 위치</value>
   </data>
   <data name="FieldBaseAddress" xml:space="preserve">
     <value>기본 주소</value>
@@ -313,7 +313,7 @@
     <value>그룹 이름</value>
   </data>
   <data name="FieldHandle" xml:space="preserve">
-    <value>손잡이</value>
+    <value>핸들</value>
   </data>
   <data name="FieldHardwareSecuritySettings" xml:space="preserve">
     <value>하드웨어 보안 설정</value>

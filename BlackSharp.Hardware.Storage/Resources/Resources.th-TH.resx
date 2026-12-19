@@ -22,7 +22,7 @@
     <value>พื้นที่ว่างที่สงวนไว้</value>
   </data>
   <data name="Smart.Attribute.AvailableSpare" xml:space="preserve">
-    <value>มีอะไหล่จำหน่าย</value>
+    <value>ความจุสำรองที่ยังใช้ได้</value>
   </data>
   <data name="Smart.Attribute.AvailableSpareThreshold" xml:space="preserve">
     <value>เกณฑ์อะไหล่ที่มีอยู่</value>

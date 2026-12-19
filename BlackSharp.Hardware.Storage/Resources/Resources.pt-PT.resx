@@ -22,10 +22,10 @@
     <value>Espaço reservado disponível</value>
   </data>
   <data name="Smart.Attribute.AvailableSpare" xml:space="preserve">
-    <value>Sobressalente disponível</value>
+    <value>Capacidade de reserva disponível</value>
   </data>
   <data name="Smart.Attribute.AvailableSpareThreshold" xml:space="preserve">
-    <value>Limite sobressalente disponível</value>
+    <value>Limiar da capacidade de reserva disponível</value>
   </data>
   <data name="Smart.Attribute.AverageEraseCount" xml:space="preserve">
     <value>Contagem média de apagamentos</value>
@@ -40,7 +40,7 @@
     <value>Ciclos médios de preço/lucro</value>
   </data>
   <data name="Smart.Attribute.BackgroundProgramPageCount" xml:space="preserve">
-    <value>Contagem de páginas do programa em segundo plano</value>
+    <value>Número de páginas programadas em segundo plano</value>
   </data>
   <data name="Smart.Attribute.BadBlockCount" xml:space="preserve">
     <value>Contagem inicial de blocos defeituosos</value>
@@ -100,7 +100,7 @@
     <value>Mudança de disco</value>
   </data>
   <data name="Smart.Attribute.DriveLifeProtectionStatus" xml:space="preserve">
-    <value>Conduzir o estado de proteção de vida</value>
+    <value>Estado de proteção da vida útil da unidade</value>
   </data>
   <data name="Smart.Attribute.ECCBitCorrectionCount" xml:space="preserve">
     <value>Contagem cumulativa de correção de bits ECC</value>
@@ -223,7 +223,7 @@
     <value>Contagem de entradas vitalícias da PS4</value>
   </data>
   <data name="Smart.Attribute.LifetimeUsed" xml:space="preserve">
-    <value>Percentagem de tempo de uso</value>
+    <value>Percentagem da vida útil consumida</value>
   </data>
   <data name="Smart.Attribute.LoadFriction" xml:space="preserve">
     <value>Atrito de carregamento</value>
@@ -358,7 +358,7 @@
     <value>Recuperação RAID Contagem</value>
   </data>
   <data name="Smart.Attribute.RAIDUncorrectableCount" xml:space="preserve">
-    <value>Contagem de RAID não corrigível</value>
+    <value>Número de erros RAID incorrigíveis</value>
   </data>
   <data name="Smart.Attribute.RAISEECCCorrectableCount" xml:space="preserve">
     <value>Contagem de RAISE ECC corrigível</value>
@@ -529,10 +529,10 @@
     <value>Contagem de transição de temperatura 2 de gerenciamento térmico</value>
   </data>
   <data name="Smart.Attribute.ThermalThrottleStatus" xml:space="preserve">
-    <value>Status do acelerador térmico</value>
+    <value>Estado da limitação térmica</value>
   </data>
   <data name="Smart.Attribute.ThrottleStatistics" xml:space="preserve">
-    <value>Estatísticas do acelerador</value>
+    <value>Estatísticas de limitação do desempenho</value>
   </data>
   <data name="Smart.Attribute.ThroughputPerformance" xml:space="preserve">
     <value>Desempenho da Taxa de Transferência</value>
@@ -661,7 +661,7 @@
     <value>Vibração Durante a Gravação</value>
   </data>
   <data name="Smart.Attribute.WarningCompositeTemperatureTime" xml:space="preserve">
-    <value>Tempo de temperatura composto de aviso</value>
+    <value>Tempo no limiar de aviso da temperatura composta ou acima</value>
   </data>
   <data name="Smart.Attribute.WearLevelingCount" xml:space="preserve">
     <value>Contagem de nivelamento de desgaste</value>
@@ -688,10 +688,10 @@
     <value>Sinalizador de ativação de limitação de gravação</value>
   </data>
   <data name="HealthStatus.Reason.NvmeAvailableSpareBelowThreshold" xml:space="preserve">
-    <value>O sobressalente disponível desceu abaixo do limite ({0}% &lt; {1}%).</value>
+    <value>A capacidade de reserva disponível desceu abaixo do limiar ({0}% &lt; {1}%).</value>
   </data>
   <data name="HealthStatus.Reason.NvmeTemperatureError" xml:space="preserve">
-    <value>Foi relatado um erro de temperatura (superaquecimento ou subresfriamento).</value>
+    <value>Foi detetado um erro de temperatura (temperatura demasiado alta ou baixa).</value>
   </data>
   <data name="HealthStatus.Reason.NvmeSubsystemReliabilityDegraded" xml:space="preserve">
     <value>A fiabilidade do subsistema NVM foi degradada.</value>
@@ -706,7 +706,7 @@
     <value>A região de memória persistente tornou-se somente leitura.</value>
   </data>
   <data name="HealthStatus.Reason.NvmeAvailableSpareAtThreshold" xml:space="preserve">
-    <value>A peça sobresselente disponível atingiu o limite ({0}% = {1}%).</value>
+    <value>A capacidade de reserva disponível atingiu o limiar ({0}% = {1}%).</value>
   </data>
   <data name="HealthStatus.Reason.AttributeBelowThreshold" xml:space="preserve">
     <value>O atributo {0} ({1}) está abaixo do seu limite ({2} &lt; {3}).</value>

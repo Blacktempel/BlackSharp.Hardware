@@ -55,10 +55,10 @@
     <value>Średnie napięcie na pinach</value>
   </data>
   <data name="BalanceCurrentLimit" xml:space="preserve">
-    <value>Limit prądu równowagi</value>
+    <value>Limit prądu równoważenia</value>
   </data>
   <data name="BalancePowerLimit" xml:space="preserve">
-    <value>Limit mocy równowagi</value>
+    <value>Limit mocy równoważenia</value>
   </data>
   <data name="BatteryTemperature" xml:space="preserve">
     <value>Temperatura akumulatora</value>
@@ -85,7 +85,7 @@
     <value>Poziom naładowania (szacowany)</value>
   </data>
   <data name="ChargeRate" xml:space="preserve">
-    <value>Szybkość ładowania</value>
+    <value>Moc ładowania</value>
   </data>
   <data name="DischargeCurrent" xml:space="preserve">
     <value>Prąd rozładowania</value>
@@ -118,13 +118,13 @@
     <value>Rdzeń</value>
   </data>
   <data name="CoreC3ResidencyNumber" xml:space="preserve">
-    <value>Rdzeń {0} Miejsce zamieszkania C3</value>
+    <value>Rdzeń {0}: Czas w stanie C3</value>
   </data>
   <data name="CoreC6ResidencyNumber" xml:space="preserve">
-    <value>Rdzeń {0} C6 Miejsce zamieszkania</value>
+    <value>Rdzeń {0}: Czas w stanie C6</value>
   </data>
   <data name="CoreC7ResidencyNumber" xml:space="preserve">
-    <value>Rdzeń {0} C7 Miejsce zamieszkania</value>
+    <value>Rdzeń {0}: Czas w stanie C7</value>
   </data>
   <data name="CoreClockNumber" xml:space="preserve">
     <value>Rdzeń {0} Zegar</value>
@@ -355,10 +355,10 @@
     <value>Wentylator GPU</value>
   </data>
   <data name="GpuFanDuty" xml:space="preserve">
-    <value>Obowiązek wentylatora GPU</value>
+    <value>Wysterowanie wentylatora GPU</value>
   </data>
   <data name="GpuFanDutyNumber" xml:space="preserve">
-    <value>Wentylator GPU {0} Obciążenie</value>
+    <value>Wysterowanie wentylatora GPU {0}</value>
   </data>
   <data name="GpuFanNumber" xml:space="preserve">
     <value>Wentylator GPU {0}</value>
@@ -532,7 +532,7 @@
     <value>Temperatura hotspotu</value>
   </data>
   <data name="InfinityFabricClock" xml:space="preserve">
-    <value>Zegar tkaninowy Infinity (FCLK)</value>
+    <value>Częstotliwość taktowania Infinity Fabric (FCLK)</value>
   </data>
   <data name="IaCoresPower" xml:space="preserve">
     <value>Moc rdzeni IA</value>
@@ -811,10 +811,10 @@
     <value>Całkowita moc pamięci DRAM</value>
   </data>
   <data name="TotalHostReads" xml:space="preserve">
-    <value>Całkowita liczba odczytów hosta</value>
+    <value>Łączna ilość danych odczytanych przez hosta</value>
   </data>
   <data name="TotalHostWrites" xml:space="preserve">
-    <value>Całkowita liczba zapisów hosta</value>
+    <value>Łączna ilość danych zapisanych przez hosta</value>
   </data>
   <data name="TotalPower" xml:space="preserve">
     <value>Całkowita moc</value>
@@ -892,7 +892,7 @@
     <value>Zasilanie 5 V</value>
   </data>
   <data name="VolumeChange" xml:space="preserve">
-    <value>Zmiana głośności</value>
+    <value>Tempo zmiany objętości</value>
   </data>
   <data name="WaterFlow" xml:space="preserve">
     <value>Przepływ wody</value>

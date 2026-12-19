@@ -64,7 +64,7 @@
     <value>Temperatura della batteria</value>
   </data>
   <data name="BusClock" xml:space="preserve">
-    <value>Orologio dell'autobus</value>
+    <value>Frequenza del bus</value>
   </data>
   <data name="Channel" xml:space="preserve">
     <value>Canale</value>
@@ -97,7 +97,7 @@
     <value>Temperatura del truciolo</value>
   </data>
   <data name="Clock" xml:space="preserve">
-    <value>Orologio</value>
+    <value>Frequenza</value>
   </data>
   <data name="Conductivity" xml:space="preserve">
     <value>Conduttività</value>
@@ -127,7 +127,7 @@
     <value>Residenza principale {0} C7</value>
   </data>
   <data name="CoreClockNumber" xml:space="preserve">
-    <value>Core {0} Orologio</value>
+    <value>Frequenza del core {0}</value>
   </data>
   <data name="CoreCriticalTemperatureNumber" xml:space="preserve">
     <value>Nucleo {0} Temperatura critica</value>
@@ -136,7 +136,7 @@
     <value>Nucleo {0} Distanza da TjMAX</value>
   </data>
   <data name="CoreEffectiveClockNumber" xml:space="preserve">
-    <value>Core {0} Orologio effettivo</value>
+    <value>Frequenza effettiva del core {0}</value>
   </data>
   <data name="CoreEnergyNumber" xml:space="preserve">
     <value>Core {0} Energia</value>
@@ -289,7 +289,7 @@
     <value>Ventilatore</value>
   </data>
   <data name="FanDuty" xml:space="preserve">
-    <value>Dovere dei tifosi</value>
+    <value>Ciclo di lavoro della ventola</value>
   </data>
   <data name="Fans" xml:space="preserve">
     <value>Tifosi</value>
@@ -355,10 +355,10 @@
     <value>Ventola della GPU</value>
   </data>
   <data name="GpuFanDuty" xml:space="preserve">
-    <value>Servizio ventola GPU</value>
+    <value>Ciclo di lavoro della ventola della GPU</value>
   </data>
   <data name="GpuFanDutyNumber" xml:space="preserve">
-    <value>Ventola GPU {0} Servizio</value>
+    <value>Ciclo di lavoro della ventola {0} della GPU</value>
   </data>
   <data name="GpuFanNumber" xml:space="preserve">
     <value>Ventola GPU {0}</value>
@@ -568,7 +568,7 @@
     <value>Temperatura del liquido</value>
   </data>
   <data name="Load" xml:space="preserve">
-    <value>Caricare</value>
+    <value>Carico</value>
   </data>
   <data name="MaximumHotspotTemperature" xml:space="preserve">
     <value>Temperatura massima dell'hotspot</value>
@@ -583,7 +583,7 @@
     <value>Potenza totale massima</value>
   </data>
   <data name="MemoryClock" xml:space="preserve">
-    <value>Orologio della memoria di sistema corrente (MCLK)</value>
+    <value>Frequenza attuale della memoria di sistema (MCLK)</value>
   </data>
   <data name="MemoryController" xml:space="preserve">
     <value>Controllore della memoria</value>
@@ -730,7 +730,7 @@
     <value>Ricevi errori</value>
   </data>
   <data name="ReceiveLinkSpeed" xml:space="preserve">
-    <value>Ricevi velocità di collegamento</value>
+    <value>Velocità di ricezione del collegamento</value>
   </data>
   <data name="RemainingCapacity" xml:space="preserve">
     <value>Capacità rimanente</value>
@@ -835,7 +835,7 @@
     <value>Trasmettere errori</value>
   </data>
   <data name="TransmitLinkSpeed" xml:space="preserve">
-    <value>Trasmissione della velocità di collegamento</value>
+    <value>Velocità di trasmissione del collegamento</value>
   </data>
   <data name="UncoreClock" xml:space="preserve">
     <value>Orologio non core</value>

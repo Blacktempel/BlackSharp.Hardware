@@ -85,7 +85,7 @@
     <value>電量（估計）</value>
   </data>
   <data name="ChargeRate" xml:space="preserve">
-    <value>收費率</value>
+    <value>充電功率</value>
   </data>
   <data name="DischargeCurrent" xml:space="preserve">
     <value>放電電流</value>
@@ -118,13 +118,13 @@
     <value>核心</value>
   </data>
   <data name="CoreC3ResidencyNumber" xml:space="preserve">
-    <value>核心 {0} C3 駐場實習</value>
+    <value>核心 {0} 處於 C3 狀態的時間比例</value>
   </data>
   <data name="CoreC6ResidencyNumber" xml:space="preserve">
-    <value>核心 {0} C6 駐場實習</value>
+    <value>核心 {0} 處於 C6 狀態的時間比例</value>
   </data>
   <data name="CoreC7ResidencyNumber" xml:space="preserve">
-    <value>核心 {0} C7 駐場實習</value>
+    <value>核心 {0} 處於 C7 狀態的時間比例</value>
   </data>
   <data name="CoreClockNumber" xml:space="preserve">
     <value>核心 {0} 時鐘</value>
@@ -289,13 +289,13 @@
     <value>風扇</value>
   </data>
   <data name="FanDuty" xml:space="preserve">
-    <value>粉絲職責</value>
+    <value>風扇工作週期</value>
   </data>
   <data name="Fans" xml:space="preserve">
     <value>粉絲</value>
   </data>
   <data name="FlowAlarm" xml:space="preserve">
-    <value>流程警報</value>
+    <value>流量警報</value>
   </data>
   <data name="FreeSpace" xml:space="preserve">
     <value>可用空間</value>
@@ -559,7 +559,7 @@
     <value>L3 快取 {0} 電源</value>
   </data>
   <data name="LeakageIndicator" xml:space="preserve">
-    <value>漏電指標</value>
+    <value>冷卻液洩漏指標</value>
   </data>
   <data name="Liquid" xml:space="preserve">
     <value>液體</value>
@@ -1069,7 +1069,7 @@
     <value>填充水平</value>
   </data>
   <data name="Flow" xml:space="preserve">
-    <value>流程</value>
+    <value>流量</value>
   </data>
   <data name="Input" xml:space="preserve">
     <value>輸入</value>

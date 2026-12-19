@@ -91,7 +91,7 @@
     <value>放電電流</value>
   </data>
   <data name="DischargeRate" xml:space="preserve">
-    <value>吐出量</value>
+    <value>放電電力</value>
   </data>
   <data name="ChipTemperature" xml:space="preserve">
     <value>チップ温度</value>
@@ -229,7 +229,7 @@
     <value>臨界温度</value>
   </data>
   <data name="Current" xml:space="preserve">
-    <value>現在</value>
+    <value>電流</value>
   </data>
   <data name="CurrentDeviation" xml:space="preserve">
     <value>現在の偏差</value>
@@ -289,7 +289,7 @@
     <value>ファン</value>
   </data>
   <data name="FanDuty" xml:space="preserve">
-    <value>ファンの義務</value>
+    <value>ファンのデューティ比</value>
   </data>
   <data name="Fans" xml:space="preserve">
     <value>ファン</value>
@@ -724,7 +724,7 @@
     <value>ポンプ圧力</value>
   </data>
   <data name="ReceiveDiscards" xml:space="preserve">
-    <value>破棄を受け取る</value>
+    <value>受信時の破棄パケット数</value>
   </data>
   <data name="ReceiveErrors" xml:space="preserve">
     <value>受信エラー</value>
@@ -892,7 +892,7 @@
     <value>5V電源</value>
   </data>
   <data name="VolumeChange" xml:space="preserve">
-    <value>音量の変更</value>
+    <value>体積変化率</value>
   </data>
   <data name="WaterFlow" xml:space="preserve">
     <value>水の流れ</value>

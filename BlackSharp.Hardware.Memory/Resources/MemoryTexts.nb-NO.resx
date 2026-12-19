@@ -34,7 +34,7 @@
     <value>CRC</value>
   </data>
   <data name="CRCForBaseConfigurationSection" xml:space="preserve">
-    <value>CRC for Base Configuration Section</value>
+    <value>CRC for grunnkonfigurasjonsdelen</value>
   </data>
   <data name="CRCForSPDBytes0To509" xml:space="preserve">
     <value>CRC for SPD-byte 0~509</value>
@@ -115,7 +115,7 @@
     <value>SDRAM-adressering</value>
   </data>
   <data name="SDRAMBL32AndPostPackageRepair" xml:space="preserve">
-    <value>SDRAM BL32 og postpakkereparasjon</value>
+    <value>SDRAM: BL32 og reparasjon etter innkapsling (PPR)</value>
   </data>
   <data name="SDRAMDensityAndBanks" xml:space="preserve">
     <value>SDRAM-tetthet og banker</value>
@@ -148,7 +148,7 @@
     <value>SDRAM termiske og oppdateringsalternativer</value>
   </data>
   <data name="SDRAMTiming" xml:space="preserve">
-    <value>SDRAM Timing</value>
+    <value>SDRAM-tidsparametere</value>
   </data>
   <data name="SecondSDRAMAddressing" xml:space="preserve">
     <value>Andre SDRAM-adressering</value>

@@ -55,10 +55,10 @@
     <value>Průměrné napětí kolíku</value>
   </data>
   <data name="BalanceCurrentLimit" xml:space="preserve">
-    <value>Limit proudu zůstatku</value>
+    <value>Limit proudu vyvažování</value>
   </data>
   <data name="BalancePowerLimit" xml:space="preserve">
-    <value>Balance Power Limit</value>
+    <value>Limit výkonu vyvažování</value>
   </data>
   <data name="BatteryTemperature" xml:space="preserve">
     <value>Teplota baterie</value>
@@ -85,7 +85,7 @@
     <value>Úroveň nabití (odhad)</value>
   </data>
   <data name="ChargeRate" xml:space="preserve">
-    <value>Sazba poplatků</value>
+    <value>Nabíjecí výkon</value>
   </data>
   <data name="DischargeCurrent" xml:space="preserve">
     <value>Vybíjecí proud</value>
@@ -118,13 +118,13 @@
     <value>Jádro</value>
   </data>
   <data name="CoreC3ResidencyNumber" xml:space="preserve">
-    <value>Core {0} C3 Rezidence</value>
+    <value>Jádro {0}: Doba ve stavu C3</value>
   </data>
   <data name="CoreC6ResidencyNumber" xml:space="preserve">
-    <value>Core {0} C6 Rezidence</value>
+    <value>Jádro {0}: Doba ve stavu C6</value>
   </data>
   <data name="CoreC7ResidencyNumber" xml:space="preserve">
-    <value>Core {0} C7 Rezidence</value>
+    <value>Jádro {0}: Doba ve stavu C7</value>
   </data>
   <data name="CoreClockNumber" xml:space="preserve">
     <value>Jádro {0} Hodiny</value>
@@ -286,7 +286,7 @@
     <value>Alarm externí teploty</value>
   </data>
   <data name="Fan" xml:space="preserve">
-    <value>Fan</value>
+    <value>Ventilátor</value>
   </data>
   <data name="FanDuty" xml:space="preserve">
     <value>Povinnost fanoušků</value>
@@ -355,10 +355,10 @@
     <value>Ventilátor GPU</value>
   </data>
   <data name="GpuFanDuty" xml:space="preserve">
-    <value>Povinnost ventilátoru GPU</value>
+    <value>Střída ventilátoru GPU</value>
   </data>
   <data name="GpuFanDutyNumber" xml:space="preserve">
-    <value>Ventilátor GPU {0} Zátěž</value>
+    <value>Střída ventilátoru GPU {0}</value>
   </data>
   <data name="GpuFanNumber" xml:space="preserve">
     <value>Ventilátor GPU {0}</value>
@@ -532,10 +532,10 @@
     <value>Teplota hotspotu</value>
   </data>
   <data name="InfinityFabricClock" xml:space="preserve">
-    <value>Infinity Fabric Clock (FCLK)</value>
+    <value>Takt Infinity Fabric (FCLK)</value>
   </data>
   <data name="IaCoresPower" xml:space="preserve">
-    <value>IA Cores Power</value>
+    <value>Příkon jader IA</value>
   </data>
   <data name="InletTemperature" xml:space="preserve">
     <value>Vstupní teplota</value>
@@ -628,7 +628,7 @@
     <value>Překročen limit výkonu balíčku/kroužku</value>
   </data>
   <data name="PackageRingThermalThrottling" xml:space="preserve">
-    <value>Package/Ring Thermal Throttling</value>
+    <value>Tepelné omezení pouzdra CPU / kruhové sběrnice</value>
   </data>
   <data name="PacketsReceived" xml:space="preserve">
     <value>Přijaté pakety</value>
@@ -811,10 +811,10 @@
     <value>Celkový výkon DRAM</value>
   </data>
   <data name="TotalHostReads" xml:space="preserve">
-    <value>Celkový počet přečtení hostitele</value>
+    <value>Objem dat přečtených hostitelem</value>
   </data>
   <data name="TotalHostWrites" xml:space="preserve">
-    <value>Celkový počet zápisů hostitele</value>
+    <value>Objem dat zapsaných hostitelem</value>
   </data>
   <data name="TotalPower" xml:space="preserve">
     <value>Celkový výkon</value>
@@ -838,7 +838,7 @@
     <value>Rychlost přenosu</value>
   </data>
   <data name="UncoreClock" xml:space="preserve">
-    <value>Uncore Clock</value>
+    <value>Takt části Uncore</value>
   </data>
   <data name="UnknownProtocolPackets" xml:space="preserve">
     <value>Neznámé protokolové pakety</value>
@@ -892,7 +892,7 @@
     <value>Napájení 5V</value>
   </data>
   <data name="VolumeChange" xml:space="preserve">
-    <value>Změna hlasitosti</value>
+    <value>Rychlost změny objemu</value>
   </data>
   <data name="WaterFlow" xml:space="preserve">
     <value>Průtok vody</value>
@@ -1024,7 +1024,7 @@
     <value>Počítadlo {0}</value>
   </data>
   <data name="CpuCoolerCoolant" xml:space="preserve">
-    <value>Chladič CPU</value>
+    <value>Teplota chladicí kapaliny CPU</value>
   </data>
   <data name="DissipatedPower" xml:space="preserve">
     <value>Rozptýlený výkon</value>
@@ -1051,7 +1051,7 @@
     <value>Ventilátor #{0} Ovládání</value>
   </data>
   <data name="FanNumber" xml:space="preserve">
-    <value>Fan #{0}</value>
+    <value>Ventilátor č. {0}</value>
   </data>
   <data name="FanPower" xml:space="preserve">
     <value>Výkon ventilátoru</value>
@@ -1174,22 +1174,22 @@
     <value>Čerpadlo není připojeno</value>
   </data>
   <data name="Fan1NotConnected" xml:space="preserve">
-    <value>Fan1 Not Connected</value>
+    <value>Ventilátor 1 není připojen</value>
   </data>
   <data name="Fan2NotConnected" xml:space="preserve">
-    <value>Fan2 Not Connected</value>
+    <value>Ventilátor 2 není připojen</value>
   </data>
   <data name="Fan3NotConnected" xml:space="preserve">
-    <value>Fan3 Not Connected</value>
+    <value>Ventilátor 3 není připojen</value>
   </data>
   <data name="Fan4NotConnected" xml:space="preserve">
     <value>Fan4 Nepřipojen</value>
   </data>
   <data name="Pump1NotConnected" xml:space="preserve">
-    <value>Pump1 Not Connected</value>
+    <value>Čerpadlo 1 není připojeno</value>
   </data>
   <data name="Pump2NotConnected" xml:space="preserve">
-    <value>Pump2 Not Connected</value>
+    <value>Čerpadlo 2 není připojeno</value>
   </data>
   <data name="Fan1Stalled" xml:space="preserve">
     <value>Ventilátor 1 se zastavil</value>
@@ -1348,7 +1348,7 @@
     <value>Dolní limit snímače teploty</value>
   </data>
   <data name="LastLevelCacheMisses" xml:space="preserve">
-    <value>Chyby mezipaměti poslední úrovně</value>
+    <value>Nenalezené položky v mezipaměti poslední úrovně za sekundu</value>
   </data>
   <data name="OnBattery" xml:space="preserve">
     <value>Napájení z baterie</value>

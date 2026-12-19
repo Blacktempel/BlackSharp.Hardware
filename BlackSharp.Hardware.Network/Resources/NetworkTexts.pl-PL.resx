@@ -121,10 +121,10 @@
     <value>Identyfikator urządzenia PnP</value>
   </data>
   <data name="ReceiveBufferSize" xml:space="preserve">
-    <value>Odbierz rozmiar bufora</value>
+    <value>Rozmiar bufora odbiorczego</value>
   </data>
   <data name="ReceiveOnly" xml:space="preserve">
-    <value>Tylko odbieraj</value>
+    <value>Tylko odbiór</value>
   </data>
   <data name="SignalQuality" xml:space="preserve">
     <value>Jakość sygnału</value>

@@ -76,7 +76,7 @@
     <value>키 바이트/모듈 유형</value>
   </data>
   <data name="MediumTimebaseDividend" xml:space="preserve">
-    <value>중간 시간축 배당</value>
+    <value>중간 시간 기준 피제수</value>
   </data>
   <data name="MediumTimebaseDivisor" xml:space="preserve">
     <value>중간 시간축 제수</value>

@@ -55,10 +55,10 @@
     <value>Gjennomsnittlig pinnespenning</value>
   </data>
   <data name="BalanceCurrentLimit" xml:space="preserve">
-    <value>Balansestrømgrense</value>
+    <value>Strømgrense ved balansering</value>
   </data>
   <data name="BalancePowerLimit" xml:space="preserve">
-    <value>Balansekraftgrense</value>
+    <value>Effektgrense ved balansering</value>
   </data>
   <data name="BatteryTemperature" xml:space="preserve">
     <value>Batteritemperatur</value>
@@ -85,7 +85,7 @@
     <value>Ladenivå (estimert)</value>
   </data>
   <data name="ChargeRate" xml:space="preserve">
-    <value>Charge Rate</value>
+    <value>Ladeeffekt</value>
   </data>
   <data name="DischargeCurrent" xml:space="preserve">
     <value>Utløpsstrøm</value>
@@ -118,13 +118,13 @@
     <value>Kjerne</value>
   </data>
   <data name="CoreC3ResidencyNumber" xml:space="preserve">
-    <value>Kjerne {0} C3-bosted</value>
+    <value>Kjerne {0}: Tid i C3</value>
   </data>
   <data name="CoreC6ResidencyNumber" xml:space="preserve">
-    <value>Kjerne {0} C6-bosted</value>
+    <value>Kjerne {0}: Tid i C6</value>
   </data>
   <data name="CoreC7ResidencyNumber" xml:space="preserve">
-    <value>Kjerne {0} C7 bosted</value>
+    <value>Kjerne {0}: Tid i C7</value>
   </data>
   <data name="CoreClockNumber" xml:space="preserve">
     <value>Kjerne {0} Klokke</value>
@@ -205,7 +205,7 @@
     <value>CPU-pakkekraft</value>
   </data>
   <data name="CpuPackagePowerLimit1" xml:space="preserve">
-    <value>CPU Package Power Limit 1</value>
+    <value>Effektgrense 1 for CPU-pakken</value>
   </data>
   <data name="CpuPackagePowerLimit2" xml:space="preserve">
     <value>CPU-pakke Power Limit 2</value>
@@ -268,7 +268,7 @@
     <value>Energi</value>
   </data>
   <data name="EpsPowerTotal" xml:space="preserve">
-    <value>EPS Power Total</value>
+    <value>Samlet EPS-effekt</value>
   </data>
   <data name="EstimatedInputPower" xml:space="preserve">
     <value>Estimert inngangseffekt</value>
@@ -292,7 +292,7 @@
     <value>Vifteplikt</value>
   </data>
   <data name="Fans" xml:space="preserve">
-    <value>Fans</value>
+    <value>Vifter</value>
   </data>
   <data name="FlowAlarm" xml:space="preserve">
     <value>Strømningsalarm</value>
@@ -355,10 +355,10 @@
     <value>GPU vifte</value>
   </data>
   <data name="GpuFanDuty" xml:space="preserve">
-    <value>GPU-vifteplikt</value>
+    <value>GPU-viftestyring</value>
   </data>
   <data name="GpuFanDutyNumber" xml:space="preserve">
-    <value>GPU-vifte {0} Duty</value>
+    <value>Styring av GPU-vifte {0}</value>
   </data>
   <data name="GpuFanNumber" xml:space="preserve">
     <value>GPU-vifte {0}</value>
@@ -526,16 +526,16 @@
     <value>GRID Støy</value>
   </data>
   <data name="GtCoresPower" xml:space="preserve">
-    <value>GT Cores Power</value>
+    <value>GT-kjernenes effekt</value>
   </data>
   <data name="HotspotTemperature" xml:space="preserve">
     <value>Hotspot-temperatur</value>
   </data>
   <data name="InfinityFabricClock" xml:space="preserve">
-    <value>Infinity Fabric Clock (FCLK)</value>
+    <value>Klokkefrekvens for Infinity Fabric (FCLK)</value>
   </data>
   <data name="IaCoresPower" xml:space="preserve">
-    <value>IA Cores Power</value>
+    <value>IA-kjernenes effekt</value>
   </data>
   <data name="InletTemperature" xml:space="preserve">
     <value>Innløpstemperatur</value>
@@ -646,7 +646,7 @@
     <value>PCB Hotspot Temperatur</value>
   </data>
   <data name="PcieConnectorPowerTotal" xml:space="preserve">
-    <value>PCIe Connector Power Total</value>
+    <value>Samlet effekt fra PCIe-strømkontakten</value>
   </data>
   <data name="PcieLinkBandwidth" xml:space="preserve">
     <value>PCIe Link Båndbredde</value>
@@ -661,7 +661,7 @@
     <value>PCIe RX</value>
   </data>
   <data name="PcieSlotPowerTotal" xml:space="preserve">
-    <value>PCIe Slot Power Total</value>
+    <value>Samlet effekt fra PCIe-sporet</value>
   </data>
   <data name="PcieTx" xml:space="preserve">
     <value>PCIe TX</value>
@@ -811,10 +811,10 @@
     <value>Total DRAM-kraft</value>
   </data>
   <data name="TotalHostReads" xml:space="preserve">
-    <value>Totalt vertslesninger</value>
+    <value>Datamengde lest av verten totalt</value>
   </data>
   <data name="TotalHostWrites" xml:space="preserve">
-    <value>Totalt vert skriver</value>
+    <value>Datamengde skrevet av verten totalt</value>
   </data>
   <data name="TotalPower" xml:space="preserve">
     <value>Total kraft</value>
@@ -856,7 +856,7 @@
     <value>Videodekodingslast</value>
   </data>
   <data name="VideoEncodeLoad" xml:space="preserve">
-    <value>Video Encode Load</value>
+    <value>Belastning ved videokoding</value>
   </data>
   <data name="VirtualFree" xml:space="preserve">
     <value>Gratis virtuelt minne</value>
@@ -892,7 +892,7 @@
     <value>5V effekt</value>
   </data>
   <data name="VolumeChange" xml:space="preserve">
-    <value>Volumendring</value>
+    <value>Volumendring per time</value>
   </data>
   <data name="WaterFlow" xml:space="preserve">
     <value>Vannstrøm</value>
@@ -961,7 +961,7 @@
     <value>CPU-pakke {0}</value>
   </data>
   <data name="GridFanNumber" xml:space="preserve">
-    <value>GRID Fan #{0}</value>
+    <value>GRID-vifte {0}</value>
   </data>
   <data name="GridFanControlNumber" xml:space="preserve">
     <value>GRID Fan #{0} Kontroll</value>

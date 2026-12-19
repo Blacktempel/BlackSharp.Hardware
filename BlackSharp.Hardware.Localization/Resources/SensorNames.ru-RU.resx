@@ -64,7 +64,7 @@
     <value>Температура батареи</value>
   </data>
   <data name="BusClock" xml:space="preserve">
-    <value>Автобусные часы</value>
+    <value>Частота шины</value>
   </data>
   <data name="Channel" xml:space="preserve">
     <value>Канал</value>
@@ -97,7 +97,7 @@
     <value>Температура чипа</value>
   </data>
   <data name="Clock" xml:space="preserve">
-    <value>Часы</value>
+    <value>Частота</value>
   </data>
   <data name="Conductivity" xml:space="preserve">
     <value>Проводимость</value>
@@ -127,7 +127,7 @@
     <value>Базовая резиденция {0} C7</value>
   </data>
   <data name="CoreClockNumber" xml:space="preserve">
-    <value>Базовая частота {0}</value>
+    <value>Частота ядра {0}</value>
   </data>
   <data name="CoreCriticalTemperatureNumber" xml:space="preserve">
     <value>Критическая температура ядра {0}</value>
@@ -136,7 +136,7 @@
     <value>Ядро {0} Расстояние до TjMAX</value>
   </data>
   <data name="CoreEffectiveClockNumber" xml:space="preserve">
-    <value>Эффективная тактовая частота ядра {0}</value>
+    <value>Эффективная частота ядра {0}</value>
   </data>
   <data name="CoreEnergyNumber" xml:space="preserve">
     <value>Основная {0} Энергия</value>
@@ -229,10 +229,10 @@
     <value>Критическая температура</value>
   </data>
   <data name="Current" xml:space="preserve">
-    <value>Текущий</value>
+    <value>Сила тока</value>
   </data>
   <data name="CurrentDeviation" xml:space="preserve">
-    <value>Текущее отклонение</value>
+    <value>Отклонение силы тока</value>
   </data>
   <data name="DataDownloaded" xml:space="preserve">
     <value>Данные скачаны</value>
@@ -289,7 +289,7 @@
     <value>Вентилятор</value>
   </data>
   <data name="FanDuty" xml:space="preserve">
-    <value>Обязанность фаната</value>
+    <value>Коэффициент заполнения ШИМ вентилятора</value>
   </data>
   <data name="Fans" xml:space="preserve">
     <value>Фанаты</value>
@@ -355,10 +355,10 @@
     <value>Вентилятор графического процессора</value>
   </data>
   <data name="GpuFanDuty" xml:space="preserve">
-    <value>Обязанность вентилятора графического процессора</value>
+    <value>Коэффициент заполнения ШИМ вентилятора GPU</value>
   </data>
   <data name="GpuFanDutyNumber" xml:space="preserve">
-    <value>Вентилятор графического процессора {0} Обязанность</value>
+    <value>Коэффициент заполнения ШИМ вентилятора GPU {0}</value>
   </data>
   <data name="GpuFanNumber" xml:space="preserve">
     <value>Вентилятор графического процессора {0}</value>
@@ -568,7 +568,7 @@
     <value>Температура жидкости</value>
   </data>
   <data name="Load" xml:space="preserve">
-    <value>Загрузить</value>
+    <value>Нагрузка</value>
   </data>
   <data name="MaximumHotspotTemperature" xml:space="preserve">
     <value>Максимальная температура горячей точки</value>
@@ -682,7 +682,7 @@
     <value>Пин-код</value>
   </data>
   <data name="PlatformEnergy" xml:space="preserve">
-    <value>Платформа Энергия</value>
+    <value>Энергия платформы</value>
   </data>
   <data name="PositiveVoltage12" xml:space="preserve">
     <value>+12В</value>
@@ -730,7 +730,7 @@
     <value>Получение ошибок</value>
   </data>
   <data name="ReceiveLinkSpeed" xml:space="preserve">
-    <value>Скорость получения соединения</value>
+    <value>Скорость приёма данных</value>
   </data>
   <data name="RemainingCapacity" xml:space="preserve">
     <value>Оставшаяся емкость</value>
@@ -1144,7 +1144,7 @@
     <value>Насос графического процессора</value>
   </data>
   <data name="PumpFan" xml:space="preserve">
-    <value>Насос Вентилятор</value>
+    <value>Вентилятор насоса</value>
   </data>
   <data name="PumpNumber" xml:space="preserve">
     <value>Насос{0}</value>

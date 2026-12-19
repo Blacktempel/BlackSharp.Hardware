@@ -17,7 +17,7 @@
     <value>EDID</value>
   </data>
   <data name="AdvertisedDisplayModes" xml:space="preserve">
-    <value>Angekündigte Anzeigemodi</value>
+    <value>Vom Bildschirm gemeldete Anzeigemodi</value>
   </data>
   <data name="BluePrimary" xml:space="preserve">
     <value>Blauer Primärpunkt</value>

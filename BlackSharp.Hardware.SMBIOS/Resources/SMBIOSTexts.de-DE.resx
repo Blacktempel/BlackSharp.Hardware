@@ -646,7 +646,7 @@
     <value>Prozessortyp</value>
   </data>
   <data name="FieldProcessorUpgrade" xml:space="preserve">
-    <value>Prozessoraufrüstung</value>
+    <value>Prozessorsockel / Montageart</value>
   </data>
   <data name="FieldProcessorVersion" xml:space="preserve">
     <value>Prozessorversion</value>
@@ -835,7 +835,7 @@
     <value>Anbieter-ID</value>
   </data>
   <data name="FieldVendorSyndrome" xml:space="preserve">
-    <value>Anbietersyndrom</value>
+    <value>Herstellerspezifische ECC-/CRC-Fehlerdaten</value>
   </data>
   <data name="FieldVersion" xml:space="preserve">
     <value>Version</value>
@@ -850,7 +850,7 @@
     <value>Spannung</value>
   </data>
   <data name="FieldWakeupType" xml:space="preserve">
-    <value>Aufwecktyp</value>
+    <value>Aufweckursache</value>
   </data>
   <data name="FieldStringIndex" xml:space="preserve">
     <value>Zeichenfolge[{0}]</value>

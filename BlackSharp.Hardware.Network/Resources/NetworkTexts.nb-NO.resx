@@ -121,10 +121,10 @@
     <value>PnP-enhets-ID</value>
   </data>
   <data name="ReceiveBufferSize" xml:space="preserve">
-    <value>Motta bufferstørrelse</value>
+    <value>Størrelse på mottaksbufferen</value>
   </data>
   <data name="ReceiveOnly" xml:space="preserve">
-    <value>Kun motta</value>
+    <value>Kun mottak</value>
   </data>
   <data name="SignalQuality" xml:space="preserve">
     <value>Signalkvalitet</value>

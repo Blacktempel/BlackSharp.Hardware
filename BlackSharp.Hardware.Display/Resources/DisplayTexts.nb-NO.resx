@@ -17,7 +17,7 @@
     <value>EDID</value>
   </data>
   <data name="AdvertisedDisplayModes" xml:space="preserve">
-    <value>Annonserte visningsmoduser</value>
+    <value>Visningsmoduser rapportert av skjermen</value>
   </data>
   <data name="BluePrimary" xml:space="preserve">
     <value>Blå Primær</value>
@@ -50,7 +50,7 @@
     <value>Diagonal størrelse</value>
   </data>
   <data name="EDIDBlockChecksums" xml:space="preserve">
-    <value>EDID Block Checksums</value>
+    <value>Kontrollsummer for EDID-blokker</value>
   </data>
   <data name="EDIDComplete" xml:space="preserve">
     <value>EDID fullført</value>
@@ -131,7 +131,7 @@
     <value>Uke</value>
   </data>
   <data name="WhitePoint" xml:space="preserve">
-    <value>White Point</value>
+    <value>Hvitpunkt</value>
   </data>
   <data name="ComponentVideo" xml:space="preserve">
     <value>Komponentvideo</value>

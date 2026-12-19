@@ -22,10 +22,10 @@
     <value>Mevcut Ayrılmış Alan</value>
   </data>
   <data name="Smart.Attribute.AvailableSpare" xml:space="preserve">
-    <value>Mevcut Yedek</value>
+    <value>Kullanılabilir yedek kapasite</value>
   </data>
   <data name="Smart.Attribute.AvailableSpareThreshold" xml:space="preserve">
-    <value>Mevcut Yedek Eşik</value>
+    <value>Kullanılabilir yedek kapasite eşiği</value>
   </data>
   <data name="Smart.Attribute.AverageEraseCount" xml:space="preserve">
     <value>Ortalama Silme Sayısı</value>
@@ -40,7 +40,7 @@
     <value>Ortalama F/K Döngüleri</value>
   </data>
   <data name="Smart.Attribute.BackgroundProgramPageCount" xml:space="preserve">
-    <value>Arka Plan Programı Sayfa Sayısı</value>
+    <value>Arka planda programlanan sayfa sayısı</value>
   </data>
   <data name="Smart.Attribute.BadBlockCount" xml:space="preserve">
     <value>İlk Kötü Blok Sayısı</value>
@@ -223,7 +223,7 @@
     <value>Ömür Boyu PS4 Giriş Sayısı</value>
   </data>
   <data name="Smart.Attribute.LifetimeUsed" xml:space="preserve">
-    <value>Kullanım Ömrü Yüzdesi</value>
+    <value>Tüketilen ömür yüzdesi</value>
   </data>
   <data name="Smart.Attribute.LoadFriction" xml:space="preserve">
     <value>Yük Sürtünmesi</value>
@@ -358,7 +358,7 @@
     <value>RAID Kurtarma Sayısı</value>
   </data>
   <data name="Smart.Attribute.RAIDUncorrectableCount" xml:space="preserve">
-    <value>RAID Düzeltilemez Sayım</value>
+    <value>Düzeltilemeyen RAID hatası sayısı</value>
   </data>
   <data name="Smart.Attribute.RAISEECCCorrectableCount" xml:space="preserve">
     <value>ECC Düzeltilebilir Sayımı ARTIRIN</value>
@@ -370,7 +370,7 @@
     <value>Kanal Marjını Oku</value>
   </data>
   <data name="Smart.Attribute.ReadErrorRate" xml:space="preserve">
-    <value>Hata Oranını Oku</value>
+    <value>Okuma hatası oranı</value>
   </data>
   <data name="Smart.Attribute.ReadErrorRetryRate" xml:space="preserve">
     <value>Okuma Hatası Yeniden Deneme Oranı</value>
@@ -469,7 +469,7 @@
     <value>Yazılım Okuma Hatası Oranı saplaması</value>
   </data>
   <data name="Smart.Attribute.SpareBlocksAvailable" xml:space="preserve">
-    <value>Yedek Bloklar Mevcuttur</value>
+    <value>Kullanılabilir yedek bloklar</value>
   </data>
   <data name="Smart.Attribute.SpinBuzz" xml:space="preserve">
     <value>Döndürme Vızıltısı</value>
@@ -532,7 +532,7 @@
     <value>Termal Kısma Durumu</value>
   </data>
   <data name="Smart.Attribute.ThrottleStatistics" xml:space="preserve">
-    <value>Gaz İstatistikleri</value>
+    <value>Performans kısıtlama istatistikleri</value>
   </data>
   <data name="Smart.Attribute.ThroughputPerformance" xml:space="preserve">
     <value>Üretim Performansı</value>
@@ -661,7 +661,7 @@
     <value>Yazma Sırasında Titreşim</value>
   </data>
   <data name="Smart.Attribute.WarningCompositeTemperatureTime" xml:space="preserve">
-    <value>Uyarı Kompozit Sıcaklık Süresi</value>
+    <value>Bileşik sıcaklık uyarı eşiğinde veya üzerinde geçen süre</value>
   </data>
   <data name="Smart.Attribute.WearLevelingCount" xml:space="preserve">
     <value>Aşınma Tesviye Sayımı</value>
@@ -700,7 +700,7 @@
     <value>Medya salt okunur moda yerleştirildi.</value>
   </data>
   <data name="HealthStatus.Reason.NvmeVolatileMemoryBackupFailed" xml:space="preserve">
-    <value>Geçici bellek yedekleme aygıtı arızalandı.</value>
+    <value>Uçucu bellek yedekleme aygıtı arızalandı.</value>
   </data>
   <data name="HealthStatus.Reason.NvmePersistentMemoryReadOnly" xml:space="preserve">
     <value>Kalıcı bellek bölgesi salt okunur hale geldi.</value>

@@ -79,13 +79,13 @@
     <value>Tỷ lệ sạc/xả</value>
   </data>
   <data name="ChargeLevel" xml:space="preserve">
-    <value>Mức phí</value>
+    <value>Mức pin</value>
   </data>
   <data name="ChargeLevelEstimated" xml:space="preserve">
     <value>Mức sạc (ước tính)</value>
   </data>
   <data name="ChargeRate" xml:space="preserve">
-    <value>Tỷ lệ phí</value>
+    <value>Công suất sạc</value>
   </data>
   <data name="DischargeCurrent" xml:space="preserve">
     <value>Xả hiện tại</value>
@@ -247,7 +247,7 @@
     <value>Mức độ xuống cấp</value>
   </data>
   <data name="DesignedCapacity" xml:space="preserve">
-    <value>Công suất thiết kế</value>
+    <value>Dung lượng thiết kế</value>
   </data>
   <data name="Dimm" xml:space="preserve">
     <value>DIMM</value>
@@ -289,7 +289,7 @@
     <value>quạt</value>
   </data>
   <data name="FanDuty" xml:space="preserve">
-    <value>Nhiệm vụ của quạt</value>
+    <value>Chu kỳ làm việc của quạt</value>
   </data>
   <data name="Fans" xml:space="preserve">
     <value>người hâm mộ</value>
@@ -301,7 +301,7 @@
     <value>Không gian trống</value>
   </data>
   <data name="FullyChargedCapacity" xml:space="preserve">
-    <value>Công suất sạc đầy</value>
+    <value>Dung lượng khi sạc đầy</value>
   </data>
   <data name="GearMode" xml:space="preserve">
     <value>Chế độ bánh răng</value>
@@ -694,7 +694,7 @@
     <value>+5V</value>
   </data>
   <data name="Power" xml:space="preserve">
-    <value>Quyền lực</value>
+    <value>Công suất</value>
   </data>
   <data name="PowerCapability" xml:space="preserve">
     <value>Khả năng điện</value>
@@ -724,7 +724,7 @@
     <value>Áp suất bơm</value>
   </data>
   <data name="ReceiveDiscards" xml:space="preserve">
-    <value>Nhận được loại bỏ</value>
+    <value>Số gói nhận bị loại bỏ</value>
   </data>
   <data name="ReceiveErrors" xml:space="preserve">
     <value>Nhận lỗi</value>
@@ -733,7 +733,7 @@
     <value>Nhận tốc độ liên kết</value>
   </data>
   <data name="RemainingCapacity" xml:space="preserve">
-    <value>Công suất còn lại</value>
+    <value>Dung lượng còn lại</value>
   </data>
   <data name="RemainingLife" xml:space="preserve">
     <value>Cuộc sống còn lại</value>
@@ -892,7 +892,7 @@
     <value>Nguồn 5V</value>
   </data>
   <data name="VolumeChange" xml:space="preserve">
-    <value>Thay đổi âm lượng</value>
+    <value>Tốc độ thay đổi thể tích</value>
   </data>
   <data name="WaterFlow" xml:space="preserve">
     <value>Dòng nước</value>
@@ -1348,7 +1348,7 @@
     <value>Giới hạn dưới của cảm biến nhiệt</value>
   </data>
   <data name="LastLevelCacheMisses" xml:space="preserve">
-    <value>Lỗi bộ nhớ đệm cấp cuối</value>
+    <value>Số lần truy cập không trúng bộ nhớ đệm cấp cuối</value>
   </data>
   <data name="OnBattery" xml:space="preserve">
     <value>Đang dùng pin</value>

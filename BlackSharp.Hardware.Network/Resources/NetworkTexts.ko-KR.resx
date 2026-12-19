@@ -241,10 +241,10 @@
     <value>휴면</value>
   </data>
   <data name="OperationalStatusDown" xml:space="preserve">
-    <value>아래로</value>
+    <value>작동 중지</value>
   </data>
   <data name="OperationalStatusLowerLayerDown" xml:space="preserve">
-    <value>하위 레이어 아래</value>
+    <value>하위 계층 작동 중지</value>
   </data>
   <data name="OperationalStatusNotPresent" xml:space="preserve">
     <value>존재하지 않음</value>
@@ -253,6 +253,6 @@
     <value>테스트</value>
   </data>
   <data name="OperationalStatusUp" xml:space="preserve">
-    <value>위로</value>
+    <value>작동 중</value>
   </data>
 </root>

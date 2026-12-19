@@ -76,7 +76,7 @@
     <value>关键字节/模块类型</value>
   </data>
   <data name="MediumTimebaseDividend" xml:space="preserve">
-    <value>中等时基红利</value>
+    <value>中等时基被除数</value>
   </data>
   <data name="MediumTimebaseDivisor" xml:space="preserve">
     <value>中时基除数</value>

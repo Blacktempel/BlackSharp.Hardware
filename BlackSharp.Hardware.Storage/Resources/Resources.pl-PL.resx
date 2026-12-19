@@ -175,7 +175,7 @@
     <value>Dobra liczba bloków, liczba bloków systemowych</value>
   </data>
   <data name="Smart.Attribute.GrownBadBlocks" xml:space="preserve">
-    <value>Wyhodowane złe bloki</value>
+    <value>Nowo powstałe uszkodzone bloki</value>
   </data>
   <data name="Smart.Attribute.HaltSystemIDFlashID" xml:space="preserve">
     <value>Zatrzymaj identyfikator systemu, identyfikator Flash</value>
@@ -196,10 +196,10 @@
     <value>High Fly pisze</value>
   </data>
   <data name="Smart.Attribute.HostDataRead" xml:space="preserve">
-    <value>Całkowita liczba odczytów hosta</value>
+    <value>Łączna ilość danych odczytanych przez hosta</value>
   </data>
   <data name="Smart.Attribute.HostDataWritten" xml:space="preserve">
-    <value>Całkowita liczba zapisów hosta</value>
+    <value>Łączna ilość danych zapisanych przez hosta</value>
   </data>
   <data name="Smart.Attribute.HostProgramPageCount" xml:space="preserve">
     <value>Liczba stron programu hosta</value>
@@ -226,16 +226,16 @@
     <value>Procent wykorzystania w całym okresie użytkowania</value>
   </data>
   <data name="Smart.Attribute.LoadFriction" xml:space="preserve">
-    <value>Obciążenie tarcia</value>
+    <value>Tarcie przy odparkowaniu głowic</value>
   </data>
   <data name="Smart.Attribute.LoadInTime" xml:space="preserve">
-    <value>Załaduj w czasie</value>
+    <value>Czas odparkowania głowic</value>
   </data>
   <data name="Smart.Attribute.LoadUnloadCycleCount" xml:space="preserve">
-    <value>Liczba cykli ładowania/rozładowywania</value>
+    <value>Liczba cykli odparkowania i parkowania głowic</value>
   </data>
   <data name="Smart.Attribute.LoadedHours" xml:space="preserve">
-    <value>Załadowane godziny</value>
+    <value>Godziny pracy z odparkowanymi głowicami</value>
   </data>
   <data name="Smart.Attribute.MAMRHealthMonitor" xml:space="preserve">
     <value>Monitor stanu zdrowia MAMR</value>
@@ -244,7 +244,7 @@
     <value>Maksymalna liczba kasowań specyfikacji</value>
   </data>
   <data name="Smart.Attribute.MaxRatedPECounts" xml:space="preserve">
-    <value>Maks. znamionowa liczba PE</value>
+    <value>Maksymalna określona liczba cykli P/E</value>
   </data>
   <data name="Smart.Attribute.MaximumBadBlocksPerDie" xml:space="preserve">
     <value>Maksymalna liczba uszkodzonych bloków na kość</value>
@@ -337,7 +337,7 @@
     <value>Liczba wycofań po wyłączeniu zasilania</value>
   </data>
   <data name="Smart.Attribute.PowerOnHours" xml:space="preserve">
-    <value>Godziny włączenia</value>
+    <value>Godziny pracy</value>
   </data>
   <data name="Smart.Attribute.ProgramFailCount" xml:space="preserve">
     <value>Liczba błędów programu</value>
@@ -370,7 +370,7 @@
     <value>Przeczytaj Margines kanału</value>
   </data>
   <data name="Smart.Attribute.ReadErrorRate" xml:space="preserve">
-    <value>Przeczytaj współczynnik błędów</value>
+    <value>Współczynnik błędów odczytu</value>
   </data>
   <data name="Smart.Attribute.ReadErrorRetryRate" xml:space="preserve">
     <value>Przeczytaj współczynnik ponownych prób błędów</value>
@@ -634,7 +634,7 @@
     <value>Nieoczekiwana utrata mocy</value>
   </data>
   <data name="Smart.Attribute.UnsafeShutdownCount" xml:space="preserve">
-    <value>Niebezpieczne wyłączenia</value>
+    <value>Nieprawidłowe wyłączenia</value>
   </data>
   <data name="Smart.Attribute.UnusedReservedBlockCount" xml:space="preserve">
     <value>Liczba niewykorzystanych zarezerwowanych bloków (łącznie)</value>

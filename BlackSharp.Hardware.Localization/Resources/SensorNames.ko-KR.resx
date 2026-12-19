@@ -85,7 +85,7 @@
     <value>충전 수준 (추정)</value>
   </data>
   <data name="ChargeRate" xml:space="preserve">
-    <value>청구율</value>
+    <value>충전 전력</value>
   </data>
   <data name="DischargeCurrent" xml:space="preserve">
     <value>방전 전류</value>
@@ -229,7 +229,7 @@
     <value>임계온도</value>
   </data>
   <data name="Current" xml:space="preserve">
-    <value>현재</value>
+    <value>전류</value>
   </data>
   <data name="CurrentDeviation" xml:space="preserve">
     <value>현재 편차</value>
@@ -358,7 +358,7 @@
     <value>GPU 팬 듀티</value>
   </data>
   <data name="GpuFanDutyNumber" xml:space="preserve">
-    <value>GPU 팬 {0} 의무</value>
+    <value>GPU 팬 {0} 듀티 사이클</value>
   </data>
   <data name="GpuFanNumber" xml:space="preserve">
     <value>GPU 팬 {0}</value>
@@ -724,7 +724,7 @@
     <value>펌프 압력</value>
   </data>
   <data name="ReceiveDiscards" xml:space="preserve">
-    <value>폐기 항목 수신</value>
+    <value>수신 시 폐기한 패킷 수</value>
   </data>
   <data name="ReceiveErrors" xml:space="preserve">
     <value>오류 수신</value>

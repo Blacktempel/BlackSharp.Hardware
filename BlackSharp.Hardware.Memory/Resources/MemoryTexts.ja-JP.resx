@@ -76,7 +76,7 @@
     <value>キーバイト/モジュールタイプ</value>
   </data>
   <data name="MediumTimebaseDividend" xml:space="preserve">
-    <value>中期ベース配当</value>
+    <value>中間タイムベースの被除数</value>
   </data>
   <data name="MediumTimebaseDivisor" xml:space="preserve">
     <value>中タイムベース除数</value>

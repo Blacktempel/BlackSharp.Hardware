@@ -34,10 +34,10 @@
     <value>Busadresse</value>
   </data>
   <data name="CurrentReceiveLinkSpeed" xml:space="preserve">
-    <value>Aktuelle Empfangsverbindungsgeschwindigkeit</value>
+    <value>Aktuelle Linkgeschwindigkeit (Empfang)</value>
   </data>
   <data name="CurrentTransmitLinkSpeed" xml:space="preserve">
-    <value>Aktuelle Sendeverbindungsgeschwindigkeit</value>
+    <value>Aktuelle Linkgeschwindigkeit (Senden)</value>
   </data>
   <data name="Description" xml:space="preserve">
     <value>Beschreibung</value>
@@ -82,7 +82,7 @@
     <value>Gateway-Adressen</value>
   </data>
   <data name="HiddenOrFilterInterface" xml:space="preserve">
-    <value>Ausgeblendete oder Filter-Schnittstelle</value>
+    <value>Ausgeblendete Schnittstelle oder Filteradapter</value>
   </data>
   <data name="InterfaceID" xml:space="preserve">
     <value>Schnittstellen-ID</value>
@@ -184,7 +184,7 @@
     <value>Gigabit-Ethernet</value>
   </data>
   <data name="InterfaceTypeHighPerformanceSerialBus" xml:space="preserve">
-    <value>Hochleistungs-Serienbus</value>
+    <value>Serieller Hochleistungsbus</value>
   </data>
   <data name="InterfaceTypeIPOverATM" xml:space="preserve">
     <value>IP über ATM</value>

@@ -100,7 +100,7 @@
     <value>已用 SPD 位元組數 / SPD 設備大小</value>
   </data>
   <data name="NumberOfSPDBytesWrittenDeviceSizeAndCRCCoverage" xml:space="preserve">
-    <value>已寫入 S​​PD 位元組數 / SPD 裝置大小 / CRC 覆蓋率</value>
+    <value>已寫入 SPD 位元組數 / SPD 裝置大小 / CRC 涵蓋範圍</value>
   </data>
   <data name="OtherSDRAMOptionalFeatures" xml:space="preserve">
     <value>其他 SDRAM 選用功能</value>

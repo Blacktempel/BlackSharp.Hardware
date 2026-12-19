@@ -754,7 +754,7 @@
     <value>Status</value>
   </data>
   <data name="FieldStringCount" xml:space="preserve">
-    <value>Jumlah Tali</value>
+    <value>Jumlah string</value>
   </data>
   <data name="FieldStringPropertyID" xml:space="preserve">
     <value>ID Properti String</value>

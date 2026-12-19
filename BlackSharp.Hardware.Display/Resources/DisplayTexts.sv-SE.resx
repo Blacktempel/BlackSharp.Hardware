@@ -17,7 +17,7 @@
     <value>EDID</value>
   </data>
   <data name="AdvertisedDisplayModes" xml:space="preserve">
-    <value>Annonserade visningslägen</value>
+    <value>Visningslägen som skärmen rapporterar</value>
   </data>
   <data name="BluePrimary" xml:space="preserve">
     <value>Blå Primär</value>
@@ -65,7 +65,7 @@
     <value>Gamma</value>
   </data>
   <data name="GreenPrimary" xml:space="preserve">
-    <value>Green Primary</value>
+    <value>Grön primärfärg</value>
   </data>
   <data name="HorizontalFrequency" xml:space="preserve">
     <value>Horisontell frekvens</value>

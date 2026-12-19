@@ -64,7 +64,7 @@
     <value>Температура батареї</value>
   </data>
   <data name="BusClock" xml:space="preserve">
-    <value>Автобусний годинник</value>
+    <value>Частота шини</value>
   </data>
   <data name="Channel" xml:space="preserve">
     <value>Канал</value>
@@ -97,7 +97,7 @@
     <value>Температура мікросхеми</value>
   </data>
   <data name="Clock" xml:space="preserve">
-    <value>Годинник</value>
+    <value>Тактова частота</value>
   </data>
   <data name="Conductivity" xml:space="preserve">
     <value>провідність</value>
@@ -127,7 +127,7 @@
     <value>Основна {0} Резиденція C7</value>
   </data>
   <data name="CoreClockNumber" xml:space="preserve">
-    <value>Ядро {0} годинник</value>
+    <value>Частота ядра {0}</value>
   </data>
   <data name="CoreCriticalTemperatureNumber" xml:space="preserve">
     <value>Критична температура ядра {0}.</value>
@@ -136,7 +136,7 @@
     <value>Ядро {0} Відстань до TjMAX</value>
   </data>
   <data name="CoreEffectiveClockNumber" xml:space="preserve">
-    <value>Ядро {0} Ефективна тактова частота</value>
+    <value>Ефективна частота ядра {0}</value>
   </data>
   <data name="CoreEnergyNumber" xml:space="preserve">
     <value>Ядро {0} Енергія</value>
@@ -229,7 +229,7 @@
     <value>Критична температура</value>
   </data>
   <data name="Current" xml:space="preserve">
-    <value>поточний</value>
+    <value>Сила струму</value>
   </data>
   <data name="CurrentDeviation" xml:space="preserve">
     <value>Відхилення струму</value>
@@ -289,7 +289,7 @@
     <value>вентилятор</value>
   </data>
   <data name="FanDuty" xml:space="preserve">
-    <value>Обов'язок уболівальника</value>
+    <value>Коефіцієнт заповнення ШІМ вентилятора</value>
   </data>
   <data name="Fans" xml:space="preserve">
     <value>вболівальники</value>
@@ -307,10 +307,10 @@
     <value>Режим Gear</value>
   </data>
   <data name="Gpu12VHPWRConnectorTotalPower" xml:space="preserve">
-    <value>GPU 12VHPWR Connector Total Power</value>
+    <value>Сумарна потужність на роз’ємі 12VHPWR графічного процесора</value>
   </data>
   <data name="Gpu12VHPWRPinCurrentNumber" xml:space="preserve">
-    <value>GPU 12VHPWR Pin {0} Current</value>
+    <value>Сила струму на контакті {0} роз’єму 12VHPWR графічного процесора</value>
   </data>
   <data name="Gpu12VHPWRPinPowerNumber" xml:space="preserve">
     <value>Живлення GPU 12VHPWR {0}</value>
@@ -355,10 +355,10 @@
     <value>Вентилятор GPU</value>
   </data>
   <data name="GpuFanDuty" xml:space="preserve">
-    <value>Обов'язок вентилятора GPU</value>
+    <value>Коефіцієнт заповнення ШІМ вентилятора GPU</value>
   </data>
   <data name="GpuFanDutyNumber" xml:space="preserve">
-    <value>Обов’язковий вентилятор GPU {0}</value>
+    <value>Коефіцієнт заповнення ШІМ вентилятора GPU {0}</value>
   </data>
   <data name="GpuFanNumber" xml:space="preserve">
     <value>Вентилятор GPU {0}</value>
@@ -373,7 +373,7 @@
     <value>Датчик гарячої точки GPU {0}</value>
   </data>
   <data name="GpuLiquid" xml:space="preserve">
-    <value>GPU Liquid</value>
+    <value>Охолоджувальна рідина GPU</value>
   </data>
   <data name="GpuMediaEngineLoad" xml:space="preserve">
     <value>Мультимедійний блок ГП</value>
@@ -484,10 +484,10 @@
     <value>Загальна потужність GPU</value>
   </data>
   <data name="GpuPsu" xml:space="preserve">
-    <value>GPU PSU</value>
+    <value>Блок живлення GPU</value>
   </data>
   <data name="GpuPsuFanFault" xml:space="preserve">
-    <value>GPU PSU Fan Fault</value>
+    <value>Несправність вентилятора блока живлення GPU</value>
   </data>
   <data name="GpuPsuVoltageStatus" xml:space="preserve">
     <value>Статус напруги GPU PSU</value>
@@ -568,7 +568,7 @@
     <value>Температура рідини</value>
   </data>
   <data name="Load" xml:space="preserve">
-    <value>навантаження</value>
+    <value>Навантаження</value>
   </data>
   <data name="MaximumHotspotTemperature" xml:space="preserve">
     <value>Максимальна температура гарячої точки</value>
@@ -583,7 +583,7 @@
     <value>Максимальна загальна потужність</value>
   </data>
   <data name="MemoryClock" xml:space="preserve">
-    <value>Поточний годинник системної пам'яті (MCLK)</value>
+    <value>Поточна частота системної пам’яті (MCLK)</value>
   </data>
   <data name="MemoryController" xml:space="preserve">
     <value>Контролер пам'яті</value>
@@ -649,7 +649,7 @@
     <value>Загальна потужність роз'єму PCIe</value>
   </data>
   <data name="PcieLinkBandwidth" xml:space="preserve">
-    <value>Пропускна здатність PCIe Link</value>
+    <value>Пропускна здатність з’єднання PCIe</value>
   </data>
   <data name="PcieLinkStatus" xml:space="preserve">
     <value>Статус з’єднання PCIe</value>
@@ -679,7 +679,7 @@
     <value>Використана фізична пам'ять</value>
   </data>
   <data name="Pin" xml:space="preserve">
-    <value>Pin</value>
+    <value>Контакт</value>
   </data>
   <data name="PlatformEnergy" xml:space="preserve">
     <value>Енергія платформи</value>
@@ -694,7 +694,7 @@
     <value>+5В</value>
   </data>
   <data name="Power" xml:space="preserve">
-    <value>потужність</value>
+    <value>Потужність</value>
   </data>
   <data name="PowerCapability" xml:space="preserve">
     <value>Енергетичні можливості</value>
@@ -730,7 +730,7 @@
     <value>Отримувати помилки</value>
   </data>
   <data name="ReceiveLinkSpeed" xml:space="preserve">
-    <value>Отримати швидкість зв'язку</value>
+    <value>Швидкість приймання даних</value>
   </data>
   <data name="RemainingCapacity" xml:space="preserve">
     <value>Ємність, що залишилася</value>
@@ -835,10 +835,10 @@
     <value>Помилки передачі</value>
   </data>
   <data name="TransmitLinkSpeed" xml:space="preserve">
-    <value>Швидкість передачі</value>
+    <value>Швидкість передавання даних</value>
   </data>
   <data name="UncoreClock" xml:space="preserve">
-    <value>Uncore Clock</value>
+    <value>Тактова частота Uncore</value>
   </data>
   <data name="UnknownProtocolPackets" xml:space="preserve">
     <value>Пакети невідомого протоколу</value>
@@ -949,7 +949,7 @@
     <value>Системна пам'ять</value>
   </data>
   <data name="SystemFan" xml:space="preserve">
-    <value>System Fan</value>
+    <value>Системний вентилятор</value>
   </data>
   <data name="Temp" xml:space="preserve">
     <value>темп</value>
@@ -973,7 +973,7 @@
     <value>API налаштування монітора DDC/CI</value>
   </data>
   <data name="DisplayIDDisplayDeviceDataBlock" xml:space="preserve">
-    <value>DisplayID Display Device Data Block</value>
+    <value>Блок даних дисплея DisplayID</value>
   </data>
   <data name="DisplayIDDisplayParametersDataBlock" xml:space="preserve">
     <value>Блок даних параметрів відображення DisplayID</value>
@@ -1141,7 +1141,7 @@
     <value>Несправності (статус)</value>
   </data>
   <data name="GpuPump" xml:space="preserve">
-    <value>GPU Pump</value>
+    <value>Помпа графічного процесора</value>
   </data>
   <data name="PumpFan" xml:space="preserve">
     <value>Вентилятор насоса</value>

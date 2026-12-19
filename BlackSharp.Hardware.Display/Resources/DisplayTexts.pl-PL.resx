@@ -17,7 +17,7 @@
     <value>EDID</value>
   </data>
   <data name="AdvertisedDisplayModes" xml:space="preserve">
-    <value>Reklamowane tryby wyświetlania</value>
+    <value>Tryby wyświetlania zgłaszane przez monitor</value>
   </data>
   <data name="BluePrimary" xml:space="preserve">
     <value>Niebieski Podstawowy</value>
@@ -65,7 +65,7 @@
     <value>Gamma</value>
   </data>
   <data name="GreenPrimary" xml:space="preserve">
-    <value>Zielona Szkoła Podstawowa</value>
+    <value>Zielona barwa podstawowa</value>
   </data>
   <data name="HorizontalFrequency" xml:space="preserve">
     <value>Częstotliwość pozioma</value>

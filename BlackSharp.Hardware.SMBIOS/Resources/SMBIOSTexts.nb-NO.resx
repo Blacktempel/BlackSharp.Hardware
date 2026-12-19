@@ -94,7 +94,7 @@
     <value>Kjennetegn</value>
   </data>
   <data name="FieldChassisHandle" xml:space="preserve">
-    <value>Chassishåndtak</value>
+    <value>Referanse til kabinettet</value>
   </data>
   <data name="FieldComponentHandle" xml:space="preserve">
     <value>Komponenthåndtak</value>
@@ -226,7 +226,7 @@
     <value>Feil operasjon</value>
   </data>
   <data name="FieldErrorResolution" xml:space="preserve">
-    <value>Feilløsning</value>
+    <value>Adresseområde for feilen</value>
   </data>
   <data name="FieldErrorStatus" xml:space="preserve">
     <value>Feilstatus</value>
@@ -646,7 +646,7 @@
     <value>Prosessortype</value>
   </data>
   <data name="FieldProcessorUpgrade" xml:space="preserve">
-    <value>Oppgradering av prosessor</value>
+    <value>Prosessorsokkel eller montering</value>
   </data>
   <data name="FieldProcessorVersion" xml:space="preserve">
     <value>Prosessorversjon</value>
@@ -835,7 +835,7 @@
     <value>Leverandør-ID</value>
   </data>
   <data name="FieldVendorSyndrome" xml:space="preserve">
-    <value>Leverandørsyndrom</value>
+    <value>Produsentspesifikke ECC-/CRC-feildata</value>
   </data>
   <data name="FieldVersion" xml:space="preserve">
     <value>Versjon</value>
@@ -871,7 +871,7 @@
     <value>Systeminformasjon</value>
   </data>
   <data name="StructureTypeBaseboardOrModuleInformation" xml:space="preserve">
-    <value>Baseboard eller modulinformasjon</value>
+    <value>Informasjon om hovedkort eller modul</value>
   </data>
   <data name="StructureTypeSystemEnclosureOrChassis" xml:space="preserve">
     <value>Systemkabinett eller chassis</value>
@@ -1000,7 +1000,7 @@
     <value>Ytterligere prosessorinformasjon</value>
   </data>
   <data name="StructureTypeFirmwareInventoryInformation" xml:space="preserve">
-    <value>Firmware Inventory Information</value>
+    <value>Fastvareoversikt</value>
   </data>
   <data name="StructureTypeStringProperty" xml:space="preserve">
     <value>String Property</value>

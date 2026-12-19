@@ -313,7 +313,7 @@
     <value>Lỗi một phần</value>
   </data>
   <data name="Smart.Attribute.PendingSectorCount" xml:space="preserve">
-    <value>Số lượng ngành đang chờ xử lý hiện tại</value>
+    <value>Số sector đang chờ xử lý</value>
   </data>
   <data name="Smart.Attribute.PercentOfTotalEraseCount" xml:space="preserve">
     <value>Phần trăm của tổng số lần ghi/xóa</value>
@@ -343,7 +343,7 @@
     <value>Số lần thất bại của chương trình</value>
   </data>
   <data name="Smart.Attribute.ProgramFailCountInWorstDie" xml:space="preserve">
-    <value>Chương trình thất bại Đếm số lần chết tồi tệ nhất</value>
+    <value>Số lần ghi lỗi trên die NAND có nhiều lỗi nhất</value>
   </data>
   <data name="Smart.Attribute.ProgramFailCountWorstCase" xml:space="preserve">
     <value>Số lần thất bại của chương trình (Trường hợp xấu nhất)</value>

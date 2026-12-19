@@ -718,7 +718,7 @@
     <value>Характеристики слота 1</value>
   </data>
   <data name="FieldSlotCharacteristics2" xml:space="preserve">
-    <value>Slot Characteristics 2</value>
+    <value>Характеристики слота 2</value>
   </data>
   <data name="FieldSlotDataBusWidth" xml:space="preserve">
     <value>Ширина шини даних слота</value>
@@ -727,7 +727,7 @@
     <value>Позначення слота</value>
   </data>
   <data name="FieldSlotID" xml:space="preserve">
-    <value>Slot ID</value>
+    <value>Ідентифікатор слота</value>
   </data>
   <data name="FieldSlotLength" xml:space="preserve">
     <value>Довжина слота</value>
@@ -769,13 +769,13 @@
     <value>Підтримувані типи пам'яті</value>
   </data>
   <data name="FieldSupportedSpeeds" xml:space="preserve">
-    <value>Supported Speeds</value>
+    <value>Підтримувані швидкості</value>
   </data>
   <data name="FieldSupportedSRAMType" xml:space="preserve">
     <value>Підтримуваний тип SRAM</value>
   </data>
   <data name="FieldSystemCacheType" xml:space="preserve">
-    <value>System Cache Type</value>
+    <value>Тип системної кеш-пам’яті</value>
   </data>
   <data name="FieldTemperatureProbeHandle" xml:space="preserve">
     <value>Ручка датчика температури</value>
@@ -856,7 +856,7 @@
     <value>Рядок [{0}]</value>
   </data>
   <data name="FieldFormattedDataOffset" xml:space="preserve">
-    <value>FormattedData[{0}]</value>
+    <value>Форматовані дані[{0}]</value>
   </data>
   <data name="FieldDeviceTypeAndStatusIndex" xml:space="preserve">
     <value>Пристрій[{0}].TypeAndStatus</value>
@@ -868,7 +868,7 @@
     <value>Інформація про мікропрограму платформи</value>
   </data>
   <data name="StructureTypeSystemInformation" xml:space="preserve">
-    <value>System Information</value>
+    <value>Відомості про систему</value>
   </data>
   <data name="StructureTypeBaseboardOrModuleInformation" xml:space="preserve">
     <value>Інформація про цоколь або модуль</value>
@@ -892,7 +892,7 @@
     <value>Інформація про роз’єм порту</value>
   </data>
   <data name="StructureTypeSystemSlots" xml:space="preserve">
-    <value>System Slots</value>
+    <value>Системні слоти</value>
   </data>
   <data name="StructureTypeOnboardDevicesInformation" xml:space="preserve">
     <value>Інформація про бортові пристрої</value>
@@ -910,7 +910,7 @@
     <value>Групові асоціації</value>
   </data>
   <data name="StructureTypeSystemEventLog" xml:space="preserve">
-    <value>System Event Log</value>
+    <value>Журнал системних подій</value>
   </data>
   <data name="StructureTypePhysicalMemoryArray" xml:space="preserve">
     <value>Масив фізичної пам'яті</value>
@@ -940,7 +940,7 @@
     <value>Апаратна безпека</value>
   </data>
   <data name="StructureTypeSystemPowerControls" xml:space="preserve">
-    <value>System Power Controls</value>
+    <value>Керування живленням системи</value>
   </data>
   <data name="StructureTypeVoltageProbe" xml:space="preserve">
     <value>Зонд напруги</value>
@@ -961,7 +961,7 @@
     <value>Точка входу служб цілісності завантаження</value>
   </data>
   <data name="StructureTypeSystemBootInformation" xml:space="preserve">
-    <value>System Boot Information</value>
+    <value>Відомості про завантаження системи</value>
   </data>
   <data name="StructureTypeMemoryErrorInformation64Bit" xml:space="preserve">
     <value>Інформація про помилку 64-розрядної пам’яті</value>
@@ -982,7 +982,7 @@
     <value>Інформація про пристрій IPMI</value>
   </data>
   <data name="StructureTypeSystemPowerSupply" xml:space="preserve">
-    <value>System Power Supply</value>
+    <value>Блок живлення системи</value>
   </data>
   <data name="StructureTypeAdditionalInformation" xml:space="preserve">
     <value>Додаткова інформація</value>
@@ -1003,7 +1003,7 @@
     <value>Інформація про інвентаризацію мікропрограм</value>
   </data>
   <data name="StructureTypeStringProperty" xml:space="preserve">
-    <value>String Property</value>
+    <value>Рядкова властивість</value>
   </data>
   <data name="StructureTypeInactive" xml:space="preserve">
     <value>Неактивний</value>

@@ -32,7 +32,7 @@
     <value>コネクタ</value>
   </data>
   <data name="Coverage" xml:space="preserve">
-    <value>適用範囲</value>
+    <value>カバー率</value>
   </data>
   <data name="CurrentDisplayMode" xml:space="preserve">
     <value>現在の表示モード</value>

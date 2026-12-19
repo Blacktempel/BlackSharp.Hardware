@@ -295,7 +295,7 @@
     <value>Advarselstemperatur</value>
   </data>
   <data name="BaseboardCount" xml:space="preserve">
-    <value>Baseboard Count</value>
+    <value>Antal bundkort</value>
   </data>
   <data name="DMIRevision" xml:space="preserve">
     <value>DMI Revision</value>

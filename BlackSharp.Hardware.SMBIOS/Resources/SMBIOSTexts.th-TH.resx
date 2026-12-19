@@ -871,7 +871,7 @@
     <value>ข้อมูลระบบ</value>
   </data>
   <data name="StructureTypeBaseboardOrModuleInformation" xml:space="preserve">
-    <value>ข้อมูลกระดานข้างก้นหรือโมดูล</value>
+    <value>ข้อมูลเมนบอร์ดหรือโมดูล</value>
   </data>
   <data name="StructureTypeSystemEnclosureOrChassis" xml:space="preserve">
     <value>สิ่งที่แนบมากับระบบหรือแชสซี</value>

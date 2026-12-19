@@ -448,10 +448,10 @@
     <value>Gemeldete Seriennummer</value>
   </data>
   <data name="AuthenticityValidation" xml:space="preserve">
-    <value>Laufwerksidentität</value>
+    <value>Echtheit des Laufwerks</value>
   </data>
   <data name="AuthenticityValidationControllerMismatch" xml:space="preserve">
-    <value>Der PCI-Controllerhersteller passt nicht zu diesem SSD-Serienmodell.</value>
+    <value>Der Hersteller des PCI-Controllers stimmt nicht mit dem für dieses SSD-Modell im Handel erwarteten Hersteller überein.</value>
   </data>
   <data name="AuthenticityValidationIdentityMismatch" xml:space="preserve">
     <value>Die gemeldete Identität weicht vom FARM-Protokoll ab.</value>

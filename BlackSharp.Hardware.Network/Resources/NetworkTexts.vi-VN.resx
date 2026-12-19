@@ -31,7 +31,7 @@
     <value>địa chỉ</value>
   </data>
   <data name="BusAddress" xml:space="preserve">
-    <value>Địa chỉ xe buýt</value>
+    <value>Địa chỉ bus</value>
   </data>
   <data name="CurrentReceiveLinkSpeed" xml:space="preserve">
     <value>Tốc độ liên kết nhận hiện tại</value>
@@ -70,7 +70,7 @@
     <value>Người lái xe</value>
   </data>
   <data name="DriverDate" xml:space="preserve">
-    <value>Ngày lái xe</value>
+    <value>Ngày của trình điều khiển</value>
   </data>
   <data name="DriverVersion" xml:space="preserve">
     <value>Phiên bản trình điều khiển</value>

@@ -55,10 +55,10 @@
     <value>Tensiune medie a pinii</value>
   </data>
   <data name="BalanceCurrentLimit" xml:space="preserve">
-    <value>Limita curentului de echilibru</value>
+    <value>Limită de curent pentru echilibrare</value>
   </data>
   <data name="BalancePowerLimit" xml:space="preserve">
-    <value>Echilibrarea limitei puterii</value>
+    <value>Limită de putere pentru echilibrare</value>
   </data>
   <data name="BatteryTemperature" xml:space="preserve">
     <value>Temperatura bateriei</value>
@@ -85,7 +85,7 @@
     <value>Nivel de încărcare (estimat)</value>
   </data>
   <data name="ChargeRate" xml:space="preserve">
-    <value>Rata de încărcare</value>
+    <value>Putere de încărcare</value>
   </data>
   <data name="DischargeCurrent" xml:space="preserve">
     <value>Curent de descărcare</value>
@@ -118,13 +118,13 @@
     <value>Miez</value>
   </data>
   <data name="CoreC3ResidencyNumber" xml:space="preserve">
-    <value>Core {0} C3 Reședință</value>
+    <value>Nucleul {0}: Timp în starea C3</value>
   </data>
   <data name="CoreC6ResidencyNumber" xml:space="preserve">
-    <value>Core {0} C6 Reședință</value>
+    <value>Nucleul {0}: Timp în starea C6</value>
   </data>
   <data name="CoreC7ResidencyNumber" xml:space="preserve">
-    <value>Core {0} C7 Reședință</value>
+    <value>Nucleul {0}: Timp în starea C7</value>
   </data>
   <data name="CoreClockNumber" xml:space="preserve">
     <value>Core {0} Ceas</value>
@@ -142,10 +142,10 @@
     <value>Core {0} Energie</value>
   </data>
   <data name="CoreMax" xml:space="preserve">
-    <value>Core Max</value>
+    <value>Temperatura maximă a nucleelor</value>
   </data>
   <data name="CoreNumber" xml:space="preserve">
-    <value>Core {0}</value>
+    <value>Nucleul {0}</value>
   </data>
   <data name="CorePowerLimitExceededNumber" xml:space="preserve">
     <value>Core {0} Limita de putere depășită</value>
@@ -355,10 +355,10 @@
     <value>Ventilator GPU</value>
   </data>
   <data name="GpuFanDuty" xml:space="preserve">
-    <value>Funcția ventilatorului GPU</value>
+    <value>Comanda ventilatorului GPU</value>
   </data>
   <data name="GpuFanDutyNumber" xml:space="preserve">
-    <value>Ventilator GPU {0} Datorie</value>
+    <value>Comanda ventilatorului GPU {0}</value>
   </data>
   <data name="GpuFanNumber" xml:space="preserve">
     <value>Ventilator GPU {0}</value>
@@ -535,7 +535,7 @@
     <value>Ceas Infinity Fabric (FCLK)</value>
   </data>
   <data name="IaCoresPower" xml:space="preserve">
-    <value>IA Cores Power</value>
+    <value>Puterea nucleelor IA</value>
   </data>
   <data name="InletTemperature" xml:space="preserve">
     <value>Temperatura de intrare</value>
@@ -811,10 +811,10 @@
     <value>Putere totală DRAM</value>
   </data>
   <data name="TotalHostReads" xml:space="preserve">
-    <value>Numărul total de citiri ale gazdei</value>
+    <value>Cantitatea totală de date citite de gazdă</value>
   </data>
   <data name="TotalHostWrites" xml:space="preserve">
-    <value>Total scrieri gazdă</value>
+    <value>Cantitatea totală de date scrise de gazdă</value>
   </data>
   <data name="TotalPower" xml:space="preserve">
     <value>Putere totală</value>
@@ -892,7 +892,7 @@
     <value>Putere de 5V</value>
   </data>
   <data name="VolumeChange" xml:space="preserve">
-    <value>Schimbarea volumului</value>
+    <value>Viteza de schimbare a volumului</value>
   </data>
   <data name="WaterFlow" xml:space="preserve">
     <value>Debitul de apă</value>
@@ -1051,7 +1051,7 @@
     <value>Controlul ventilatorului #{0}</value>
   </data>
   <data name="FanNumber" xml:space="preserve">
-    <value>Fan #{0}</value>
+    <value>Ventilatorul nr. {0}</value>
   </data>
   <data name="FanPower" xml:space="preserve">
     <value>Putere ventilator</value>

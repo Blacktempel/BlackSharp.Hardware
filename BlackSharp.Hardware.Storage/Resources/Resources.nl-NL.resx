@@ -175,7 +175,7 @@
     <value>Goed aantal blokken, aantal systeemblokken</value>
   </data>
   <data name="Smart.Attribute.GrownBadBlocks" xml:space="preserve">
-    <value>Slechte blokken geworden</value>
+    <value>Nieuw ontstane defecte blokken</value>
   </data>
   <data name="Smart.Attribute.HaltSystemIDFlashID" xml:space="preserve">
     <value>Systeem-ID, Flash-ID stoppen</value>
@@ -196,10 +196,10 @@
     <value>High Fly schrijft</value>
   </data>
   <data name="Smart.Attribute.HostDataRead" xml:space="preserve">
-    <value>Totaal aantal host-lezingen</value>
+    <value>Totale hoeveelheid door de host gelezen gegevens</value>
   </data>
   <data name="Smart.Attribute.HostDataWritten" xml:space="preserve">
-    <value>Totaal aantal host-schrijfbewerkingen</value>
+    <value>Totale hoeveelheid door de host geschreven gegevens</value>
   </data>
   <data name="Smart.Attribute.HostProgramPageCount" xml:space="preserve">
     <value>Aantal pagina's hostprogramma</value>
@@ -226,16 +226,16 @@
     <value>Percentage levensduur gebruikt</value>
   </data>
   <data name="Smart.Attribute.LoadFriction" xml:space="preserve">
-    <value>Wrijving laden</value>
+    <value>Wrijving bij het uitparkeren van de koppen</value>
   </data>
   <data name="Smart.Attribute.LoadInTime" xml:space="preserve">
-    <value>Laad 'In'-tijd</value>
+    <value>Tijd om de koppen uit de parkeerstand te halen</value>
   </data>
   <data name="Smart.Attribute.LoadUnloadCycleCount" xml:space="preserve">
-    <value>Cyclustelling laden/lossen</value>
+    <value>Aantal bedrijfs- en parkeercycli van de koppen</value>
   </data>
   <data name="Smart.Attribute.LoadedHours" xml:space="preserve">
-    <value>Geladen uren</value>
+    <value>Bedrijfsuren met de koppen buiten de parkeerstand</value>
   </data>
   <data name="Smart.Attribute.MAMRHealthMonitor" xml:space="preserve">
     <value>MAMR-gezondheidsmonitor</value>
@@ -244,7 +244,7 @@
     <value>Max. wisaantal van specificatie</value>
   </data>
   <data name="Smart.Attribute.MaxRatedPECounts" xml:space="preserve">
-    <value>Max. aantal PE-tellingen</value>
+    <value>Maximaal gespecificeerd aantal P/E-cycli</value>
   </data>
   <data name="Smart.Attribute.MaximumBadBlocksPerDie" xml:space="preserve">
     <value>Maximaal aantal slechte blokken per dobbelsteen</value>
@@ -370,7 +370,7 @@
     <value>Lees Kanaalmarge</value>
   </data>
   <data name="Smart.Attribute.ReadErrorRate" xml:space="preserve">
-    <value>Foutpercentage lezen</value>
+    <value>Leesfoutpercentage</value>
   </data>
   <data name="Smart.Attribute.ReadErrorRetryRate" xml:space="preserve">
     <value>Leesfoutpogingspercentage</value>
@@ -634,7 +634,7 @@
     <value>Onverwacht vermogensverlies</value>
   </data>
   <data name="Smart.Attribute.UnsafeShutdownCount" xml:space="preserve">
-    <value>Onveilige afsluitingen</value>
+    <value>Aantal onjuiste afsluitingen</value>
   </data>
   <data name="Smart.Attribute.UnusedReservedBlockCount" xml:space="preserve">
     <value>Aantal ongebruikte gereserveerde blokken (totaal)</value>

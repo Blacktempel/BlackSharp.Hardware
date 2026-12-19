@@ -115,7 +115,7 @@
     <value>SDRAM-adressering</value>
   </data>
   <data name="SDRAMBL32AndPostPackageRepair" xml:space="preserve">
-    <value>SDRAM BL32 och postpaketreparation</value>
+    <value>SDRAM: BL32 och reparation efter kapsling (PPR)</value>
   </data>
   <data name="SDRAMDensityAndBanks" xml:space="preserve">
     <value>SDRAM-densitet och banker</value>
@@ -148,7 +148,7 @@
     <value>SDRAM termiska och uppdateringsalternativ</value>
   </data>
   <data name="SDRAMTiming" xml:space="preserve">
-    <value>SDRAM Timing</value>
+    <value>Tidsparametrar för SDRAM</value>
   </data>
   <data name="SecondSDRAMAddressing" xml:space="preserve">
     <value>Andra SDRAM-adressering</value>

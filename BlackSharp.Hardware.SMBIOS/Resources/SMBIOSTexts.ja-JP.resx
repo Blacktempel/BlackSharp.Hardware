@@ -46,7 +46,7 @@
     <value>銀行接続</value>
   </data>
   <data name="FieldBankLocator" xml:space="preserve">
-    <value>銀行検索</value>
+    <value>メモリバンクの位置</value>
   </data>
   <data name="FieldBaseAddress" xml:space="preserve">
     <value>ベースアドレス</value>

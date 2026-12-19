@@ -94,7 +94,7 @@
     <value>Egenskaper</value>
   </data>
   <data name="FieldChassisHandle" xml:space="preserve">
-    <value>Chassihandtag</value>
+    <value>Referens till chassit</value>
   </data>
   <data name="FieldComponentHandle" xml:space="preserve">
     <value>Komponenthandtag</value>
@@ -178,7 +178,7 @@
     <value>Enhetsfeladress</value>
   </data>
   <data name="FieldDeviceLocator" xml:space="preserve">
-    <value>Device Locator</value>
+    <value>Minnesmodulens placering</value>
   </data>
   <data name="FieldDeviceName" xml:space="preserve">
     <value>Enhetens namn</value>
@@ -226,7 +226,7 @@
     <value>Fel Operation</value>
   </data>
   <data name="FieldErrorResolution" xml:space="preserve">
-    <value>Fellösning</value>
+    <value>Adressintervall för felet</value>
   </data>
   <data name="FieldErrorStatus" xml:space="preserve">
     <value>Felstatus</value>
@@ -646,7 +646,7 @@
     <value>Processortyp</value>
   </data>
   <data name="FieldProcessorUpgrade" xml:space="preserve">
-    <value>Processoruppgradering</value>
+    <value>Processorsockel eller montering</value>
   </data>
   <data name="FieldProcessorVersion" xml:space="preserve">
     <value>Processorversion</value>
@@ -835,7 +835,7 @@
     <value>Leverantörs-ID</value>
   </data>
   <data name="FieldVendorSyndrome" xml:space="preserve">
-    <value>Leverantörssyndrom</value>
+    <value>Tillverkarspecifika ECC-/CRC-feldata</value>
   </data>
   <data name="FieldVersion" xml:space="preserve">
     <value>Version</value>
@@ -871,7 +871,7 @@
     <value>Systeminformation</value>
   </data>
   <data name="StructureTypeBaseboardOrModuleInformation" xml:space="preserve">
-    <value>Bastavla eller modulinformation</value>
+    <value>Information om moderkort eller modul</value>
   </data>
   <data name="StructureTypeSystemEnclosureOrChassis" xml:space="preserve">
     <value>Systemhölje eller chassi</value>
@@ -1000,7 +1000,7 @@
     <value>Ytterligare processorinformation</value>
   </data>
   <data name="StructureTypeFirmwareInventoryInformation" xml:space="preserve">
-    <value>Firmware Inventory Information</value>
+    <value>Inventering av fast programvara</value>
   </data>
   <data name="StructureTypeStringProperty" xml:space="preserve">
     <value>Strängegenskap</value>

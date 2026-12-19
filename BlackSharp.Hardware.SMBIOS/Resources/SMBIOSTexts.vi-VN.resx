@@ -871,7 +871,7 @@
     <value>Thông tin hệ thống</value>
   </data>
   <data name="StructureTypeBaseboardOrModuleInformation" xml:space="preserve">
-    <value>Thông tin ván chân tường hoặc mô-đun</value>
+    <value>Thông tin bo mạch chủ hoặc mô-đun</value>
   </data>
   <data name="StructureTypeSystemEnclosureOrChassis" xml:space="preserve">
     <value>Vỏ hệ thống hoặc khung gầm</value>

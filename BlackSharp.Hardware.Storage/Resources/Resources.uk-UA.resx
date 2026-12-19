@@ -22,10 +22,10 @@
     <value>Доступне зарезервоване місце</value>
   </data>
   <data name="Smart.Attribute.AvailableSpare" xml:space="preserve">
-    <value>В наявності Зап</value>
+    <value>Доступна резервна ємність</value>
   </data>
   <data name="Smart.Attribute.AvailableSpareThreshold" xml:space="preserve">
-    <value>В наявності запасний поріг</value>
+    <value>Поріг доступної резервної ємності</value>
   </data>
   <data name="Smart.Attribute.AverageEraseCount" xml:space="preserve">
     <value>Середня кількість стирань</value>
@@ -40,7 +40,7 @@
     <value>Середні цикли P/E</value>
   </data>
   <data name="Smart.Attribute.BackgroundProgramPageCount" xml:space="preserve">
-    <value>Підрахунок сторінок фонової програми</value>
+    <value>Кількість сторінок, запрограмованих у фоновому режимі</value>
   </data>
   <data name="Smart.Attribute.BadBlockCount" xml:space="preserve">
     <value>Початкова кількість пошкоджених блоків</value>
@@ -100,7 +100,7 @@
     <value>Зсув диска</value>
   </data>
   <data name="Smart.Attribute.DriveLifeProtectionStatus" xml:space="preserve">
-    <value>Статус захисту життя диска</value>
+    <value>Стан захисту ресурсу накопичувача</value>
   </data>
   <data name="Smart.Attribute.ECCBitCorrectionCount" xml:space="preserve">
     <value>Кумулятивний підрахунок корекції бітів ECC</value>
@@ -115,7 +115,7 @@
     <value>Частота помилок ECC</value>
   </data>
   <data name="Smart.Attribute.ECCFailRecord" xml:space="preserve">
-    <value>ECC Fail Record</value>
+    <value>Запис про помилку ECC</value>
   </data>
   <data name="Smart.Attribute.EndToEndError" xml:space="preserve">
     <value>Наскрізна помилка</value>
@@ -223,7 +223,7 @@
     <value>Довічна кількість входів на PS4</value>
   </data>
   <data name="Smart.Attribute.LifetimeUsed" xml:space="preserve">
-    <value>Відсоток використання за весь термін служби</value>
+    <value>Відсоток вичерпаного ресурсу</value>
   </data>
   <data name="Smart.Attribute.LoadFriction" xml:space="preserve">
     <value>Тертя навантаження</value>
@@ -238,7 +238,7 @@
     <value>Завантажені години</value>
   </data>
   <data name="Smart.Attribute.MAMRHealthMonitor" xml:space="preserve">
-    <value>MAMR Health Monitor</value>
+    <value>Стан справності MAMR</value>
   </data>
   <data name="Smart.Attribute.MaxEraseCountOfSpec" xml:space="preserve">
     <value>Максимальна кількість стирань спец</value>
@@ -358,10 +358,10 @@
     <value>Кількість відновлення RAID</value>
   </data>
   <data name="Smart.Attribute.RAIDUncorrectableCount" xml:space="preserve">
-    <value>Невиправний підрахунок RAID</value>
+    <value>Кількість невиправних помилок RAID</value>
   </data>
   <data name="Smart.Attribute.RAISEECCCorrectableCount" xml:space="preserve">
-    <value>RAISE ECC Correctable Count</value>
+    <value>Кількість виправних помилок ECC RAISE</value>
   </data>
   <data name="Smart.Attribute.RawDataErrorRate" xml:space="preserve">
     <value>Частота помилок необроблених даних</value>
@@ -469,7 +469,7 @@
     <value>Рівень помилок програмного читання (stab)</value>
   </data>
   <data name="Smart.Attribute.SpareBlocksAvailable" xml:space="preserve">
-    <value>Spare Blocks Available</value>
+    <value>Доступні резервні блоки</value>
   </data>
   <data name="Smart.Attribute.SpinBuzz" xml:space="preserve">
     <value>Spin Buzz</value>
@@ -529,10 +529,10 @@
     <value>Температурний контроль 2 Кількість переходів</value>
   </data>
   <data name="Smart.Attribute.ThermalThrottleStatus" xml:space="preserve">
-    <value>Термічний стан дросельної заслінки</value>
+    <value>Стан обмеження продуктивності через нагрівання</value>
   </data>
   <data name="Smart.Attribute.ThrottleStatistics" xml:space="preserve">
-    <value>Статистика дросельної заслінки</value>
+    <value>Статистика обмеження продуктивності</value>
   </data>
   <data name="Smart.Attribute.ThroughputPerformance" xml:space="preserve">
     <value>Пропускна здатність</value>
@@ -661,7 +661,7 @@
     <value>Вібрація під час запису</value>
   </data>
   <data name="Smart.Attribute.WarningCompositeTemperatureTime" xml:space="preserve">
-    <value>Попередження про повну температуру. Час</value>
+    <value>Час на рівні порога попередження за зведеною температурою або вище</value>
   </data>
   <data name="Smart.Attribute.WearLevelingCount" xml:space="preserve">
     <value>Підрахунок рівня зносу</value>
@@ -691,7 +691,7 @@
     <value>Доступний запас впав нижче порогового значення ({0}% &lt; {1}%).</value>
   </data>
   <data name="HealthStatus.Reason.NvmeTemperatureError" xml:space="preserve">
-    <value>Повідомлено про помилку температури (перегрів або недоохолодження).</value>
+    <value>Виявлено помилку температури: температура зависока або занизька.</value>
   </data>
   <data name="HealthStatus.Reason.NvmeSubsystemReliabilityDegraded" xml:space="preserve">
     <value>Надійність підсистеми NVM була знижена.</value>
@@ -700,7 +700,7 @@
     <value>Носій переведено в режим лише для читання.</value>
   </data>
   <data name="HealthStatus.Reason.NvmeVolatileMemoryBackupFailed" xml:space="preserve">
-    <value>Пристрій резервного копіювання енергонезалежної пам’яті вийшов з ладу.</value>
+    <value>Пристрій резервного копіювання енергозалежної пам’яті вийшов з ладу.</value>
   </data>
   <data name="HealthStatus.Reason.NvmePersistentMemoryReadOnly" xml:space="preserve">
     <value>Область постійної пам’яті стала доступною лише для читання.</value>

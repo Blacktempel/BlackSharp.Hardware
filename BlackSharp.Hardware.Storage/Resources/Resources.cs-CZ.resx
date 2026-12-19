@@ -145,7 +145,7 @@
     <value>Informace o verzi firmwaru</value>
   </data>
   <data name="Smart.Attribute.FlashReadSectorCount" xml:space="preserve">
-    <value>Flash Read Sector Count</value>
+    <value>Počet přečtených sektorů flash paměti</value>
   </data>
   <data name="Smart.Attribute.FlashWriteSectorCount" xml:space="preserve">
     <value>Počet sektorů zápisu Flash</value>
@@ -175,7 +175,7 @@
     <value>Dobrý počet bloků, systémový počet bloků</value>
   </data>
   <data name="Smart.Attribute.GrownBadBlocks" xml:space="preserve">
-    <value>Pěstované špatné bloky</value>
+    <value>Nově vzniklé vadné bloky</value>
   </data>
   <data name="Smart.Attribute.HaltSystemIDFlashID" xml:space="preserve">
     <value>Zastavit ID systému, Flash ID</value>
@@ -196,10 +196,10 @@
     <value>High Fly píše</value>
   </data>
   <data name="Smart.Attribute.HostDataRead" xml:space="preserve">
-    <value>Celkový počet přečtení hostitele</value>
+    <value>Objem dat přečtených hostitelem</value>
   </data>
   <data name="Smart.Attribute.HostDataWritten" xml:space="preserve">
-    <value>Celkový počet zápisů hostitele</value>
+    <value>Objem dat zapsaných hostitelem</value>
   </data>
   <data name="Smart.Attribute.HostProgramPageCount" xml:space="preserve">
     <value>Počet stránek hostitelského programu</value>
@@ -226,16 +226,16 @@
     <value>Procento životnosti použité</value>
   </data>
   <data name="Smart.Attribute.LoadFriction" xml:space="preserve">
-    <value>Tření zatížení</value>
+    <value>Tření při vysouvání hlav</value>
   </data>
   <data name="Smart.Attribute.LoadInTime" xml:space="preserve">
-    <value>Načíst 'In'-time</value>
+    <value>Doba vysunutí hlav z parkovací polohy</value>
   </data>
   <data name="Smart.Attribute.LoadUnloadCycleCount" xml:space="preserve">
-    <value>Počet cyklů nakládání/vykládání</value>
+    <value>Počet cyklů vysunutí a zaparkování hlav</value>
   </data>
   <data name="Smart.Attribute.LoadedHours" xml:space="preserve">
-    <value>Načtené hodiny</value>
+    <value>Provozní hodiny s vysunutými hlavami</value>
   </data>
   <data name="Smart.Attribute.MAMRHealthMonitor" xml:space="preserve">
     <value>Monitor zdraví MAMR</value>
@@ -244,7 +244,7 @@
     <value>Max. počet vymazání Spec</value>
   </data>
   <data name="Smart.Attribute.MaxRatedPECounts" xml:space="preserve">
-    <value>Maximální jmenovité počty PE</value>
+    <value>Maximální specifikovaný počet P/E cyklů</value>
   </data>
   <data name="Smart.Attribute.MaximumBadBlocksPerDie" xml:space="preserve">
     <value>Maximální počet špatných bloků na kostku</value>
@@ -337,7 +337,7 @@
     <value>Počet zatažení při vypnutí při vypnutí</value>
   </data>
   <data name="Smart.Attribute.PowerOnHours" xml:space="preserve">
-    <value>Hodiny zapnutí</value>
+    <value>Provozní hodiny</value>
   </data>
   <data name="Smart.Attribute.ProgramFailCount" xml:space="preserve">
     <value>Počet selhání programu</value>
@@ -370,7 +370,7 @@
     <value>Přečtěte si okraj kanálu</value>
   </data>
   <data name="Smart.Attribute.ReadErrorRate" xml:space="preserve">
-    <value>Přečtěte si chybovost</value>
+    <value>Míra chyb při čtení</value>
   </data>
   <data name="Smart.Attribute.ReadErrorRetryRate" xml:space="preserve">
     <value>Přečtěte si četnost opakování chyb</value>
@@ -634,7 +634,7 @@
     <value>Neočekávaná ztráta energie</value>
   </data>
   <data name="Smart.Attribute.UnsafeShutdownCount" xml:space="preserve">
-    <value>Nebezpečná vypínání</value>
+    <value>Počet nekorektních vypnutí</value>
   </data>
   <data name="Smart.Attribute.UnusedReservedBlockCount" xml:space="preserve">
     <value>Počet nevyužitých rezervovaných bloků (celkem)</value>

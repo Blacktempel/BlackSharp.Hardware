@@ -31,7 +31,7 @@
     <value>ที่อยู่</value>
   </data>
   <data name="BusAddress" xml:space="preserve">
-    <value>ที่อยู่รถบัส</value>
+    <value>ที่อยู่บัส</value>
   </data>
   <data name="CurrentReceiveLinkSpeed" xml:space="preserve">
     <value>ความเร็วลิงค์รับปัจจุบัน</value>
@@ -70,7 +70,7 @@
     <value>คนขับ</value>
   </data>
   <data name="DriverDate" xml:space="preserve">
-    <value>วันที่คนขับ</value>
+    <value>วันที่ของไดรเวอร์</value>
   </data>
   <data name="DriverVersion" xml:space="preserve">
     <value>เวอร์ชั่นไดร์เวอร์</value>

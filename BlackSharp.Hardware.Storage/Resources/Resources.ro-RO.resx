@@ -175,7 +175,7 @@
     <value>Număr bun de blocuri, număr de blocuri de sistem</value>
   </data>
   <data name="Smart.Attribute.GrownBadBlocks" xml:space="preserve">
-    <value>Grown Bad Blocks</value>
+    <value>Blocuri devenite defecte în utilizare</value>
   </data>
   <data name="Smart.Attribute.HaltSystemIDFlashID" xml:space="preserve">
     <value>Oprire ID sistem, ID Flash</value>
@@ -196,10 +196,10 @@
     <value>High Fly scrie</value>
   </data>
   <data name="Smart.Attribute.HostDataRead" xml:space="preserve">
-    <value>Numărul total de citiri ale gazdei</value>
+    <value>Cantitatea totală de date citite de gazdă</value>
   </data>
   <data name="Smart.Attribute.HostDataWritten" xml:space="preserve">
-    <value>Total scrieri gazdă</value>
+    <value>Cantitatea totală de date scrise de gazdă</value>
   </data>
   <data name="Smart.Attribute.HostProgramPageCount" xml:space="preserve">
     <value>Numărul paginilor programului gazdă</value>
@@ -226,16 +226,16 @@
     <value>Procentul de viață utilizat</value>
   </data>
   <data name="Smart.Attribute.LoadFriction" xml:space="preserve">
-    <value>Frecarea sarcinii</value>
+    <value>Frecare la scoaterea capetelor din poziția de parcare</value>
   </data>
   <data name="Smart.Attribute.LoadInTime" xml:space="preserve">
-    <value>Încărcați "În" timp</value>
+    <value>Timpul de scoatere a capetelor din poziția de parcare</value>
   </data>
   <data name="Smart.Attribute.LoadUnloadCycleCount" xml:space="preserve">
-    <value>Număr de cicluri de încărcare/descărcare</value>
+    <value>Numărul ciclurilor de deplasare și parcare a capetelor</value>
   </data>
   <data name="Smart.Attribute.LoadedHours" xml:space="preserve">
-    <value>Ore încărcate</value>
+    <value>Ore de funcționare cu capetele scoase din poziția de parcare</value>
   </data>
   <data name="Smart.Attribute.MAMRHealthMonitor" xml:space="preserve">
     <value>Monitor de sănătate MAMR</value>
@@ -244,7 +244,7 @@
     <value>Număr maxim de ștergere a spec</value>
   </data>
   <data name="Smart.Attribute.MaxRatedPECounts" xml:space="preserve">
-    <value>Număr maxim de PE nominal</value>
+    <value>Număr maxim specificat de cicluri P/E</value>
   </data>
   <data name="Smart.Attribute.MaximumBadBlocksPerDie" xml:space="preserve">
     <value>Maximum Bad Blocks per zar</value>
@@ -337,7 +337,7 @@
     <value>Număr de retragere la oprire</value>
   </data>
   <data name="Smart.Attribute.PowerOnHours" xml:space="preserve">
-    <value>Orele de pornire</value>
+    <value>Ore de funcționare</value>
   </data>
   <data name="Smart.Attribute.ProgramFailCount" xml:space="preserve">
     <value>Număr de erori ale programului</value>
@@ -634,7 +634,7 @@
     <value>Pierdere de putere neașteptată</value>
   </data>
   <data name="Smart.Attribute.UnsafeShutdownCount" xml:space="preserve">
-    <value>Opriri nesigure</value>
+    <value>Opriri necorespunzătoare</value>
   </data>
   <data name="Smart.Attribute.UnusedReservedBlockCount" xml:space="preserve">
     <value>Număr de blocuri rezervate neutilizate (total)</value>

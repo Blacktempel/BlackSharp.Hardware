@@ -145,10 +145,10 @@
     <value>Oplysninger om firmwareversion</value>
   </data>
   <data name="Smart.Attribute.FlashReadSectorCount" xml:space="preserve">
-    <value>Flash Read Sector Count</value>
+    <value>Antal læste sektorer i flashhukommelsen</value>
   </data>
   <data name="Smart.Attribute.FlashWriteSectorCount" xml:space="preserve">
-    <value>Flash Write Sector Count</value>
+    <value>Antal skrevne sektorer i flashhukommelsen</value>
   </data>
   <data name="Smart.Attribute.FlyingHeight" xml:space="preserve">
     <value>Flyvehøjde</value>
@@ -175,7 +175,7 @@
     <value>Godt blokantal, systemblokantal</value>
   </data>
   <data name="Smart.Attribute.GrownBadBlocks" xml:space="preserve">
-    <value>Grown Bad Blocks</value>
+    <value>Senere opståede defekte blokke</value>
   </data>
   <data name="Smart.Attribute.HaltSystemIDFlashID" xml:space="preserve">
     <value>Stop System ID, Flash ID</value>
@@ -196,10 +196,10 @@
     <value>Højflue skriver</value>
   </data>
   <data name="Smart.Attribute.HostDataRead" xml:space="preserve">
-    <value>Total Host Reads</value>
+    <value>Samlet datamængde læst af værten</value>
   </data>
   <data name="Smart.Attribute.HostDataWritten" xml:space="preserve">
-    <value>Total vært skriver</value>
+    <value>Samlet datamængde skrevet af værten</value>
   </data>
   <data name="Smart.Attribute.HostProgramPageCount" xml:space="preserve">
     <value>Værtsprogram sideantal</value>
@@ -217,7 +217,7 @@
     <value>I garanti</value>
   </data>
   <data name="Smart.Attribute.LifetimePS3EntryCount" xml:space="preserve">
-    <value>Lifetime PS3 Entry Count</value>
+    <value>Samlet antal skift til strømtilstand PS3</value>
   </data>
   <data name="Smart.Attribute.LifetimePS4EntryCount" xml:space="preserve">
     <value>Livsvarigt antal PS4-indgange</value>
@@ -226,16 +226,16 @@
     <value>Procent levetid brugt</value>
   </data>
   <data name="Smart.Attribute.LoadFriction" xml:space="preserve">
-    <value>Belastningsfriktion</value>
+    <value>Friktion ved indføring af læse-/skrivehoveder</value>
   </data>
   <data name="Smart.Attribute.LoadInTime" xml:space="preserve">
-    <value>Indlæs 'In'-tid</value>
+    <value>Tid for indføring af læse-/skrivehoveder</value>
   </data>
   <data name="Smart.Attribute.LoadUnloadCycleCount" xml:space="preserve">
-    <value>Indlæs/aflæs cyklustælling</value>
+    <value>Antal cyklusser for indføring og parkering af læse-/skrivehoveder</value>
   </data>
   <data name="Smart.Attribute.LoadedHours" xml:space="preserve">
-    <value>Indlæste timer</value>
+    <value>Driftstimer med læse-/skrivehovederne i arbejdsposition</value>
   </data>
   <data name="Smart.Attribute.MAMRHealthMonitor" xml:space="preserve">
     <value>MAMR Health Monitor</value>
@@ -244,7 +244,7 @@
     <value>Maks. sletning af Spec</value>
   </data>
   <data name="Smart.Attribute.MaxRatedPECounts" xml:space="preserve">
-    <value>Max nominelle PE-tal</value>
+    <value>Maksimalt specificeret antal P/E-cyklusser</value>
   </data>
   <data name="Smart.Attribute.MaximumBadBlocksPerDie" xml:space="preserve">
     <value>Maksimum dårlige blokke pr. terning</value>
@@ -325,7 +325,7 @@
     <value>Anvendt procentdel</value>
   </data>
   <data name="Smart.Attribute.PowerCycleCount" xml:space="preserve">
-    <value>Power Cycle Count</value>
+    <value>Antal tænd/sluk-cyklusser</value>
   </data>
   <data name="Smart.Attribute.PowerFailBackupHealth" xml:space="preserve">
     <value>Power Fail Backup Health</value>
@@ -337,7 +337,7 @@
     <value>Power-off Retract Count</value>
   </data>
   <data name="Smart.Attribute.PowerOnHours" xml:space="preserve">
-    <value>Tændt timer</value>
+    <value>Driftstimer</value>
   </data>
   <data name="Smart.Attribute.ProgramFailCount" xml:space="preserve">
     <value>Antal fejl i programmet</value>
@@ -370,7 +370,7 @@
     <value>Læs Channel Margin</value>
   </data>
   <data name="Smart.Attribute.ReadErrorRate" xml:space="preserve">
-    <value>Læs fejlfrekvens</value>
+    <value>Læsefejlrate</value>
   </data>
   <data name="Smart.Attribute.ReadErrorRetryRate" xml:space="preserve">
     <value>Læs fejlforsøgsfrekvens</value>
@@ -634,7 +634,7 @@
     <value>Uventet strømtab</value>
   </data>
   <data name="Smart.Attribute.UnsafeShutdownCount" xml:space="preserve">
-    <value>Usikre nedlukninger</value>
+    <value>Antal ukorrekte nedlukninger</value>
   </data>
   <data name="Smart.Attribute.UnusedReservedBlockCount" xml:space="preserve">
     <value>Ubrugt antal reserverede blokeringer (i alt)</value>

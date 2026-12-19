@@ -94,7 +94,7 @@
     <value>Karakteristika</value>
   </data>
   <data name="FieldChassisHandle" xml:space="preserve">
-    <value>Chassis håndtag</value>
+    <value>Reference til kabinettet</value>
   </data>
   <data name="FieldComponentHandle" xml:space="preserve">
     <value>Komponenthåndtag</value>
@@ -199,7 +199,7 @@
     <value>Enheds-/funktionsnummer</value>
   </data>
   <data name="FieldEmbeddedControllerFirmwareMajorRelease" xml:space="preserve">
-    <value>Embedded Controller Firmware Major Release</value>
+    <value>Hovedversionsnummer for den indbyggede controllers firmware</value>
   </data>
   <data name="FieldEmbeddedControllerFirmwareMinorRelease" xml:space="preserve">
     <value>Embedded Controller Firmware Mindre udgivelse</value>
@@ -226,7 +226,7 @@
     <value>Fejlbetjening</value>
   </data>
   <data name="FieldErrorResolution" xml:space="preserve">
-    <value>Fejlopløsning</value>
+    <value>Adresseinterval for fejlen</value>
   </data>
   <data name="FieldErrorStatus" xml:space="preserve">
     <value>Fejlstatus</value>
@@ -472,7 +472,7 @@
     <value>Maksimal spænding</value>
   </data>
   <data name="FieldMemoryArrayErrorAddress" xml:space="preserve">
-    <value>Memory Array Error Address</value>
+    <value>Fejladresse i hukommelsesarrayet</value>
   </data>
   <data name="FieldMemoryArrayHandle" xml:space="preserve">
     <value>Memory Array Håndtag</value>
@@ -646,7 +646,7 @@
     <value>Processor type</value>
   </data>
   <data name="FieldProcessorUpgrade" xml:space="preserve">
-    <value>Processor opgradering</value>
+    <value>Processorens sokkel eller montering</value>
   </data>
   <data name="FieldProcessorVersion" xml:space="preserve">
     <value>Processor version</value>
@@ -835,7 +835,7 @@
     <value>Leverandør-id</value>
   </data>
   <data name="FieldVendorSyndrome" xml:space="preserve">
-    <value>Sælger syndrom</value>
+    <value>Producentspecifikke ECC-/CRC-fejldata</value>
   </data>
   <data name="FieldVersion" xml:space="preserve">
     <value>version</value>
@@ -865,13 +865,13 @@
     <value>Enhed[{0}].Beskrivelse</value>
   </data>
   <data name="StructureTypePlatformFirmwareInformation" xml:space="preserve">
-    <value>Platform Firmware Information</value>
+    <value>Oplysninger om platformens firmware</value>
   </data>
   <data name="StructureTypeSystemInformation" xml:space="preserve">
     <value>Systemoplysninger</value>
   </data>
   <data name="StructureTypeBaseboardOrModuleInformation" xml:space="preserve">
-    <value>Baseboard eller moduloplysninger</value>
+    <value>Oplysninger om bundkort eller modul</value>
   </data>
   <data name="StructureTypeSystemEnclosureOrChassis" xml:space="preserve">
     <value>Systemkabinet eller chassis</value>
@@ -940,7 +940,7 @@
     <value>Hardware sikkerhed</value>
   </data>
   <data name="StructureTypeSystemPowerControls" xml:space="preserve">
-    <value>System Power Controls</value>
+    <value>Systemets strømstyring</value>
   </data>
   <data name="StructureTypeVoltageProbe" xml:space="preserve">
     <value>Spændingssonde</value>
@@ -1000,7 +1000,7 @@
     <value>Yderligere processoroplysninger</value>
   </data>
   <data name="StructureTypeFirmwareInventoryInformation" xml:space="preserve">
-    <value>Firmware Inventory Information</value>
+    <value>Oversigt over firmware</value>
   </data>
   <data name="StructureTypeStringProperty" xml:space="preserve">
     <value>Strengegenskab</value>

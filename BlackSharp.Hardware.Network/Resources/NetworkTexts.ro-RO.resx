@@ -124,7 +124,7 @@
     <value>Dimensiune tampon de primire</value>
   </data>
   <data name="ReceiveOnly" xml:space="preserve">
-    <value>Numai primiți</value>
+    <value>Doar recepție</value>
   </data>
   <data name="SignalQuality" xml:space="preserve">
     <value>Calitatea semnalului</value>

@@ -20,7 +20,7 @@
     <value>Chế độ hiển thị được quảng cáo</value>
   </data>
   <data name="BluePrimary" xml:space="preserve">
-    <value>Màu xanh tiểu học</value>
+    <value>Màu cơ bản lam</value>
   </data>
   <data name="ColorBitDepth" xml:space="preserve">
     <value>Độ sâu bit màu</value>
@@ -32,7 +32,7 @@
     <value>Đầu nối</value>
   </data>
   <data name="Coverage" xml:space="preserve">
-    <value>Bảo hiểm</value>
+    <value>Độ phủ</value>
   </data>
   <data name="CurrentDisplayMode" xml:space="preserve">
     <value>Chế độ hiển thị hiện tại</value>

@@ -46,7 +46,7 @@
     <value>银行联系</value>
   </data>
   <data name="FieldBankLocator" xml:space="preserve">
-    <value>银行定位器</value>
+    <value>内存库位置</value>
   </data>
   <data name="FieldBaseAddress" xml:space="preserve">
     <value>基址</value>
@@ -94,7 +94,7 @@
     <value>特点</value>
   </data>
   <data name="FieldChassisHandle" xml:space="preserve">
-    <value>底盘把手</value>
+    <value>机箱句柄</value>
   </data>
   <data name="FieldComponentHandle" xml:space="preserve">
     <value>组件句柄</value>

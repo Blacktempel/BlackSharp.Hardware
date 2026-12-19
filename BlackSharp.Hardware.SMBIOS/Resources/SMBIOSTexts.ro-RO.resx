@@ -94,7 +94,7 @@
     <value>Caracteristici</value>
   </data>
   <data name="FieldChassisHandle" xml:space="preserve">
-    <value>Mânerul șasiului</value>
+    <value>Referință la înregistrarea carcasei</value>
   </data>
   <data name="FieldComponentHandle" xml:space="preserve">
     <value>Mânerul componentelor</value>
@@ -178,7 +178,7 @@
     <value>Adresa de eroare a dispozitivului</value>
   </data>
   <data name="FieldDeviceLocator" xml:space="preserve">
-    <value>Device Locator</value>
+    <value>Amplasarea modulului de memorie</value>
   </data>
   <data name="FieldDeviceName" xml:space="preserve">
     <value>Numele dispozitivului</value>
@@ -226,7 +226,7 @@
     <value>Eroare de operare</value>
   </data>
   <data name="FieldErrorResolution" xml:space="preserve">
-    <value>Rezolvarea erorilor</value>
+    <value>Intervalul de adrese al erorii</value>
   </data>
   <data name="FieldErrorStatus" xml:space="preserve">
     <value>Stare eroare</value>
@@ -646,7 +646,7 @@
     <value>Tip procesor</value>
   </data>
   <data name="FieldProcessorUpgrade" xml:space="preserve">
-    <value>Upgrade procesor</value>
+    <value>Tipul de soclu sau de montare a procesorului</value>
   </data>
   <data name="FieldProcessorVersion" xml:space="preserve">
     <value>Versiune procesor</value>
@@ -736,7 +736,7 @@
     <value>Tip slot</value>
   </data>
   <data name="FieldSocketDesignation" xml:space="preserve">
-    <value>Denumirea prizei</value>
+    <value>Denumirea soclului</value>
   </data>
   <data name="FieldSpecificationRevision" xml:space="preserve">
     <value>Revizuirea specificațiilor</value>
@@ -835,7 +835,7 @@
     <value>ID furnizor</value>
   </data>
   <data name="FieldVendorSyndrome" xml:space="preserve">
-    <value>Sindromul vânzătorului</value>
+    <value>Date de eroare ECC/CRC specifice producătorului</value>
   </data>
   <data name="FieldVersion" xml:space="preserve">
     <value>Versiune</value>
@@ -871,7 +871,7 @@
     <value>Informații de sistem</value>
   </data>
   <data name="StructureTypeBaseboardOrModuleInformation" xml:space="preserve">
-    <value>Informații de bază sau modul</value>
+    <value>Informații despre placa de bază sau modul</value>
   </data>
   <data name="StructureTypeSystemEnclosureOrChassis" xml:space="preserve">
     <value>Carcasă sau șasiu de sistem</value>

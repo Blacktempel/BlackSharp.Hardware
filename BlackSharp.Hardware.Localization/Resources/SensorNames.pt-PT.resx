@@ -64,7 +64,7 @@
     <value>Temperatura da bateria</value>
   </data>
   <data name="BusClock" xml:space="preserve">
-    <value>Relógio de autocarro</value>
+    <value>Frequência do barramento</value>
   </data>
   <data name="Channel" xml:space="preserve">
     <value>Canal</value>
@@ -97,7 +97,7 @@
     <value>Temperatura do chip</value>
   </data>
   <data name="Clock" xml:space="preserve">
-    <value>Relógio</value>
+    <value>Frequência</value>
   </data>
   <data name="Conductivity" xml:space="preserve">
     <value>Condutividade</value>
@@ -127,7 +127,7 @@
     <value>Residência Núcleo {0} C7</value>
   </data>
   <data name="CoreClockNumber" xml:space="preserve">
-    <value>Relógio central {0}</value>
+    <value>Frequência do núcleo {0}</value>
   </data>
   <data name="CoreCriticalTemperatureNumber" xml:space="preserve">
     <value>Núcleo {0} Temperatura Crítica</value>
@@ -136,7 +136,7 @@
     <value>Distância central {0} até TjMAX</value>
   </data>
   <data name="CoreEffectiveClockNumber" xml:space="preserve">
-    <value>Relógio efetivo do núcleo {0}</value>
+    <value>Frequência efetiva do núcleo {0}</value>
   </data>
   <data name="CoreEnergyNumber" xml:space="preserve">
     <value>Energia central {0}</value>
@@ -229,10 +229,10 @@
     <value>Temperatura Crítica</value>
   </data>
   <data name="Current" xml:space="preserve">
-    <value>Atual</value>
+    <value>Corrente</value>
   </data>
   <data name="CurrentDeviation" xml:space="preserve">
-    <value>Desvio Atual</value>
+    <value>Desvio da corrente</value>
   </data>
   <data name="DataDownloaded" xml:space="preserve">
     <value>Dados descarregados</value>
@@ -289,7 +289,7 @@
     <value>Ventilador</value>
   </data>
   <data name="FanDuty" xml:space="preserve">
-    <value>Ciclo de Trabalho do Ventilador</value>
+    <value>Ciclo de trabalho da ventoinha</value>
   </data>
   <data name="Fans" xml:space="preserve">
     <value>Ventiladores</value>
@@ -355,10 +355,10 @@
     <value>GPU Ventoinha</value>
   </data>
   <data name="GpuFanDuty" xml:space="preserve">
-    <value>Curso de serviço da ventoinha GPU</value>
+    <value>Ciclo de trabalho da ventoinha da GPU</value>
   </data>
   <data name="GpuFanDutyNumber" xml:space="preserve">
-    <value>Curso de serviço da ventoinha GPU {0}</value>
+    <value>Ciclo de trabalho da ventoinha {0} da GPU</value>
   </data>
   <data name="GpuFanNumber" xml:space="preserve">
     <value>Ventoinha GPU {0}</value>
@@ -481,7 +481,7 @@
     <value>Linha de alimentação da GPU {0}, canal {1}: {2}</value>
   </data>
   <data name="GpuPowerTotal" xml:space="preserve">
-    <value>Energia total da GPU</value>
+    <value>Potência total da GPU</value>
   </data>
   <data name="GpuPsu" xml:space="preserve">
     <value>Fonte de alimentação GPU</value>
@@ -583,7 +583,7 @@
     <value>Potência total máxima</value>
   </data>
   <data name="MemoryClock" xml:space="preserve">
-    <value>Relógio de memória do sistema atual (MCLK)</value>
+    <value>Frequência atual da memória do sistema (MCLK)</value>
   </data>
   <data name="MemoryController" xml:space="preserve">
     <value>Controlador de Memória</value>
@@ -649,7 +649,7 @@
     <value>Potência total do conector PCIe</value>
   </data>
   <data name="PcieLinkBandwidth" xml:space="preserve">
-    <value>Link PCIe Largura de banda</value>
+    <value>Largura de banda da ligação PCIe</value>
   </data>
   <data name="PcieLinkStatus" xml:space="preserve">
     <value>Estado do link PCIe</value>
@@ -694,7 +694,7 @@
     <value>+5V</value>
   </data>
   <data name="Power" xml:space="preserve">
-    <value>Alimentação</value>
+    <value>Potência</value>
   </data>
   <data name="PowerCapability" xml:space="preserve">
     <value>Capacidade de alimentação</value>
@@ -730,7 +730,7 @@
     <value>Erros de Receção</value>
   </data>
   <data name="ReceiveLinkSpeed" xml:space="preserve">
-    <value>Velocidade de Link de Receção</value>
+    <value>Velocidade de receção da ligação</value>
   </data>
   <data name="RemainingCapacity" xml:space="preserve">
     <value>Capacidade restante</value>
@@ -835,7 +835,7 @@
     <value>Erros de Transmissão</value>
   </data>
   <data name="TransmitLinkSpeed" xml:space="preserve">
-    <value>Velocidade do Link de Transmissão</value>
+    <value>Velocidade de transmissão da ligação</value>
   </data>
   <data name="UncoreClock" xml:space="preserve">
     <value>Relógio Uncore</value>
@@ -1093,7 +1093,7 @@
     <value>Tensão +5V</value>
   </data>
   <data name="PumpControl" xml:space="preserve">
-    <value>Bomba Controle</value>
+    <value>Controlo da bomba</value>
   </data>
   <data name="PumpPower" xml:space="preserve">
     <value>Potência da Bomba</value>

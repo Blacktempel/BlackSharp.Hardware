@@ -22,10 +22,10 @@
     <value>Доступное зарезервированное пространство</value>
   </data>
   <data name="Smart.Attribute.AvailableSpare" xml:space="preserve">
-    <value>Доступный запасной</value>
+    <value>Доступная резервная ёмкость</value>
   </data>
   <data name="Smart.Attribute.AvailableSpareThreshold" xml:space="preserve">
-    <value>Доступный запасной порог</value>
+    <value>Порог доступной резервной ёмкости</value>
   </data>
   <data name="Smart.Attribute.AverageEraseCount" xml:space="preserve">
     <value>Среднее количество стираний</value>
@@ -40,7 +40,7 @@
     <value>Средний цикл P/E</value>
   </data>
   <data name="Smart.Attribute.BackgroundProgramPageCount" xml:space="preserve">
-    <value>Количество страниц фоновой программы</value>
+    <value>Количество страниц, запрограммированных в фоновом режиме</value>
   </data>
   <data name="Smart.Attribute.BadBlockCount" xml:space="preserve">
     <value>Начальное количество плохих блоков</value>
@@ -223,7 +223,7 @@
     <value>Количество входов на PS4 за всю жизнь</value>
   </data>
   <data name="Smart.Attribute.LifetimeUsed" xml:space="preserve">
-    <value>Процент использования за весь срок службы</value>
+    <value>Процент израсходованного ресурса</value>
   </data>
   <data name="Smart.Attribute.LoadFriction" xml:space="preserve">
     <value>Нагрузка трения</value>
@@ -358,7 +358,7 @@
     <value>Счетчик восстановления RAID</value>
   </data>
   <data name="Smart.Attribute.RAIDUncorrectableCount" xml:space="preserve">
-    <value>Неисправимый счетчик RAID</value>
+    <value>Количество неисправимых ошибок RAID</value>
   </data>
   <data name="Smart.Attribute.RAISEECCCorrectableCount" xml:space="preserve">
     <value>ПОВЫШЕНИЕ корректируемого счетчика ECC</value>
@@ -529,10 +529,10 @@
     <value>Управление температурой, температура 2, количество переходов</value>
   </data>
   <data name="Smart.Attribute.ThermalThrottleStatus" xml:space="preserve">
-    <value>Статус теплового дросселя</value>
+    <value>Состояние теплового ограничения производительности</value>
   </data>
   <data name="Smart.Attribute.ThrottleStatistics" xml:space="preserve">
-    <value>Статистика дроссельной заслонки</value>
+    <value>Статистика ограничения производительности</value>
   </data>
   <data name="Smart.Attribute.ThroughputPerformance" xml:space="preserve">
     <value>Пропускная способность</value>
@@ -661,7 +661,7 @@
     <value>Вибрация во время записи</value>
   </data>
   <data name="Smart.Attribute.WarningCompositeTemperatureTime" xml:space="preserve">
-    <value>Предупреждение: Комбинированная температура, время</value>
+    <value>Время на уровне порога предупреждения по составной температуре или выше</value>
   </data>
   <data name="Smart.Attribute.WearLevelingCount" xml:space="preserve">
     <value>Счетчик выравнивания износа</value>
@@ -688,10 +688,10 @@
     <value>Запись флага активации регулирования</value>
   </data>
   <data name="HealthStatus.Reason.NvmeAvailableSpareBelowThreshold" xml:space="preserve">
-    <value>Доступный запасной запас упал ниже порогового значения ({0}% &lt; {1}%).</value>
+    <value>Доступная резервная ёмкость опустилась ниже порога ({0}% &lt; {1}%).</value>
   </data>
   <data name="HealthStatus.Reason.NvmeTemperatureError" xml:space="preserve">
-    <value>Сообщается об ошибке температуры (перегрев или недостаточное охлаждение).</value>
+    <value>Обнаружена ошибка температуры: температура слишком высокая или слишком низкая.</value>
   </data>
   <data name="HealthStatus.Reason.NvmeSubsystemReliabilityDegraded" xml:space="preserve">
     <value>Надежность подсистемы NVM снижена.</value>
@@ -706,7 +706,7 @@
     <value>Область постоянной памяти стала доступна только для чтения.</value>
   </data>
   <data name="HealthStatus.Reason.NvmeAvailableSpareAtThreshold" xml:space="preserve">
-    <value>Доступный резерв достиг порогового значения ({0}% = {1}%.</value>
+    <value>Доступная резервная ёмкость достигла порога ({0}% = {1}%).</value>
   </data>
   <data name="HealthStatus.Reason.AttributeBelowThreshold" xml:space="preserve">
     <value>Атрибут {0} ({1}) ниже своего порогового значения ({2} &lt; {3}).</value>

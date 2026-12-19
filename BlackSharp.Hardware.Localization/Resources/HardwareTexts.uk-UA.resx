@@ -64,7 +64,7 @@
     <value>Короткостроковий</value>
   </data>
   <data name="SystemBattery" xml:space="preserve">
-    <value>System Battery</value>
+    <value>Системна батарея</value>
   </data>
   <data name="UniqueID" xml:space="preserve">
     <value>Унікальний ID</value>
@@ -217,7 +217,7 @@
     <value>Профіль напруги</value>
   </data>
   <data name="SameBankRefreshRecoveryTime" xml:space="preserve">
-    <value>Same-Bank Refresh Recovery Time</value>
+    <value>Час відновлення після регенерації банків з однаковим номером</value>
   </data>
   <data name="SameBankRefreshRecoveryTime3DSDifferentLogicalRank" xml:space="preserve">
     <value>Час відновлення того самого банку (3DS, інший логічний ранг)</value>
@@ -316,13 +316,13 @@
     <value>Структура</value>
   </data>
   <data name="StructureCount" xml:space="preserve">
-    <value>Structure Count</value>
+    <value>Кількість структур</value>
   </data>
   <data name="StructureType" xml:space="preserve">
     <value>Тип структури</value>
   </data>
   <data name="TableLength" xml:space="preserve">
-    <value>Table Length</value>
+    <value>Довжина таблиці</value>
   </data>
   <data name="Type" xml:space="preserve">
     <value>Тип</value>
