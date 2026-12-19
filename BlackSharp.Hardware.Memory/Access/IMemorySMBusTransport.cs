@@ -9,6 +9,12 @@ namespace BlackSharp.Hardware.Memory.Access
     /// <summary>
     /// Defines the raw SMBus operations a driver implementation must provide to the memory subsystem.
     /// </summary>
+    /// <remarks>
+    /// DDR4 SPD page recovery requires <see cref="IMemorySMBusReceiveByteTransport"/>.
+    /// The controller must support SMBus receive byte transactions.
+    /// Report a device NACK during the page status read as <see cref="MemoryAccessErrorKind.DeviceMissing"/>.
+    /// If receive byte is unavailable, discovery can miss DDR4 modules with SPD page 1 still selected.
+    /// </remarks>
     public interface IMemorySMBusTransport
     {
         #region Public
