@@ -1,6 +1,7 @@
 ﻿// SPDX-License-Identifier: MPL-2.0
 
 using BlackSharp.Core.Extensions;
+using BlackSharp.Hardware.Storage.Constants;
 using BlackSharp.Hardware.Storage.Devices;
 using BlackSharp.Hardware.Storage.Interop;
 using BlackSharp.Hardware.Storage.Probes;
@@ -277,27 +278,29 @@ namespace BlackSharp.Hardware.Storage.Tests.Probes
         }
 
         /// <summary>
-        /// Verifies that Intel NVMe probe populates all three payloads and command coordinates.
+        /// Verifies the Intel adapter path for controller, namespace and SMART data.
         /// </summary>
         [TestMethod]
         public void IntelNvmeProbePopulatesAllThreePayloadsAndCommandCoordinates()
         {
             // Arrange
-            var seenCoordinates = new List<string>();
-            var io              = new StorageProbeTestIoControl();
+            var commands = new List<NvmeCommandCoordinates>();
+            using var adapter = new SafeFileHandle(new IntPtr(7), false);
 
-            io.IntelNvmePassThroughHandler = (
+            var io = new StorageProbeTestIoControl { OpenDeviceHandler = _ => adapter };
+
+            io.ScsiMiniportHandler = (
                 SafeFileHandle handle,
                 byte[] request,
                 byte[] response,
                 out int bytesReturned) =>
             {
-                var packet =
-                    MarshalExtensions.FromBytes<INTEL_NVME_PASS_THROUGH>(request);
+                Assert.AreSame(adapter, handle);
 
-                seenCoordinates.Add(packet.Payload.PathID + ":" + packet.Payload.TargetID + ":" + packet.Payload.Lun);
+                var packet = AssertIntelMiniportRequest(request);
+                var opcode = packet.Payload.Cmd.CDW0 & 0xFF;
 
-                var opcode = (byte)(packet.Payload.Cmd.CDW0 & 0xFF);
+                commands.Add(new NvmeCommandCoordinates(opcode, packet.Payload.Cmd.NSID, packet.Payload.Cmd.CDW10));
                 byte[] payload;
 
                 if (opcode == 0x06 && packet.Payload.Cmd.CDW10 == 1)
@@ -315,68 +318,165 @@ namespace BlackSharp.Hardware.Storage.Tests.Probes
 
                 Buffer.BlockCopy(payload, 0, packet.DataBuffer, 0, payload.Length);
 
-                bytesReturned = StorageTestData.CopyStructure(packet, response);
+                StorageTestData.CopyStructure(packet, response);
+                bytesReturned = 164 + payload.Length;
 
                 return true;
             };
 
-            // Act
-            var device = CreateDevice();
+            var device = CreateIntelAdapterDevice();
 
-            device.Scsi.PathID   = 1;
-            device.Scsi.TargetID = 2;
-            device.Scsi.Lun      = 3;
+            // Act
+            var result = IntelNvmeProbe.TryPopulateIntelNvmeData(device, io);
 
             // Assert
-            Assert.IsTrue(IntelNvmeProbe.TryPopulateIntelNvmeData(device, io));
+            Assert.IsTrue(result);
 
             CollectionAssert.AreEqual(
-                new[] { "1:2:3", "1:2:3", "1:2:3" },
-                seenCoordinates);
+                new[]
+                {
+                    new NvmeCommandCoordinates(6u, 0u, 1u),
+                    new NvmeCommandCoordinates(6u, 1u, 0u),
+                    new NvmeCommandCoordinates(2u, uint.MaxValue, 0x007F0002u)
+                },
+                commands);
+
             Assert.AreEqual("BlackSharp NVMe", device.ProductName       );
             Assert.AreEqual((ulong)1000      , device.Nvme.NamespaceSize);
 
             Assert.IsTrue(device.SupportsSmart);
 
-            Assert.AreEqual("NVMe PCI", device.Controller.Kind          );
-            Assert.AreEqual(3         , io.IntelNvmePassThroughCallCount);
+            Assert.AreEqual("NVMe PCI", device.Controller.Kind);
+            Assert.AreEqual(@"\\.\SCSI4:", io.LastOpenedPath);
+            Assert.AreEqual(3, io.ScsiMiniportCallCount);
+            Assert.AreEqual(0, io.IntelNvmePassThroughCallCount);
         }
 
         /// <summary>
         /// Verifies that Intel NVMe SMART refresh updates both SMART buffers.
         /// </summary>
+        /// <param name="returnCode">The simulated successful miniport status.</param>
         [TestMethod]
-        public void IntelNvmeSmartRefreshUpdatesBothSmartBuffers()
+        [DataRow(0u)]
+        [DataRow(1u)]
+        [DataRow(0x41u)]
+        public void IntelNvmeSmartRefreshUpdatesBothSmartBuffers(uint returnCode)
         {
             // Arrange
             var log = StorageTestData.CreateNvmeSmartLog(percentageUsed: 33);
             var io  = new StorageProbeTestIoControl();
 
-            io.IntelNvmePassThroughHandler = (
+            io.ScsiMiniportHandler = (
                 SafeFileHandle handle,
                 byte[] request,
                 byte[] response,
                 out int bytesReturned) =>
             {
-                var packet =
-                    MarshalExtensions.FromBytes<INTEL_NVME_PASS_THROUGH>(request);
+                var packet = AssertIntelMiniportRequest(request);
 
+                Assert.AreEqual(2u, packet.Payload.Cmd.CDW0 & 0xFF);
+                Assert.AreEqual(0x007F0002u, packet.Payload.Cmd.CDW10);
+
+                packet.Srb.ReturnCode = returnCode;
                 Buffer.BlockCopy(log, 0, packet.DataBuffer, 0, log.Length);
 
-                bytesReturned = StorageTestData.CopyStructure(packet, response);
+                StorageTestData.CopyStructure(packet, response);
+                bytesReturned = 164 + log.Length;
 
                 return true;
             };
 
+            var device = CreateIntelAdapterDevice();
+
             // Act
-            var device = CreateDevice();
+            var result = IntelNvmeProbe.TryRefreshIntelNvmeSmartLog(device, io);
 
             // Assert
-            Assert.IsTrue(IntelNvmeProbe.TryRefreshIntelNvmeSmartLog(device, io));
+            Assert.IsTrue(result);
+            Assert.AreEqual(@"\\.\SCSI4:", io.LastOpenedPath);
 
-            CollectionAssert.AreEqual(log, device.Nvme.IntelSmartLogData.Take(log.Length).ToArray());
-            CollectionAssert.AreEqual(log, device.Nvme.SmartLogData.Take(log.Length).ToArray()     );
+            CollectionAssert.AreEqual(log, device.Nvme.IntelSmartLogData);
+            CollectionAssert.AreEqual(log, device.Nvme.SmartLogData     );
+
             Assert.AreEqual(67, device.Health);
+        }
+
+        /// <summary>
+        /// Verifies that a truncated SMART reply or failed miniport status preserves the cached log.
+        /// </summary>
+        /// <param name="returnedLength">The simulated reply length in bytes.</param>
+        /// <param name="returnCode">The simulated miniport status.</param>
+        [TestMethod]
+        [DataRow(163, 0u)]
+        [DataRow(675, 0u)]
+        [DataRow(4261, 0u)]
+        [DataRow(676, 4u)]
+        [DataRow(676, 0x10001u)]
+        public void IntelNvmeSmartRefreshRejectsInvalidMiniportReplies(int returnedLength, uint returnCode)
+        {
+            // Arrange
+            var device = CreateIntelAdapterDevice();
+
+            var previousLog    = StorageTestData.CreateNvmeSmartLog(percentageUsed: 15);
+            var replacementLog = StorageTestData.CreateNvmeSmartLog(percentageUsed: 70);
+
+            device.Nvme.SmartLogData = previousLog;
+
+            var io = new StorageProbeTestIoControl
+            {
+                ScsiMiniportHandler = (SafeFileHandle handle, byte[] request, byte[] response, out int bytesReturned) =>
+                {
+                    var packet = AssertIntelMiniportRequest(request);
+                    packet.Srb.ReturnCode = returnCode;
+
+                    Buffer.BlockCopy(replacementLog, 0, packet.DataBuffer, 0, replacementLog.Length);
+                    StorageTestData.CopyStructure(packet, response);
+
+                    bytesReturned = returnedLength;
+                    return true;
+                }
+            };
+
+            // Act
+            var result = IntelNvmeProbe.TryRefreshIntelNvmeSmartLog(device, io);
+
+            // Assert
+            Assert.IsFalse(result);
+            Assert.AreEqual(1, io.ScsiMiniportCallCount);
+            Assert.AreSame(previousLog, device.Nvme.SmartLogData);
+        }
+
+        /// <summary>
+        /// Verifies that the Intel probe requires a recognized controller.
+        /// </summary>
+        /// <param name="intelController">Whether the simulated controller reports the Intel NVMe service.</param>
+        /// <param name="validAddress">Whether the simulated SCSI target is present.</param>
+        [TestMethod]
+        [DataRow(false, true)]
+        [DataRow(true, false)]
+        public void IntelNvmeProbeSkipsUnverifiedAdapterTargets(bool intelController, bool validAddress)
+        {
+            // Arrange
+            var device = CreateIntelAdapterDevice();
+            device.Controller.Service = intelController ? ControllerServiceNames.IaNvme : "stornvme";
+
+            if (!validAddress)
+            {
+                device.Scsi.TargetID = null;
+            }
+
+            var io = new StorageProbeTestIoControl();
+
+            // Act
+            var populated = IntelNvmeProbe.TryPopulateIntelNvmeData(device, io);
+            var refreshed = IntelNvmeProbe.TryRefreshIntelNvmeSmartLog(device, io);
+
+            // Assert
+            Assert.IsFalse(populated);
+            Assert.IsFalse(refreshed);
+
+            Assert.AreEqual(0, io.OpenDeviceCallCount);
+            Assert.AreEqual(0, io.IntelNvmePassThroughCallCount);
         }
 
         /// <summary>
@@ -388,17 +488,17 @@ namespace BlackSharp.Hardware.Storage.Tests.Probes
             // Arrange
             var zeroIo = new StorageProbeTestIoControl
             {
-                IntelNvmePassThroughHandler = StorageProbeTestIoControl.CopyRequestAndSucceed,
+                ScsiMiniportHandler = StorageProbeTestIoControl.CopyRequestAndSucceed,
             };
 
             // Act and assert
-            Assert.IsFalse(IntelNvmeProbe.TryPopulateIntelNvmeData(CreateDevice(), zeroIo));
+            Assert.IsFalse(IntelNvmeProbe.TryPopulateIntelNvmeData(CreateIntelAdapterDevice(), zeroIo));
 
-            Assert.AreEqual(3, zeroIo.IntelNvmePassThroughCallCount);
+            Assert.AreEqual(3, zeroIo.ScsiMiniportCallCount);
 
-            Assert.IsFalse(IntelNvmeProbe.TryRefreshIntelNvmeSmartLog(CreateDevice(), zeroIo));
+            Assert.IsFalse(IntelNvmeProbe.TryRefreshIntelNvmeSmartLog(CreateIntelAdapterDevice(), zeroIo));
 
-            var device     = CreateDevice();
+            var device     = CreateIntelAdapterDevice();
             var failedOpen = new StorageProbeTestIoControl { OpenDeviceSucceeds = false };
 
             Assert.IsFalse(IntelNvmeProbe.TryPopulateIntelNvmeData(null, failedOpen));
@@ -418,7 +518,7 @@ namespace BlackSharp.Hardware.Storage.Tests.Probes
         public void NvmeMiniportConstantsProduceExpectedSignaturesAndCommands()
         {
             // Act and assert
-            CollectionAssert.AreEqual(Encoding.ASCII.GetBytes("IntelNVM"), IntelNvmeConstants.CreateIntelSignature());
+            CollectionAssert.AreEqual(Encoding.ASCII.GetBytes("IntelNvm"), IntelNvmeConstants.CreateIntelSignature());
             CollectionAssert.AreEqual(
                 Encoding.ASCII.GetBytes("NvmeMini"),
                 IntelRaidMiniportConstants.CreateNvmeMiniSignature());
@@ -436,6 +536,46 @@ namespace BlackSharp.Hardware.Storage.Tests.Probes
         #endregion
 
         #region Private
+
+        /// <summary>
+        /// Checks the Intel miniport envelope and the SCSI target in a request.
+        /// </summary>
+        /// <param name="request">The serialized miniport request.</param>
+        /// <returns>The decoded NVMe command packet.</returns>
+        private static INTEL_NVME_PASS_THROUGH AssertIntelMiniportRequest(byte[] request)
+        {
+            var packet = MarshalExtensions.FromBytes<INTEL_NVME_PASS_THROUGH>(request);
+
+            CollectionAssert.AreEqual(Encoding.ASCII.GetBytes("IntelNvm"), packet.Srb.Signature);
+
+            Assert.AreEqual(28u, packet.Srb.HeaderLength);
+            Assert.AreEqual(IoControlCodes.IOCTL_INTEL_NVME_PASS_THROUGH, packet.Srb.ControlCode);
+            Assert.AreEqual(4232u, packet.Srb.Length);
+            Assert.AreEqual(164u, packet.Payload.ParameterBufferLength);
+            Assert.AreEqual(4096u, packet.Payload.ReturnBufferLength);
+            Assert.AreEqual((byte)1, packet.Payload.PathID);
+            Assert.AreEqual((byte)2, packet.Payload.TargetID);
+            Assert.AreEqual((byte)3, packet.Payload.Lun);
+
+            return packet;
+        }
+
+        /// <summary>
+        /// Creates an Intel NVMe disk with a SCSI adapter address.
+        /// </summary>
+        /// <returns>The simulated disk.</returns>
+        private static StorageDevice CreateIntelAdapterDevice()
+        {
+            var device = CreateDevice();
+
+            device.Controller.Service = ControllerServiceNames.IaNvme;
+            device.Scsi.PortNumber    = 4;
+            device.Scsi.PathID        = 1;
+            device.Scsi.TargetID      = 2;
+            device.Scsi.Lun           = 3;
+
+            return device;
+        }
 
         /// <summary>
         /// Verifies that create device.
@@ -565,8 +705,9 @@ namespace BlackSharp.Hardware.Storage.Tests.Probes
             data.WriteUInt64LittleEndian(8 , 900 );
             data.WriteUInt64LittleEndian(16, 700 );
 
-            data[26]  = 1;
-            data[132] = 12;
+            data[ 25] =  1;
+            data[ 26] =  1;
+            data[134] = 12;
 
             return data;
         }
@@ -586,6 +727,52 @@ namespace BlackSharp.Hardware.Storage.Tests.Probes
             bytesReturned = 0;
 
             return false;
+        }
+
+        #endregion
+
+        #region Nested Types
+
+        /// <summary>
+        /// Stores the NVMe command fields checked by the Intel miniport test.
+        /// </summary>
+        private readonly struct NvmeCommandCoordinates
+        {
+            #region Constructor
+
+            /// <summary>
+            /// Initializes the captured NVMe command fields.
+            /// </summary>
+            /// <param name="opcode">The NVMe admin command opcode.</param>
+            /// <param name="namespaceID">The NVMe namespace identifier.</param>
+            /// <param name="cdw10">The value of command DWORD 10.</param>
+            public NvmeCommandCoordinates(uint opcode, uint namespaceID, uint cdw10)
+            {
+                Opcode      = opcode;
+                NamespaceID = namespaceID;
+                CDW10       = cdw10;
+            }
+
+            #endregion
+
+            #region Properties
+
+            /// <summary>
+            /// Gets the NVMe admin command opcode.
+            /// </summary>
+            public uint Opcode { get; }
+
+            /// <summary>
+            /// Gets the NVMe namespace identifier.
+            /// </summary>
+            public uint NamespaceID { get; }
+
+            /// <summary>
+            /// Gets the value of command DWORD 10.
+            /// </summary>
+            public uint CDW10 { get; }
+
+            #endregion
         }
 
         #endregion

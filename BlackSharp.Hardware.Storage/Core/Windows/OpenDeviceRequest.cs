@@ -100,6 +100,11 @@ namespace BlackSharp.Hardware.Storage.Core.Windows
         public SafeFileHandle Result { get; private set; }
 
         /// <summary>
+        /// Gets the Win32 error from the device open.
+        /// </summary>
+        public int ErrorCode { get; private set; }
+
+        /// <summary>
         /// Gets or sets the exception.
         /// </summary>
         public Exception Exception { get; private set; }
@@ -142,11 +147,12 @@ namespace BlackSharp.Hardware.Storage.Core.Windows
         }
 
         /// <summary>
-        /// Processes complete for the open device request component.
+        /// Stores the open result and signals completion.
         /// </summary>
         /// <param name="result">The result produced by the operation.</param>
         /// <param name="exception">The exception that describes the reported failure.</param>
-        public void Complete(SafeFileHandle result, Exception exception)
+        /// <param name="errorCode">The Win32 error from the open, or zero if none was captured.</param>
+        public void Complete(SafeFileHandle result, Exception exception, int errorCode = 0)
         {
             lock (_syncRoot)
             {
@@ -160,6 +166,8 @@ namespace BlackSharp.Hardware.Storage.Core.Windows
 
                 Result          = result;
                 Exception       = exception;
+                ErrorCode       = errorCode;
+
                 _completedState = true;
 
                 // Signal completion only while the caller owns the wait handle.

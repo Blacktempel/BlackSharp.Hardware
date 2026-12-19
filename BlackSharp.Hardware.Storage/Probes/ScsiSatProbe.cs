@@ -177,6 +177,11 @@ namespace BlackSharp.Hardware.Storage.Probes
         /// <returns><see langword="true"/> when the operation succeeds; otherwise, <see langword="false"/>.</returns>
         private static bool TryPopulateSmartData(StorageDevice device, IStorageIoControl ioControl, bool refreshOnly)
         {
+            if (device?.ProbePlan?.IsDeferred(StorageProbeOperation.ScsiSatSmart) == true)
+            {
+                return false;
+            }
+
             return StorageProbeDeviceAccess.TryPopulateDevice(device, ioControl, refreshOnly, TryPopulateSmartDataFromHandle);
         }
 
@@ -190,7 +195,8 @@ namespace BlackSharp.Hardware.Storage.Probes
         /// <returns><see langword="true"/> when the operation succeeds; otherwise, <see langword="false"/>.</returns>
         private static bool TryPopulateSmartDataFromHandle(StorageDevice device, IStorageIoControl ioControl, SafeFileHandle handle, bool refreshOnly)
         {
-            if (device == null || ioControl == null || handle == null || handle.IsInvalid)
+            if (device == null || ioControl == null || handle == null || handle.IsInvalid
+             || device.ProbePlan?.IsDeferred(StorageProbeOperation.ScsiSatSmart) == true)
             {
                 return false;
             }

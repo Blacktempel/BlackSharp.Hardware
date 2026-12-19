@@ -1,10 +1,13 @@
 ﻿// SPDX-License-Identifier: MPL-2.0
 
 using BlackSharp.Core.Extensions;
+using BlackSharp.Hardware.Storage.Constants;
 using BlackSharp.Hardware.Storage.Devices;
 using BlackSharp.Hardware.Storage.Interop;
+using BlackSharp.Hardware.Storage.Models;
 using BlackSharp.Hardware.Storage.Probes;
 using Microsoft.Win32.SafeHandles;
+using System.Runtime.InteropServices;
 using System.Text;
 
 namespace BlackSharp.Hardware.Storage.Tests.Probes
@@ -220,6 +223,49 @@ namespace BlackSharp.Hardware.Storage.Tests.Probes
         }
 
         /// <summary>
+        /// Verifies that a VROC refresh replaces the previous log for a complete SMART reply.
+        /// </summary>
+        /// <param name="reportedLengthAdjustment">The adjustment applied to the complete reply length.</param>
+        /// <param name="expectSuccess">Whether the reply should replace the cached log.</param>
+        [TestMethod]
+        [DataRow(-400, false)]
+        [DataRow(-1, false)]
+        [DataRow(0, true)]
+        [DataRow(4096, false)]
+        public void VrocSmartRefreshChecksReturnedLength(int reportedLengthAdjustment, bool expectSuccess)
+        {
+            // Arrange
+            var oldLog     = StorageTestData.CreateNvmeSmartLog(percentageUsed: 20);
+            var newLog     = StorageTestData.CreateNvmeSmartLog(percentageUsed: 40);
+            var dataOffset = Marshal.OffsetOf<NVME_PASS_THROUGH_IOCTL>(nameof(NVME_PASS_THROUGH_IOCTL.DataBuffer)).ToInt32();
+
+            var device = CreateVrocDevice();
+            var io     = new StorageProbeTestIoControl();
+
+            device.Nvme.SmartLogData      = oldLog;
+            device.Nvme.IntelSmartLogData = oldLog;
+
+            io.ScsiMiniportHandler = (SafeFileHandle handle, byte[] request, byte[] response, out int bytesReturned) =>
+            {
+                var payloadLength = Math.Min(newLog.Length, newLog.Length + reportedLengthAdjustment);
+                Buffer.BlockCopy(newLog, 0, response, dataOffset, payloadLength);
+
+                bytesReturned = dataOffset + newLog.Length + reportedLengthAdjustment;
+
+                return true;
+            };
+
+            // Act
+            var result = VrocNvmePassThroughProbe.TryRefreshSmartLog(device, io);
+
+            // Assert
+            Assert.AreEqual(expectSuccess, result);
+
+            CollectionAssert.AreEqual(expectSuccess ? newLog : oldLog, device.Nvme.SmartLogData);
+            CollectionAssert.AreEqual(expectSuccess ? newLog : oldLog, device.Nvme.IntelSmartLogData);
+        }
+
+        /// <summary>
         /// Verifies that vroc probe rejects wrong family missing port failures and zero payloads.
         /// </summary>
         [TestMethod]
@@ -318,6 +364,144 @@ namespace BlackSharp.Hardware.Storage.Tests.Probes
         }
 
         /// <summary>
+        /// Verifies that a partial reply preserves identity. The next signature can supply a fresh SMART log.
+        /// </summary>
+        /// <param name="cachedPages">Whether the disk starts with previously read namespace and SMART pages.</param>
+        [TestMethod]
+        [DataRow(false)]
+        [DataRow(true)]
+        public void IntelRaidSignatureSweepContinuesUntilItReadsNewSmartData(bool cachedPages)
+        {
+            // Arrange
+            var device = CreateRaidDevice("iaStorVD");
+
+            if (cachedPages)
+            {
+                device.Nvme.IdentifyNamespaceData = CreateIdentifyNamespace();
+                device.Nvme.IntelSmartLogData     = StorageTestData.CreateNvmeSmartLog(percentageUsed: 99);
+                device.Nvme.SmartLogData          = device.Nvme.IntelSmartLogData;
+                device.SupportsSmart              = true;
+            }
+
+            var oldLog = device.Nvme.IntelSmartLogData;
+            var io     = CreateIntelRaidIo(new List<string>(), null);
+            var reply  = io.ScsiMiniportHandler;
+
+            io.ScsiMiniportHandler = (SafeFileHandle handle, byte[] request, byte[] response, out int bytesReturned) =>
+            {
+                var packet               = MarshalExtensions.FromBytes<INTEL_NVME_PASS_THROUGH>(request);
+                var signature            = Encoding.ASCII.GetString(packet.Srb.Signature);
+                var isIdentifyController = (packet.Payload.Cmd.CDW0 & 0xFF) == 6 && packet.Payload.Cmd.CDW10 == 1;
+
+                if ((signature == "IntelNvm" && isIdentifyController) || (signature == "NvmeMini" && !isIdentifyController))
+                {
+                    return reply(handle, request, response, out bytesReturned);
+                }
+
+                bytesReturned = 0;
+
+                return false;
+            };
+
+            // Act
+            var read = IntelRaidMiniportProbe.TryPopulateDataWithSignatureSweep(device, io);
+
+            // Assert
+            Assert.IsTrue(read);
+            Assert.AreEqual("BlackSharp NVMe", device.ProductName);
+            Assert.AreEqual((ulong)1000, device.Nvme.NamespaceSize);
+
+            Assert.IsTrue(device.SupportsSmart);
+            Assert.AreNotSame(oldLog, device.Nvme.IntelSmartLogData);
+            Assert.AreEqual(6, io.ScsiMiniportCallCount);
+        }
+
+        /// <summary>
+        /// Verifies that both Intel signature sweeps stop on a device error.
+        /// </summary>
+        /// <param name="fromHandle">Whether to use an existing adapter handle.</param>
+        /// <param name="failedCommand">The ordinal of the failed command.</param>
+        [TestMethod]
+        [DataRow(false, 1)]
+        [DataRow(true, 1)]
+        [DataRow(false, 2)]
+        [DataRow(true, 2)]
+        [DataRow(false, 3)]
+        [DataRow(true, 3)]
+        public void IntelRaidSignatureSweepsStopAfterDeviceError(bool fromHandle, int failedCommand)
+        {
+            // Arrange
+            var device = CreateRaidDevice("iaStorVD");
+            var io = CreateIntelRaidIo(new List<string>(), null);
+
+            var reply = io.ScsiMiniportHandler;
+
+            io.ScsiMiniportHandler = (SafeFileHandle handle, byte[] request, byte[] response, out int bytesReturned) =>
+            {
+                if (io.ScsiMiniportCallCount == failedCommand)
+                {
+                    io.LastIoControlError = 1117;
+                    bytesReturned = 0;
+                    return false;
+                }
+
+                return reply(handle, request, response, out bytesReturned);
+            };
+
+            using var adapter = new SafeFileHandle(new IntPtr(1), false);
+
+            // Act
+            var read = fromHandle
+                ? IntelRaidMiniportProbe.TryPopulateDataWithSignatureSweepFromHandle(device, io, adapter, @"\\.\SCSI6:")
+                : IntelRaidMiniportProbe.TryPopulateDataWithSignatureSweep(device, io);
+
+            // Assert
+            Assert.AreEqual(failedCommand, io.ScsiMiniportCallCount);
+            Assert.AreEqual(failedCommand > 1, read);
+            Assert.AreEqual(failedCommand > 1, device.Nvme.IdentifyControllerData?.Length > 0);
+            Assert.AreEqual(failedCommand > 2, device.Nvme.IdentifyNamespaceData ?.Length > 0);
+
+            Assert.IsFalse(device.SupportsSmart);
+        }
+
+        /// <summary>
+        /// Verifies that the RAID composite retains identity and stops after a device error.
+        /// </summary>
+        [TestMethod]
+        public void RaidMasterCompositeStopsAfterPartialIntelRead()
+        {
+            // Arrange
+            var device = CreateRaidDevice("iaStorVD");
+            var io = CreateIntelRaidIo(new List<string>(), null);
+
+            var reply = io.ScsiMiniportHandler;
+
+            io.ScsiMiniportHandler = (SafeFileHandle handle, byte[] request, byte[] response, out int bytesReturned) =>
+            {
+                if (io.ScsiMiniportCallCount == 2)
+                {
+                    io.LastIoControlError = 1117;
+                    bytesReturned = 0;
+                    return false;
+                }
+
+                return reply(handle, request, response, out bytesReturned);
+            };
+
+            // Act
+            var read = RaidMasterPortCompositeProbe.TryPopulateData(device, io);
+
+            // Assert
+            Assert.IsTrue(read);
+
+            Assert.AreEqual("BlackSharp NVMe", device.ProductName);
+            Assert.AreEqual(2, io.ScsiMiniportCallCount);
+            Assert.AreEqual(0, io.ScsiPassThroughCallCount);
+
+            Assert.IsFalse(device.SupportsSmart);
+        }
+
+        /// <summary>
         /// Verifies that raid master composite runs Intel signature sweep for rst controller.
         /// </summary>
         [TestMethod]
@@ -360,6 +544,49 @@ namespace BlackSharp.Hardware.Storage.Tests.Probes
 
             Assert.AreEqual(@"\\.\SCSI6:", device.AlternateDevicePath);
             CollectionAssert.AreEqual(new[] { "IntelNvm", "IntelNvm", "IntelNvm" }, signatures);
+        }
+
+        /// <summary>
+        /// Verifies that the RAID composite skips a deferred Intel request.
+        /// </summary>
+        /// <param name="deferred">The Intel probe operation deferred by the device plan.</param>
+        [TestMethod]
+        [DataRow(StorageProbeOperation.IntelRaidMiniport)]
+        [DataRow(StorageProbeOperation.IntelRaidMiniportSignatureSweep)]
+        public void RaidMasterCompositeSkipsDeferredIntelRequests(StorageProbeOperation deferred)
+        {
+            // Arrange
+            var device = CreateRaidDevice("iaStorVD");
+            device.ProbePlan = StorageProbePlan.CreateForFullProbe(device);
+            device.ProbePlan.DeferredRefreshOperation = deferred;
+
+            var signatures = new List<string>();
+            var io         = CreateIntelRaidIo(signatures, null);
+            var intel      = io.ScsiMiniportHandler;
+
+            io.StorageAdapterDescriptorSucceeds = true;
+            io.StorageAdapterDescriptor = new StorageAdapterDescriptorInfo { BusType = StorageBusType.Sas };
+
+            io.ScsiMiniportHandler = (SafeFileHandle handle, byte[] request, byte[] response, out int bytesReturned) =>
+            {
+                var header = MarshalExtensions.FromBytes<SRB_IO_CONTROL>(request);
+                if (header.ControlCode == IoControlCodes.IOCTL_INTEL_NVME_PASS_THROUGH)
+                {
+                    return intel(handle, request, response, out bytesReturned);
+                }
+
+                bytesReturned = 0;
+
+                return false;
+            };
+
+            // Act
+            var read = RaidMasterPortCompositeProbe.TryPopulateData(device, io);
+
+            // Assert
+            Assert.IsTrue(read);
+            Assert.IsEmpty(signatures);
+            Assert.AreEqual(StorageBusType.Sas, device.BusType);
         }
 
         /// <summary>
@@ -498,8 +725,9 @@ namespace BlackSharp.Hardware.Storage.Tests.Probes
             data.WriteUInt64LittleEndian(0, 1000);
             data.WriteUInt64LittleEndian(8, 900 );
 
-            data[26]  = 1;
-            data[132] = 12;
+            data[ 25] =  1;
+            data[ 26] =  1;
+            data[134] = 12;
 
             return data;
         }

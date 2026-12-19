@@ -12,6 +12,15 @@ namespace BlackSharp.Hardware.Storage.Probes
     /// </summary>
     public static class NvmeSmartLogParser
     {
+        #region Fields
+
+        /// <summary>
+        /// The byte count of the SMART log prefix that contains the base health fields.
+        /// </summary>
+        internal const int MinimumDataLength = 192;
+
+        #endregion
+
         #region Public
 
         /// <summary>
@@ -31,7 +40,7 @@ namespace BlackSharp.Hardware.Storage.Probes
         /// <param name="smartLogData">The SMART log data used by the operation.</param>
         public static void ApplySmartLog(StorageDevice device, byte[] smartLogData)
         {
-            if (device == null || smartLogData == null || smartLogData.Length < 192)
+            if (device == null || smartLogData == null || smartLogData.Length < MinimumDataLength)
             {
                 return;
             }

@@ -98,6 +98,11 @@ namespace BlackSharp.Hardware.Storage.Probes
         /// </summary>
         internal int ConsecutiveRefreshFailureCount { get; set; }
 
+        /// <summary>
+        /// Gets or sets the failed operation to skip in the next full probe.
+        /// </summary>
+        internal StorageProbeOperation? DeferredRefreshOperation { get; set; }
+
         #endregion
 
         #region Public
@@ -290,6 +295,18 @@ namespace BlackSharp.Hardware.Storage.Probes
         #endregion
 
         #region Internal
+
+        /// <summary>
+        /// Checks whether to skip an operation in the current probe.
+        /// </summary>
+        /// <param name="operation">The operation to check.</param>
+        /// <returns>Whether the operation uses the deferred route.</returns>
+        internal bool IsDeferred(StorageProbeOperation operation)
+        {
+            return DeferredRefreshOperation == operation
+                || ((DeferredRefreshOperation is StorageProbeOperation.IntelRaidMiniport or StorageProbeOperation.IntelRaidMiniportSignatureSweep)
+                 && (operation is StorageProbeOperation.IntelRaidMiniport or StorageProbeOperation.IntelRaidMiniportSignatureSweep));
+        }
 
         /// <summary>
         /// Records SMART threshold values that were read during a full probe.

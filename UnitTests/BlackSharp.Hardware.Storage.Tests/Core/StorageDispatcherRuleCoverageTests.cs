@@ -22,9 +22,11 @@ namespace BlackSharp.Hardware.Storage.Tests.Core
         public void CachedRefreshClassificationCoversEveryOperation()
         {
             // Act and assert
+            // Check which operations can run again as part of a cached refresh.
             foreach (StorageProbeOperation operation in Enum.GetValues(typeof(StorageProbeOperation)))
             {
-                var expected = operation != StorageProbeOperation.StandardAtaIdentify
+                var expected = !StorageProbePlan.IsStandardPropertyOperation(operation)
+                            && operation != StorageProbeOperation.StandardAtaIdentify
                             && operation != StorageProbeOperation.ScsiSatIdentify
                             && operation != StorageProbeOperation.ScsiInquiry
                             && operation != StorageProbeOperation.ScsiCapacity

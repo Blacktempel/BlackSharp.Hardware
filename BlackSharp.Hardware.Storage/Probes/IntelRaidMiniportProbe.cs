@@ -1,13 +1,10 @@
 ﻿// SPDX-License-Identifier: MPL-2.0
 
-using BlackSharp.Core.Extensions;
 using BlackSharp.Core.Interop.Windows.Enums;
 using BlackSharp.Hardware.Storage.Constants;
 using BlackSharp.Hardware.Storage.Core;
 using BlackSharp.Hardware.Storage.Devices;
-using BlackSharp.Hardware.Storage.Interop;
 using Microsoft.Win32.SafeHandles;
-using System.Runtime.InteropServices;
 
 namespace BlackSharp.Hardware.Storage.Probes
 {
@@ -16,40 +13,6 @@ namespace BlackSharp.Hardware.Storage.Probes
     /// </summary>
     public static class IntelRaidMiniportProbe
     {
-        #region Fields
-
-        /// <summary>
-        /// Defines the expected size of buffer length.
-        /// </summary>
-        private const int BufferLength = 4096;
-
-        /// <summary>
-        /// Defines the fixed NVMe admin identify opcode value used by this component.
-        /// </summary>
-        private const byte NvmeAdminIdentifyOpcode = 0x06;
-
-        /// <summary>
-        /// Defines the fixed NVMe admin get log page opcode value used by this component.
-        /// </summary>
-        private const byte NvmeAdminGetLogPageOpcode = 0x02;
-
-        /// <summary>
-        /// Defines the fixed NVMe identify controller cns value used by this component.
-        /// </summary>
-        private const byte NvmeIdentifyControllerCns = 0x01;
-
-        /// <summary>
-        /// Defines the fixed NVMe identify namespace cns value used by this component.
-        /// </summary>
-        private const byte NvmeIdentifyNamespaceCns = 0x00;
-
-        /// <summary>
-        /// Defines the fixed NVMe SMART health log ID value used by this component.
-        /// </summary>
-        private const byte NvmeSmartHealthLogID = 0x02;
-
-        #endregion
-
         #region Public
 
         /// <summary>
@@ -60,12 +23,15 @@ namespace BlackSharp.Hardware.Storage.Probes
         /// <returns><see langword="true"/> when the operation succeeds; otherwise, <see langword="false"/>.</returns>
         public static bool TryPopulateData(StorageDevice device, IStorageIoControl ioControl)
         {
-            if (device == null || ioControl == null || !device.Scsi.PortNumber.HasValue)
+            if (device == null || ioControl == null || !device.Scsi.PortNumber.HasValue
+             || device.ProbePlan?.IsDeferred(StorageProbeOperation.IntelRaidMiniport) == true)
             {
                 return false;
             }
 
+            using var ioScope = StorageProbeIoScope.Begin(device, ioControl);
             var scsiPortPath = StoragePathBuilder.BuildScsiPortPath(device.Scsi.PortNumber.Value);
+
             var handle = ioControl.OpenDevice(
                 scsiPortPath,
                 DesiredAccess.GenericRead | DesiredAccess.GenericWrite,
@@ -80,11 +46,7 @@ namespace BlackSharp.Hardware.Storage.Probes
 
             using (handle)
             {
-                // Intel RAID and VROC services use different miniport signatures. Select the service-specific signature
-                // first to avoid unnecessary controller commands on the normal path.
-                var primarySignature = GetPrimarySignature(device.Controller.Service);
-
-                return TryPopulateDataWithSignature(device, ioControl, handle, scsiPortPath, primarySignature);
+                return TryPopulateDataFromHandle(device, ioControl, handle, scsiPortPath);
             }
         }
 
@@ -96,14 +58,15 @@ namespace BlackSharp.Hardware.Storage.Probes
         /// <returns><see langword="true"/> when the operation succeeds; otherwise, <see langword="false"/>.</returns>
         public static bool TryPopulateDataWithSignatureSweep(StorageDevice device, IStorageIoControl ioControl)
         {
-            // Signature sweep is a compatibility fallback for drivers whose service name does not reveal the expected
-            // Intel miniport contract.
-            if (device == null || ioControl == null || !device.Scsi.PortNumber.HasValue)
+            if (device == null || ioControl == null || !device.Scsi.PortNumber.HasValue
+             || device.ProbePlan?.IsDeferred(StorageProbeOperation.IntelRaidMiniportSignatureSweep) == true)
             {
                 return false;
             }
 
+            using var ioScope = StorageProbeIoScope.Begin(device, ioControl);
             var scsiPortPath = StoragePathBuilder.BuildScsiPortPath(device.Scsi.PortNumber.Value);
+
             var handle = ioControl.OpenDevice(
                 scsiPortPath,
                 DesiredAccess.GenericRead | DesiredAccess.GenericWrite,
@@ -118,26 +81,7 @@ namespace BlackSharp.Hardware.Storage.Probes
 
             using (handle)
             {
-                var signatures = GetSignatureAttemptOrder(device.Controller.Service);
-
-                bool any = false;
-
-                // A partial response is retained and the sweep continues; stop only once controller identity, namespace,
-                // and SMART data are all available.
-                for (int i = 0; i < signatures.Count; ++i)
-                {
-                    if (TryPopulateDataWithSignature(device, ioControl, handle, scsiPortPath, signatures[i]))
-                    {
-                        any = true;
-
-                        if (device.Nvme.IntelIdentifyControllerData != null && device.Nvme.IntelSmartLogData != null && device.Nvme.IdentifyNamespaceData != null)
-                        {
-                            break;
-                        }
-                    }
-                }
-
-                return any;
+                return TryPopulateDataWithSignatureSweepFromHandle(device, ioControl, handle, scsiPortPath);
             }
         }
 
@@ -151,13 +95,13 @@ namespace BlackSharp.Hardware.Storage.Probes
         /// <returns><see langword="true"/> when the operation succeeds; otherwise, <see langword="false"/>.</returns>
         public static bool TryPopulateDataFromHandle(StorageDevice device, IStorageIoControl ioControl, SafeFileHandle handle, string scsiPortPath)
         {
-            // Intel RAID miniports have used several command signatures. Try them in the
-            // service-specific preference order and merge data from every successful variant.
-            if (device == null || ioControl == null || handle == null || handle.IsInvalid)
+            if (device == null || ioControl == null || handle == null || handle.IsInvalid
+             || device.ProbePlan?.IsDeferred(StorageProbeOperation.IntelRaidMiniport) == true)
             {
                 return false;
             }
 
+            using var ioScope = StorageProbeIoScope.Begin(device, ioControl);
             var primarySignature = GetPrimarySignature(device.Controller.Service);
 
             return TryPopulateDataWithSignature(device, ioControl, handle, scsiPortPath, primarySignature);
@@ -173,25 +117,34 @@ namespace BlackSharp.Hardware.Storage.Probes
         /// <returns><see langword="true"/> when the operation succeeds; otherwise, <see langword="false"/>.</returns>
         public static bool TryPopulateDataWithSignatureSweepFromHandle(StorageDevice device, IStorageIoControl ioControl, SafeFileHandle handle, string scsiPortPath)
         {
-            // Intel RAID miniports have used several command signatures. Try them in the
-            // service-specific preference order and merge data from every successful variant.
-            if (device == null || ioControl == null || handle == null || handle.IsInvalid)
+            if (device == null || ioControl == null || handle == null || handle.IsInvalid
+             || device.ProbePlan?.IsDeferred(StorageProbeOperation.IntelRaidMiniportSignatureSweep) == true)
             {
                 return false;
             }
 
-            var signatures = GetSignatureAttemptOrder(device.Controller.Service);
+            using var ioScope = StorageProbeIoScope.Begin(device, ioControl);
+            var signatures   = GetSignatureAttemptOrder(device.Controller.Service);
 
+            var cachedLog = device.Nvme.IntelSmartLogData;
             bool any = false;
 
-            // Try each controller-specific Intel signature until all required NVMe payloads are available.
+            // Read pages with each signature until identity is complete with a newly read SMART log, or I/O stops.
             for (int i = 0; i < signatures.Count; ++i)
             {
+                if (StorageProbeIoScope.ShouldStop(ioControl))
+                {
+                    break;
+                }
+
                 if (TryPopulateDataWithSignature(device, ioControl, handle, scsiPortPath, signatures[i]))
                 {
                     any = true;
 
-                    if (device.Nvme.IntelIdentifyControllerData != null && device.Nvme.IntelSmartLogData != null && device.Nvme.IdentifyNamespaceData != null)
+                    if (device.Nvme.IntelIdentifyControllerData?.Length > 0
+                     && device.Nvme.IdentifyNamespaceData?.Length > 0
+                     && device.Nvme.IntelSmartLogData?.Length > 0
+                     && !ReferenceEquals(cachedLog, device.Nvme.IntelSmartLogData))
                     {
                         break;
                     }
@@ -216,11 +169,9 @@ namespace BlackSharp.Hardware.Storage.Probes
         /// <returns><see langword="true"/> when the operation succeeds; otherwise, <see langword="false"/>.</returns>
         private static bool TryPopulateDataWithSignature(StorageDevice device, IStorageIoControl ioControl, SafeFileHandle handle, string scsiPortPath, byte[] signature)
         {
-            // The three admin commands are independent because controller firmware may permit identity while filtering
-            // namespace or health data. Apply every successful portion to the shared device snapshot.
-            var identifyOk  = TryMiniportIdentify         (ioControl, handle, signature, device, out var identifyData);
-            var namespaceOk = TryMiniportIdentifyNamespace(ioControl, handle, signature, device, out var namespaceData);
-            var smartOk     = TryMiniportSmart            (ioControl, handle, signature, device, out var smartLogData);
+            var identifyOk  = IntelNvmeMiniport.TryIdentifyController(ioControl, handle, signature, device, out var identifyData );
+            var namespaceOk = IntelNvmeMiniport.TryIdentifyNamespace (ioControl, handle, signature, device, out var namespaceData);
+            var smartOk     = IntelNvmeMiniport.TryReadSmartLog      (ioControl, handle, signature, device, out var smartLogData );
 
             if (identifyOk)
             {
@@ -266,153 +217,6 @@ namespace BlackSharp.Hardware.Storage.Probes
             }
 
             return identifyOk || namespaceOk || smartOk;
-        }
-
-        /// <summary>
-        /// Attempts to miniport identify.
-        /// </summary>
-        /// <param name="ioControl">The I/O control used by the operation.</param>
-        /// <param name="handle">The native handle used by the operation.</param>
-        /// <param name="signature">The signature used by the operation.</param>
-        /// <param name="device">The device involved in the operation.</param>
-        /// <param name="controllerData">When this method returns, contains the controller data result.</param>
-        /// <returns><see langword="true"/> when the operation succeeds; otherwise, <see langword="false"/>.</returns>
-        private static bool TryMiniportIdentify(IStorageIoControl ioControl, SafeFileHandle handle, byte[] signature, StorageDevice device, out byte[] controllerData)
-        {
-            return TryMiniportIdentifyData(
-                ioControl,
-                handle,
-                signature,
-                device,
-                0,
-                NvmeIdentifyControllerCns,
-                out controllerData);
-        }
-
-        /// <summary>
-        /// Attempts to miniport identify data.
-        /// </summary>
-        /// <param name="ioControl">The I/O control used by the operation.</param>
-        /// <param name="handle">The native handle used by the operation.</param>
-        /// <param name="signature">The signature used by the operation.</param>
-        /// <param name="device">The device involved in the operation.</param>
-        /// <param name="namespaceID">The namespace identifier.</param>
-        /// <param name="controllerOrNamespace">The controller or namespace used by the operation.</param>
-        /// <param name="data">When this method returns, contains the data result.</param>
-        /// <returns><see langword="true"/> when the operation succeeds; otherwise, <see langword="false"/>.</returns>
-        private static bool TryMiniportIdentifyData(
-            IStorageIoControl ioControl,
-            SafeFileHandle handle,
-            byte[] signature,
-            StorageDevice device,
-            uint namespaceID,
-            uint controllerOrNamespace,
-            out byte[] data)
-        {
-            // Request ATA identify data through the Intel RAID miniport and validate the returned target and payload lengths.
-            data = null;
-
-            var request = INTEL_NVME_PASS_THROUGH.CreateDefault();
-
-            request.Srb.HeaderLength = (uint)Marshal.SizeOf<SRB_IO_CONTROL>();
-            request.Srb.Signature    = signature;
-            request.Srb.Timeout      = 10;
-            request.Srb.ControlCode  = IoControlCodes.IOCTL_INTEL_NVME_PASS_THROUGH;
-            request.Srb.Length       = (uint)(Marshal.SizeOf<INTEL_NVME_PAYLOAD>() + BufferLength);
-
-            request.Payload.Version               = 1;
-            request.Payload.PathID                = device.Scsi.PathID.HasValue ? device.Scsi.PathID.Value : (byte)0;
-            request.Payload.TargetID              = device.Scsi.TargetID.HasValue ? device.Scsi.TargetID.Value : (byte)0;
-            request.Payload.Lun                   = device.Scsi.Lun.HasValue ? device.Scsi.Lun.Value : (byte)0;
-            request.Payload.ParameterBufferLength = (uint)(Marshal.SizeOf<INTEL_NVME_PAYLOAD>() + Marshal.SizeOf<SRB_IO_CONTROL>());
-            request.Payload.ReturnBufferLength    = BufferLength;
-            request.Payload.Cmd.CDW0              = IntelNvmeConstants.MakeCdw0(NvmeAdminIdentifyOpcode, 0);
-            request.Payload.Cmd.NSID              = namespaceID;
-            request.Payload.Cmd.CDW10             = controllerOrNamespace;
-
-            var buffer = MarshalExtensions.GetBytes(request);
-
-            if (!ioControl.TryScsiMiniport(handle, buffer, buffer, out var bytesReturned))
-            {
-                return false;
-            }
-
-            var response = MarshalExtensions.FromBytes<INTEL_NVME_PASS_THROUGH>(buffer);
-
-            data = new byte[BufferLength];
-
-            Buffer.BlockCopy(response.DataBuffer, 0, data, 0, data.Length);
-
-            return NvmeProbeUtil.HasAnyNonZeroByte(data);
-        }
-
-        /// <summary>
-        /// Attempts to miniport identify namespace.
-        /// </summary>
-        /// <param name="ioControl">The I/O control used by the operation.</param>
-        /// <param name="handle">The native handle used by the operation.</param>
-        /// <param name="signature">The signature used by the operation.</param>
-        /// <param name="device">The device involved in the operation.</param>
-        /// <param name="namespaceData">When this method returns, contains the namespace data result.</param>
-        /// <returns><see langword="true"/> when the operation succeeds; otherwise, <see langword="false"/>.</returns>
-        private static bool TryMiniportIdentifyNamespace(IStorageIoControl ioControl, SafeFileHandle handle, byte[] signature, StorageDevice device, out byte[] namespaceData)
-        {
-            return TryMiniportIdentifyData(
-                ioControl,
-                handle,
-                signature,
-                device,
-                1,
-                NvmeIdentifyNamespaceCns,
-                out namespaceData);
-        }
-
-        /// <summary>
-        /// Attempts to miniport SMART.
-        /// </summary>
-        /// <param name="ioControl">The I/O control used by the operation.</param>
-        /// <param name="handle">The native handle used by the operation.</param>
-        /// <param name="signature">The signature used by the operation.</param>
-        /// <param name="device">The device involved in the operation.</param>
-        /// <param name="smartLogData">When this method returns, contains the SMART log data result.</param>
-        /// <returns><see langword="true"/> when the operation succeeds; otherwise, <see langword="false"/>.</returns>
-        private static bool TryMiniportSmart(IStorageIoControl ioControl, SafeFileHandle handle, byte[] signature, StorageDevice device, out byte[] smartLogData)
-        {
-            // Issue the RAID SMART command using the member address established during enumeration and reject incomplete pages.
-            smartLogData = null;
-
-            var request = INTEL_NVME_PASS_THROUGH.CreateDefault();
-
-            request.Srb.HeaderLength = (uint)Marshal.SizeOf<SRB_IO_CONTROL>();
-            request.Srb.Signature    = signature;
-            request.Srb.Timeout      = 10;
-            request.Srb.ControlCode  = IoControlCodes.IOCTL_INTEL_NVME_PASS_THROUGH;
-            request.Srb.Length       = (uint)(Marshal.SizeOf<INTEL_NVME_PAYLOAD>() + BufferLength);
-
-            request.Payload.Version               = 1;
-            request.Payload.PathID                = device.Scsi.PathID.HasValue ? device.Scsi.PathID.Value : (byte)0;
-            request.Payload.TargetID              = device.Scsi.TargetID.HasValue ? device.Scsi.TargetID.Value : (byte)0;
-            request.Payload.Lun                   = device.Scsi.Lun.HasValue ? device.Scsi.Lun.Value : (byte)0;
-            request.Payload.ParameterBufferLength = (uint)(Marshal.SizeOf<INTEL_NVME_PAYLOAD>() + Marshal.SizeOf<SRB_IO_CONTROL>());
-            request.Payload.ReturnBufferLength    = BufferLength;
-            request.Payload.Cmd.CDW0              = IntelNvmeConstants.MakeCdw0(NvmeAdminGetLogPageOpcode, 0);
-            request.Payload.Cmd.NSID              = 0xFFFFFFFF;
-            request.Payload.Cmd.CDW10             = IntelNvmeConstants.MakeGetLogPageCdw10(NvmeSmartHealthLogID, BufferLength);
-
-            var buffer = MarshalExtensions.GetBytes(request);
-
-            if (!ioControl.TryScsiMiniport(handle, buffer, buffer, out var bytesReturned))
-            {
-                return false;
-            }
-
-            var response = MarshalExtensions.FromBytes<INTEL_NVME_PASS_THROUGH>(buffer);
-
-            smartLogData = new byte[BufferLength];
-
-            Buffer.BlockCopy(response.DataBuffer, 0, smartLogData, 0, smartLogData.Length);
-
-            return NvmeProbeUtil.HasAnyNonZeroByte(smartLogData);
         }
 
         /// <summary>
@@ -464,6 +268,7 @@ namespace BlackSharp.Hardware.Storage.Probes
                 return;
             }
 
+            // Compare the new signature with each stored candidate.
             for (int i = 0; i < list.Count; ++i)
             {
                 if (SignaturesEqual(list[i], signature))
@@ -490,6 +295,7 @@ namespace BlackSharp.Hardware.Storage.Probes
                 return false;
             }
 
+            // Compare the signatures byte by byte.
             for (int i = 0; i < left.Length; ++i)
             {
                 if (left[i] != right[i])

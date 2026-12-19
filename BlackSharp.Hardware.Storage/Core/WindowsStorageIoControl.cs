@@ -4,6 +4,7 @@ using BlackSharp.Core.Extensions;
 using BlackSharp.Core.Interop.Windows.Enums;
 using BlackSharp.Core.Utilities;
 using BlackSharp.Driver.Devices;
+using BlackSharp.Driver.Models;
 using BlackSharp.Hardware.Storage.Constants;
 using BlackSharp.Hardware.Storage.Core.Windows;
 using BlackSharp.Hardware.Storage.Devices;
@@ -42,7 +43,7 @@ namespace BlackSharp.Hardware.Storage.Core
         /// <param name="kernelSmartDriver">The driver used for kernel SMART requests. Null disables the fallback.</param>
         internal WindowsStorageIoControl(DriverDevice kernelSmartDriver)
         {
-            KernelSmartDriver = kernelSmartDriver;
+            KernelDriver = kernelSmartDriver;
         }
 
         #endregion
@@ -100,14 +101,14 @@ namespace BlackSharp.Hardware.Storage.Core
         private static readonly ConditionalWeakTable<SafeFileHandle, DeviceHandleState> DeviceHandles = new();
 
         /// <summary>
-        /// Stores the timeout cache operation count used to schedule inexpensive periodic cleanup.
-        /// </summary>
-        private static int _openDeviceTimeoutOperationCount;
-
-        /// <summary>
         /// Synchronizes access to state shared by concurrent operations.
         /// </summary>
         private static readonly object OpenDeviceWorkerSyncRoot = new();
+
+        /// <summary>
+        /// Stores the timeout cache operation count, used to schedule inexpensive periodic cleanup.
+        /// </summary>
+        private static int _openDeviceTimeoutOperationCount;
 
         /// <summary>
         /// Stores the shared open device worker state used across component instances.
@@ -132,11 +133,6 @@ namespace BlackSharp.Hardware.Storage.Core
         #endregion
 
         #region Properties
-
-        /// <summary>
-        /// Gets the driver used for kernel SMART requests.
-        /// </summary>
-        internal DriverDevice KernelSmartDriver { get; }
 
         /// <summary>
         /// Gets or sets the open device timeout milliseconds.
@@ -174,17 +170,22 @@ namespace BlackSharp.Hardware.Storage.Core
         public bool LastOpenDeviceTimedOut { get; private set; }
 
         /// <summary>
-        /// Gets whether the latest device open succeeded.
-        /// </summary>
-        internal bool LastOpenDeviceSucceeded { get; private set; }
-
-        /// <summary>
         /// Gets the last I/O control was severe device error.
         /// </summary>
         public bool LastIoControlWasSevereDeviceError
         {
             get { return !LastIoControlSucceeded && IsSevereDeviceIoError(LastIoControlError); }
         }
+
+        /// <summary>
+        /// Gets the driver used for kernel SMART requests.
+        /// </summary>
+        internal DriverDevice KernelDriver { get; }
+
+        /// <summary>
+        /// Gets whether the latest device open succeeded.
+        /// </summary>
+        internal bool LastOpenDeviceSucceeded { get; private set; }
 
         #endregion
 
@@ -201,6 +202,13 @@ namespace BlackSharp.Hardware.Storage.Core
         /// <remarks>A timeout cancels the request. Native resources remain valid until it completes.</remarks>
         public bool SendRawIoControl(SafeFileHandle handle, uint ioControlCode, byte[] inBuffer, byte[] outBuffer, out int bytesReturned)
         {
+            if (StorageProbeIoScope.ShouldStop(this))
+            {
+                bytesReturned = 0;
+
+                return false;
+            }
+
             bool success;
             int lastError;
 
@@ -250,6 +258,11 @@ namespace BlackSharp.Hardware.Storage.Core
             LastIoControlCode      = ioControlCode;
             LastIoControlSucceeded = success;
             LastIoControlError     = success ? 0 : lastError;
+
+            if (!success)
+            {
+                StorageProbeIoScope.RecordFailure(this, lastError, ioControlCode);
+            }
 
             return success;
         }
@@ -603,6 +616,47 @@ namespace BlackSharp.Hardware.Storage.Core
         #region Internal
 
         /// <summary>
+        /// Reads an ATA SMART page through the configured kernel backend.
+        /// </summary>
+        /// <param name="diskNumber">The Windows physical disk number.</param>
+        /// <param name="feature">The ATA SMART subcommand.</param>
+        /// <param name="data">Receives the page data on success.</param>
+        /// <returns>Whether the page was read.</returns>
+        internal bool TryReadKernelSmartPage(uint diskNumber, byte feature, out byte[] data)
+        {
+            data = null;
+
+            if (KernelDriver == null || StorageProbeIoScope.ShouldStop(this))
+            {
+                return false;
+            }
+
+            if (KernelDriver.TryReadStorageSmartPage(diskNumber, feature, out data, out var failure))
+            {
+                return true;
+            }
+
+            RecordKernelSmartFailure(failure);
+
+            return false;
+        }
+
+        /// <summary>
+        /// Reports a native kernel SMART transport failure to the active probe.
+        /// </summary>
+        /// <param name="failure">The failure reported by the kernel backend.</param>
+        internal void RecordKernelSmartFailure(DriverIoctlFailure? failure)
+        {
+            if (failure.HasValue
+             && !failure.Value.IsInvalidResponse
+             && !failure.Value.IsAccessMutexTimeout
+             && string.Equals(failure.Value.NativeErrorDomain, "Win32", StringComparison.Ordinal))
+            {
+                StorageProbeIoScope.RecordFailure(this, failure.Value.NativeErrorCode, failure.Value.ControlCode);
+            }
+        }
+
+        /// <summary>
         /// Associates verified paths and the physical disk number with one device cooldown identity.
         /// </summary>
         /// <param name="device">The disk whose aliases are registered.</param>
@@ -726,17 +780,18 @@ namespace BlackSharp.Hardware.Storage.Core
         }
 
         /// <summary>
-        /// Opens device core.
+        /// Opens a Windows device and captures the error code from a failed open.
         /// </summary>
         /// <param name="path">The platform path identifying the target resource.</param>
         /// <param name="desiredAccess">The desired access used by the operation.</param>
         /// <param name="shareMode">The share mode used by the operation.</param>
         /// <param name="creationDisposition">The creation disposition used by the operation.</param>
         /// <param name="flagsAndAttributes">The flags and attributes used by the operation.</param>
-        /// <returns>The value produced by open device core.</returns>
-        internal static SafeFileHandle OpenDeviceCore(string path, DesiredAccess desiredAccess, FileShareMode shareMode, FileCreationDisposition creationDisposition, FileFlagsAndAttributes flagsAndAttributes)
+        /// <param name="error">Receives the Win32 error on failure, or zero on success.</param>
+        /// <returns>The handle returned by Windows.</returns>
+        internal static SafeFileHandle OpenDeviceCore(string path, DesiredAccess desiredAccess, FileShareMode shareMode, FileCreationDisposition creationDisposition, FileFlagsAndAttributes flagsAndAttributes, out int error)
         {
-            return Kernel32.CreateFileS(
+            var handle = Kernel32.CreateFileS(
                 path,
                 desiredAccess,
                 shareMode,
@@ -744,6 +799,11 @@ namespace BlackSharp.Hardware.Storage.Core
                 creationDisposition,
                 flagsAndAttributes,
                 IntPtr.Zero);
+
+            var lastError = Marshal.GetLastWin32Error();
+            error = handle == null || handle.IsInvalid ? lastError : 0;
+
+            return handle;
         }
 
         /// <summary>
@@ -787,6 +847,11 @@ namespace BlackSharp.Hardware.Storage.Core
             FileShareMode shareMode, FileCreationDisposition creationDisposition,
             FileFlagsAndAttributes flagsAndAttributes, bool overlapped)
         {
+            if (StorageProbeIoScope.ShouldStop(this))
+            {
+                return CreateInvalidFileHandle();
+            }
+
             LastIoControlCode       = 0;
             LastIoControlError      = 0;
             LastIoControlSucceeded  = true;
@@ -798,13 +863,17 @@ namespace BlackSharp.Hardware.Storage.Core
             if (IsOpenDeviceInTimeoutCooldown(cooldownKey))
             {
                 LastOpenDeviceTimedOut = true;
+                StorageProbeIoScope.RecordFailure(this, ErrorTimeout, 0);
+
                 return CreateInvalidFileHandle();
             }
 
             SafeFileHandle handle;
+            int openError;
+
             if (OpenDeviceTimeoutMilliseconds <= 0)
             {
-                handle = OpenDeviceCore(path, desiredAccess, shareMode, creationDisposition, flagsAndAttributes);
+                handle = OpenDeviceCore(path, desiredAccess, shareMode, creationDisposition, flagsAndAttributes, out openError);
             }
             else
             {
@@ -816,10 +885,18 @@ namespace BlackSharp.Hardware.Storage.Core
                     flagsAndAttributes,
                     OpenDeviceTimeoutMilliseconds,
                     cooldownKey,
-                    out bool timedOut);
+                    out bool timedOut,
+                    out openError);
 
                 LastOpenDeviceTimedOut = timedOut;
+
+                if (timedOut)
+                {
+                    openError = ErrorTimeout;
+                }
             }
+
+            StorageProbeIoScope.RecordFailure(this, openError, 0);
 
             if (overlapped && handle != null && !handle.IsInvalid)
             {
@@ -842,13 +919,16 @@ namespace BlackSharp.Hardware.Storage.Core
         /// <param name="timeoutMilliseconds">The timeout milliseconds used by the operation.</param>
         /// <param name="cooldownKey">The key to cool down after a timeout.</param>
         /// <param name="timedOut">Whether the open timed out or could not be queued.</param>
+        /// <param name="openError">Receives the Win32 error captured by the worker, or zero if none was returned.</param>
         /// <returns>The value produced by open device with timeout.</returns>
         private static SafeFileHandle OpenDeviceWithTimeout(string path, DesiredAccess desiredAccess,
             FileShareMode shareMode, FileCreationDisposition creationDisposition,
             FileFlagsAndAttributes flagsAndAttributes, int timeoutMilliseconds,
-            string cooldownKey, out bool timedOut)
+            string cooldownKey, out bool timedOut, out int openError)
         {
             timedOut = false;
+            openError = 0;
+
             var request = new OpenDeviceRequest(path, desiredAccess, shareMode, creationDisposition, flagsAndAttributes);
 
             // Isolate CreateFile on a reusable worker because some storage filter drivers can block device opens indefinitely.
@@ -897,6 +977,8 @@ namespace BlackSharp.Hardware.Storage.Core
                 {
                     throw request.Exception;
                 }
+
+                openError = request.ErrorCode;
 
                 return request.Result ?? CreateInvalidFileHandle();
             }

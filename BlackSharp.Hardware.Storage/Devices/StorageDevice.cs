@@ -237,11 +237,6 @@ namespace BlackSharp.Hardware.Storage.Devices
         public StorageAuthenticityValidation AuthenticityValidation { get; internal set; }
 
         /// <summary>
-        /// Gets or sets the timestamp of the last reliability log read attempt.
-        /// </summary>
-        internal long? UsageValidationTimestamp { get; set; }
-
-        /// <summary>
         /// Probe trace is a list of user-friendly descriptions of the probes that were performed to retrieve information about the disk.<br/>
         /// They can be useful for debugging and understanding how information about the disk was obtained.
         /// </summary>
@@ -451,6 +446,16 @@ namespace BlackSharp.Hardware.Storage.Devices
                 return any ? total : null;
             }
         }
+
+        /// <summary>
+        /// Gets or sets the timestamp of the last reliability log read attempt.
+        /// </summary>
+        internal long? UsageValidationTimestamp { get; set; }
+
+        /// <summary>
+        /// Gets or sets whether the most recent device probe stopped after a severe I/O error.
+        /// </summary>
+        internal bool LastProbeInterrupted { get; set; }
 
         #endregion
 

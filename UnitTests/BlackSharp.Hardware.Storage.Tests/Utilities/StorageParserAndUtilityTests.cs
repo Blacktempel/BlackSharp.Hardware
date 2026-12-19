@@ -111,8 +111,10 @@ namespace BlackSharp.Hardware.Storage.Tests.Utilities
             data.WriteUInt64LittleEndian(8 , 900 );
             data.WriteUInt64LittleEndian(16, 700 );
 
-            data[26]  = 1;
-            data[132] = 12;
+            data[ 25] =  1;
+            data[ 26] =  1;
+            data[132] = 16;
+            data[134] = 12;
 
             // Act
             NvmeNamespaceParser.ApplyNamespaceData(device, data);
@@ -133,17 +135,22 @@ namespace BlackSharp.Hardware.Storage.Tests.Utilities
         }
 
         /// <summary>
-        /// Verifies that NVMe namespace parser ignores invalid lba exponent and missing descriptor.
+        /// Verifies that the namespace parser rejects an invalid LBA exponent or a missing format.
         /// </summary>
+        /// <param name="exponent">The invalid LBA data size exponent.</param>
         [TestMethod]
-        public void NvmeNamespaceParserIgnoresInvalidLbaExponentAndMissingDescriptor()
+        [DataRow((byte)0)]
+        [DataRow((byte)8)]
+        [DataRow((byte)32)]
+        public void NvmeNamespaceParserIgnoresInvalidLbaExponentAndMissingDescriptor(byte exponent)
         {
             // Arrange
             var device = new StorageDevice();
             var data   = new byte[132];
 
-            data[26]  = 0;
-            data[128] = 32;
+            data[ 26] = 0;
+            data[130] = exponent;
+            device.Nvme.NamespaceLbaDataSize = 4096;
 
             // Act
             NvmeNamespaceParser.ApplyNamespaceData(device, data);
@@ -151,13 +158,56 @@ namespace BlackSharp.Hardware.Storage.Tests.Utilities
             // Assert
             Assert.IsNull(device.Nvme.NamespaceLbaDataSize);
 
+            // Arrange
             data[26] = 1;
+            device.Nvme.NamespaceLbaDataSize = 4096;
 
+            // Act
             NvmeNamespaceParser.ApplyNamespaceData(device, data);
 
+            // Assert
             Assert.AreEqual((uint)1, device.Nvme.NamespaceFormattedLbaIndex);
 
             Assert.IsNull(device.Nvme.NamespaceLbaDataSize);
+        }
+
+        /// <summary>
+        /// Verifies that the parser reads an extended format index when the namespace reports more than 16 formats.
+        /// </summary>
+        /// <param name="lastCommonIndex">The highest common format index reported in the Identify Namespace page.</param>
+        /// <param name="uniqueFormats">The reported number of formats with unique attributes.</param>
+        /// <param name="flbas">The raw Formatted LBA Size byte.</param>
+        /// <param name="expectedIndex">The decoded format index.</param>
+        /// <param name="completeDescriptor">Whether the reply contains the complete selected descriptor.</param>
+        [TestMethod]
+        [DataRow(31, 0, 0x31, 17, true)]
+        [DataRow(63, 0, 0x6F, 63, true)]
+        [DataRow(15, 0, 0x31, 1, true)]
+        [DataRow(31, 0, 0x31, 17, false)]
+        [DataRow(15, 16, 0x31, 17, true)]
+        [DataRow(0, 0, 0x01, 1, true)]
+        public void NvmeNamespaceParserUsesExtendedFormatIndex(int lastCommonIndex, int uniqueFormats, int flbas,
+            int expectedIndex, bool completeDescriptor)
+        {
+            // Arrange
+            int descriptorOffset = 128 + expectedIndex * 4;
+            var data             = new byte[descriptorOffset + (completeDescriptor ? 4 : 3)];
+            var device           = new StorageDevice();
+
+            data[25]  = (byte)lastCommonIndex;
+            data[26]  = (byte)flbas;
+            data[82]  = (byte)uniqueFormats;
+            data[134] = 9;
+            data[descriptorOffset + 2] = 12;
+
+            device.Nvme.NamespaceLbaDataSize = 1024;
+
+            // Act
+            NvmeNamespaceParser.ApplyNamespaceData(device, data);
+
+            // Assert
+            Assert.AreEqual((uint)expectedIndex, device.Nvme.NamespaceFormattedLbaIndex);
+            Assert.AreEqual(completeDescriptor && expectedIndex <= lastCommonIndex ? (uint?)4096 : null, device.Nvme.NamespaceLbaDataSize);
         }
 
         /// <summary>

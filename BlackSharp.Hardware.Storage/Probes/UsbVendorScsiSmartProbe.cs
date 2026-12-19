@@ -88,7 +88,8 @@ namespace BlackSharp.Hardware.Storage.Probes
         /// <returns><see langword="true"/> when the operation succeeds; otherwise, <see langword="false"/>.</returns>
         private static bool TryPopulateData(StorageDevice device, IStorageIoControl ioControl, bool refreshOnly)
         {
-            if (device == null || ioControl == null || string.IsNullOrWhiteSpace(device.DevicePath))
+            if (device == null || ioControl == null || string.IsNullOrWhiteSpace(device.DevicePath)
+             || device.ProbePlan?.IsDeferred(StorageProbeOperation.UsbVendorScsiSmart) == true)
             {
                 return false;
             }

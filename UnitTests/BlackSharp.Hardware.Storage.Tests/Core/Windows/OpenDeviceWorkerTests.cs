@@ -62,6 +62,32 @@ namespace BlackSharp.Hardware.Storage.Tests.Core.Windows
         }
 
         /// <summary>
+        /// Verifies that a failed open publishes the captured native error.
+        /// </summary>
+        [TestMethod]
+        [DataRow(55)]
+        [DataRow(1167)]
+        public void FailedOpenPublishesItsErrorCode(int errorCode)
+        {
+            // Arrange
+            if (!OS.IsWindows())
+            {
+                return;
+            }
+
+            using var request = new OpenDeviceRequest("fixture-device", DesiredAccess.None, FileShareMode.None, default, FileFlagsAndAttributes.None);
+            using var invalid = new SafeFileHandle(new IntPtr(-1), false);
+
+            // Act
+            request.Complete(invalid, null, errorCode);
+
+            // Assert
+            Assert.IsTrue(request.Wait(0));
+            Assert.AreSame(invalid, request.Result);
+            Assert.AreEqual(errorCode, request.ErrorCode);
+        }
+
+        /// <summary>
         /// Verifies that disposing a timed-out request closes its completion signal.
         /// </summary>
         [TestMethod]

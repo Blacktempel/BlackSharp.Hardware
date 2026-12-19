@@ -5,7 +5,7 @@ using System.Text;
 namespace BlackSharp.Hardware.Storage.Probes
 {
     /// <summary>
-    /// Provides the Intel raid miniport constants implementation used by the hardware monitoring system.
+    /// Provides Intel raid miniport constants.
     /// </summary>
     public static class IntelRaidMiniportConstants
     {

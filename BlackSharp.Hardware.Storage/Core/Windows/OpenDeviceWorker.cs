@@ -198,13 +198,14 @@ namespace BlackSharp.Hardware.Storage.Core.Windows
         }
 
         /// <summary>
-        /// Opens the requested device and completes the request with its result.
+        /// Opens the device and completes the queued request.
         /// </summary>
         /// <param name="request">The queued device open request.</param>
         private void ProcessRequest(OpenDeviceRequest request)
         {
             SafeFileHandle result    = null;
             Exception      exception = null;
+            int            errorCode = 0;
 
             try
             {
@@ -214,7 +215,8 @@ namespace BlackSharp.Hardware.Storage.Core.Windows
                         request.DesiredAccess,
                         request.ShareMode,
                         request.CreationDisposition,
-                        request.FlagsAndAttributes)
+                        request.FlagsAndAttributes,
+                        out errorCode)
                     : _ioControl.OpenDevice(request.Path,
                         request.DesiredAccess,
                         request.ShareMode,
@@ -226,7 +228,7 @@ namespace BlackSharp.Hardware.Storage.Core.Windows
                 exception = ex;
             }
 
-            request.Complete(result, exception);
+            request.Complete(result, exception, errorCode);
         }
 
         #endregion

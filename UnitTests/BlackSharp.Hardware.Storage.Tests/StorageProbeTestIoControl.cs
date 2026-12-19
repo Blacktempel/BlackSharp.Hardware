@@ -283,7 +283,7 @@ namespace BlackSharp.Hardware.Storage.Tests
             LastRawIoControlCode = ioControlCode;
             LastIoControlError   = 0;
 
-            return Invoke(RawIoControlHandler, handle, inBuffer, outBuffer, out bytesReturned);
+            return Invoke(RawIoControlHandler, handle, inBuffer, outBuffer, out bytesReturned, ioControlCode);
         }
 
         /// <inheritdoc/>
@@ -447,7 +447,7 @@ namespace BlackSharp.Hardware.Storage.Tests
         #region Private
 
         /// <summary>
-        /// Verifies that invoke.
+        /// Invokes a simulated I/O request. Failed requests report their error to the active probe.
         /// </summary>
         /// <param name="handler">The handler used by the operation.</param>
         /// <param name="handle">The native handle used by the operation.</param>
@@ -457,21 +457,32 @@ namespace BlackSharp.Hardware.Storage.Tests
         /// <returns>
         /// <see langword="true"/> when the requested condition is satisfied; otherwise, <see langword="false"/>.
         /// </returns>
-        private static bool Invoke(
+        /// <param name="ioControlCode">The raw request code, or zero for a structured request.</param>
+        private bool Invoke(
             StorageIoBufferHandler handler,
             SafeFileHandle handle,
             byte[] requestBuffer,
             byte[] responseBuffer,
-            out int bytesReturned)
+            out int bytesReturned,
+            uint ioControlCode = 0)
         {
-            if (handler == null)
+            if (handler == null || StorageProbeIoScope.ShouldStop(this))
             {
                 bytesReturned = 0;
 
                 return false;
             }
 
-            return handler(handle, requestBuffer, responseBuffer, out bytesReturned);
+            LastIoControlError = 0;
+
+            var result = handler(handle, requestBuffer, responseBuffer, out bytesReturned);
+
+            if (!result)
+            {
+                StorageProbeIoScope.RecordFailure(this, LastIoControlError, ioControlCode);
+            }
+
+            return result;
         }
 
         #endregion

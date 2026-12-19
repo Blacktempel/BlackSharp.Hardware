@@ -282,6 +282,39 @@ namespace BlackSharp.Hardware.Storage.Core
 
         #endregion
 
+        #region Internal
+
+        /// <summary>
+        /// Identifies Intel RST or VROC evidence in a controller service name.
+        /// </summary>
+        /// <param name="controllerService">The reported service name.</param>
+        /// <returns>Whether the service name identifies an Intel RAID driver.</returns>
+        internal static bool IsIntelRaidService(string controllerService)
+        {
+            var service = StringUtilities.TrimNullPadding(controllerService);
+
+            return service.StartsWith(ControllerServiceNames.IaStorPrefix, StringComparison.OrdinalIgnoreCase)
+                || service.Equals(ControllerServiceNames.IaVroc, StringComparison.OrdinalIgnoreCase);
+        }
+
+        /// <summary>
+        /// Determines whether the Windows storage query may use the device protocol property.
+        /// </summary>
+        /// <param name="device">The device with the detected controller metadata.</param>
+        /// <returns>Whether the controller data lacks Intel RST or VROC evidence.</returns>
+        internal static bool AllowsNvmeDeviceProtocolQuery(StorageDevice device)
+        {
+            var controller = device.Controller;
+
+            return controller == null
+                || (!controller.HasIntelRaidAncestor
+                 && controller.Family != StorageControllerFamily.IntelRst
+                 && controller.Family != StorageControllerFamily.IntelVroc
+                 && !IsIntelRaidService(controller.Service));
+        }
+
+        #endregion
+
         #region Private
 
         /// <summary>

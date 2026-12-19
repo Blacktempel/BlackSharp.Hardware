@@ -27,6 +27,8 @@ namespace BlackSharp.Hardware.Storage.Probes
                 return false;
             }
 
+            using var ioScope = StorageProbeIoScope.Begin(device, ioControl);
+
             var scsiPortPath = StoragePathBuilder.BuildScsiPortPath(device.Scsi.PortNumber.Value);
 
             // One master port can expose several controller APIs; merge every successful probe instead of stopping at the first.
@@ -54,12 +56,14 @@ namespace BlackSharp.Hardware.Storage.Probes
                     }
                 }
 
-                if (CsmiPortCompositeProbe.TryPopulateDataFromHandle(device, ioControl, handle, scsiPortPath))
+                if (!StorageProbeIoScope.ShouldStop(ioControl)
+                 && CsmiPortCompositeProbe.TryPopulateDataFromHandle(device, ioControl, handle, scsiPortPath))
                 {
                     changed = true;
                 }
 
-                if (RaidPortCompositeProbe.TryPopulateDataFromHandle(device, ioControl, handle, scsiPortPath))
+                if (!StorageProbeIoScope.ShouldStop(ioControl)
+                 && RaidPortCompositeProbe.TryPopulateDataFromHandle(device, ioControl, handle, scsiPortPath))
                 {
                     changed = true;
                 }

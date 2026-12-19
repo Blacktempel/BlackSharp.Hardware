@@ -398,26 +398,26 @@ namespace BlackSharp.Hardware.Storage.Probes
             // response. Using separate buffers would lose the returned embedded DataBuffer on Windows.
             var buffer = MarshalExtensions.GetBytes(request);
 
-            if (!ioControl.TryScsiMiniport(handle, buffer, buffer, out var bytesReturned))
+            var dataOffset = Marshal.OffsetOf<NVME_PASS_THROUGH_IOCTL>(nameof(NVME_PASS_THROUGH_IOCTL.DataBuffer)).ToInt32();
+
+            // Require the requested page to fit inside the actual reply.
+            if (!ioControl.TryScsiMiniport(handle, buffer, buffer, out var bytesReturned)
+             || bytesReturned < dataOffset + resultLength
+             || bytesReturned > buffer.Length)
             {
                 return false;
             }
 
-            var response = MarshalExtensions.FromBytes<NVME_PASS_THROUGH_IOCTL>(buffer);
+            var payload = new byte[resultLength];
+            Buffer.BlockCopy(buffer, dataOffset, payload, 0, payload.Length);
 
-            // Some VROC versions report IOCTL success for an unsupported member but leave the data page untouched.
-            // Treat that case as a probe miss so the dispatcher can try another protocol.
-            if (!NvmeProbeUtil.HasAnyNonZeroByte(response.DataBuffer))
+            // Some VROC versions return a zero-filled page for an unsupported member.
+            if (!NvmeProbeUtil.HasAnyNonZeroByte(payload))
             {
                 return false;
             }
 
-            var copyLength = Math.Min(resultLength, response.DataBuffer.Length);
-
-            // Return only the requested NVMe page; the fixed miniport buffer is larger than several log pages.
-            data = new byte[copyLength];
-
-            Buffer.BlockCopy(response.DataBuffer, 0, data, 0, copyLength);
+            data = payload;
 
             return true;
         }

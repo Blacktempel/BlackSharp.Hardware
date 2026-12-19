@@ -45,6 +45,11 @@ namespace BlackSharp.Hardware.Storage.Core
                 throw new ArgumentNullException(nameof(device));
             }
 
+            if (StorageProbeIoScope.ShouldStop(ioControl))
+            {
+                return;
+            }
+
             if (device.BusType == StorageBusType.Spaces)
             {
                 // A virtual disk has no individual SMART or transport-protocol state.
@@ -66,20 +71,29 @@ namespace BlackSharp.Hardware.Storage.Core
                 return;
             }
 
+            using var ioScope = StorageProbeIoScope.Begin(device, ioControl);
+
             bool createdNewProbePlan = false;
 
             // A learned plan replays only operations that previously succeeded. Storage miniport failures can take
             // seconds, so repeating every fallback on each monitoring interval is both slow and disruptive.
             if (!TryProbeWithCachedPlan(device, ioControl))
             {
-                if (device.ProbePlan != null && device.ProbePlan.IsInitialized)
+                var previousPlan = device.ProbePlan;
+
+                var deferredOperation = previousPlan?.IsCompatibleWith(device) == true
+                    ? previousPlan.DeferredRefreshOperation
+                    : null;
+
+                if (previousPlan?.IsInitialized == true)
                 {
                     // Cached refreshes may have partially changed live data. Clear strategy-owned fields before a
                     // full probe so results from incompatible paths are not combined.
                     ResetStrategyProbeDataForFullProbe(device);
                 }
 
-                device.ProbePlan    = StorageProbePlan.CreateForFullProbe(device, device.ProbePlan);
+                device.ProbePlan                          = StorageProbePlan.CreateForFullProbe(device, previousPlan);
+                device.ProbePlan.DeferredRefreshOperation = deferredOperation;
                 createdNewProbePlan = true;
 
                 // The coarse strategy is selected from PnP/controller evidence. Each strategy still owns an ordered
@@ -114,7 +128,7 @@ namespace BlackSharp.Hardware.Storage.Core
 
             // Validation probes could block USB mass storage devices.
             // Skip them when the transport is known to be USB.
-            if (!UsbStorageDeviceIdentifier.IsUsbDevice(device))
+            if (!StorageProbeIoScope.ShouldStop(ioControl) && !UsbStorageDeviceIdentifier.IsUsbDevice(device))
             {
                 StorageUsageValidationProbe.Refresh(device, ioControl);
             }
@@ -126,6 +140,16 @@ namespace BlackSharp.Hardware.Storage.Core
 
             if (createdNewProbePlan && device.ProbePlan != null)
             {
+                var deferredOperation = device.ProbePlan.DeferredRefreshOperation;
+                device.ProbePlan.DeferredRefreshOperation = null;
+
+                // Retry a deferred route later, if this pass did not discover a refreshable operation.
+                if (StorageProbeIoScope.ShouldStop(ioControl)
+                 || (deferredOperation.HasValue && !device.ProbePlan.SuccessfulOperations.Any(IsCachedRefreshOperation)))
+                {
+                    return;
+                }
+
                 // Capture the post-normalization transport fingerprint. Future refreshes may reuse this plan only
                 // while the device/controller state remains compatible.
                 device.ProbePlan.CaptureDeviceState(device);
@@ -147,6 +171,11 @@ namespace BlackSharp.Hardware.Storage.Core
         /// </returns>
         internal static bool IsCachedRefreshOperation(StorageProbeOperation operation)
         {
+            if (StorageProbePlan.IsStandardPropertyOperation(operation))
+            {
+                return false;
+            }
+
             // Identity, topology and capacity are stable for a device session. Exclude them from periodic refreshes
             // even when they were useful during initial discovery.
             switch (operation)
@@ -523,6 +552,14 @@ namespace BlackSharp.Hardware.Storage.Core
                 return false;
             }
 
+            var maxFailureCount = Math.Max(1, Storage.MaxConsecutiveRefreshFailureCount);
+            if (plan.ConsecutiveRefreshFailureCount >= maxFailureCount)
+            {
+                ProbeTraceRecorder.Add(device, "Probe cache: replacing the plan after repeated interrupted refreshes.");
+
+                return false;
+            }
+
             // Device paths can be recycled after hotplug. Require the captured transport/controller fingerprint to
             // match before sending cached low-level commands to the current handle.
             if (!plan.IsCompatibleWith(device))
@@ -541,7 +578,7 @@ namespace BlackSharp.Hardware.Storage.Core
                 // Standard property IOCTLs are managed by StorageDetectionEngine and must not be duplicated here.
                 foreach (var operation in plan.SuccessfulOperations)
                 {
-                    if (!StorageProbePlan.IsStandardPropertyOperation(operation) && IsCachedRefreshOperation(operation))
+                    if (IsCachedRefreshOperation(operation))
                     {
                         cachedRefreshOperations.Add(operation);
                     }
@@ -574,9 +611,24 @@ namespace BlackSharp.Hardware.Storage.Core
             // optional secondary paths may disappear temporarily on multi-protocol bridges.
             foreach (var operation in cachedRefreshOperations)
             {
+                var previousSmartLog = device.Nvme.SmartLogData;
+
                 var operationOk = ExecuteCachedRefreshOperation(device, ioControl, operation);
 
-                if (operationOk)
+                if (StorageProbeIoScope.ShouldStop(ioControl))
+                {
+                    // Retire this path after repeated failures.
+                    ++plan.ConsecutiveRefreshFailureCount;
+
+                    if (plan.ConsecutiveRefreshFailureCount >= maxFailureCount)
+                    {
+                        plan.DeferredRefreshOperation = operation;
+                    }
+
+                    return true;
+                }
+
+                if (operationOk && HasRequiredProbeData(device, operation, previousSmartLog))
                 {
                     anyOperationSucceeded = true;
 
@@ -604,8 +656,6 @@ namespace BlackSharp.Hardware.Storage.Core
             }
 
             ++plan.ConsecutiveRefreshFailureCount;
-
-            var maxFailureCount = Storage.MaxConsecutiveRefreshFailureCount;
 
             if (plan.ConsecutiveRefreshFailureCount >= maxFailureCount)
             {
@@ -706,7 +756,20 @@ namespace BlackSharp.Hardware.Storage.Core
         /// <returns><see langword="true"/> when the operation succeeds; otherwise, <see langword="false"/>.</returns>
         private static bool TryProbeOperation(StorageDevice device, IStorageIoControl ioControl, StorageProbeOperation operation, Func<StorageDevice, IStorageIoControl, bool> probe)
         {
-            var succeeded = probe(device, ioControl);
+            if (StorageProbeIoScope.ShouldStop(ioControl))
+            {
+                return false;
+            }
+
+            if (device.ProbePlan?.IsDeferred(operation) == true)
+            {
+                ProbeTraceRecorder.Add(device, $"Probe: skipping {operation} for this pass after repeated I/O failures.");
+
+                return false;
+            }
+
+            var previousSmartLog = device.Nvme.SmartLogData;
+            var succeeded        = probe(device, ioControl) && HasRequiredProbeData(device, operation, previousSmartLog);
 
             if (succeeded && device.ProbePlan != null && !device.ProbePlan.IsInitialized)
             {
@@ -1320,18 +1383,7 @@ namespace BlackSharp.Hardware.Storage.Core
                 return true;
             }
 
-            //Try Intel NVMe pass-through, which can work on some RAID configurations that don't support the
-            //full miniport interface but still allow some NVMe commands to get identity and SMART data
-            var intelNvmeOk = TryProbeOperation(device, ioControl, StorageProbeOperation.IntelNvme, IntelNvmeProbe.TryPopulateIntelNvmeData);
-
-            if (intelNvmeOk)
-            {
-                ProbeTraceRecorder.Add(device, "RAID path: Intel NVMe pass-through succeeded.");
-
-                return true;
-            }
-
-            //Try standard NVMe protocol queries, which can work on some RAID configurations
+            // Read standard NVMe SMART data when the controller exposes it.
             var standardNvmeOk = TryProbeOperation(device, ioControl, StorageProbeOperation.StandardNvme, NvmeProbe.TryPopulateStandardNvmeData);
 
             if (standardNvmeOk)
@@ -1342,6 +1394,23 @@ namespace BlackSharp.Hardware.Storage.Core
             }
 
             return false;
+        }
+
+        /// <summary>
+        /// Requires a new SMART log for the standard and Intel NVMe probe operations.
+        /// </summary>
+        /// <param name="device">The disk that received the probe data.</param>
+        /// <param name="operation">The completed operation.</param>
+        /// <param name="previousSmartLog">The log held before the operation.</param>
+        /// <returns>Whether the operation supplied the required data.</returns>
+        private static bool HasRequiredProbeData(StorageDevice device, StorageProbeOperation operation, byte[] previousSmartLog)
+        {
+            return operation is not (StorageProbeOperation.StandardNvme
+                                  or StorageProbeOperation.IntelNvme
+                                  or StorageProbeOperation.VrocNvmePassThrough
+                                  or StorageProbeOperation.IntelRaidMiniport
+                                  or StorageProbeOperation.IntelRaidMiniportSignatureSweep)
+                || (device.Nvme.SmartLogData?.Length > 0 && !ReferenceEquals(previousSmartLog, device.Nvme.SmartLogData));
         }
 
         /// <summary>

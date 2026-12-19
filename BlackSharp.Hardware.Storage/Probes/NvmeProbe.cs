@@ -96,10 +96,13 @@ namespace BlackSharp.Hardware.Storage.Probes
         /// <returns><see langword="true"/> when the operation succeeds; otherwise, <see langword="false"/>.</returns>
         public static bool TryPopulateStandardNvmeData(StorageDevice device, IStorageIoControl ioControl)
         {
-            if (device == null || ioControl == null || string.IsNullOrWhiteSpace(device.DevicePath))
+            if (device == null || ioControl == null || string.IsNullOrWhiteSpace(device.DevicePath)
+             || device.ProbePlan?.IsDeferred(StorageProbeOperation.StandardNvme) == true)
             {
                 return false;
             }
+
+            using var ioScope = StorageProbeIoScope.Begin(device, ioControl);
 
             var handle = OpenNvmeDevice(device, ioControl);
 
@@ -110,33 +113,19 @@ namespace BlackSharp.Hardware.Storage.Probes
 
             using (handle)
             {
-                byte[] identifyControllerData = null;
-                byte[] identifyNamespaceData  = null;
-                byte[] smartLogData           = null;
+                var allowDeviceQuery = AllowsDeviceProtocolQuery(device, ioControl);
 
-                bool identifyControllerOk =
-                    TryStorageQueryNvmeIdentifyController(ioControl, handle, StorageAdapterProtocolSpecificProperty, out identifyControllerData)
-                 || TryStorageQueryNvmeIdentifyController(ioControl, handle, StorageDeviceProtocolSpecificProperty, out identifyControllerData);
+                var identifyControllerOk =
+                    TryStorageQueryNvmeIdentifyController(ioControl, handle, allowDeviceQuery, out var identifyControllerData);
 
                 bool identifyNamespaceOk =
-                    TryStorageQueryNvmeIdentifyNamespace(ioControl, handle, StorageAdapterProtocolSpecificProperty, NvmeNamespaceIDOne, out identifyNamespaceData)
-                 || TryStorageQueryNvmeIdentifyNamespace(ioControl, handle, StorageDeviceProtocolSpecificProperty, NvmeNamespaceIDOne, out identifyNamespaceData)
-                 || TryStorageQueryNvmeIdentifyNamespace(ioControl, handle, StorageAdapterProtocolSpecificProperty, NvmeNamespaceIDAll, out identifyNamespaceData)
-                 || TryStorageQueryNvmeIdentifyNamespace(ioControl, handle, StorageDeviceProtocolSpecificProperty, NvmeNamespaceIDAll, out identifyNamespaceData)
+                    TryStorageQueryNvmeIdentifyNamespace(ioControl, handle, allowDeviceQuery, NvmeNamespaceIDOne, out var identifyNamespaceData)
+                 || TryStorageQueryNvmeIdentifyNamespace(ioControl, handle, allowDeviceQuery, NvmeNamespaceIDAll, out identifyNamespaceData)
 
                     // mtinvme.sys accepts namespace 0 only for the identify-namespace fallback.
-                 || TryStorageQueryNvmeIdentifyNamespace(ioControl, handle, StorageAdapterProtocolSpecificProperty, NvmeNamespaceIDZero, out identifyNamespaceData)
-                 || TryStorageQueryNvmeIdentifyNamespace(ioControl, handle, StorageDeviceProtocolSpecificProperty, NvmeNamespaceIDZero, out identifyNamespaceData);
+                 || TryStorageQueryNvmeIdentifyNamespace(ioControl, handle, allowDeviceQuery, NvmeNamespaceIDZero, out identifyNamespaceData);
 
-                bool smartOk =
-                    TryStorageQueryNvmeSmartLog(ioControl, handle, StorageAdapterProtocolSpecificProperty, NvmeNamespaceIDAll, out smartLogData)
-                 || TryStorageQueryNvmeSmartLog(ioControl, handle, StorageDeviceProtocolSpecificProperty, NvmeNamespaceIDAll, out smartLogData)
-                 || TryStorageQueryNvmeSmartLog(ioControl, handle, StorageAdapterProtocolSpecificProperty, NvmeNamespaceIDOne, out smartLogData)
-                 || TryStorageQueryNvmeSmartLog(ioControl, handle, StorageDeviceProtocolSpecificProperty, NvmeNamespaceIDOne, out smartLogData)
-
-                    // The Micron driver also requires namespace 0 for its SMART log query.
-                 || TryStorageQueryNvmeSmartLog(ioControl, handle, StorageAdapterProtocolSpecificProperty, NvmeNamespaceIDZero, out smartLogData)
-                 || TryStorageQueryNvmeSmartLog(ioControl, handle, StorageDeviceProtocolSpecificProperty, NvmeNamespaceIDZero, out smartLogData);
+                var smartOk = TryStorageQueryNvmeSmartLog(ioControl, handle, allowDeviceQuery, out var smartLogData);
 
                 if (identifyControllerOk)
                 {
@@ -193,6 +182,8 @@ namespace BlackSharp.Hardware.Storage.Probes
                 return false;
             }
 
+            using var ioScope = StorageProbeIoScope.Begin(device, ioControl);
+
             var handle = OpenNvmeDevice(device, ioControl);
 
             if (handle == null || handle.IsInvalid)
@@ -202,17 +193,7 @@ namespace BlackSharp.Hardware.Storage.Probes
 
             using (handle)
             {
-                bool smartOk =
-                    TryStorageQueryNvmeSmartLog(ioControl, handle, StorageAdapterProtocolSpecificProperty, NvmeNamespaceIDAll, out var smartLogData)
-                 || TryStorageQueryNvmeSmartLog(ioControl, handle, StorageDeviceProtocolSpecificProperty, NvmeNamespaceIDAll, out smartLogData)
-                 || TryStorageQueryNvmeSmartLog(ioControl, handle, StorageAdapterProtocolSpecificProperty, NvmeNamespaceIDOne, out smartLogData)
-                 || TryStorageQueryNvmeSmartLog(ioControl, handle, StorageDeviceProtocolSpecificProperty, NvmeNamespaceIDOne, out smartLogData)
-
-                    // Keep namespace 0 as the final refresh fallback for mtinvme.sys.
-                 || TryStorageQueryNvmeSmartLog(ioControl, handle, StorageAdapterProtocolSpecificProperty, NvmeNamespaceIDZero, out smartLogData)
-                 || TryStorageQueryNvmeSmartLog(ioControl, handle, StorageDeviceProtocolSpecificProperty, NvmeNamespaceIDZero, out smartLogData);
-
-                if (!smartOk)
+                if (!TryStorageQueryNvmeSmartLog(ioControl, handle, AllowsDeviceProtocolQuery(device, ioControl), out var smartLogData))
                 {
                     return false;
                 }
@@ -232,6 +213,24 @@ namespace BlackSharp.Hardware.Storage.Probes
         #endregion
 
         #region Private
+
+        /// <summary>
+        /// Checks whether to include the device protocol property in the NVMe query sequence.
+        /// </summary>
+        /// <param name="device">The storage device being queried.</param>
+        /// <param name="ioControl">The backend that submits the query.</param>
+        /// <returns>Whether the sequence includes the device protocol property.</returns>
+        private static bool AllowsDeviceProtocolQuery(StorageDevice device, IStorageIoControl ioControl)
+        {
+            if (ioControl is LinuxStorageIoControl || ControllerServiceProbeRules.AllowsNvmeDeviceProtocolQuery(device))
+            {
+                return true;
+            }
+
+            ProbeTraceRecorder.Add(device, "NVMe path: device protocol property skipped for Intel RST/VROC.");
+
+            return false;
+        }
 
         /// <summary>
         /// Opens NVMe device.
@@ -256,15 +255,15 @@ namespace BlackSharp.Hardware.Storage.Probes
         /// </summary>
         /// <param name="ioControl">The I/O control used by the operation.</param>
         /// <param name="handle">The native handle used by the operation.</param>
-        /// <param name="propertyID">The property ID used by the operation.</param>
+        /// <param name="allowDeviceQuery">Whether to include the device protocol property.</param>
         /// <param name="controllerData">When this method returns, contains the controller data result.</param>
         /// <returns><see langword="true"/> when the operation succeeds; otherwise, <see langword="false"/>.</returns>
-        private static bool TryStorageQueryNvmeIdentifyController(IStorageIoControl ioControl, SafeFileHandle handle, uint propertyID, out byte[] controllerData)
+        private static bool TryStorageQueryNvmeIdentifyController(IStorageIoControl ioControl, SafeFileHandle handle, bool allowDeviceQuery, out byte[] controllerData)
         {
             return TryStorageQueryNvmeData(
                 ioControl,
                 handle,
-                propertyID,
+                allowDeviceQuery,
                 NvmeDataTypeIdentify,
                 NvmeIdentifyControllerCns,
                 0,
@@ -276,16 +275,16 @@ namespace BlackSharp.Hardware.Storage.Probes
         /// </summary>
         /// <param name="ioControl">The I/O control used by the operation.</param>
         /// <param name="handle">The native handle used by the operation.</param>
-        /// <param name="propertyID">The property ID used by the operation.</param>
+        /// <param name="allowDeviceQuery">Whether to include the device protocol property.</param>
         /// <param name="namespaceID">The namespace ID used by the operation.</param>
         /// <param name="namespaceData">When this method returns, contains the namespace data result.</param>
         /// <returns><see langword="true"/> when the operation succeeds; otherwise, <see langword="false"/>.</returns>
-        private static bool TryStorageQueryNvmeIdentifyNamespace(IStorageIoControl ioControl, SafeFileHandle handle, uint propertyID, uint namespaceID, out byte[] namespaceData)
+        private static bool TryStorageQueryNvmeIdentifyNamespace(IStorageIoControl ioControl, SafeFileHandle handle, bool allowDeviceQuery, uint namespaceID, out byte[] namespaceData)
         {
             return TryStorageQueryNvmeData(
                 ioControl,
                 handle,
-                propertyID,
+                allowDeviceQuery,
                 NvmeDataTypeIdentify,
                 NvmeIdentifyNamespaceCns,
                 namespaceID,
@@ -293,28 +292,60 @@ namespace BlackSharp.Hardware.Storage.Probes
         }
 
         /// <summary>
-        /// Attempts to storage query NVMe SMART log.
+        /// Queries the SMART log with the supported namespace IDs.
         /// </summary>
         /// <param name="ioControl">The I/O control used by the operation.</param>
         /// <param name="handle">The native handle used by the operation.</param>
-        /// <param name="propertyID">The property ID used by the operation.</param>
-        /// <param name="namespaceID">The namespace ID used by the operation.</param>
+        /// <param name="allowDeviceQuery">Whether to include the device protocol property.</param>
         /// <param name="smartLogData">When this method returns, contains the SMART log data result.</param>
         /// <returns><see langword="true"/> when the operation succeeds; otherwise, <see langword="false"/>.</returns>
-        private static bool TryStorageQueryNvmeSmartLog(IStorageIoControl ioControl, SafeFileHandle handle, uint propertyID, uint namespaceID, out byte[] smartLogData)
+        private static bool TryStorageQueryNvmeSmartLog(IStorageIoControl ioControl, SafeFileHandle handle, bool allowDeviceQuery, out byte[] smartLogData)
         {
-            return TryStorageQueryNvmeData(
-                ioControl,
-                handle,
-                propertyID,
-                NvmeDataTypeLogPage,
-                NvmeLogPageSmartHealthInformation,
-                namespaceID,
-                out smartLogData);
+            // Some Micron controllers accept the SMART query with namespace 0.
+            return TryStorageQueryNvmeData(ioControl, handle, allowDeviceQuery, NvmeDataTypeLogPage, NvmeLogPageSmartHealthInformation, NvmeNamespaceIDAll , out smartLogData)
+                || TryStorageQueryNvmeData(ioControl, handle, allowDeviceQuery, NvmeDataTypeLogPage, NvmeLogPageSmartHealthInformation, NvmeNamespaceIDOne , out smartLogData)
+                || TryStorageQueryNvmeData(ioControl, handle, allowDeviceQuery, NvmeDataTypeLogPage, NvmeLogPageSmartHealthInformation, NvmeNamespaceIDZero, out smartLogData);
         }
 
         /// <summary>
-        /// Attempts to storage query NVMe data.
+        /// Queries NVMe data using the storage property query interface.
+        /// </summary>
+        /// <param name="ioControl">The backend that submits the query.</param>
+        /// <param name="handle">The native storage handle.</param>
+        /// <param name="allowDeviceQuery">Whether to include the device protocol property.</param>
+        /// <param name="dataType">The NVMe protocol data type.</param>
+        /// <param name="requestValue">The Identify selector or SMART log page ID.</param>
+        /// <param name="requestSubValue">The NVMe namespace ID.</param>
+        /// <param name="data">Receives the returned NVMe payload on success.</param>
+        /// <returns>Whether either query returned payload data.</returns>
+        private static bool TryStorageQueryNvmeData(
+            IStorageIoControl ioControl,
+            SafeFileHandle handle,
+            bool allowDeviceQuery,
+            uint dataType,
+            uint requestValue,
+            uint requestSubValue,
+            out byte[] data)
+        {
+            data = null;
+
+            if (StorageProbeIoScope.ShouldStop(ioControl))
+            {
+                return false;
+            }
+
+            if (TrySendNvmeProtocolQuery(ioControl, handle, StorageAdapterProtocolSpecificProperty, dataType, requestValue, requestSubValue, out data))
+            {
+                return true;
+            }
+
+            return allowDeviceQuery
+                && !StorageProbeIoScope.ShouldStop(ioControl)
+                && TrySendNvmeProtocolQuery(ioControl, handle, StorageDeviceProtocolSpecificProperty, dataType, requestValue, requestSubValue, out data);
+        }
+
+        /// <summary>
+        /// Sends a storage property query for NVMe data.
         /// </summary>
         /// <param name="ioControl">The I/O control used by the operation.</param>
         /// <param name="handle">The native handle used by the operation.</param>
@@ -324,7 +355,7 @@ namespace BlackSharp.Hardware.Storage.Probes
         /// <param name="requestSubValue">The request sub value used by the operation.</param>
         /// <param name="data">When this method returns, contains the data result.</param>
         /// <returns><see langword="true"/> when the operation succeeds; otherwise, <see langword="false"/>.</returns>
-        private static bool TryStorageQueryNvmeData(
+        private static bool TrySendNvmeProtocolQuery(
             IStorageIoControl ioControl,
             SafeFileHandle handle,
             uint propertyID,
@@ -359,7 +390,6 @@ namespace BlackSharp.Hardware.Storage.Probes
         /// </returns>
         private static bool ExecuteNvmeStorageQuery(IStorageIoControl ioControl, SafeFileHandle handle, NVME_STORAGE_QUERY_WITH_BUFFER query, out byte[] protocolData)
         {
-            // Validate the protocol-data offset and length before slicing the NVMe payload from the Windows query buffer.
             protocolData = null;
 
             var queryHeaderSize = Marshal.SizeOf<STORAGE_PROPERTY_QUERY_NVME>();
@@ -380,7 +410,7 @@ namespace BlackSharp.Hardware.Storage.Probes
                 return false;
             }
 
-            if (bytesReturned < queryHeaderSize + protocolSize)
+            if (bytesReturned < queryHeaderSize + protocolSize || bytesReturned > buffer.Length)
             {
                 return false;
             }
@@ -391,26 +421,47 @@ namespace BlackSharp.Hardware.Storage.Probes
 
             var response = MarshalExtensions.FromBytes<STORAGE_PROTOCOL_SPECIFIC_DATA>(responseProtocolBytes);
 
-            var dataOffset = response.ProtocolDataOffset;
-            var dataLength = response.ProtocolDataLength;
+            if (response.ProtocolType != query.ProtocolSpecific.ProtocolType
+             || response.DataType     != query.ProtocolSpecific.DataType)
+            {
+                return false;
+            }
 
-            if (dataOffset < (uint)protocolSize)
+            var dataOffset     = response.ProtocolDataOffset;
+            var dataLength     = response.ProtocolDataLength;
+            var availableBytes = (uint)(bytesReturned - queryHeaderSize);
+
+            // The payload offset is relative to the protocol structure.
+            if (dataOffset < (uint)protocolSize || dataOffset > availableBytes || dataLength > availableBytes - dataOffset
+             || dataLength < GetMinimumPayloadLength(query.ProtocolSpecific))
             {
                 return false;
             }
 
             int payloadOffset = queryHeaderSize + (int)dataOffset;
 
-            if (payloadOffset < 0 || payloadOffset + dataLength > buffer.Length)
-            {
-                return false;
-            }
-
             protocolData = new byte[dataLength];
 
             Buffer.BlockCopy(buffer, payloadOffset, protocolData, 0, (int)dataLength);
 
             return NvmeProbeUtil.HasAnyNonZeroByte(protocolData);
+        }
+
+        /// <summary>
+        /// Returns the minimum number of payload bytes used by the parser for the requested page.
+        /// </summary>
+        /// <param name="query">The protocol fields of the Identify or SMART request.</param>
+        /// <returns>The minimum payload length in bytes.</returns>
+        private static int GetMinimumPayloadLength(STORAGE_PROTOCOL_SPECIFIC_DATA query)
+        {
+            if (query.DataType == NvmeDataTypeLogPage)
+            {
+                return NvmeSmartLogParser.MinimumDataLength;
+            }
+
+            return query.ProtocolDataRequestValue == NvmeIdentifyControllerCns
+                 ? NvmeProbeUtil.MinimumIdentifyControllerLength
+                 : NvmeNamespaceParser.MinimumDataLength;
         }
 
         #endregion

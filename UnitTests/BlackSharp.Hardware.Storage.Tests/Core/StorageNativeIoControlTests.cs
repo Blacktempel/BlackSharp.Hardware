@@ -2,6 +2,7 @@
 
 using BlackSharp.Core.Interop.Linux;
 using BlackSharp.Core.Interop.Windows.Enums;
+using BlackSharp.Driver.Models;
 using BlackSharp.Hardware.Storage.Constants;
 using BlackSharp.Hardware.Storage.Core;
 using BlackSharp.Hardware.Storage.Devices;
@@ -18,6 +19,36 @@ namespace BlackSharp.Hardware.Storage.Tests.Core
     public sealed class StorageNativeIoControlTests
     {
         #region Public
+
+        /// <summary>
+        /// Verifies that a native kernel SMART error can stop the device probe.
+        /// </summary>
+        /// <param name="error">The native error reported by the driver backend.</param>
+        /// <param name="invalidResponse">Whether the driver rejected the response format.</param>
+        /// <param name="expectedStop">Whether the probe should stop.</param>
+        [TestMethod]
+        [DataRow(1117, false, true)]
+        [DataRow(1117, true, false)]
+        [DataRow(5, false, false)]
+        public void KernelSmartFailureUsesTheActiveProbePolicy(int error, bool invalidResponse, bool expectedStop)
+        {
+            // Arrange
+            if (!PlatformOperatingSystem.IsWindows())
+            {
+                return;
+            }
+
+            var io = new WindowsStorageIoControl();
+            using var scope = StorageProbeIoScope.Begin(new StorageDevice(), io);
+
+            var failure = new DriverIoctlFailure(1, error, 0, 0, 0, invalidResponse);
+
+            // Act
+            io.RecordKernelSmartFailure(failure);
+
+            // Assert
+            Assert.AreEqual(expectedStop, StorageProbeIoScope.ShouldStop(io));
+        }
 
         /// <summary>
         /// Verifies that Windows I/O control returns defaults for invalid handle across all operations.

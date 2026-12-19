@@ -654,9 +654,10 @@ namespace BlackSharp.Hardware.Storage.Core
         private static void MapParentControllerProperties(StorageDevice device, PnpDiskNode node)
         {
             // Parent data is more authoritative than disk-interface data for selecting a controller protocol.
-            device.Controller.Class   = node.ParentClass   ?? string.Empty;
-            device.Controller.Service = node.ParentService ?? string.Empty;
-            device.Controller.Name    = StringUtilities.FirstNonEmpty(node.ParentDisplayName, device.Controller.Name, StorageTextConstants.DriveController);
+            device.Controller.Class                = node.ParentClass   ?? string.Empty;
+            device.Controller.Service              = node.ParentService ?? string.Empty;
+            device.Controller.Name                 = StringUtilities.FirstNonEmpty(node.ParentDisplayName, device.Controller.Name, StorageTextConstants.DriveController);
+            device.Controller.HasIntelRaidAncestor = node.HasIntelRaidAncestor;
 
             if (string.IsNullOrWhiteSpace(device.Controller.HardwareID))
             {

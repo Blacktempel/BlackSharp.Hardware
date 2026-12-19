@@ -3,6 +3,7 @@
 using BlackSharp.Core.Interop.Windows.Structures;
 using BlackSharp.Core.Utilities;
 using BlackSharp.Hardware.Storage.Constants;
+using BlackSharp.Hardware.Storage.Core;
 using BlackSharp.Hardware.Storage.Utilities;
 using System.ComponentModel;
 using System.Diagnostics.CodeAnalysis;
@@ -26,9 +27,9 @@ namespace BlackSharp.Hardware.Storage.Pnp
         #region Fields
 
         /// <summary>
-        /// Maximum number of device-tree nodes inspected for USB ancestry.
+        /// Maximum number of device-tree nodes inspected for storage connection metadata.
         /// </summary>
-        private const int MaximumUsbAncestorDepth = 32;
+        private const int MaximumStorageAncestorDepth = 32;
 
         /// <summary>
         /// Stores the shared disk interface guid state used across component instances.
@@ -341,21 +342,31 @@ namespace BlackSharp.Hardware.Storage.Pnp
         #region Private
 
         /// <summary>
-        /// Resolves USB ancestry based on the provided device ID.
+        /// Records USB and Intel RAID ancestry from the Windows device tree.
         /// </summary>
         /// <param name="diskDeviceInstance">The disk's Windows device-tree node.</param>
-        /// <returns>Whether one of the inspected device-tree nodes belongs to USB storage.</returns>
-        private static bool HasUsbAncestor(uint diskDeviceInstance)
+        /// <param name="disk">The disk node that receives the topology flags.</param>
+        private static void ReadStorageAncestry(uint diskDeviceInstance, PnpDiskNode disk)
         {
             var currentDeviceInstance = diskDeviceInstance;
 
-            // Inspect every ancestor because UASP disks can have an intermediate SCSI parent below USB.
-            for (int depth = 0; depth < MaximumUsbAncestorDepth; ++depth)
+            // Inspect the service and instance ID at each level to resolve storage behind an intermediate SCSI node.
+            for (int depth = 0; depth < MaximumStorageAncestorDepth; ++depth)
             {
-                if (UsbStorageDeviceIdentifier.IsUsbInstanceID(GetDeviceID(currentDeviceInstance))
-                 || UsbStorageDeviceIdentifier.IsUsbService(GetDevNodeRegistryPropertyString(currentDeviceInstance, CfgMgr32.CrpService)))
+                var service = GetDevNodeRegistryPropertyString(currentDeviceInstance, CfgMgr32.CrpService);
+
+                if (UsbStorageDeviceIdentifier.IsUsbService(service)
+                 || UsbStorageDeviceIdentifier.IsUsbInstanceID(GetDeviceID(currentDeviceInstance)))
                 {
-                    return true;
+                    disk.IsUsbConnected       = true;
+                    disk.HasIntelRaidAncestor = false;
+
+                    return;
+                }
+
+                if (depth > 0 && ControllerServiceProbeRules.IsIntelRaidService(service))
+                {
+                    disk.HasIntelRaidAncestor = true;
                 }
 
                 if (CfgMgr32.CM_Get_Parent(out var parentDeviceInstance, currentDeviceInstance, 0) != 0)
@@ -365,8 +376,6 @@ namespace BlackSharp.Hardware.Storage.Pnp
 
                 currentDeviceInstance = parentDeviceInstance;
             }
-
-            return false;
         }
 
         /// <summary>
@@ -432,7 +441,7 @@ namespace BlackSharp.Hardware.Storage.Pnp
                     node.ControllerIdentifier = BuildControllerIdentifier(deviceInfoData.DeviceInstance, string.Empty);
                 }
 
-                node.IsUsbConnected = HasUsbAncestor(deviceInfoData.DeviceInstance);
+                ReadStorageAncestry(deviceInfoData.DeviceInstance, node);
 
                 return node;
             }

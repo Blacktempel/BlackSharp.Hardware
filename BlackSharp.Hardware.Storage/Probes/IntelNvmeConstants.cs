@@ -1,29 +1,21 @@
 ﻿// SPDX-License-Identifier: MPL-2.0
 
-using System.Text;
-
 namespace BlackSharp.Hardware.Storage.Probes
 {
     /// <summary>
-    /// Provides the Intel NVMe constants implementation used by the hardware monitoring system.
+    /// Provides Intel NVMe constants.
     /// </summary>
     public static class IntelNvmeConstants
     {
         #region Public
 
         /// <summary>
-        /// Creates Intel signature.
+        /// Creates the eight-byte Intel miniport signature.
         /// </summary>
-        /// <returns>The newly created Intel signature entries.</returns>
+        /// <returns>The Intel miniport signature bytes.</returns>
         public static byte[] CreateIntelSignature()
         {
-            var signature = new byte[8];
-
-            var source = Encoding.ASCII.GetBytes("IntelNVM");
-
-            Array.Copy(source, signature, Math.Min(source.Length, signature.Length));
-
-            return signature;
+            return IntelRaidMiniportConstants.CreateIntelMiniSignature();
         }
 
         /// <summary>

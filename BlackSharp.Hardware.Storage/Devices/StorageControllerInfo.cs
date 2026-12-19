@@ -95,6 +95,11 @@ namespace BlackSharp.Hardware.Storage.Devices
         /// </summary>
         public bool IsUsbStyleHardwareID { get; set; }
 
+        /// <summary>
+        /// Gets or sets whether the Windows device tree identifies an Intel RAID service above the disk.
+        /// </summary>
+        internal bool HasIntelRaidAncestor { get; set; }
+
         #endregion
     }
 }

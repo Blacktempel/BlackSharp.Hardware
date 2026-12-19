@@ -5,6 +5,7 @@ using BlackSharp.Hardware.Storage.Devices;
 using BlackSharp.Hardware.Storage.Interop;
 using BlackSharp.Hardware.Storage.Monitoring;
 using BlackSharp.Hardware.Storage.Partitions;
+using BlackSharp.Hardware.Storage.Probes;
 using Microsoft.Win32.SafeHandles;
 using System.Runtime.InteropServices;
 using Kernel32 = BlackSharp.Core.Interop.Windows.Native.Kernel32;
@@ -214,6 +215,137 @@ namespace BlackSharp.Hardware.Storage.Tests.Core
             Assert.HasCount(1, device.Partitions);
 
             Assert.IsNull(device.Partitions[0].DriveLetter);
+        }
+
+        /// <summary>
+        /// Verifies that an ordinary open failure allows an alternate partition layout path.
+        /// </summary>
+        /// <param name="severe">Whether the primary path reports a severe I/O error.</param>
+        [TestMethod]
+        [DataRow(false)]
+        [DataRow(true)]
+        public void PartitionLayoutRetriesAfterOrdinaryOpenFailure(bool severe)
+        {
+            // Arrange
+            const int AccessDenied  = 5;
+            const int IoDeviceError = 1117;
+
+            var device = new StorageDevice
+            {
+                DevicePath          = "primary-disk-path",
+                AlternateDevicePath = "alternate-disk-path",
+                Partitions          = new List<StoragePartitionInfo> { new StoragePartitionInfo { PartitionNumber = 1 } }
+            };
+
+            int headerSize = Marshal.OffsetOf<DRIVE_LAYOUT_INFORMATION_EX_RAW>(
+                nameof(DRIVE_LAYOUT_INFORMATION_EX_RAW.PartitionInformation)).ToInt32();
+
+            var io = new StorageProbeTestIoControl
+            {
+                DriveLayout         = new byte[headerSize],
+                DriveLayoutSucceeds = true
+            };
+
+            io.OpenDeviceHandler = path =>
+            {
+                if (path == device.DevicePath)
+                {
+                    StorageProbeIoScope.RecordFailure(io, severe ? IoDeviceError : AccessDenied, 0);
+
+                    return new SafeFileHandle(Kernel32.InvalidHandle, false);
+                }
+
+                Assert.AreEqual(device.AlternateDevicePath, path);
+
+                return new SafeFileHandle(new IntPtr(1), false);
+            };
+
+            // Act
+            StoragePartitionReader.PopulatePartitions(device, io, resolveVolumeInfo: false);
+
+            // Assert
+            Assert.AreEqual(severe ? 1 : 2, io.OpenDeviceCallCount);
+            Assert.AreEqual(severe ? 1 : 0, device.Partitions.Count);
+            Assert.AreEqual(severe, device.PartitionsAreStale);
+        }
+
+        /// <summary>
+        /// Verifies that an unrelated volume failure preserves the current disk's new SMART log.
+        /// </summary>
+        [TestMethod]
+        public void UnrelatedVolumeFailurePreservesNewSmartLog()
+        {
+            // Arrange
+            const string OtherVolume = @"\\.\B:";
+            const int IoDeviceError = 1117;
+
+            var oldLog = StorageTestData.CreateNvmeSmartLog(percentageUsed: 8);
+            var newLog = StorageTestData.CreateNvmeSmartLog(percentageUsed: 12);
+
+            var device = new StorageDevice
+            {
+                DevicePath          = "synthetic-disk-a",
+                DeviceInstanceID    = "synthetic-disk-a",
+                StorageDeviceNumber = 7,
+                ProbeStrategy       = ProbeStrategy.PciNvmeProbe,
+                BusType             = StorageBusType.Nvme,
+                SupportsSmart       = true
+            };
+
+            device.Nvme.SmartLogData = oldLog;
+            device.ProbePlan         = StorageProbePlan.CreateForFullProbe(device);
+            device.ProbePlan.RecordSuccess(StorageProbeOperation.StandardNvme);
+            device.ProbePlan.IsInitialized = true;
+
+            int layoutHeaderSize = Marshal.OffsetOf<DRIVE_LAYOUT_INFORMATION_EX_RAW>(
+                nameof(DRIVE_LAYOUT_INFORMATION_EX_RAW.PartitionInformation)).ToInt32();
+
+            var io = new StorageProbeTestIoControl
+            {
+                DriveLayout         = new byte[layoutHeaderSize + Marshal.SizeOf<PARTITION_INFORMATION_EX_RAW>()],
+                DriveLayoutSucceeds = true,
+                OpenDeviceHandler   = path => new SafeFileHandle(
+                    path.EndsWith(":", StringComparison.Ordinal) && path != OtherVolume ? Kernel32.InvalidHandle : new IntPtr(1), false)
+            };
+
+            BitConverter.GetBytes(      1U).CopyTo(io.DriveLayout, sizeof(uint));
+            BitConverter.GetBytes(      2 ).CopyTo(io.DriveLayout, layoutHeaderSize);
+            BitConverter.GetBytes(1048576L).CopyTo(io.DriveLayout, layoutHeaderSize + 8);
+            BitConverter.GetBytes(   4096L).CopyTo(io.DriveLayout, layoutHeaderSize + 16);
+            BitConverter.GetBytes(      1U).CopyTo(io.DriveLayout, layoutHeaderSize + 24);
+
+            bool queriedOtherVolume = false;
+
+            io.RawIoControlHandler = (SafeFileHandle handle, byte[] request, byte[] response, out int returned) =>
+            {
+                if (io.LastOpenedPath == OtherVolume)
+                {
+                    queriedOtherVolume   = true;
+                    io.LastIoControlError = IoDeviceError;
+                    returned              = 0;
+
+                    return false;
+                }
+
+                int querySize    = Marshal.SizeOf<STORAGE_PROPERTY_QUERY_NVME>();
+                int protocolSize = Marshal.SizeOf<STORAGE_PROTOCOL_SPECIFIC_DATA>();
+
+                BitConverter.GetBytes((uint)newLog.Length).CopyTo(response, querySize + 5 * sizeof(uint));
+                newLog.CopyTo(response, querySize + protocolSize);
+
+                returned = querySize + protocolSize + newLog.Length;
+
+                return true;
+            };
+
+            using var storage = new StorageRuntime(new StorageTestPlatform { IoControl = io }) { ExcludeUsbDevices = false };
+
+            // Act
+            storage.Refresh(device, refreshProbeData: true, refreshPartitions: true, refreshSmartData: true);
+
+            // Assert
+            Assert.IsTrue(queriedOtherVolume);
+            CollectionAssert.AreEqual(newLog, device.Nvme.SmartLogData);
         }
 
         /// <summary>

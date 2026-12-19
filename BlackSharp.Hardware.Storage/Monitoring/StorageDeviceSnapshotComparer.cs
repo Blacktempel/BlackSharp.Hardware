@@ -43,8 +43,8 @@ namespace BlackSharp.Hardware.Storage.Monitoring
 
             var builder = new StringBuilder();
 
-            // Include identity, transport, health, and topology state so any externally visible
-            // change invalidates the snapshot without retaining a second object graph.
+            // Include identity, transport, health and topology in the comparison.
+            // Intel RAID ancestry affects which NVMe queries the disk can receive.
             Append(builder, device.DevicePath                                        );
             Append(builder, device.AlternateDevicePath                               );
             Append(builder, device.DeviceInstanceID                                  );
@@ -62,6 +62,7 @@ namespace BlackSharp.Hardware.Storage.Monitoring
             Append(builder, device.Controller.DeviceID                               );
             Append(builder, device.Controller.Revision                               );
             Append(builder, device.Controller.IsUsbStyleHardwareID                   );
+            Append(builder, device.Controller.HasIntelRaidAncestor                   );
             Append(builder, device.VendorName                                        );
             Append(builder, device.ProductName                                       );
             Append(builder, device.ProductRevision                                   );

@@ -43,6 +43,11 @@ namespace BlackSharp.Hardware.Storage.Probes
         /// </summary>
         internal const int IdentifyFirmwareLength = 8;
 
+        /// <summary>
+        /// The byte count required to read the Identify Controller identity fields.
+        /// </summary>
+        internal const int MinimumIdentifyControllerLength = IdentifyFirmwareOffset + IdentifyFirmwareLength;
+
         #endregion
 
         #region Public
@@ -110,7 +115,7 @@ namespace BlackSharp.Hardware.Storage.Probes
         /// <returns>Whether all three fixed-width fields fit in the response.</returns>
         internal static bool HasIdentifyControllerStrings(byte[] data)
         {
-            return data != null && data.Length >= IdentifyFirmwareOffset + IdentifyFirmwareLength;
+            return data != null && data.Length >= MinimumIdentifyControllerLength;
         }
 
         /// <summary>

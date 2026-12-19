@@ -91,6 +91,11 @@ namespace BlackSharp.Hardware.Storage.Pnp
         /// </summary>
         public bool IsUsbConnected { get; set; }
 
+        /// <summary>
+        /// Gets or sets whether the Windows device tree identifies an Intel RAID service above the disk.
+        /// </summary>
+        internal bool HasIntelRaidAncestor { get; set; }
+
         #endregion
     }
 }

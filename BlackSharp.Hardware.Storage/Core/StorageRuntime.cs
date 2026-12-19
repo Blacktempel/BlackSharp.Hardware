@@ -295,6 +295,30 @@ namespace BlackSharp.Hardware.Storage.Core
             }
         }
 
+        /// <summary>
+        /// Refreshes the current state of the specified storage device.
+        /// </summary>
+        /// <param name="device">The device to refresh.</param>
+        /// <param name="refreshProbeData">Whether to refresh the probe data.</param>
+        /// <param name="refreshPartitions">Whether to refresh the partitions.</param>
+        /// <param name="refreshSmartData">Whether to refresh SMART data as part of the probe data refresh.
+        /// When disabled, previously collected SMART data is retained.</param>
+        /// <returns>Whether the device state was successfully refreshed or device had no changes.</returns>
+        /// <remarks>After the first full probe, compatible devices reuse their cached successful probe path
+        /// and refresh only volatile disk data.<br/>
+        /// Polling HDD SMART data too frequently may cause performance degradation or audible clicking on some drives or USB/SATA bridges.<br/>
+        /// Applications should throttle HDD refresh intervals appropriately.</remarks>
+        public bool Refresh(StorageDevice device, bool refreshProbeData, bool refreshPartitions, bool refreshSmartData)
+        {
+            return Refresh(device, refreshProbeData, refreshPartitions, refreshSmartData, null);
+        }
+
+        /// <inheritdoc/>
+        public IStorageTransferCounterReader CreateTransferCounterReader()
+        {
+            return _platform.CreateTransferCounterReader();
+        }
+
         #endregion
 
         #region Internal
@@ -483,28 +507,6 @@ namespace BlackSharp.Hardware.Storage.Core
         }
 
         /// <summary>
-        /// Refreshes the current state of the specified storage device.
-        /// </summary>
-        /// <param name="device">The device to refresh.</param>
-        /// <param name="refreshProbeData">Whether to refresh the probe data.</param>
-        /// <param name="refreshPartitions">Whether to refresh the partitions.</param>
-        /// <param name="refreshSmartData">Whether to refresh SMART data as part of the probe data refresh. When disabled, previously collected SMART data is retained.</param>
-        /// <returns>Whether the device state was successfully refreshed or device had no changes.</returns>
-        /// <remarks>After the first full probe, compatible devices reuse their cached successful probe path and refresh only volatile disk data where possible.<br/>
-        /// Polling HDD SMART data too frequently may cause performance degradation or audible clicking on some drives or USB/SATA bridges.<br/>
-        /// Applications should throttle HDD refresh intervals appropriately.</remarks>
-        public bool Refresh(StorageDevice device, bool refreshProbeData, bool refreshPartitions, bool refreshSmartData)
-        {
-            return Refresh(device, refreshProbeData, refreshPartitions, refreshSmartData, null);
-        }
-
-        /// <inheritdoc/>
-        public IStorageTransferCounterReader CreateTransferCounterReader()
-        {
-            return _platform.CreateTransferCounterReader();
-        }
-
-        /// <summary>
         /// Refreshes the requested parts of a device snapshot.
         /// </summary>
         /// <param name="device">The disk to refresh.</param>
@@ -528,10 +530,12 @@ namespace BlackSharp.Hardware.Storage.Core
                 return false;
             }
 
-            // Retain the refresh timestamp.
             if (!refreshProbeData && !refreshPartitions)
             {
-                device.LastUpdatedUtc = DateTime.UtcNow;
+                if (!device.LastProbeInterrupted)
+                {
+                    device.LastUpdatedUtc = DateTime.UtcNow;
+                }
 
                 return false;
             }
@@ -544,7 +548,21 @@ namespace BlackSharp.Hardware.Storage.Core
 
             if (refreshProbeData)
             {
+                using var ioScope = StorageProbeIoScope.Begin(refreshed, ioControl);
+
                 RefreshSingleDeviceProbeData(refreshed, ioControl, refreshSmartData);
+
+                if (StorageProbeIoScope.ShouldStop(ioControl))
+                {
+                    // Keep the last complete readings.
+                    device.ProbePlan            = refreshed.ProbePlan;
+                    device.ProbeTrace           = refreshed.ProbeTrace;
+                    device.LastProbeInterrupted = true;
+
+                    return false;
+                }
+
+                refreshed.LastProbeInterrupted = false;
             }
 
             if (refreshPartitions)
@@ -552,7 +570,7 @@ namespace BlackSharp.Hardware.Storage.Core
                 StoragePartitionReader.PopulatePartitions(refreshed, ioControl, null, !excludeUsbDevices);
             }
 
-            refreshed.LastUpdatedUtc = DateTime.UtcNow;
+            refreshed.LastUpdatedUtc = refreshed.LastProbeInterrupted ? device.LastUpdatedUtc : DateTime.UtcNow;
 
             return StorageDeviceCloneHelper.CopyInto(refreshed, device);
         }

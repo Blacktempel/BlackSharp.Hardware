@@ -128,6 +128,7 @@ namespace BlackSharp.Hardware.Storage.Monitoring
             target.Nvme                     = (StorageNvmeInfo)ClonePropertyValue(source.Nvme);
             target.Csmi                     = (StorageCsmiInfo)ClonePropertyValue(source.Csmi);
             target.LastUpdatedUtc           = source.LastUpdatedUtc;
+            target.LastProbeInterrupted     = source.LastProbeInterrupted;
             target.Partitions               = (List<StoragePartitionInfo>)ClonePropertyValue(source.Partitions);
             target.PartitionsLastReadUtc    = source.PartitionsLastReadUtc;
             target.PartitionsLastCheckedUtc = source.PartitionsLastCheckedUtc;
@@ -229,19 +230,20 @@ namespace BlackSharp.Hardware.Storage.Monitoring
             {
                 return new StorageControllerInfo
                 {
-                    Name       = controller.Name,
-                    Service    = controller.Service,
-                    Class      = controller.Class,
-                    Kind       = controller.Kind,
-                    Identifier = controller.Identifier,
-                    Family     = controller.Family,
-                    VendorName = controller.VendorName,
-                    DeviceName = controller.DeviceName,
-                    HardwareID = controller.HardwareID,
-                    VendorID   = controller.VendorID,
-                    DeviceID   = controller.DeviceID,
-                    Revision   = controller.Revision,
-                    IsUsbStyleHardwareID = controller.IsUsbStyleHardwareID
+                    Name                 = controller.Name,
+                    Service              = controller.Service,
+                    Class                = controller.Class,
+                    Kind                 = controller.Kind,
+                    Identifier           = controller.Identifier,
+                    Family               = controller.Family,
+                    VendorName           = controller.VendorName,
+                    DeviceName           = controller.DeviceName,
+                    HardwareID           = controller.HardwareID,
+                    VendorID             = controller.VendorID,
+                    DeviceID             = controller.DeviceID,
+                    Revision             = controller.Revision,
+                    IsUsbStyleHardwareID = controller.IsUsbStyleHardwareID,
+                    HasIntelRaidAncestor = controller.HasIntelRaidAncestor
                 };
             }
 
@@ -307,6 +309,7 @@ namespace BlackSharp.Hardware.Storage.Monitoring
                     SatSmartFlavor                 = probePlan.SatSmartFlavor,
                     SatSmartTarget                 = probePlan.SatSmartTarget,
                     ConsecutiveRefreshFailureCount = probePlan.ConsecutiveRefreshFailureCount,
+                    DeferredRefreshOperation       = probePlan.DeferredRefreshOperation,
                     SuccessfulOperations           = probePlan.SuccessfulOperations != null
                         ? new List<StorageProbeOperation>(probePlan.SuccessfulOperations)
                         : new List<StorageProbeOperation>(),

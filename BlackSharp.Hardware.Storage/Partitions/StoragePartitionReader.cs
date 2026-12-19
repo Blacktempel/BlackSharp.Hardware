@@ -69,47 +69,20 @@ namespace BlackSharp.Hardware.Storage.Partitions
 
             device.PartitionsLastCheckedUtc = DateTime.UtcNow;
 
-            // Try each supported device path until one returns a complete partition layout.
-            foreach (var path in GetPartitionReadPaths(device))
+            // Resolve mount points after the disk read has released its I/O scope.
+            if (TryReadDiskLayout(device, ioControl, out var partitions)
+             && (!resolveVolumeInfo || AssignDriveLettersAndFreeSpace(partitions, device, volumeExtents)))
             {
-                var handle = ioControl.OpenDevice(
-                    path,
-                    DesiredAccess.FileReadAttributes,
-                    FileShareMode.All,
-                    FileCreationDisposition.OpenExisting,
-                    FileFlagsAndAttributes.Normal);
+                var changed = device.PartitionsAreStale || StorageDeviceSnapshotComparer.AreDifferent(
+                    new StorageDevice { Partitions = StorageDeviceCloneHelper.Clone(device).Partitions },
+                    new StorageDevice { Partitions = partitions });
 
-                if (handle == null || handle.IsInvalid)
-                {
-                    continue;
-                }
+                device.Partitions            = partitions;
+                device.PartitionsLastReadUtc = DateTime.UtcNow;
+                device.PartitionsAreStale    = false;
+                device.LastUpdatedUtc        = DateTime.UtcNow;
 
-                using (handle)
-                {
-                    if (!TryReadPartitions(handle, ioControl, out var partitions))
-                    {
-                        continue;
-                    }
-
-                    // Volume discovery can open unrelated USB volumes; omit it while USB access is excluded.
-                    if (resolveVolumeInfo && !AssignDriveLettersAndFreeSpace(partitions, device, volumeExtents))
-                    {
-                        // Another disk path cannot repair a failed volume lookup.
-                        break;
-                    }
-
-                    //Check if partitions have changed compared to the existing snapshot
-                    var changed = device.PartitionsAreStale || StorageDeviceSnapshotComparer.AreDifferent(
-                        new StorageDevice { Partitions = StorageDeviceCloneHelper.Clone(device).Partitions },
-                        new StorageDevice { Partitions = partitions });
-
-                    device.Partitions            = partitions;
-                    device.PartitionsLastReadUtc = DateTime.UtcNow;
-                    device.PartitionsAreStale    = false;
-                    device.LastUpdatedUtc        = DateTime.UtcNow;
-
-                    return changed;
-                }
+                return changed;
             }
 
             // Failure is not an empty layout: preserve the last complete snapshot.
@@ -122,6 +95,43 @@ namespace BlackSharp.Hardware.Storage.Partitions
         #endregion
 
         #region Private
+
+        /// <summary>
+        /// Reads the first complete disk layout. A severe error stops further attempts for this disk.
+        /// </summary>
+        /// <param name="device">The disk whose partition layout is requested.</param>
+        /// <param name="ioControl">The I/O instance used to open the disk and read its layout.</param>
+        /// <param name="partitions">Receives the parsed partitions, or <see langword="null"/> on failure.</param>
+        /// <returns>Whether a complete layout was read.</returns>
+        private static bool TryReadDiskLayout(StorageDevice device, IStorageIoControl ioControl, out List<StoragePartitionInfo> partitions)
+        {
+            using var ioScope = StorageProbeIoScope.Begin(device, ioControl);
+
+            // Try the available paths for the same disk until a layout is read or its I/O scope stops.
+            foreach (var path in GetPartitionReadPaths(device))
+            {
+                if (StorageProbeIoScope.ShouldStop(ioControl))
+                {
+                    break;
+                }
+
+                using var handle = ioControl.OpenDevice(
+                    path,
+                    DesiredAccess.FileReadAttributes,
+                    FileShareMode.All,
+                    FileCreationDisposition.OpenExisting,
+                    FileFlagsAndAttributes.Normal);
+
+                if (handle != null && !handle.IsInvalid && TryReadPartitions(handle, ioControl, out partitions))
+                {
+                    return true;
+                }
+            }
+
+            partitions = null;
+
+            return false;
+        }
 
         /// <summary>
         /// Retrieves partition read paths.

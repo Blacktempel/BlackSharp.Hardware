@@ -3,6 +3,7 @@
 using BlackSharp.Hardware.Abstractions.Enums;
 using BlackSharp.Hardware.Abstractions.Events;
 using BlackSharp.Hardware.Abstractions.Interfaces;
+using BlackSharp.Hardware.Storage.Core;
 using BlackSharp.Hardware.Storage.Devices;
 using BlackSharp.Hardware.Storage.Hardware;
 using BlackSharp.Hardware.Storage.Monitoring;
@@ -224,6 +225,39 @@ namespace BlackSharp.Hardware.Storage.Tests.Provider
             Assert.AreEqual(1, typedCalls             );
             Assert.AreEqual(2, rediscoveryRequestCalls);
             Assert.AreEqual(2, provider.Hardware.Count);
+        }
+
+        /// <summary>
+        /// Verifies that newly detected Intel RAID ancestry updates an existing disk.
+        /// </summary>
+        [TestMethod]
+        public void DeviceChangePublishesIntelRaidAncestryToExistingHardware()
+        {
+            // Arrange
+            var access   = new FakeStorageDeviceAccess();
+            var previous = StorageTestData.CreateDevice();
+            var current  = StorageDeviceCloneHelper.Clone(previous);
+
+            current.Controller.HasIntelRaidAncestor = true;
+            access.Disks.Add(previous);
+
+            using var provider = CreateProvider(access, true);
+            var hardware       = provider.DiscoverStorageHardware().Single();
+
+            // Act
+            var changes = StorageDeviceDiffBuilder.Build(new List<StorageDevice> { previous }, new List<StorageDevice> { current });
+
+            if (changes.HasChanges)
+            {
+                access.RaiseDevicesChanged(changes);
+            }
+
+            // Assert
+            Assert.HasCount(1, changes.Updated);
+            Assert.AreSame(hardware, provider.Hardware.Single());
+
+            Assert.IsTrue(hardware.Snapshot.Controller.HasIntelRaidAncestor);
+            Assert.IsFalse(ControllerServiceProbeRules.AllowsNvmeDeviceProtocolQuery(hardware.Snapshot));
         }
 
         /// <summary>

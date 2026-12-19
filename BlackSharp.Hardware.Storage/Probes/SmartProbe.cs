@@ -1,7 +1,6 @@
 ﻿// SPDX-License-Identifier: MPL-2.0
 
 using BlackSharp.Core.Extensions;
-using BlackSharp.Driver.Devices;
 using BlackSharp.Hardware.Storage.Constants;
 using BlackSharp.Hardware.Storage.Core;
 using BlackSharp.Hardware.Storage.Devices;
@@ -162,6 +161,11 @@ namespace BlackSharp.Hardware.Storage.Probes
         /// <returns><see langword="true"/> when the operation succeeds; otherwise, <see langword="false"/>.</returns>
         private static bool TryPopulateSmartData(StorageDevice device, IStorageIoControl ioControl, bool refreshOnly)
         {
+            if (device?.ProbePlan?.IsDeferred(StorageProbeOperation.AtaSmart) == true)
+            {
+                return false;
+            }
+
             return StorageProbeDeviceAccess.TryPopulateDevice(device, ioControl, refreshOnly, TryPopulateSmartDataFromHandle);
         }
 
@@ -245,8 +249,8 @@ namespace BlackSharp.Hardware.Storage.Probes
             }
 
             // Try kernel SMART reads when the preceding transports have failed.
-            if (!ok && ioControl is WindowsStorageIoControl windowsIO
-             && TryReadSmartPagesViaDriver(windowsIO.KernelSmartDriver, device, readThresholds, out smartData, out smartThresholds))
+            if (!ok && !StorageProbeIoScope.ShouldStop(ioControl) && ioControl is WindowsStorageIoControl windowsIO
+             && TryReadSmartPagesViaDriver(windowsIO, device, readThresholds, out smartData, out smartThresholds))
             {
                 ok = true;
                 succeededPath = SmartProbeReadPath.DriverScsi;
@@ -339,19 +343,19 @@ namespace BlackSharp.Hardware.Storage.Probes
         /// <summary>
         /// Attempts to read SMART attributes and optional thresholds through the configured driver.
         /// </summary>
-        /// <param name="driver">The optional driver for kernel SMART requests.</param>
+        /// <param name="ioControl">The Windows storage backend used for kernel SMART requests.</param>
         /// <param name="device">The storage device to read.</param>
         /// <param name="readThresholds">Whether to read the SMART threshold page.</param>
         /// <param name="smartData">Receives the SMART attribute page.</param>
         /// <param name="smartThresholds">Receives the SMART threshold page.</param>
         /// <returns><see langword="true"/> when all requested pages were read.</returns>
-        private static bool TryReadSmartPagesViaDriver(DriverDevice driver, StorageDevice device, bool readThresholds,
+        private static bool TryReadSmartPagesViaDriver(WindowsStorageIoControl ioControl, StorageDevice device, bool readThresholds,
             out byte[] smartData, out byte[] smartThresholds)
         {
             smartData = null;
             smartThresholds = null;
 
-            if (driver == null || device == null || !device.StorageDeviceNumber.HasValue
+            if (ioControl.KernelDriver == null || device == null || !device.StorageDeviceNumber.HasValue
              || device.IsUsbConnected
              || device.TransportKind == StorageTransportKind.Usb
              || device.TransportKind == StorageTransportKind.Nvme
@@ -364,10 +368,9 @@ namespace BlackSharp.Hardware.Storage.Probes
 
             try
             {
-                return driver.TryReadStorageSmartPage(device.StorageDeviceNumber.Value, SmartReadDataSubcommand,
-                    out smartData, out _)
-                    && (!readThresholds || driver.TryReadStorageSmartPage(device.StorageDeviceNumber.Value,
-                        SmartReadThresholdSubcommand, out smartThresholds, out _));
+                return ioControl.TryReadKernelSmartPage(device.StorageDeviceNumber.Value, SmartReadDataSubcommand, out smartData)
+                    && (!readThresholds
+                     || ioControl.TryReadKernelSmartPage(device.StorageDeviceNumber.Value, SmartReadThresholdSubcommand, out smartThresholds));
             }
             catch (ObjectDisposedException)
             {

@@ -418,7 +418,7 @@ namespace BlackSharp.Hardware.Storage.Hardware
                     UpdateTransferRates();
                     UpdateSensorValues();
 
-                    LastRefreshSucceeded = true;
+                    LastRefreshSucceeded = !_device.LastProbeInterrupted;
 
                     if (refreshSmart)
                     {
@@ -494,7 +494,7 @@ namespace BlackSharp.Hardware.Storage.Hardware
                 UpdateState(GetStateCultureName());
                 UpdateSensorValues();
 
-                LastRefreshSucceeded = true;
+                LastRefreshSucceeded = !_device.LastProbeInterrupted;
 
                 if (resetRefreshSchedule)
                 {
