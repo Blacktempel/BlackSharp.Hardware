@@ -183,13 +183,14 @@ namespace BlackSharp.Hardware.Storage.Tests.Core
         /// Aliases count the same volume only once. Ambiguous disk mappings are ignored.
         /// </summary>
         [TestMethod]
-        public void PopulateResolvesDescriptorsAndDeduplicatesVolumeAliases()
+        public void PopulateResolvesDescriptorsAndSkipsOpticalAndDuplicateVolumes()
         {
             // Arrange
-            const string volumeFirst = @"\\?\Volume{first}\";
-            const string volumeAlias = @"\\?\Volume{alias}\";
+            const string volumeFirst    = @"\\?\Volume{first}\";
+            const string volumeAlias    = @"\\?\Volume{alias}\";
             const string volumeFallback = @"\\?\Volume{fallback}\";
-            const string volumeMissing = @"\\?\Volume{missing}\";
+            const string volumeMissing  = @"\\?\Volume{missing}\";
+            const string volumeOptical  = @"\\?\Volume{optical}\";
 
             var poolID    = Guid.NewGuid();
             var first     = new StorageSpace(poolID, Guid.NewGuid(), "First space"   , string.Empty, 1000);
@@ -205,9 +206,10 @@ namespace BlackSharp.Hardware.Storage.Tests.Core
             catalog.Disks.Add(CreateDiskInterface("ambiguous-new", ambiguous.ID));
             catalog.Disks.Add(CreateDiskInterface("sata-identity-mimic", fallback.ID));
 
-            catalog.Volumes.AddRange(new[] { volumeFirst, volumeAlias, volumeFallback, volumeMissing });
+            catalog.Volumes.AddRange(new[] { volumeOptical, volumeFirst, volumeAlias, volumeFallback, volumeMissing });
             catalog.DeviceNames.Add("Volume{first}", @"\Device\MockFirst");
             catalog.DeviceNames.Add("Volume{alias}", @"\Device\MockFirst");
+            catalog.DeviceNames.Add("Volume{optical}", @"\Device\CdRom0");
             catalog.Capacities.Add(volumeFirst, new FixtureWindowsStorageVolumeCatalog.VolumeCapacity(800UL, 200UL));
             catalog.Capacities.Add(volumeAlias, new FixtureWindowsStorageVolumeCatalog.VolumeCapacity(800UL, 200UL));
             catalog.Capacities.Add(volumeFallback, new FixtureWindowsStorageVolumeCatalog.VolumeCapacity(900UL, 450UL));
@@ -258,13 +260,18 @@ namespace BlackSharp.Hardware.Storage.Tests.Core
             Assert.AreEqual(800UL, first.MountedVolumeSizeBytes);
             Assert.AreEqual(200UL, first.MountedVolumeFreeBytes);
             Assert.AreEqual(1, first.MountedVolumeCount);
+
             Assert.IsNull(ambiguous.MountedVolumeSizeBytes);
+
             Assert.AreEqual(900UL, fallback.MountedVolumeSizeBytes);
             Assert.AreEqual(450UL, fallback.MountedVolumeFreeBytes);
             Assert.AreEqual(1, catalog.SearchCount);
             Assert.AreEqual(1, catalog.CloseCount);
+
             CollectionAssert.AreEquivalent(new[] { volumeFirst, volumeFallback }, catalog.CapacityQueries);
+
             Assert.IsFalse(openedPaths.Contains(volumeAlias.TrimEnd('\\')));
+            Assert.IsFalse(openedPaths.Contains(volumeOptical.TrimEnd('\\')));
             Assert.IsTrue(openedPaths.IndexOf("first") < openedPaths.IndexOf("descriptor-fallback"));
         }
 

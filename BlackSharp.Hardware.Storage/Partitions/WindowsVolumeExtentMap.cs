@@ -18,9 +18,15 @@ namespace BlackSharp.Hardware.Storage.Partitions
         /// Creates a lookup cache for one partition scan.
         /// </summary>
         /// <param name="ioControl">The I/O implementation used to query volumes.</param>
-        internal WindowsVolumeExtentMap(IStorageIoControl ioControl)
+        /// <param name="volumeCatalog">The DOS volume catalog. Native Windows I/O uses the system catalog by default.</param>
+        internal WindowsVolumeExtentMap(IStorageIoControl ioControl, IWindowsStorageVolumeCatalog volumeCatalog = null)
         {
             _ioControl = ioControl ?? throw new ArgumentNullException(nameof(ioControl));
+
+            if (volumeCatalog != null || ioControl is WindowsStorageIoControl)
+            {
+                _deviceNames = new WindowsVolumeDeviceNameReader(volumeCatalog ?? new WindowsStorageVolumeCatalog());
+            }
         }
 
         #endregion
@@ -31,6 +37,11 @@ namespace BlackSharp.Hardware.Storage.Partitions
         /// Reads the volume extent table when it is not already cached.
         /// </summary>
         private readonly IStorageIoControl _ioControl;
+
+        /// <summary>
+        /// Resolves drive letters to NT device names.
+        /// </summary>
+        private readonly WindowsVolumeDeviceNameReader _deviceNames;
 
         /// <summary>
         /// Caches both successful and failed lookups for one scan.
@@ -56,7 +67,7 @@ namespace BlackSharp.Hardware.Storage.Partitions
         }
 
         /// <summary>
-        /// Reads a volume's complete extent table once and reuses the result for later disks in the scan.
+        /// Reads the extent table for a non-optical volume. Caches the lookup result for the scan.
         /// </summary>
         /// <param name="driveLetter">The volume's drive letter.</param>
         /// <param name="extents">The complete extent table when the lookup succeeds.</param>
@@ -68,24 +79,9 @@ namespace BlackSharp.Hardware.Storage.Partitions
         {
             if (!_responses.TryGetValue(driveLetter, out var response))
             {
-                string path = $@"\\.\{driveLetter}:";
-
-                bool success = WindowsVolumeDiskExtentReader.TryRead(path, _ioControl, out var readExtents);
-
-                bool severe = !success && _ioControl is WindowsStorageIoControl failedIo
-                    && (failedIo.LastOpenDeviceTimedOut || failedIo.LastIoControlWasSevereDeviceError);
-
-                bool failedAfterOpen = !success && _ioControl is WindowsStorageIoControl queriedIo
-                    && queriedIo.LastOpenDeviceSucceeded;
-
-                response = new VolumeExtentLookupResult(success, readExtents, severe, failedAfterOpen);
+                response = ReadVolumeExtents(driveLetter);
 
                 _responses.Add(driveLetter, response);
-
-                if (success && _ioControl is WindowsStorageIoControl windowsIo)
-                {
-                    windowsIo.RegisterVolumeAlias(path, readExtents);
-                }
             }
 
             extents       = response.Extents;
@@ -93,6 +89,43 @@ namespace BlackSharp.Hardware.Storage.Partitions
             queryFailed   = response.QueryFailed;
 
             return response.Success;
+        }
+
+        #endregion
+
+        #region Private
+
+        /// <summary>
+        /// Reads a volume's complete extent table.
+        /// </summary>
+        /// <param name="driveLetter">The volume's drive letter.</param>
+        /// <returns>The extent lookup result. Optical drives return no extents or error flags.</returns>
+        private VolumeExtentLookupResult ReadVolumeExtents(char driveLetter)
+        {
+            string dosDeviceName = $"{driveLetter}:";
+
+            // Skip optical volumes at the symbolic link so the extent reader never opens them.
+            if (WindowsVolumeDeviceNameReader.IsOptical(_deviceNames?.Read(dosDeviceName)))
+            {
+                return new VolumeExtentLookupResult(false, null, false, false);
+            }
+
+            string path = $@"\\.\{dosDeviceName}";
+
+            bool success = WindowsVolumeDiskExtentReader.TryRead(path, _ioControl, out var readExtents);
+
+            bool severe = !success && _ioControl is WindowsStorageIoControl failedIo
+                && (failedIo.LastOpenDeviceTimedOut || failedIo.LastIoControlWasSevereDeviceError);
+
+            bool failedAfterOpen = !success && _ioControl is WindowsStorageIoControl queriedIo
+                && queriedIo.LastOpenDeviceSucceeded;
+
+            if (success && _ioControl is WindowsStorageIoControl windowsIo)
+            {
+                windowsIo.RegisterVolumeAlias(path, readExtents);
+            }
+
+            return new VolumeExtentLookupResult(success, readExtents, severe, failedAfterOpen);
         }
 
         #endregion

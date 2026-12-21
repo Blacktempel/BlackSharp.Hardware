@@ -271,7 +271,7 @@ namespace BlackSharp.Hardware.Storage.Core
         }
 
         /// <summary>
-        /// Enumerates volume GUID paths and reads all disk extents once per volume device.
+        /// Enumerates volume GUID paths and reads all disk extents once per non-optical volume device.
         /// </summary>
         /// <param name="ioControl">Platform IOCTL implementation.</param>
         /// <param name="volumeCatalog">The source of volume paths and NT device names.</param>
@@ -292,14 +292,17 @@ namespace BlackSharp.Hardware.Storage.Core
 
             try
             {
-                // Resolve aliases and read the complete extent map for each distinct volume device.
+                var deviceNames = new WindowsVolumeDeviceNameReader(volumeCatalog);
+
+                // Resolve each non-optical volume's device name.
                 do
                 {
                     string volumePath = volumeName.ToString();
-                    string volumeDevice = GetVolumeDeviceName(volumePath, volumeCatalog);
+                    string volumeDevice = GetVolumeDeviceName(volumePath, deviceNames);
 
                     // A volume can have several mount points. Count its device only once.
-                    if (!seenVolumeDevices.Contains(volumeDevice)
+                    if (!WindowsVolumeDeviceNameReader.IsOptical(volumeDevice)
+                     && !seenVolumeDevices.Contains(volumeDevice)
                      && WindowsVolumeDiskExtentReader.TryRead(volumePath.TrimEnd('\\'), ioControl, out var extents))
                     {
                         seenVolumeDevices.Add(volumeDevice);
@@ -322,9 +325,9 @@ namespace BlackSharp.Hardware.Storage.Core
         /// Gets the NT device name so aliases for one volume are counted once.
         /// </summary>
         /// <param name="volumePath">Volume GUID path with trailing separator.</param>
-        /// <param name="volumeCatalog">The source of DOS device-name mappings.</param>
+        /// <param name="deviceNames">The reader for DOS device-name mappings.</param>
         /// <returns>Device name, or the original path if it cannot be resolved.</returns>
-        private static string GetVolumeDeviceName(string volumePath, IWindowsStorageVolumeCatalog volumeCatalog)
+        private static string GetVolumeDeviceName(string volumePath, WindowsVolumeDeviceNameReader deviceNames)
         {
             if (string.IsNullOrWhiteSpace(volumePath) || volumePath.Length <= 5
              || !volumePath.StartsWith(@"\\?\", StringComparison.Ordinal)
@@ -334,18 +337,8 @@ namespace BlackSharp.Hardware.Storage.Core
             }
 
             string dosDeviceName = volumePath.Substring(4, volumePath.Length - 5);
-            var targetPath = new char[VolumeNameBufferCharacters];
 
-            var length = volumeCatalog.QueryDosVolume(dosDeviceName, targetPath);
-
-            if (length == 0)
-            {
-                return volumePath;
-            }
-
-            int terminator = Array.IndexOf(targetPath, '\0');
-
-            return terminator > 0 ? new string(targetPath, 0, terminator) : volumePath;
+            return deviceNames.Read(dosDeviceName) ?? volumePath;
         }
 
         #endregion

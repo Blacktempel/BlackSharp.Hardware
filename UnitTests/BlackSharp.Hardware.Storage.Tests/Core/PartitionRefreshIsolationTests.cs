@@ -423,7 +423,8 @@ namespace BlackSharp.Hardware.Storage.Tests.Core
                     return false;
                 }
             };
-            var map = new WindowsVolumeExtentMap(io);
+
+            var map = new WindowsVolumeExtentMap(io, new FixtureWindowsStorageVolumeCatalog());
 
             //Act
             bool firstRead  = map.TryGet('D', out _, out _, out _);
@@ -435,6 +436,32 @@ namespace BlackSharp.Hardware.Storage.Tests.Core
 
             Assert.AreEqual(1, io.OpenDeviceCallCount);
             Assert.AreEqual(1, rawIoCount);
+        }
+
+        /// <summary>
+        /// Verifies that an optical drive letter is skipped, without opening the volume.
+        /// </summary>
+        [TestMethod]
+        public void OpticalDriveLetterIsSkippedWithoutOpeningTheVolume()
+        {
+            // Arrange
+            var io = new StorageProbeTestIoControl();
+            var catalog = new FixtureWindowsStorageVolumeCatalog();
+
+            catalog.DeviceNames.Add("F:", @"\Device\cDrOm0");
+            var map = new WindowsVolumeExtentMap(io, catalog);
+
+            // Act
+            bool read = map.TryGet('F', out var extents, out bool severeFailure, out bool queryFailed);
+
+            // Assert
+            Assert.IsFalse(read);
+            Assert.IsNull(extents);
+
+            Assert.IsFalse(severeFailure);
+            Assert.IsFalse(queryFailed);
+
+            Assert.AreEqual(0, io.OpenDeviceCallCount);
         }
 
         /// <summary>
