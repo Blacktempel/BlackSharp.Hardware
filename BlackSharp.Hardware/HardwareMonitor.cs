@@ -388,22 +388,17 @@ namespace BlackSharp.Hardware
         }
 
         /// <summary>
-        /// Retrieves report.
+        /// Builds a hardware report from the current snapshot.
         /// </summary>
-        /// <returns>The requested report.</returns>
-        public string GetReport()
-        {
-            return GetReport(true);
-        }
-
-        /// <summary>
-        /// Retrieves report.
-        /// </summary>
-        /// <param name="includeSMBIOSData">The include SMBIOS data used by the operation.</param>
-        /// <returns>The requested report.</returns>
-        public string GetReport(bool includeSMBIOSData)
+        /// <param name="options">The diagnostics and execution identities to include.</param>
+        /// <returns>The formatted hardware report.</returns>
+        /// <exception cref="ArgumentNullException"><paramref name="options"/> is <see langword="null"/>.</exception>
+        /// <exception cref="ObjectDisposedException">The monitor has been disposed.</exception>
+        public string GetReport(HardwareReportOptions options)
         {
             ThrowIfDisposed();
+
+            var reportOptions = (options ?? throw new ArgumentNullException(nameof(options))).Clone();
 
             _refreshSemaphore.Wait();
 
@@ -411,7 +406,7 @@ namespace BlackSharp.Hardware
             {
                 ThrowIfDisposed();
 
-                return BuildReport(includeSMBIOSData);
+                return BuildReport(reportOptions);
             }
             finally
             {
@@ -420,43 +415,18 @@ namespace BlackSharp.Hardware
         }
 
         /// <summary>
-        /// Retrieves report async.
+        /// Builds a hardware report from the current snapshot asynchronously.
         /// </summary>
-        /// <returns>The requested report async.</returns>
-        public Task<string> GetReportAsync()
-        {
-            return GetReportAsync(CancellationToken.None);
-        }
-
-        /// <summary>
-        /// Retrieves report async.
-        /// </summary>
-        /// <param name="includeSMBIOSData">The include SMBIOS data used by the operation.</param>
-        /// <returns>The requested report async.</returns>
-        public Task<string> GetReportAsync(bool includeSMBIOSData)
-        {
-            return GetReportAsync(includeSMBIOSData, CancellationToken.None);
-        }
-
-        /// <summary>
-        /// Retrieves report async.
-        /// </summary>
-        /// <param name="cancellationToken">A token that signals when the operation should be canceled.</param>
-        /// <returns>The requested report async.</returns>
-        public async Task<string> GetReportAsync(CancellationToken cancellationToken)
-        {
-            return await GetReportAsync(true, cancellationToken).ConfigureAwait(false);
-        }
-
-        /// <summary>
-        /// Retrieves report async.
-        /// </summary>
-        /// <param name="includeSMBIOSData">The include SMBIOS data used by the operation.</param>
-        /// <param name="cancellationToken">A token that signals when the operation should be canceled.</param>
-        /// <returns>The requested report async.</returns>
-        public async Task<string> GetReportAsync(bool includeSMBIOSData, CancellationToken cancellationToken)
+        /// <param name="options">The diagnostics and execution identities to include.</param>
+        /// <param name="cancellationToken">A token that cancels waiting to start the report.</param>
+        /// <returns>The formatted hardware report.</returns>
+        /// <exception cref="ArgumentNullException"><paramref name="options"/> is <see langword="null"/>.</exception>
+        /// <exception cref="ObjectDisposedException">The monitor has been disposed.</exception>
+        public async Task<string> GetReportAsync(HardwareReportOptions options, CancellationToken cancellationToken = default)
         {
             ThrowIfDisposed();
+
+            var reportOptions = (options ?? throw new ArgumentNullException(nameof(options))).Clone();
 
             await _refreshSemaphore.WaitAsync(cancellationToken).ConfigureAwait(false);
 
@@ -464,7 +434,7 @@ namespace BlackSharp.Hardware
             {
                 ThrowIfDisposed();
 
-                return await Task.Run(() => BuildReport(includeSMBIOSData), cancellationToken).ConfigureAwait(false);
+                return await Task.Run(() => BuildReport(reportOptions), cancellationToken).ConfigureAwait(false);
             }
             finally
             {
@@ -473,17 +443,23 @@ namespace BlackSharp.Hardware
         }
 
         /// <summary>
-        /// Refreshes and get report async.
+        /// Refreshes the hardware and builds a report from that snapshot.
         /// </summary>
-        /// <param name="includeSMBIOSData">The include SMBIOS data used by the operation.</param>
-        /// <param name="cancellationToken">A token that signals when the operation should be canceled.</param>
-        /// <returns>The value produced by refresh and get report async.</returns>
-        public async Task<string> RefreshAndGetReportAsync(bool includeSMBIOSData, CancellationToken cancellationToken)
+        /// <param name="options">The diagnostics and execution identities to include.</param>
+        /// <param name="cancellationToken">A token that cancels waiting to start the refresh and report.</param>
+        /// <returns>The formatted hardware report.</returns>
+        /// <exception cref="ArgumentNullException"><paramref name="options"/> is <see langword="null"/>.</exception>
+        /// <exception cref="ObjectDisposedException">The monitor has been disposed.</exception>
+        public async Task<string> RefreshAndGetReportAsync(HardwareReportOptions options, CancellationToken cancellationToken = default)
         {
             ThrowIfDisposed();
+
+            var reportOptions = (options ?? throw new ArgumentNullException(nameof(options))).Clone();
+
             await _refreshSemaphore.WaitAsync(cancellationToken).ConfigureAwait(false);
 
-            (string Report, IReadOnlyList<HardwareChangedEventArgs<IHardware>> Changes) result;
+            IReadOnlyList<HardwareChangedEventArgs<IHardware>> changes = null;
+            string report;
 
             try
             {
@@ -491,13 +467,12 @@ namespace BlackSharp.Hardware
 
                 // Refresh and report construction share one serialized snapshot so the report cannot combine sensor
                 // values from before and after a concurrent refresh.
-                result = await Task.Run(
+                report = await Task.Run(
                     () =>
                     {
-                        var changes = RefreshHardware(null);
-                        var report  = BuildReport(includeSMBIOSData);
+                        changes = RefreshHardware(null);
 
-                        return (Report: report, Changes: changes);
+                        return BuildReport(reportOptions);
                     },
                     cancellationToken).ConfigureAwait(false);
             }
@@ -508,9 +483,9 @@ namespace BlackSharp.Hardware
 
             // Event handlers run after releasing the refresh semaphore; application callbacks must not block every
             // other monitoring operation or re-enter the protected snapshot.
-            RaiseHardwareChanged(result.Changes);
+            RaiseHardwareChanged(changes);
 
-            return result.Report;
+            return report;
         }
 
         /// <inheritdoc/>
@@ -946,11 +921,11 @@ namespace BlackSharp.Hardware
         }
 
         /// <summary>
-        /// Builds report.
+        /// Builds a report from the current hardware and diagnostics.
         /// </summary>
-        /// <param name="includeSMBIOSData">The include SMBIOS data used by the operation.</param>
-        /// <returns>The constructed report value.</returns>
-        private string BuildReport(bool includeSMBIOSData)
+        /// <param name="options">The diagnostics and execution identities to include.</param>
+        /// <returns>The formatted hardware report.</returns>
+        private string BuildReport(HardwareReportOptions options)
         {
             var stopwatch = Stopwatch.StartNew();
 
@@ -967,7 +942,8 @@ namespace BlackSharp.Hardware
                     _providerDiagnostics,
                     _timingDiagnostics,
                     _lastDriverOpenDurationMilliseconds,
-                    includeSMBIOSData ? CollectSMBIOSReportSection() : null);
+                    options,
+                    options.IncludeSMBIOSData ? CollectSMBIOSReportSection() : null);
             }
             finally
             {

@@ -1,0 +1,157 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="ApplicationTitle" xml:space="preserve">
+    <value>ReportCollector</value>
+  </data>
+  <data name="CancelButton" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="ClearAllButton" xml:space="preserve">
+    <value>Clear all</value>
+  </data>
+  <data name="CreateReportButton" xml:space="preserve">
+    <value>Create report…</value>
+  </data>
+  <data name="HardwareCategoriesHeading" xml:space="preserve">
+    <value>Hardware categories</value>
+  </data>
+  <data name="HardwareCategoryACPI" xml:space="preserve">
+    <value>ACPI</value>
+  </data>
+  <data name="HardwareCategoryAuxiliaryControllers" xml:space="preserve">
+    <value>Auxiliary Controllers</value>
+  </data>
+  <data name="HardwareCategoryBattery" xml:space="preserve">
+    <value>Battery</value>
+  </data>
+  <data name="HardwareCategoryCPU" xml:space="preserve">
+    <value>CPU</value>
+  </data>
+  <data name="HardwareCategoryChipset" xml:space="preserve">
+    <value>Chipset</value>
+  </data>
+  <data name="HardwareCategoryCooler" xml:space="preserve">
+    <value>Cooler / AIO</value>
+  </data>
+  <data name="HardwareCategoryDisplay" xml:space="preserve">
+    <value>Display</value>
+  </data>
+  <data name="HardwareCategoryEmbeddedController" xml:space="preserve">
+    <value>Embedded Controller</value>
+  </data>
+  <data name="HardwareCategoryFirmware" xml:space="preserve">
+    <value>Firmware</value>
+  </data>
+  <data name="HardwareCategoryGPU" xml:space="preserve">
+    <value>GPU</value>
+  </data>
+  <data name="HardwareCategoryMemory" xml:space="preserve">
+    <value>Memory</value>
+  </data>
+  <data name="HardwareCategoryNetwork" xml:space="preserve">
+    <value>Network</value>
+  </data>
+  <data name="HardwareCategoryOther" xml:space="preserve">
+    <value>Other</value>
+  </data>
+  <data name="HardwareCategoryPSU" xml:space="preserve">
+    <value>PSU</value>
+  </data>
+  <data name="HardwareCategoryPowerMonitor" xml:space="preserve">
+    <value>Power Monitor</value>
+  </data>
+  <data name="HardwareCategoryStorage" xml:space="preserve">
+    <value>Storage</value>
+  </data>
+  <data name="HardwareCategorySuperIO" xml:space="preserve">
+    <value>Super I/O</value>
+  </data>
+  <data name="HardwareCategoryUPS" xml:space="preserve">
+    <value>UPS</value>
+  </data>
+  <data name="IncludeComputerNameOption" xml:space="preserve">
+    <value>Include computer name</value>
+  </data>
+  <data name="IncludeUserNameOption" xml:space="preserve">
+    <value>Include user name</value>
+  </data>
+  <data name="PersonalInformationHeading" xml:space="preserve">
+    <value>Personal information</value>
+  </data>
+  <data name="ProgressDetectingHardware" xml:space="preserve">
+    <value>Detecting the selected hardware...</value>
+  </data>
+  <data name="ProgressPreparingReport" xml:space="preserve">
+    <value>Preparing the report...</value>
+  </data>
+  <data name="ProgressRefreshingSensorsFormat" xml:space="preserve">
+    <value>Refreshing sensors ({0} of {1})...</value>
+  </data>
+  <data name="ProgressSavingReport" xml:space="preserve">
+    <value>Saving the report...</value>
+  </data>
+  <data name="ReportCollectionProgressAccessibleName" xml:space="preserve">
+    <value>Report collection progress</value>
+  </data>
+  <data name="ReportDescription" xml:space="preserve">
+    <value>Choose the hardware to include. The report is saved as a local text file.</value>
+  </data>
+  <data name="ReportHeading" xml:space="preserve">
+    <value>Hardware report</value>
+  </data>
+  <data name="SaveDialogLocalFileRequired" xml:space="preserve">
+    <value>Select a local file to save the report.</value>
+  </data>
+  <data name="SaveDialogTextFile" xml:space="preserve">
+    <value>Text file</value>
+  </data>
+  <data name="SaveDialogTitle" xml:space="preserve">
+    <value>Save hardware report</value>
+  </data>
+  <data name="SaveDialogUnavailable" xml:space="preserve">
+    <value>The desktop cannot open a save dialog.</value>
+  </data>
+  <data name="SavedReportPathAccessibleName" xml:space="preserve">
+    <value>Saved report path</value>
+  </data>
+  <data name="SelectAllButton" xml:space="preserve">
+    <value>Select all</value>
+  </data>
+  <data name="SelectionSummaryFormat" xml:space="preserve">
+    <value>{0} of {1} selected</value>
+  </data>
+  <data name="SerialNumbersDescription" xml:space="preserve">
+    <value>Hardware serial numbers are included to distinguish similar devices.</value>
+  </data>
+  <data name="StatusCancellingCollection" xml:space="preserve">
+    <value>Cancelling collection…</value>
+  </data>
+  <data name="StatusChooseReportDestination" xml:space="preserve">
+    <value>Choose where to save the report.</value>
+  </data>
+  <data name="StatusCollectingHardware" xml:space="preserve">
+    <value>Collecting hardware data…</value>
+  </data>
+  <data name="StatusCollectionCancelled" xml:space="preserve">
+    <value>Report collection cancelled.</value>
+  </data>
+  <data name="StatusCreateReportFailedFormat" xml:space="preserve">
+    <value>Could not create the report. {0}</value>
+  </data>
+  <data name="StatusCreationCancelled" xml:space="preserve">
+    <value>Report creation cancelled.</value>
+  </data>
+  <data name="StatusDiagnosticReportSaved" xml:space="preserve">
+    <value>Hardware collection failed. A diagnostic report was saved.</value>
+  </data>
+  <data name="StatusReady" xml:space="preserve">
+    <value>Ready to collect.</value>
+  </data>
+  <data name="StatusReportSaved" xml:space="preserve">
+    <value>Report saved.</value>
+  </data>
+</root>

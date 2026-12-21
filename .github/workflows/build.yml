@@ -12,8 +12,8 @@ on:
         required: false
         default: false
         type: boolean
-      upload_console_log_collector:
-        description: Create and upload ConsoleLogCollector
+      upload_report_collector:
+        description: Create and upload ReportCollector
         required: false
         default: false
         type: boolean
@@ -23,7 +23,7 @@ on:
         required: false
         default: false
         type: boolean
-      upload_console_log_collector:
+      upload_report_collector:
         required: false
         default: false
         type: boolean
@@ -137,7 +137,7 @@ jobs:
             $assemblies = [System.Collections.Generic.List[string]]::new()
 
             foreach ($project in $testProjects) {
-              if ($framework -ne 'net10.0' -and $project.BaseName -in @('ConsoleLogCollector.Tests', 'BlackSharp.Tools.JEDECManufacturerGenerator.Tests')) {
+              if ($framework -ne 'net10.0' -and $project.BaseName -in @('ReportCollector.Tests', 'BlackSharp.Tools.JEDECManufacturerGenerator.Tests')) {
                 continue
               }
 
@@ -208,13 +208,13 @@ jobs:
           retention-days: 30
           archive: false
 
-      - name: Publish ConsoleLogCollector
-        if: ${{ inputs.upload_console_log_collector }}
+      - name: Publish ReportCollector for Windows
+        if: ${{ inputs.upload_report_collector }}
         shell: pwsh
         env:
-          PUBLISH_DIRECTORY: ${{ runner.temp }}\ConsoleLogCollector
+          PUBLISH_DIRECTORY: ${{ runner.temp }}\ReportCollector-win-x64
         run: |
-          dotnet publish .\ConsoleLogCollector\ConsoleLogCollector.csproj `
+          dotnet publish .\ReportCollector\ReportCollector.csproj `
             --configuration $env:CONFIGURATION `
             --framework net10.0 `
             --runtime win-x64 `
@@ -231,18 +231,18 @@ jobs:
             --property:PublishDocumentationFile=false `
             --property:GeneratePackageOnBuild=false
 
-      - name: Compress ConsoleLogCollector release candidate
-        if: ${{ inputs.upload_console_log_collector }}
+      - name: Compress Windows ReportCollector release candidate
+        if: ${{ inputs.upload_report_collector }}
         shell: pwsh
         working-directory: ${{ runner.temp }}
         run: |
-          & "$env:ProgramFiles\7-Zip\7z.exe" a -t7z -mx=9 -m0=LZMA2 -ms=on ConsoleLogCollector.7z ConsoleLogCollector
+          & "$env:ProgramFiles\7-Zip\7z.exe" a -t7z -mx=9 -m0=LZMA2 -ms=on ReportCollector-win-x64.7z ReportCollector-win-x64
 
-      - name: Upload ConsoleLogCollector release candidate
-        if: ${{ inputs.upload_console_log_collector }}
+      - name: Upload Windows ReportCollector release candidate
+        if: ${{ inputs.upload_report_collector }}
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:
-          path: ${{ runner.temp }}/ConsoleLogCollector.7z
+          path: ${{ runner.temp }}/ReportCollector-win-x64.7z
           if-no-files-found: error
           retention-days: 30
           archive: false
@@ -290,7 +290,7 @@ jobs:
             --property:PlatformTarget=x64 \
             --property:GeneratePackageOnBuild=false
 
-          dotnet build ./ConsoleLogCollector/ConsoleLogCollector.csproj \
+          dotnet build ./ReportCollector/ReportCollector.csproj \
             --configuration "$CONFIGURATION" \
             --framework net10.0 \
             --no-restore \
@@ -345,7 +345,7 @@ jobs:
             for project in "${test_projects[@]}"; do
               if [[ $framework != net10.0 ]]; then
                 case "${project##*/}" in
-                  ConsoleLogCollector.Tests.csproj|BlackSharp.Tools.JEDECManufacturerGenerator.Tests.csproj) continue ;;
+                  ReportCollector.Tests.csproj|BlackSharp.Tools.JEDECManufacturerGenerator.Tests.csproj) continue ;;
                 esac
               fi
 
@@ -374,3 +374,40 @@ jobs:
           done
 
           exit "$failed"
+
+      - name: Publish ReportCollector for Linux
+        if: ${{ inputs.upload_report_collector }}
+        shell: bash
+        env:
+          PUBLISH_DIRECTORY: ${{ runner.temp }}/ReportCollector-linux-x64
+        run: >-
+          dotnet publish ./ReportCollector/ReportCollector.csproj
+          --configuration "$CONFIGURATION"
+          --framework net10.0
+          --runtime linux-x64
+          --no-self-contained
+          --output "$PUBLISH_DIRECTORY"
+          --property:Platform="$PLATFORM"
+          --property:PlatformTarget=x64
+          --property:PublishSingleFile=false
+          --property:UseAppHost=true
+          --property:PublishTrimmed=false
+          --property:DebugType=embedded
+          --property:CopyOutputSymbolsToPublishDirectory=false
+          --property:PublishDocumentationFile=false
+          --property:GeneratePackageOnBuild=false
+
+      - name: Compress Linux ReportCollector release candidate
+        if: ${{ inputs.upload_report_collector }}
+        shell: bash
+        working-directory: ${{ runner.temp }}
+        run: 7z a -t7z -mx=9 -m0=LZMA2 -ms=on ReportCollector-linux-x64.7z ReportCollector-linux-x64
+
+      - name: Upload Linux ReportCollector release candidate
+        if: ${{ inputs.upload_report_collector }}
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          path: ${{ runner.temp }}/ReportCollector-linux-x64.7z
+          if-no-files-found: error
+          retention-days: 30
+          archive: false

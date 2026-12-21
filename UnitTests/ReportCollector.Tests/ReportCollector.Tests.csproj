@@ -11,7 +11,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\ConsoleLogCollector\ConsoleLogCollector.csproj" />
+    <ProjectReference Include="..\..\ReportCollector\ReportCollector.csproj" />
   </ItemGroup>
 
   <ItemGroup>

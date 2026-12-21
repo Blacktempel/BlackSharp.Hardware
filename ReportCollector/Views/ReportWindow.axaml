@@ -1,0 +1,159 @@
+﻿<!-- SPDX-License-Identifier: MPL-2.0 -->
+
+<ui:DecoratedWindow x:Class="ReportCollector.Views.ReportWindow"
+                    x:DataType="vm:ReportWindowViewModel"
+                    xmlns="https://github.com/avaloniaui"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:data="using:BlackSharp.UI.Avalonia.Data"
+                    xmlns:fonts="using:BlackSharp.UI.Avalonia.Global"
+                    xmlns:resources="using:ReportCollector.Resources"
+                    xmlns:ui="using:BlackSharp.UI.Avalonia.Controls"
+                    xmlns:vm="using:ReportCollector.ViewModels"
+                    Title="{DynamicResource ApplicationTitle}"
+                    Width="680"
+                    Height="650"
+                    MinWidth="460"
+                    MinHeight="385"
+                    WindowStartupLocation="CenterScreen">
+    <ui:DecoratedWindow.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceInclude Source="avares://BlackSharp.UI.Avalonia/Themes/DecoratedWindow.axaml"/>
+                <resources:LocalizedTextResources/>
+            </ResourceDictionary.MergedDictionaries>
+
+            <ResourceDictionary.ThemeDictionaries>
+                <ResourceDictionary x:Key="Light">
+                    <SolidColorBrush x:Key="CollectorSecondaryTextBrush" Color="#485569"/>
+                </ResourceDictionary>
+                <ResourceDictionary x:Key="Dark">
+                    <SolidColorBrush x:Key="CollectorSecondaryTextBrush" Color="#B8C0CE"/>
+                </ResourceDictionary>
+            </ResourceDictionary.ThemeDictionaries>
+
+            <ControlTheme x:Key="ReportTitleTextBlockTheme" TargetType="TextBlock">
+                <Setter Property="FontSize">
+                    <Setter.Value>
+                        <data:ScaleFontBinding Path="FontSize"
+                                               Factor="2.1666666666666665"
+                                               Source="{x:Static fonts:GlobalFontSettings.Current}"/>
+                    </Setter.Value>
+                </Setter>
+            </ControlTheme>
+
+            <ControlTheme x:Key="ReportSectionHeadingTextBlockTheme" TargetType="TextBlock">
+                <Setter Property="FontSize">
+                    <Setter.Value>
+                        <data:ScaleFontBinding Path="FontSize"
+                                               Factor="1.3333333333333333"
+                                               Source="{x:Static fonts:GlobalFontSettings.Current}"/>
+                    </Setter.Value>
+                </Setter>
+            </ControlTheme>
+
+            <ControlTheme x:Key="ReportSectionTheme" TargetType="Border">
+                <Setter Property="BorderBrush" Value="{DynamicResource SystemControlForegroundBaseHighBrush}"/>
+                <Setter Property="BorderThickness" Value="1"/>
+                <Setter Property="CornerRadius" Value="12"/>
+                <Setter Property="Padding" Value="18,16"/>
+            </ControlTheme>
+        </ResourceDictionary>
+    </ui:DecoratedWindow.Resources>
+
+    <Grid RowDefinitions="Auto,*,Auto">
+        <StackPanel Margin="24,22,24,16" Spacing="6">
+            <TextBlock Text="{DynamicResource ReportHeading}"
+                       FontWeight="SemiBold"
+                       Theme="{StaticResource ReportTitleTextBlockTheme}"/>
+            <TextBlock Text="{DynamicResource ReportDescription}"
+                       Foreground="{DynamicResource CollectorSecondaryTextBrush}"
+                       TextWrapping="Wrap"/>
+        </StackPanel>
+
+        <ScrollViewer Grid.Row="1"
+                      IsEnabled="{Binding CanEdit}"
+                      HorizontalScrollBarVisibility="Disabled">
+            <StackPanel Margin="24,0" Spacing="14">
+                <Border Theme="{StaticResource ReportSectionTheme}">
+                    <StackPanel Spacing="12">
+                        <Grid ColumnDefinitions="*,Auto">
+                            <StackPanel VerticalAlignment="Center" Spacing="2">
+                                <TextBlock Text="{DynamicResource HardwareCategoriesHeading}"
+                                           FontWeight="SemiBold"
+                                           Theme="{StaticResource ReportSectionHeadingTextBlockTheme}"/>
+                                <TextBlock Text="{Binding SelectionSummary}"
+                                           Foreground="{DynamicResource CollectorSecondaryTextBrush}"/>
+                            </StackPanel>
+                            <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="6">
+                                <Button Content="{DynamicResource SelectAllButton}" Command="{Binding SelectAllCommand}"/>
+                                <Button Content="{DynamicResource ClearAllButton}" Command="{Binding ClearAllCommand}"/>
+                            </StackPanel>
+                        </Grid>
+                        <ItemsControl ItemsSource="{Binding Categories}">
+                            <ItemsControl.ItemsPanel>
+                                <ItemsPanelTemplate>
+                                    <WrapPanel ItemWidth="185"/>
+                                </ItemsPanelTemplate>
+                            </ItemsControl.ItemsPanel>
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate x:DataType="vm:ReportCategoryOption">
+                                    <CheckBox Content="{Binding Name}"
+                                              IsChecked="{Binding IsSelected, Mode=TwoWay}"/>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+                </Border>
+
+                <Border Theme="{StaticResource ReportSectionTheme}">
+                    <StackPanel Spacing="6">
+                        <TextBlock Text="{DynamicResource PersonalInformationHeading}"
+                                   FontWeight="SemiBold"
+                                   Theme="{StaticResource ReportSectionHeadingTextBlockTheme}"/>
+                        <CheckBox Content="{DynamicResource IncludeComputerNameOption}"
+                                  IsChecked="{Binding IncludeComputerName, Mode=TwoWay}"/>
+                        <CheckBox Content="{DynamicResource IncludeUserNameOption}"
+                                  IsChecked="{Binding IncludeUserName, Mode=TwoWay}"/>
+                        <TextBlock Text="{DynamicResource SerialNumbersDescription}"
+                                   Foreground="{DynamicResource CollectorSecondaryTextBrush}"
+                                   TextWrapping="Wrap"/>
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+        </ScrollViewer>
+
+        <Grid Grid.Row="2" Margin="24,14,24,20" ColumnDefinitions="*,Auto" ColumnSpacing="12">
+            <StackPanel Spacing="6" VerticalAlignment="Center">
+                <TextBlock Text="{Binding Status}"
+                           AutomationProperties.LiveSetting="Polite"
+                           MaxLines="3"
+                           TextTrimming="CharacterEllipsis"
+                           ToolTip.Tip="{Binding Status}"
+                           TextWrapping="Wrap"/>
+                <ProgressBar IsIndeterminate="True"
+                             IsVisible="{Binding IsBusy}"
+                             AutomationProperties.Name="{DynamicResource ReportCollectionProgressAccessibleName}"
+                             HorizontalAlignment="Stretch"/>
+                <SelectableTextBlock Text="{Binding SavedReportPath}"
+                                     IsVisible="{Binding HasSavedReport}"
+                                     AutomationProperties.Name="{DynamicResource SavedReportPathAccessibleName}"
+                                     Foreground="{DynamicResource CollectorSecondaryTextBrush}"
+                                     TextWrapping="Wrap"
+                                     MaxLines="2"
+                                     TextTrimming="CharacterEllipsis"
+                                     ToolTip.Tip="{Binding SavedReportPath}"/>
+            </StackPanel>
+            <StackPanel Grid.Column="1"
+                        Orientation="Horizontal"
+                        VerticalAlignment="Center"
+                        Spacing="8">
+                <Button Content="{DynamicResource CancelButton}"
+                        IsVisible="{Binding IsBusy}"
+                        Command="{Binding CancelCommand}"/>
+                <Button Classes="accent"
+                        Content="{DynamicResource CreateReportButton}"
+                        Command="{Binding CreateReportCommand}"/>
+            </StackPanel>
+        </Grid>
+    </Grid>
+</ui:DecoratedWindow>

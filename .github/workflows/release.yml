@@ -90,7 +90,7 @@ jobs:
       contents: read
     with:
       upload_nuget_packages: true
-      upload_console_log_collector: true
+      upload_report_collector: true
 
   create_draft_release:
     name: Create draft GitHub release
@@ -110,11 +110,12 @@ jobs:
           path: release-assets
           skip-decompress: true
 
-      - name: Download ConsoleLogCollector
+      - name: Download Windows and Linux ReportCollector packages
         uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
         with:
-          name: ConsoleLogCollector.7z
+          pattern: ReportCollector-*.7z
           path: release-assets
+          merge-multiple: true
           skip-decompress: true
 
       - name: Validate release assets
@@ -125,7 +126,8 @@ jobs:
           set -euo pipefail
 
           7z x -bd -bb0 -ostaging release-assets/BlackSharp.Hardware-NuGet.7z
-          7z x -bd -bb0 -ostaging release-assets/ConsoleLogCollector.7z
+          7z x -bd -bb0 -ostaging release-assets/ReportCollector-win-x64.7z
+          7z x -bd -bb0 -ostaging release-assets/ReportCollector-linux-x64.7z
 
           expected_ids=(
             BlackSharp.Hardware
@@ -178,8 +180,13 @@ jobs:
             unset 'expected[$package_id]'
           done
 
-          if [[ ! -f staging/ConsoleLogCollector/ConsoleLogCollector.exe ]]; then
-            echo 'The ConsoleLogCollector application artifact is incomplete.' >&2
+          if [[ ! -f staging/ReportCollector-win-x64/ReportCollector.exe ]]; then
+            echo 'The Windows ReportCollector artifact is incomplete.' >&2
+            exit 1
+          fi
+
+          if [[ ! -x staging/ReportCollector-linux-x64/ReportCollector ]]; then
+            echo 'The Linux ReportCollector artifact is missing its executable.' >&2
             exit 1
           fi
 

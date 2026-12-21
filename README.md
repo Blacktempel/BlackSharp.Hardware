@@ -143,7 +143,7 @@ same interface.
 
 | Project | Purpose |
 | --- | --- |
-| [`ConsoleLogCollector`](ConsoleLogCollector/) | Full hardware discovery and diagnostic report generation |
+| [`ReportCollector`](ReportCollector/) | Desktop tool for collecting diagnostic reports by hardware category |
 | [`BlackSharp.Tools.JEDECManufacturerGenerator`](Tools/BlackSharp.Tools.JEDECManufacturerGenerator/) | JEDEC manufacturer data generation |
 | [`UnitTests`](UnitTests/) | Unit tests for the hardware assemblies |
 
@@ -185,8 +185,8 @@ monitor failed. Each provider depends on compatible hardware, firmware,
 operating-system APIs, kernel or vendor drivers, permissions and the interfaces
 exposed by the current platform.
 
-Use [`ConsoleLogCollector`](ConsoleLogCollector/) to collect full discovery and
-diagnostic output. When opening a
+Use [`ReportCollector`](ReportCollector/) to collect diagnostic output for the
+hardware categories relevant to your issue. When opening a
 [GitHub issue](https://github.com/Blacktempel/BlackSharp.Hardware/issues),
 include the BlackSharp.Hardware package versions, operating system and kernel
 version, architecture, .NET version, relevant hardware, enabled providers and

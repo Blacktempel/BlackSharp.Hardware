@@ -69,6 +69,7 @@ namespace BlackSharp.Hardware.Reporting
         /// <param name="lastDriverOpenDurationMilliseconds">
         /// The duration of the last driver open attempt in milliseconds, if measured.
         /// </param>
+        /// <param name="options">The driver diagnostics and execution identities to include.</param>
         /// <param name="smbiosSection">The collected SMBIOS section, or <see langword="null"/> to omit SMBIOS data.</param>
         /// <returns>The formatted hardware report.</returns>
         public static string Build(
@@ -80,6 +81,7 @@ namespace BlackSharp.Hardware.Reporting
             IReadOnlyList<HardwareProviderDiagnostic> providerDiagnostics,
             HardwareMonitorTimingDiagnostic monitorTimingDiagnostics,
             long? lastDriverOpenDurationMilliseconds,
+            HardwareReportOptions options,
             SMBIOSReportSection smbiosSection = null)
         {
             // Filter SMBIOS hardware once and use the same view for counts and detail output. Otherwise the report
@@ -106,7 +108,7 @@ namespace BlackSharp.Hardware.Reporting
             builder.AppendLine("StateCount: "       + CountState      (reportHardwareItems).ToString(CultureInfo.InvariantCulture));
             builder.AppendLine();
 
-            AppendExecutionContext(builder);
+            AppendExecutionContext(builder, options);
 
             builder.AppendLine();
 
@@ -116,7 +118,8 @@ namespace BlackSharp.Hardware.Reporting
                 driverOptions,
                 driver,
                 driverOpenDiagnostic,
-                lastDriverOpenDurationMilliseconds);
+                lastDriverOpenDurationMilliseconds,
+                options.IncludeSMBusDiagnostics);
 
             builder.AppendLine();
 
@@ -140,7 +143,7 @@ namespace BlackSharp.Hardware.Reporting
             {
                 builder.AppendLine("No hardware discovered.");
 
-                return builder.ToString();
+                return FormatReportText(builder, options);
             }
 
             int  hardwareIndex       = 0;
@@ -153,7 +156,7 @@ namespace BlackSharp.Hardware.Reporting
                 AppendHardware(builder, item, 0, string.Empty, ref hardwareIndex, ref smbiosHeaderWritten);
             }
 
-            return builder.ToString();
+            return FormatReportText(builder, options);
         }
 
         #endregion
@@ -251,14 +254,24 @@ namespace BlackSharp.Hardware.Reporting
         }
 
         /// <summary>
-        /// Processes append execution context for the hardware report builder component.
+        /// Appends process and platform details.
         /// </summary>
-        /// <param name="builder">The builder used by the operation.</param>
-        internal static void AppendExecutionContext(StringBuilder builder)
+        /// <param name="builder">The report buffer.</param>
+        /// <param name="options">The execution identities to include.</param>
+        internal static void AppendExecutionContext(StringBuilder builder, HardwareReportOptions options)
         {
             builder.AppendLine("ExecutionContext");
-            StringBuilderUtilities.AppendLine(builder, 1, nameof(Environment.MachineName                ) + ": " + FormatText(Environment.MachineName     ));
-            StringBuilderUtilities.AppendLine(builder, 1, nameof(Environment.UserName                   ) + ": " + FormatText(Environment.UserName        ));
+
+            if (options.IncludeComputerName)
+            {
+                StringBuilderUtilities.AppendLine(builder, 1, nameof(Environment.MachineName) + ": " + FormatText(Environment.MachineName));
+            }
+
+            if (options.IncludeUserName)
+            {
+                StringBuilderUtilities.AppendLine(builder, 1, nameof(Environment.UserName) + ": " + FormatText(Environment.UserName));
+            }
+
             StringBuilderUtilities.AppendLine(builder, 1, nameof(Environment.CurrentDirectory           ) + ": " + FormatText(Environment.CurrentDirectory));
             StringBuilderUtilities.AppendLine(builder, 1, nameof(AppContext.BaseDirectory               ) + ": " + FormatText(AppContext.BaseDirectory    ));
             StringBuilderUtilities.AppendLine(builder, 1, nameof(Environment.OSVersion                  ) + ": " + Environment.OSVersion                   );
@@ -546,13 +559,15 @@ namespace BlackSharp.Hardware.Reporting
         /// <param name="lastDriverOpenDurationMilliseconds">
         /// The last driver open duration milliseconds used by the operation.
         /// </param>
+        /// <param name="includeSMBusDiagnostics">Whether to query SMBus inventory through the open driver.</param>
         internal static void AppendDriverStatus(
             StringBuilder builder,
             string driverError,
             DriverOptions driverOptions,
             DriverDevice driver,
             DriverOpenDiagnostic driverOpenDiagnostic,
-            long? lastDriverOpenDurationMilliseconds)
+            long? lastDriverOpenDurationMilliseconds,
+            bool includeSMBusDiagnostics)
         {
             builder.AppendLine("HAWK");
             StringBuilderUtilities.AppendLine(builder, 1, "IsOpen: " + (driver != null)                                                             );
@@ -572,7 +587,10 @@ namespace BlackSharp.Hardware.Reporting
 
                 StringBuilderUtilities.AppendLine(builder, 1, "Version: " + GetDriverVersion(driver));
 
-                AppendSMBusIdentification(builder, driver, 1);
+                if (includeSMBusDiagnostics)
+                {
+                    AppendSMBusIdentification(builder, driver, 1);
+                }
             }
 
             AppendDriverOptions(builder, driverOptions);
@@ -1663,6 +1681,32 @@ namespace BlackSharp.Hardware.Reporting
             return value.Split(new[] { "\r\n", "\r", "\n" }, StringSplitOptions.None);
         }
 
-#endregion
+        #endregion
+
+        #region Private
+
+        /// <summary>
+        /// Formats the report buffer with the configured execution identities.
+        /// </summary>
+        /// <param name="builder">The populated report buffer.</param>
+        /// <param name="options">The execution identities to include.</param>
+        /// <returns>The formatted hardware report.</returns>
+        private static string FormatReportText(StringBuilder builder, HardwareReportOptions options)
+        {
+            var text = builder.ToString();
+
+            if (options.IncludeComputerName && options.IncludeUserName)
+            {
+                return text;
+            }
+
+            return HardwareReportPrivacy.MaskIdentities(
+                text,
+                options.IncludeComputerName ? null : Environment.MachineName,
+                options.IncludeUserName     ? null : Environment.UserName,
+                options.IncludeUserName     ? null : Environment.GetFolderPath(Environment.SpecialFolder.UserProfile));
+        }
+
+        #endregion
     }
 }

@@ -76,7 +76,7 @@
     </Project>
   </Folder>
   <Folder Name="/Applications/">
-    <Project Path="ConsoleLogCollector/ConsoleLogCollector.csproj">
+    <Project Path="ReportCollector/ReportCollector.csproj">
       <Platform Project="x64" />
     </Project>
   </Folder>
@@ -153,7 +153,7 @@
     <Project Path="UnitTests/BlackSharp.Tools.JEDECManufacturerGenerator.Tests/BlackSharp.Tools.JEDECManufacturerGenerator.Tests.csproj">
       <Platform Project="x64" />
     </Project>
-    <Project Path="UnitTests/ConsoleLogCollector.Tests/ConsoleLogCollector.Tests.csproj">
+    <Project Path="UnitTests/ReportCollector.Tests/ReportCollector.Tests.csproj">
       <Platform Project="x64" />
     </Project>
     <Project Path="UnitTests/BlackSharp.Hardware.UPS.Tests/BlackSharp.Hardware.UPS.Tests.csproj">

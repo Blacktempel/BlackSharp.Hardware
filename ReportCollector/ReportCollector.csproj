@@ -1,0 +1,108 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <AvaloniaUseCompiledBindingsByDefault>true</AvaloniaUseCompiledBindingsByDefault>
+    <AssemblyTitle>ReportCollector</AssemblyTitle>
+    <Product>ReportCollector</Product>
+    <Description>Collects diagnostic reports for selected hardware categories.</Description>
+    <Copyright>Florian K.</Copyright>
+    <IsPackable>false</IsPackable>
+    <SelfContained>false</SelfContained>
+    <NeutralLanguage>en-US</NeutralLanguage>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <AllowedReferenceRelatedFileExtensions>.pdb;.pri;.dll.config;.exe.config</AllowedReferenceRelatedFileExtensions>
+    <PublishReferencesDocumentationFiles>false</PublishReferencesDocumentationFiles>
+    <PublishReferencesSymbols>false</PublishReferencesSymbols>
+    <RuntimeIdentifier Condition="'$(RuntimeIdentifier)' == ''">$(NETCoreSdkPortableRuntimeIdentifier)</RuntimeIdentifier>
+    <_ReportCollectorPlatform Condition="$(RuntimeIdentifier.StartsWith('win-'))">Windows</_ReportCollectorPlatform>
+    <_ReportCollectorPlatform Condition="$(RuntimeIdentifier.StartsWith('linux-'))">Linux</_ReportCollectorPlatform>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(_ReportCollectorPlatform)' == 'Windows'">
+    <ApplicationManifest>Resources\app.manifest</ApplicationManifest>
+    <DefineConstants>$(DefineConstants);REPORTCOLLECTOR_WINDOWS</DefineConstants>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(_ReportCollectorPlatform)' == 'Linux'">
+    <DefineConstants>$(DefineConstants);REPORTCOLLECTOR_LINUX</DefineConstants>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <AvaloniaVersion>12.2.1</AvaloniaVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="BlackSharp.MVVM" Version="1.3.3" />
+    <PackageReference Include="BlackSharp.UI.Avalonia" Version="1.3.3" />
+    <PackageReference Include="Avalonia" Version="$(AvaloniaVersion)" />
+    <PackageReference Include="Avalonia.HarfBuzz" Version="$(AvaloniaVersion)" />
+    <PackageReference Include="Avalonia.Skia" Version="$(AvaloniaVersion)" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="$(AvaloniaVersion)" />
+    <PackageReference Include="Avalonia.Desktop" Version="$(AvaloniaVersion)" />
+    <PackageReference Include="Avalonia.Native" Version="$(AvaloniaVersion)" ExcludeAssets="all" />
+    <PackageReference Include="Avalonia.Win32" Version="$(AvaloniaVersion)" Condition="'$(_ReportCollectorPlatform)' == 'Windows'" />
+    <PackageReference Include="Avalonia.Win32" Version="$(AvaloniaVersion)" ExcludeAssets="all" Condition="'$(_ReportCollectorPlatform)' == 'Linux'" />
+    <PackageReference Include="Avalonia.X11" Version="$(AvaloniaVersion)" Condition="'$(_ReportCollectorPlatform)' == 'Linux'" />
+    <PackageReference Include="Avalonia.X11" Version="$(AvaloniaVersion)" ExcludeAssets="all" Condition="'$(_ReportCollectorPlatform)' == 'Windows'" />
+    <PackageReference Include="Avalonia.FreeDesktop" Version="$(AvaloniaVersion)" ExcludeAssets="all" Condition="'$(_ReportCollectorPlatform)' == 'Windows'" />
+    <PackageReference Include="Avalonia.FreeDesktop.AtSpi" Version="$(AvaloniaVersion)" ExcludeAssets="all" Condition="'$(_ReportCollectorPlatform)' == 'Windows'" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="$(AssemblyName).Tests" />
+    <ProjectReference Include="..\BlackSharp.Hardware\BlackSharp.Hardware.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Update="Resources\ReportStrings.resx">
+      <StronglyTypedClassName>ReportStrings</StronglyTypedClassName>
+      <StronglyTypedFileName>$(IntermediateOutputPath)ReportStrings.Designer.cs</StronglyTypedFileName>
+      <StronglyTypedLanguage>CSharp</StronglyTypedLanguage>
+      <StronglyTypedNamespace>ReportCollector.Resources</StronglyTypedNamespace>
+    </EmbeddedResource>
+    <Compile Remove="Resources\ReportStrings.Designer.cs" />
+  </ItemGroup>
+
+  <Target Name="PrepareLocalizationResourcesForDesignTime" BeforeTargets="CoreCompile" DependsOnTargets="PrepareResources" Condition="'$(DesignTimeBuild)' == 'true'" />
+
+  <Target Name="ValidateReportCollectorPlatform" BeforeTargets="PrepareForBuild">
+    <Error Condition="'$(_ReportCollectorPlatform)' == ''"
+           Text="ReportCollector supports Windows and Linux. Select a Windows or Linux runtime identifier." />
+  </Target>
+
+  <Target Name="FilterReportCollectorNativeBuildSymbols" AfterTargets="ResolvePackageAssets">
+    <ItemGroup>
+      <!-- The designer copies build output. Native symbols do not affect the preview. -->
+      <NativeCopyLocalItems Remove="@(NativeCopyLocalItems)"
+                            Condition="'%(NativeCopyLocalItems.Extension)' == '.pdb'" />
+    </ItemGroup>
+  </Target>
+
+  <Target Name="FilterReportCollectorBuildLanguages" BeforeTargets="_CopyFilesMarkedCopyLocal">
+    <ItemGroup>
+      <ReferenceCopyLocalPaths Remove="@(ReferenceCopyLocalPaths)"
+                               Condition="$([System.String]::Copy('%(ReferenceCopyLocalPaths.Filename)').EndsWith('.resources'))
+                                          And !$([System.Text.RegularExpressions.Regex]::IsMatch('%(ReferenceCopyLocalPaths.DestinationSubDirectory)', '^en(-US)?[/\\]'))" />
+    </ItemGroup>
+  </Target>
+
+  <Target Name="FilterReportCollectorPublishFiles" AfterTargets="ComputeFilesToPublish">
+    <ItemGroup>
+      <!-- Native packages can include PDBs as runtime assets. -->
+      <ResolvedFileToPublish Remove="@(ResolvedFileToPublish)"
+                             Condition="'%(ResolvedFileToPublish.Extension)' == '.pdb'" />
+
+      <!-- Project references can supply satellite assemblies outside the NuGet resource filter. -->
+      <ResolvedFileToPublish Remove="@(ResolvedFileToPublish)"
+                             Condition="$([System.String]::Copy('%(ResolvedFileToPublish.Filename)').EndsWith('.resources'))
+                                        And !$([System.Text.RegularExpressions.Regex]::IsMatch('%(ResolvedFileToPublish.RelativePath)', '^en(-US)?[/\\]'))" />
+    </ItemGroup>
+  </Target>
+
+</Project>

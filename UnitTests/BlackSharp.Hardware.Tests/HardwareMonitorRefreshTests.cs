@@ -7,6 +7,7 @@ using BlackSharp.Hardware.Abstractions.Events;
 using BlackSharp.Hardware.Abstractions.Interfaces;
 using BlackSharp.Hardware.Abstractions.Logging;
 using BlackSharp.Hardware.Abstractions.Monitoring;
+using BlackSharp.Hardware.Reporting;
 
 namespace BlackSharp.Hardware.Tests
 {
@@ -266,7 +267,8 @@ namespace BlackSharp.Hardware.Tests
                 .Open();
 
             // Act
-            var report = await monitor.RefreshAndGetReportAsync(false, CancellationToken.None);
+            var report = await monitor.RefreshAndGetReportAsync(
+                new HardwareReportOptions { IncludeSMBIOSData = false }, CancellationToken.None);
 
             // Assert
             Assert.AreEqual(1, hardware.RefreshCount);
@@ -430,7 +432,7 @@ namespace BlackSharp.Hardware.Tests
             Assert.AreSame(discoveredHardware, monitor.Hardware[0]);
 
             // Act
-            var report = monitor.GetReport(false);
+            var report = monitor.GetReport(new HardwareReportOptions { IncludeSMBIOSData = false });
 
             // Assert
             StringAssert.Contains(report, "- Provider: Failed");
@@ -484,7 +486,8 @@ namespace BlackSharp.Hardware.Tests
             Assert.AreEqual(1, firstProvider.DiscoverCount);
             Assert.AreEqual(1, secondProvider.DiscoverCount);
 
-            StringAssert.Contains(monitor.GetReport(false), $"LastProviderDiscoveryParallelism: {expectedLimit}{Environment.NewLine}");
+            var report = monitor.GetReport(new HardwareReportOptions { IncludeSMBIOSData = false });
+            StringAssert.Contains(report, $"LastProviderDiscoveryParallelism: {expectedLimit}{Environment.NewLine}");
         }
 
         /// <summary>
@@ -508,7 +511,8 @@ namespace BlackSharp.Hardware.Tests
             // Assert
             CollectionAssert.AreEquivalent(new IHardware[] { firstHardware, secondHardware }, monitor.Hardware.ToArray());
 
-            StringAssert.Contains(monitor.GetReport(false), $"LastProviderInitializationParallelism: {expectedLimit}{Environment.NewLine}");
+            var report = monitor.GetReport(new HardwareReportOptions { IncludeSMBIOSData = false });
+            StringAssert.Contains(report, $"LastProviderInitializationParallelism: {expectedLimit}{Environment.NewLine}");
         }
 
         /// <summary>
@@ -982,7 +986,7 @@ namespace BlackSharp.Hardware.Tests
                 .Open();
 
             // Act
-            var report = monitor.GetReport(false);
+            var report = monitor.GetReport(new HardwareReportOptions { IncludeSMBIOSData = false });
 
             // Assert
             StringAssert.Contains(report, "- Provider: Measured"                           );

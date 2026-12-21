@@ -1,5 +1,6 @@
 ﻿// SPDX-License-Identifier: MPL-2.0
 
+using BlackSharp.Hardware.Reporting;
 using BlackSharp.Hardware.Storage.Devices;
 using BlackSharp.Hardware.Storage.Hardware;
 using BlackSharp.Hardware.Storage.Monitoring;
@@ -43,7 +44,7 @@ namespace BlackSharp.Hardware.Tests
                 options.MissingValueRemovalThreshold = 6);
 
             using var monitor = builder.Open();
-            var report        = monitor.GetReport(false);
+            var report        = monitor.GetReport(new HardwareReportOptions { IncludeSMBIOSData = false });
 
             // Assert
             StringAssert.Contains(report, "- Provider: Storage");

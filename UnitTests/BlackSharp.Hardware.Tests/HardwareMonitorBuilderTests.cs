@@ -7,6 +7,7 @@ using BlackSharp.Hardware.Abstractions.Logging;
 using BlackSharp.Hardware.Chipset.Provider;
 using BlackSharp.Hardware.Internal;
 using BlackSharp.Hardware.Memory.Provider;
+using BlackSharp.Hardware.Reporting;
 using BlackSharp.Hardware.SMBIOS.Provider;
 
 namespace BlackSharp.Hardware.Tests
@@ -259,12 +260,15 @@ namespace BlackSharp.Hardware.Tests
         [TestMethod]
         public async Task EmptyMonitorSupportsCompleteLifecycleAndDisposedGuards()
         {
-            // Act and assert
+            // Arrange
+            var reportOptions = new HardwareReportOptions { IncludeSMBIOSData = false };
+
             var monitor = new HardwareMonitorBuilder()
                 .WithProvider("Empty", () => new EmptyProvider())
                 .WithRediscoveryInterval(TimeSpan.Zero)
                 .Open();
 
+            // Assert
             Assert.AreEqual(TimeSpan.Zero, monitor.RediscoveryInterval);
             Assert.AreEqual(0            , monitor.Hardware.Count     );
 
@@ -274,10 +278,10 @@ namespace BlackSharp.Hardware.Tests
             monitor.RediscoveryInterval = TimeSpan.FromMilliseconds(100);
             monitor.RediscoveryInterval = TimeSpan.Zero;
 
-            Assert.IsNotNull(monitor.GetReport(false));
-            Assert.IsNotNull(await monitor.GetReportAsync(false));
-            Assert.IsNotNull(await monitor.GetReportAsync(false, CancellationToken.None));
-            Assert.IsNotNull(await monitor.RefreshAndGetReportAsync(false, CancellationToken.None));
+            // Act and assert
+            Assert.IsNotNull(monitor.GetReport(reportOptions));
+            Assert.IsNotNull(await monitor.GetReportAsync(reportOptions));
+            Assert.IsNotNull(await monitor.RefreshAndGetReportAsync(reportOptions, CancellationToken.None));
 
             monitor.Refresh();
             await monitor.RefreshAsync();
@@ -313,14 +317,14 @@ namespace BlackSharp.Hardware.Tests
             Assert.ThrowsExactly<ObjectDisposedException>(() => _ = monitor.LastRefreshDurationMilliseconds);
             Assert.ThrowsExactly<ObjectDisposedException>(() => _ = monitor.LastReportBuildDurationMilliseconds);
             Assert.ThrowsExactly<ObjectDisposedException>(() => monitor.RediscoveryInterval = TimeSpan.Zero);
-            Assert.ThrowsExactly<ObjectDisposedException>(() => monitor.GetReport());
+            Assert.ThrowsExactly<ObjectDisposedException>(() => monitor.GetReport(reportOptions));
             Assert.ThrowsExactly<ObjectDisposedException>(() => monitor.Refresh());
             Assert.ThrowsExactly<ObjectDisposedException>(() => monitor.Rediscover());
             Assert.ThrowsExactly<ObjectDisposedException>(() => monitor.TrySetAutomaticFanControl(hardware, null));
             Assert.ThrowsExactly<ObjectDisposedException>(() => monitor.TrySetManualFanDutyPercent(hardware, null, 50));
 
-            await Assert.ThrowsExactlyAsync<ObjectDisposedException>(() => monitor.GetReportAsync());
-            await Assert.ThrowsExactlyAsync<ObjectDisposedException>(() => monitor.GetReportAsync(CancellationToken.None));
+            await Assert.ThrowsExactlyAsync<ObjectDisposedException>(() => monitor.GetReportAsync(reportOptions));
+            await Assert.ThrowsExactlyAsync<ObjectDisposedException>(() => monitor.RefreshAndGetReportAsync(reportOptions));
             await Assert.ThrowsExactlyAsync<ObjectDisposedException>(() => monitor.RefreshAsync());
             await Assert.ThrowsExactlyAsync<ObjectDisposedException>(() => monitor.RediscoverAsync());
             await Assert.ThrowsExactlyAsync<ObjectDisposedException>(() =>

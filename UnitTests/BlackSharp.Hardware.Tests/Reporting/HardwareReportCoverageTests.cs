@@ -306,7 +306,8 @@ namespace BlackSharp.Hardware.Tests.Reporting
                     LastProviderDiscoveryProviderCount             = 6,
                     LastProviderDiscoveryParallelism               = 7,
                 },
-                8);
+                8,
+                new HardwareReportOptions());
 
             // Assert
             StringAssert.Contains(report, "Hardware: Rich hardware");
@@ -331,7 +332,8 @@ namespace BlackSharp.Hardware.Tests.Reporting
                 new DriverOpenDiagnostic(),
                 null,
                 null,
-                null);
+                null,
+                new HardwareReportOptions());
 
             // Assert
             StringAssert.Contains(nullReport, "No hardware discovered.");
@@ -360,6 +362,7 @@ namespace BlackSharp.Hardware.Tests.Reporting
                 null,
                 null,
                 null,
+                new HardwareReportOptions { IncludeSMBIOSData = true },
                 new SMBIOSReportSection(SMBIOSData.Empty));
 
             // Assert
@@ -392,7 +395,8 @@ namespace BlackSharp.Hardware.Tests.Reporting
                 driverDiagnostic,
                 new[] { provider },
                 null,
-                null);
+                null,
+                new HardwareReportOptions());
 
             // Assert
             var newline = Environment.NewLine;
@@ -451,13 +455,168 @@ namespace BlackSharp.Hardware.Tests.Reporting
                 null,
                 Array.Empty<HardwareProviderDiagnostic>(),
                 null,
-                null);
+                null,
+                new HardwareReportOptions { IncludeSMBusDiagnostics = true });
 
             // Assert
             StringAssert.Contains(report, "BackendType:");
             StringAssert.Contains(report, "BackendAvailable: True");
             StringAssert.Contains(report, "Version: Failed:");
             StringAssert.Contains(report, "SMBusIdentification");
+        }
+
+        /// <summary>
+        /// Verifies that disabling SMBus diagnostics skips its native queries.
+        /// </summary>
+        [TestMethod]
+        public void Build_SkipsUnselectedSMBusDiagnostics()
+        {
+            // Arrange
+            var backend = new FailingNativeHardwareBackend();
+
+            using var driver = new DriverDevice(backend);
+
+            // Act
+            var restrictedReport = HardwareReportBuilder.Build(
+                null, Array.Empty<IHardware>(), null, driver, null, null, null, null,
+                new HardwareReportOptions());
+
+            int callsWithSMBusExcluded = backend.ControlCallCount;
+            var standardReport = HardwareReportBuilder.Build(
+                null, Array.Empty<IHardware>(), null, driver, null, null, null, null,
+                new HardwareReportOptions { IncludeSMBusDiagnostics = true });
+
+            // Assert
+            StringAssert.Contains(restrictedReport, "Version:");
+            Assert.IsTrue(restrictedReport.IndexOf("SMBusIdentification", StringComparison.Ordinal) < 0);
+
+            StringAssert.Contains(standardReport, "SMBusIdentification");
+            Assert.AreEqual(callsWithSMBusExcluded * 2 + 2, backend.ControlCallCount);
+        }
+
+        /// <summary>
+        /// Verifies that the report options control the two execution identities.
+        /// </summary>
+        /// <param name="includeComputerName">Whether to include the computer name.</param>
+        /// <param name="includeUserName">Whether to include the user name.</param>
+        [TestMethod]
+        [DataRow(false, false)]
+        [DataRow(false, true)]
+        [DataRow(true, false)]
+        [DataRow(true, true)]
+        public async Task ReportMethodsControlEachExecutionIdentity(bool includeComputerName, bool includeUserName)
+        {
+            // Arrange
+            var options = new HardwareReportOptions
+            {
+                IncludeComputerName = includeComputerName,
+                IncludeUserName     = includeUserName,
+            };
+
+            using var monitor = HardwareMonitor.Create().WithRediscoveryInterval(TimeSpan.Zero).Open();
+
+            // Act
+            var report          = monitor.GetReport(options);
+            var asyncReport     = await monitor.GetReportAsync(options, CancellationToken.None);
+            var refreshedReport = await monitor.RefreshAndGetReportAsync(options, CancellationToken.None);
+
+            // Assert
+            var newline = Environment.NewLine;
+
+            // Check that each report method applies the same identity options.
+            foreach (var result in new[] { report, asyncReport, refreshedReport })
+            {
+                Assert.AreEqual(includeComputerName, result.IndexOf(newline + "  MachineName:", StringComparison.Ordinal) >= 0);
+                Assert.AreEqual(includeUserName    , result.IndexOf(newline + "  UserName:"   , StringComparison.Ordinal) >= 0);
+            }
+        }
+
+        /// <summary>
+        /// Verifies profile paths and computer-qualified locations are masked. Hardware serials remain present.
+        /// </summary>
+        [TestMethod]
+        public void MaskIdentities_ReplacesPathIdentitiesAndKeepsHardwareSerial()
+        {
+            // Arrange
+            const string Input = @"C:\Profiles\collector-test\trace.txt; /home/Ada/log.txt; \\TEST-HOST\share; https://TEST-HOST:443/report; TEST-HOST\Ada; SerialNumber: Ada";
+            const string Expected = @"<user-profile>\trace.txt; /home/<user>/log.txt; \\<computer>\share; https://<computer>:443/report; <computer>\<user>; SerialNumber: Ada";
+
+            // Act
+            var result = HardwareReportPrivacy.MaskIdentities(Input, "Test-Host", "Ada", @"C:\Profiles\collector-test");
+
+            // Assert
+            Assert.AreEqual(Expected, result);
+        }
+
+        /// <summary>
+        /// Verifies independent masking of computer and user names in diagnostic paths.
+        /// </summary>
+        /// <param name="hideComputerName">Whether to mask the computer name.</param>
+        /// <param name="hideUserName">Whether to mask the user name.</param>
+        [TestMethod]
+        [DataRow(false, false)]
+        [DataRow(false, true)]
+        [DataRow(true, false)]
+        [DataRow(true, true)]
+        public void MaskIdentities_ControlsEachPathIdentity(bool hideComputerName, bool hideUserName)
+        {
+            // Arrange
+            const string Computer = "Collector-PC";
+            const string Account  = "CollectorUser";
+            const string Input    = @"\\Collector-PC\Reports; C:\Users\CollectorUser\Desktop\Report.txt";
+
+            var expectedComputer = hideComputerName ? "<computer>" : Computer;
+            var expectedAccount  = hideUserName ? "<user>" : Account;
+
+            // Act
+            var result = HardwareReportPrivacy.MaskIdentities(
+                Input, hideComputerName ? Computer : null, hideUserName ? Account : null, null);
+
+            // Assert
+            Assert.AreEqual($@"\\{expectedComputer}\Reports; C:\Users\{expectedAccount}\Desktop\Report.txt", result);
+        }
+
+        /// <summary>
+        /// Verifies profile directories are masked when the active account differs from the profile owner.
+        /// </summary>
+        [TestMethod]
+        public void MaskIdentities_MasksOtherProfileDirectoriesWhenUserNameIsExcluded()
+        {
+            // Arrange
+            const string Input    = @"C:\Users\Original User\Desktop\Report.txt; /home/original-user/report.txt; SerialNumber: original-user";
+            const string Expected = @"C:\Users\<user>\Desktop\Report.txt; /home/<user>/report.txt; SerialNumber: original-user";
+
+            // Act
+            var result = HardwareReportPrivacy.MaskIdentities(Input, null, "Administrator", @"C:\Users\Administrator");
+
+            // Assert
+            Assert.AreEqual(Expected, result);
+        }
+
+        /// <summary>
+        /// Verifies masking of computer and account fields in Windows event XML.
+        /// </summary>
+        /// <param name="hideComputerName">Whether to mask the event computer field.</param>
+        /// <param name="hideUserName">Whether to mask the event account field.</param>
+        [TestMethod]
+        [DataRow(false, false)]
+        [DataRow(false, true)]
+        [DataRow(true, false)]
+        [DataRow(true, true)]
+        public void MaskIdentities_ControlsEachWindowsEventIdentity(bool hideComputerName, bool hideUserName)
+        {
+            // Arrange
+            const string Input = "<Event><Computer>Collector-PC.example</Computer><Data Name='SubjectUserName'>CollectorUser</Data><Data Name='DriverName'>HAWK</Data></Event>";
+
+            var expectedComputer = hideComputerName ? "(hidden)" : "Collector-PC.example";
+            var expectedAccount  = hideUserName ? "(hidden)" : "CollectorUser";
+
+            // Act
+            var result = HardwareReportPrivacy.MaskIdentities(
+                Input, hideComputerName ? "Collector-PC" : null, hideUserName ? "CollectorUser" : null, null);
+
+            // Assert
+            Assert.AreEqual($"<Event><Computer>{expectedComputer}</Computer><Data Name='SubjectUserName'>{expectedAccount}</Data><Data Name='DriverName'>HAWK</Data></Event>", result);
         }
 
         /// <summary>
@@ -592,7 +751,9 @@ namespace BlackSharp.Hardware.Tests.Reporting
             var section = new SMBIOSReportSection(new IOException("Synthetic firmware read error."));
 
             // Act
-            var report = HardwareReportBuilder.Build(null, Array.Empty<IHardware>(), null, null, null, null, null, null, section);
+            var report = HardwareReportBuilder.Build(
+                null, Array.Empty<IHardware>(), null, null, null, null, null, null,
+                new HardwareReportOptions { IncludeSMBIOSData = true }, section);
 
             // Assert
             StringAssert.Contains(report, "Failed: IOException: Synthetic firmware read error.");
@@ -1001,6 +1162,11 @@ namespace BlackSharp.Hardware.Tests.Reporting
             /// <inheritdoc/>
             public override string ExtractedFilePath => "native-backend";
 
+            /// <summary>
+            /// Gets the number of control requests received by the fixture.
+            /// </summary>
+            public int ControlCallCount { get; private set; }
+
             #endregion
 
             #region Public
@@ -1025,6 +1191,8 @@ namespace BlackSharp.Hardware.Tests.Reporting
                 out uint bytesReturned,
                 out int errorCode)
             {
+                ++ControlCallCount;
+
                 bytesReturned = 0;
                 errorCode     = 5;
 
