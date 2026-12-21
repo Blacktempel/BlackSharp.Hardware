@@ -85,12 +85,10 @@ namespace BlackSharp.Hardware.CPU.Detection
         };
 
         /// <summary>
-        /// Describes the scalar sensors for Granite Ridge PMT version 0x00620205.
-        /// The layout supplies the L3 temperature array.
+        /// Describes the scalar fields shared by Granite Ridge PMT versions 0x00620205 and 0x00621202.
         /// </summary>
-        private static readonly AmdPmtScalarSensorInfo[] s_graniteRidge =
+        private static readonly AmdPmtScalarSensorInfo[] s_graniteRidgeCommon =
         {
-            new("PPT.Limit"               ,   2, Limit("PPT")                                                        , SensorType.Power      , HardwareUnits.Watts  ),
             new("TDC.Limit"               ,   8, Limit("TDC")                                                        , SensorType.Current    , HardwareUnits.Amperes),
             new("TDC.Current"             ,   9, Combined("TDC"          , SensorNameKey.Current           )         , SensorType.Current    , HardwareUnits.Amperes),
             new("Package.TemperatureLimit",  10, Limit(Combined(SensorNameKey.CpuPackage, SensorNameKey.Temperature)), SensorType.Temperature, HardwareUnits.Celsius),
@@ -108,10 +106,32 @@ namespace BlackSharp.Hardware.CPU.Detection
             new("CLDO.VDDG.IOD.Voltage"   , 259, Combined("CLDO VDDG IOD", SensorNameKey.Voltage           )         , SensorType.Voltage    , HardwareUnits.Volts  ),
             new("CLDO.VDDG.CCD.Voltage"   , 261, Combined("CLDO VDDG CCD", SensorNameKey.Voltage           )         , SensorType.Voltage    , HardwareUnits.Volts  ),
             new("CLDO.VDDP.Voltage"       , 269, Combined("CLDO VDDP"    , SensorNameKey.Voltage           )         , SensorType.Voltage    , HardwareUnits.Volts  ),
+        };
+
+        /// <summary>
+        /// Describes the scalar sensors for Granite Ridge PMT version 0x00620205.
+        /// </summary>
+        private static readonly AmdPmtScalarSensorInfo[] s_graniteRidge =
+        [
+            new("PPT.Limit"               ,   2, Limit("PPT")                                                        , SensorType.Power      , HardwareUnits.Watts  ),
+            .. s_graniteRidgeCommon,
             new("VDDCR.Voltage"           , 275, Combined("VDDCR VDD"    , SensorNameKey.Voltage           )         , SensorType.Voltage    , HardwareUnits.Volts  ),
             new("PPT.Power"               , 277, Combined("PPT"          , SensorNameKey.Power             )         , SensorType.Power      , HardwareUnits.Watts  ),
             new("IOD.Hotspot"             , 278, Combined("IOD"          , SensorNameKey.HotspotTemperature)         , SensorType.Temperature, HardwareUnits.Celsius),
-        };
+        ];
+
+        /// <summary>
+        /// Describes the scalar sensors for PMT version 0x00621202.
+        /// </summary>
+        private static readonly AmdPmtScalarSensorInfo[] s_graniteRidge621202 =
+        [
+            new("PPT.Limit"     ,  0, Limit("PPT")                              , SensorType.Power, HardwareUnits.Watts),
+            new("PPT.Power"     ,  1, Combined("PPT"     , SensorNameKey.Power), SensorType.Power, HardwareUnits.Watts),
+            new("PPT.Fast.Limit",  2, Limit("PPT Fast")                         , SensorType.Power, HardwareUnits.Watts),
+            new("PPT.Slow.Power",  3, Combined("PPT Slow", SensorNameKey.Power), SensorType.Power, HardwareUnits.Watts),
+            new("PPT.Fast.Power", 26, Combined("PPT Fast", SensorNameKey.Power), SensorType.Power, HardwareUnits.Watts),
+            .. s_graniteRidgeCommon,
+        ];
 
         #endregion
 
@@ -131,6 +151,7 @@ namespace BlackSharp.Hardware.CPU.Detection
                 0x00380805 => s_vermeer,
                 0x00540004 => s_raphael,
                 0x00620205 => s_graniteRidge,
+                0x00621202 => s_graniteRidge621202,
                 _          => Array.Empty<AmdPmtScalarSensorInfo>(),
             };
         }

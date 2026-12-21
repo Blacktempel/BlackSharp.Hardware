@@ -1032,6 +1032,59 @@ namespace BlackSharp.Hardware.CPU.Tests.Monitoring
         }
 
         /// <summary>
+        /// Verifies that PMT version 0x00621202 publishes its PPT measurements.
+        /// The test also checks core telemetry and L3 temperatures from the same table.
+        /// </summary>
+        [TestMethod]
+        public void Pmt621202PublishesVersionSpecificTelemetry()
+        {
+            // Arrange
+            var table = new byte[0x994];
+
+            table.WriteSingleLittleEndian(  0 * sizeof(float),  200.0f );
+            table.WriteSingleLittleEndian(  1 * sizeof(float),  125.5f );
+            table.WriteSingleLittleEndian(  2 * sizeof(float),  215.0f );
+            table.WriteSingleLittleEndian(  3 * sizeof(float),  110.0f );
+            table.WriteSingleLittleEndian( 26 * sizeof(float),  135.0f );
+            table.WriteSingleLittleEndian(277 * sizeof(float),  196.5f );
+            table.WriteSingleLittleEndian(301 * sizeof(float),    7.5f );
+            table.WriteSingleLittleEndian(317 * sizeof(float),    1.25f);
+            table.WriteSingleLittleEndian(333 * sizeof(float),   72.0f );
+            table.WriteSingleLittleEndian(349 * sizeof(float),    5.0f );
+            table.WriteSingleLittleEndian(595 * sizeof(float),   63.0f );
+            table.WriteSingleLittleEndian(596 * sizeof(float),   65.0f );
+
+            var access = new TestCPUAccess
+            {
+                AmdSignature    = 0x00B40F40,
+                PmtTableVersion = 0x00621202,
+                PmtTable        = table,
+            };
+
+            var hardware = CreateAmdPmtHardware(access, true);
+
+            // Act
+            hardware.Refresh();
+
+            // Assert
+            Assert.IsTrue(hardware.LastRefreshSucceeded);
+
+            Assert.AreEqual(  200.0, hardware.Sensors.Single(sensor => sensor.ID.EndsWith("/PMT/SMU/PPT.Limit"     , StringComparison.Ordinal)).Value);
+            Assert.AreEqual(  125.5, hardware.Sensors.Single(sensor => sensor.ID.EndsWith("/PMT/SMU/PPT.Power"     , StringComparison.Ordinal)).Value);
+            Assert.AreEqual(  215.0, hardware.Sensors.Single(sensor => sensor.ID.EndsWith("/PMT/SMU/PPT.Fast.Limit", StringComparison.Ordinal)).Value);
+            Assert.AreEqual(  110.0, hardware.Sensors.Single(sensor => sensor.ID.EndsWith("/PMT/SMU/PPT.Slow.Power", StringComparison.Ordinal)).Value);
+            Assert.AreEqual(  135.0, hardware.Sensors.Single(sensor => sensor.ID.EndsWith("/PMT/SMU/PPT.Fast.Power", StringComparison.Ordinal)).Value);
+
+            Assert.AreEqual(            7.5 , hardware.Sensors.Single(sensor => sensor.ID.EndsWith("/PMT/Core/0/Power"      , StringComparison.Ordinal)).Value);
+            Assert.AreEqual(            1.25, hardware.Sensors.Single(sensor => sensor.ID.EndsWith("/PMT/Core/0/Voltage"    , StringComparison.Ordinal)).Value);
+            Assert.AreEqual(           72.0 , hardware.Sensors.Single(sensor => sensor.ID.EndsWith("/PMT/Core/0/Temperature", StringComparison.Ordinal)).Value);
+            Assert.AreEqual(5_000_000_000.0 , hardware.Sensors.Single(sensor => sensor.ID.EndsWith("/PMT/Core/0/Clock"      , StringComparison.Ordinal)).Value);
+
+            AssertSensor(hardware, "L3 Cache 1", 63.0);
+            AssertSensor(hardware, "L3 Cache 2", 65.0);
+        }
+
+        /// <summary>
         /// Verifies the complete default Intel and AMD sensor models against a deterministic register source.
         /// </summary>
         [TestMethod]

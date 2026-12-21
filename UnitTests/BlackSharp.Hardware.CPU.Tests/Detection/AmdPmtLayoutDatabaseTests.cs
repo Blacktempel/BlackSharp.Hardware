@@ -22,6 +22,7 @@ namespace BlackSharp.Hardware.CPU.Tests.Detection
             // Arrange
             var expected = new[]
             {
+                new ExpectedLayout(0x621202, 16, 0x4B4, 0x534, 0x574),
                 new ExpectedLayout(0x620205, 16, 0x4B4, 0x534, 0x574),
                 new ExpectedLayout(0x620105, 8 , 0x4B4, 0x4F4, 0x514),
                 new ExpectedLayout(0x5D0008, 12, 0x9D8, 0xA38, 0xA68),
@@ -106,6 +107,7 @@ namespace BlackSharp.Hardware.CPU.Tests.Detection
             // Arrange
             var expected = new Dictionary<uint, int>
             {
+                [0x621202] = 0x994,
                 [0x620205] = 0x994,
                 [0x620105] = 0x77C,
                 [0x5D0008] = 0xD40,
@@ -177,6 +179,7 @@ namespace BlackSharp.Hardware.CPU.Tests.Detection
                 AssertArrayFits(layout, layout.CorePowerOffset      , layout.CoreCount          );
                 AssertArrayFits(layout, layout.CoreTemperatureOffset, layout.CoreCount          );
                 AssertArrayFits(layout, layout.CoreClockOffset      , layout.CoreCount          );
+                AssertArrayFits(layout, layout.CoreVoltageOffset    , layout.CoreCount          );
             }
         }
 

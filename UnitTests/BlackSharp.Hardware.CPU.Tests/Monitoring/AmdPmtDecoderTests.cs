@@ -26,8 +26,8 @@ namespace BlackSharp.Hardware.CPU.Tests.Monitoring
             var layouts = AmdPmtDecoder.GetSupportedLayouts();
 
             // Assert
-            Assert.AreEqual(35, layouts.Count                                              );
-            Assert.AreEqual(35, layouts.Select(layout => layout.Version).Distinct().Count());
+            Assert.AreEqual(36, layouts.Count                                              );
+            Assert.AreEqual(36, layouts.Select(layout => layout.Version).Distinct().Count());
 
             Assert.IsTrue(AmdPmtDecoder.TryGetLayout(0x00470004, out var layout));
 
@@ -206,11 +206,14 @@ namespace BlackSharp.Hardware.CPU.Tests.Monitoring
         }
 
         /// <summary>
-        /// Verifies that the Granite Ridge core voltage array spans 16 channels.
+        /// Verifies that the core voltage array spans 16 channels in tested PMT revisions.
         /// The neighboring power and temperature arrays retain their own values.
         /// </summary>
+        /// <param name="version">The PM-table version to decode.</param>
         [TestMethod]
-        public void DecoderReadsGraniteRidgeCoreVoltages()
+        [DataRow(0x00620205u)]
+        [DataRow(0x00621202u)]
+        public void DecoderReadsGraniteRidgeCoreVoltages(uint version)
         {
             // Arrange
             var table = new byte[0x994];
@@ -221,7 +224,7 @@ namespace BlackSharp.Hardware.CPU.Tests.Monitoring
             table.WriteSingleLittleEndian(333 * sizeof(float), 72.0f );
 
             // Act
-            var decoded = AmdPmtDecoder.TryDecode(0x00620205, table, out var snapshot);
+            var decoded = AmdPmtDecoder.TryDecode(version, table, out var snapshot);
 
             // Assert
             Assert.IsTrue(decoded);
