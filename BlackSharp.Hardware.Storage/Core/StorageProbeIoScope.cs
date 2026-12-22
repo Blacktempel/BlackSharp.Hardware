@@ -5,7 +5,7 @@ using BlackSharp.Hardware.Storage.Devices;
 namespace BlackSharp.Hardware.Storage.Core
 {
     /// <summary>
-    /// Records the first severe I/O error for a synchronous disk probe.
+    /// Tracks severe I/O errors for a synchronous disk probe.
     /// </summary>
     internal sealed class StorageProbeIoScope : IDisposable
     {
@@ -16,11 +16,13 @@ namespace BlackSharp.Hardware.Storage.Core
         /// </summary>
         /// <param name="device">The disk being probed.</param>
         /// <param name="ioControl">The I/O instance used by the probe.</param>
-        private StorageProbeIoScope(StorageDevice device, IStorageIoControl ioControl)
+        /// <param name="deferredError">The error code to defer, or null for normal failure handling.</param>
+        private StorageProbeIoScope(StorageDevice device, IStorageIoControl ioControl, int? deferredError = null)
         {
-            _device    = device;
-            _ioControl = ioControl;
-            _previous  = t_current;
+            _device        = device;
+            _ioControl     = ioControl;
+            _previous      = t_current;
+            _deferredError = deferredError;
 
             t_current = this;
         }
@@ -51,6 +53,16 @@ namespace BlackSharp.Hardware.Storage.Core
         private readonly StorageProbeIoScope _previous;
 
         /// <summary>
+        /// Holds the native error code deferred by this scope.
+        /// </summary>
+        private readonly int? _deferredError;
+
+        /// <summary>
+        /// Holds the request code of the first unresolved deferred failure.
+        /// </summary>
+        private uint? _deferredIoControlCode;
+
+        /// <summary>
         /// Indicates that this probe encountered a severe I/O error.
         /// </summary>
         private bool _stopped;
@@ -60,11 +72,26 @@ namespace BlackSharp.Hardware.Storage.Core
         #region Public
 
         /// <summary>
-        /// Restores the enclosing probe scope.
+        /// Restores the enclosing probe scope. An unresolved deferred failure stops that probe.
         /// </summary>
         public void Dispose()
         {
             t_current = _previous;
+
+            if (!_deferredError.HasValue)
+            {
+                return;
+            }
+
+            if (!_stopped && _deferredIoControlCode.HasValue)
+            {
+                Stop(_deferredError.Value, _deferredIoControlCode.Value);
+            }
+
+            if (_stopped)
+            {
+                _previous._stopped = true;
+            }
         }
 
         #endregion
@@ -103,7 +130,30 @@ namespace BlackSharp.Hardware.Storage.Core
         }
 
         /// <summary>
-        /// Stops the active probe if the specified I/O instance reports a severe Windows error.
+        /// Defers one error code in the current probe until the returned scope is disposed.
+        /// </summary>
+        /// <param name="ioControl">The I/O instance used by the probe.</param>
+        /// <param name="error">The native error code to defer.</param>
+        /// <returns>The deferral scope, or null if there is no matching active probe that can continue.</returns>
+        internal static StorageProbeIoScope DeferError(IStorageIoControl ioControl, int error)
+        {
+            var current = t_current;
+
+            return current != null && !current._stopped && ReferenceEquals(current._ioControl, ioControl)
+                 ? new StorageProbeIoScope(current._device, ioControl, error)
+                 : null;
+        }
+
+        /// <summary>
+        /// Clears a deferred failure after a successful fallback.
+        /// </summary>
+        internal void ResolveDeferredError()
+        {
+            _deferredIoControlCode = null;
+        }
+
+        /// <summary>
+        /// Stops the active probe after a severe Windows error.
         /// </summary>
         /// <param name="ioControl">The I/O instance that reported the error.</param>
         /// <param name="error">The native error code.</param>
@@ -119,9 +169,30 @@ namespace BlackSharp.Hardware.Storage.Core
                 return;
             }
 
-            current._stopped = true;
+            if (current._deferredError == error)
+            {
+                current._deferredIoControlCode ??= ioControlCode;
 
-            ProbeTraceRecorder.Add(current._device, $"Probe I/O stopped: request=0x{ioControlCode:X8}, error={error}.");
+                return;
+            }
+
+            current.Stop(error, ioControlCode);
+        }
+
+        #endregion
+
+        #region Private
+
+        /// <summary>
+        /// Stops I/O in this scope and records the error.
+        /// </summary>
+        /// <param name="error">The native error code.</param>
+        /// <param name="ioControlCode">The request code, or zero for an open failure.</param>
+        private void Stop(int error, uint ioControlCode)
+        {
+            _stopped = true;
+
+            ProbeTraceRecorder.Add(_device, $"Probe I/O stopped: request=0x{ioControlCode:X8}, error={error}.");
         }
 
         #endregion

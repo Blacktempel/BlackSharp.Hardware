@@ -61,6 +61,52 @@ namespace BlackSharp.Hardware.Storage.Tests.Core
         }
 
         /// <summary>
+        /// Verifies that unsuccessful NVMe SMART recovery stops the probe before vendor fallbacks.
+        /// </summary>
+        [TestMethod]
+        public void FailedStandardNvmeRecoverySkipsVendorProbes()
+        {
+            // Arrange
+            const uint dataTypeLogPage     = 2;
+            const int errorIoDevice        = 1117;
+            const int errorInvalidFunction = 1;
+
+            var device = CreateDevice();
+            var io     = new StorageProbeTestIoControl();
+
+            var dataTypeIndex = Marshal.SizeOf<STORAGE_PROPERTY_QUERY_NVME>() + sizeof(uint);
+            int smartQueries  = 0;
+
+            io.RawIoControlHandler = (SafeFileHandle handle, byte[] request, byte[] response, out int returned) =>
+            {
+                if (io.LastRawIoControlCode == IoControlCodes.IOCTL_STORAGE_QUERY_PROPERTY
+                 && request.Length >= dataTypeIndex + sizeof(uint)
+                 && BitConverter.ToUInt32(request, dataTypeIndex) == dataTypeLogPage)
+                {
+                    ++smartQueries;
+
+                    io.LastIoControlError = smartQueries == 1 ? errorIoDevice : errorInvalidFunction;
+                }
+
+                returned = 0;
+
+                return false;
+            };
+
+            // Act
+            StorageProbeDispatcher.Probe(device, io);
+
+            // Assert
+            Assert.AreEqual(6, smartQueries);
+            Assert.AreEqual(1, io.OpenDeviceCallCount);
+            Assert.AreEqual(0, io.IntelNvmePassThroughCallCount);
+            Assert.AreEqual(0, io.ScsiMiniportCallCount);
+            Assert.AreEqual(0, io.ScsiPassThroughCallCount);
+
+            Assert.IsFalse(device.ProbePlan?.IsInitialized == true);
+        }
+
+        /// <summary>
         /// Verifies that an interrupted refresh preserves its probe plan.
         /// </summary>
         [TestMethod]
@@ -93,7 +139,7 @@ namespace BlackSharp.Hardware.Storage.Tests.Core
             StorageProbeDispatcher.Probe(device, io);
 
             // Assert
-            Assert.AreEqual(1, calls);
+            Assert.AreEqual(6, calls);
             Assert.AreEqual(0, io.ScsiPassThroughCallCount);
 
             Assert.AreSame(plan, device.ProbePlan);
@@ -187,7 +233,7 @@ namespace BlackSharp.Hardware.Storage.Tests.Core
             StorageProbeDispatcher.Probe(device, io);
 
             // Assert
-            Assert.AreEqual(1, calls);
+            Assert.AreEqual(6, calls);
             Assert.AreSame(plan, device.ProbePlan);
 
             Assert.AreEqual(Storage.MaxConsecutiveRefreshFailureCount, plan.ConsecutiveRefreshFailureCount);
@@ -197,7 +243,7 @@ namespace BlackSharp.Hardware.Storage.Tests.Core
 
             // Assert
             Assert.AreNotSame(plan, device.ProbePlan);
-            Assert.AreEqual(1, calls);
+            Assert.AreEqual(6, calls);
 
             Assert.IsFalse(device.ProbePlan.IsInitialized);
             Assert.IsGreaterThan(0, io.ScsiPassThroughCallCount);

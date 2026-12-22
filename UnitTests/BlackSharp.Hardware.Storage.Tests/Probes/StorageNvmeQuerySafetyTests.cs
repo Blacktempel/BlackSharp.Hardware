@@ -31,6 +31,26 @@ namespace BlackSharp.Hardware.Storage.Tests.Probes
         /// </summary>
         private const int DeviceProtocolProperty = 50;
 
+        /// <summary>
+        /// Identifies a Windows missing device error.
+        /// </summary>
+        private const int ErrorDeviceDoesNotExist = 55;
+
+        /// <summary>
+        /// Identifies a generic Windows I/O device error.
+        /// </summary>
+        private const int ErrorIoDevice = 1117;
+
+        /// <summary>
+        /// Identifies a Windows device disconnection error.
+        /// </summary>
+        private const int ErrorDeviceNotConnected = 1167;
+
+        /// <summary>
+        /// Identifies a Windows I/O timeout error.
+        /// </summary>
+        private const int ErrorTimeout = 1460;
+
         #endregion
 
         #region Public
@@ -193,6 +213,128 @@ namespace BlackSharp.Hardware.Storage.Tests.Probes
         }
 
         /// <summary>
+        /// Verifies that the original SMART query sequence reaches the last fallback after I/O device errors.
+        /// </summary>
+        /// <param name="refreshOnly">Whether to run a SMART refresh or a full probe.</param>
+        [TestMethod]
+        [DataRow(false)]
+        [DataRow(true)]
+        public void StandardNvmeSmartReachesLastFallbackAfterIoDeviceErrors(bool refreshOnly)
+        {
+            // Arrange
+            const uint dataTypeLogPage = 2;
+
+            var queriedProperties = new List<int>();
+            var queriedSubValues  = new List<uint>();
+
+            var device = CreateWindowsNvmeDevice(StorageBusType.Nvme, StorageControllerFamily.StorNvme);
+            var io     = new StorageProbeTestIoControl();
+
+            var log = StorageTestData.CreateNvmeSmartLog(percentageUsed: 7);
+
+            var querySize    = Marshal.SizeOf<STORAGE_PROPERTY_QUERY_NVME>();
+            var protocolSize = Marshal.SizeOf<STORAGE_PROTOCOL_SPECIFIC_DATA>();
+
+            io.RawIoControlHandler = (SafeFileHandle handle, byte[] request, byte[] response, out int bytesReturned) =>
+            {
+                bytesReturned = 0;
+
+                if (BitConverter.ToUInt32(request, querySize + sizeof(uint)) != dataTypeLogPage)
+                {
+                    return false;
+                }
+
+                var property = BitConverter.ToInt32(request, 0);
+                var subValue = BitConverter.ToUInt32(request, querySize + 3 * sizeof(uint));
+
+                queriedProperties.Add(property);
+                queriedSubValues.Add(subValue);
+
+                Assert.AreEqual(4096u, BitConverter.ToUInt32(request, querySize + 5 * sizeof(uint)));
+
+                if (subValue != 0 || property != DeviceProtocolProperty)
+                {
+                    io.LastIoControlError = ErrorIoDevice;
+
+                    return false;
+                }
+
+                // Describe the returned SMART page in the in-place response.
+                var payloadOffset = querySize + protocolSize;
+
+                Buffer.BlockCopy(BitConverter.GetBytes((uint)log.Length), 0, response, querySize + 5 * sizeof(uint), sizeof(uint));
+                Buffer.BlockCopy(log, 0, response, payloadOffset, log.Length);
+
+                bytesReturned = payloadOffset + log.Length;
+
+                return true;
+            };
+
+            // Act
+            var result = refreshOnly
+                ? NvmeProbe.TryRefreshStandardNvmeSmartLog(device, io)
+                : NvmeProbe.TryPopulateStandardNvmeData(device, io);
+
+            // Assert
+            Assert.IsTrue(result);
+            Assert.IsTrue(device.SupportsSmart);
+
+            Assert.AreEqual(93, device.Health);
+
+            int[] expectedProperties =
+            [
+                AdapterProtocolProperty, DeviceProtocolProperty,
+                AdapterProtocolProperty, DeviceProtocolProperty,
+                AdapterProtocolProperty, DeviceProtocolProperty,
+            ];
+
+            CollectionAssert.AreEqual(expectedProperties, queriedProperties);
+            CollectionAssert.AreEqual(new[] { uint.MaxValue, uint.MaxValue, 1u, 1u, 0u, 0u }, queriedSubValues);
+            CollectionAssert.AreEqual(log, device.Nvme.SmartLogData);
+        }
+
+        /// <summary>
+        /// Verifies that a fatal SMART error stops the probe immediately.
+        /// </summary>
+        /// <param name="busType">The detected storage bus of the test device.</param>
+        /// <param name="family">The detected controller family.</param>
+        /// <param name="fatalError">The Windows error that stops the probe.</param>
+        /// <param name="expectedCalls">The number of attempts through the fatal error.</param>
+        [TestMethod]
+        [DataRow(StorageBusType.Nvme, StorageControllerFamily.StorNvme , ErrorDeviceDoesNotExist, 2)]
+        [DataRow(StorageBusType.Nvme, StorageControllerFamily.StorNvme , ErrorDeviceNotConnected, 2)]
+        [DataRow(StorageBusType.Nvme, StorageControllerFamily.StorNvme , ErrorTimeout           , 2)]
+        [DataRow(StorageBusType.Usb , StorageControllerFamily.StorNvme , ErrorIoDevice          , 1)]
+        [DataRow(StorageBusType.Nvme, StorageControllerFamily.IntelRst , ErrorIoDevice          , 1)]
+        [DataRow(StorageBusType.Nvme, StorageControllerFamily.IntelVroc, ErrorIoDevice          , 1)]
+        public void FatalSmartErrorStopsTheStandardNvmeProbe(StorageBusType busType, StorageControllerFamily family, int fatalError, int expectedCalls)
+        {
+            // Arrange
+            var device = CreateWindowsNvmeDevice(busType, family);
+            var io     = new StorageProbeTestIoControl();
+            int calls  = 0;
+
+            io.RawIoControlHandler = (SafeFileHandle handle, byte[] request, byte[] response, out int bytesReturned) =>
+            {
+                ++calls;
+
+                io.LastIoControlError = calls < expectedCalls ? ErrorIoDevice : fatalError;
+                bytesReturned         = 0;
+
+                return false;
+            };
+
+            // Act
+            var refreshed = NvmeProbe.TryRefreshStandardNvmeSmartLog(device, io);
+
+            // Assert
+            Assert.IsFalse(refreshed);
+            Assert.IsFalse(device.SupportsSmart);
+
+            Assert.AreEqual(expectedCalls, calls);
+        }
+
+        /// <summary>
         /// Verifies that a SMART reply uses the bytes reported by the storage query.
         /// </summary>
         /// <param name="truncateReply">Whether the reported reply is shorter than its advertised payload.</param>
@@ -240,6 +382,31 @@ namespace BlackSharp.Hardware.Storage.Tests.Probes
                 Assert.AreEqual(56, device.Health);
                 CollectionAssert.AreEqual(log, device.Nvme.SmartLogData);
             }
+        }
+
+        #endregion
+
+        #region Private
+
+        /// <summary>
+        /// Creates a test device with the specified Windows NVMe transport metadata.
+        /// </summary>
+        /// <param name="busType">The bus type to assign to the test device.</param>
+        /// <param name="family">The controller family to assign to the test device.</param>
+        /// <returns>The configured device.</returns>
+        private static StorageDevice CreateWindowsNvmeDevice(StorageBusType busType, StorageControllerFamily family)
+        {
+            var device = new StorageDevice
+            {
+                DevicePath    = "synthetic-nvme",
+                BusType       = busType,
+                ProbeStrategy = ProbeStrategy.PciNvmeProbe,
+            };
+
+            device.Controller.Family  = family;
+            device.Controller.Service = family == StorageControllerFamily.StorNvme ? "stornvme" : string.Empty;
+
+            return device;
         }
 
         #endregion

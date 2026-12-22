@@ -71,6 +71,11 @@ namespace BlackSharp.Hardware.Storage.Core
         private const int DefaultIoControlTimeoutMilliseconds = 3000;
 
         /// <summary>
+        /// Win32 error returned when a device I/O operation fails.
+        /// </summary>
+        internal const int ErrorIoDevice = 1117;
+
+        /// <summary>
         /// Win32 error returned when an operation times out.
         /// </summary>
         private const int ErrorTimeout = 1460;
@@ -606,7 +611,7 @@ namespace BlackSharp.Hardware.Storage.Core
         public static bool IsSevereDeviceIoError(int error)
         {
             return error == 55    //ERROR_DEV_NOT_EXIST
-                || error == 1117  //ERROR_IO_DEVICE
+                || error == ErrorIoDevice
                 || error == 1167  //ERROR_DEVICE_NOT_CONNECTED
                 || error == ErrorTimeout;
         }

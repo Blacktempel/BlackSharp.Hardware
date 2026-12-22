@@ -6,6 +6,7 @@ using BlackSharp.Hardware.Storage.Constants;
 using BlackSharp.Hardware.Storage.Core;
 using BlackSharp.Hardware.Storage.Devices;
 using BlackSharp.Hardware.Storage.Interop;
+using BlackSharp.Hardware.Storage.Utilities;
 using Microsoft.Win32.SafeHandles;
 using System.Runtime.InteropServices;
 using OS = BlackSharp.Core.Platform.OperatingSystem;
@@ -125,7 +126,7 @@ namespace BlackSharp.Hardware.Storage.Probes
                     // mtinvme.sys accepts namespace 0 only for the identify-namespace fallback.
                  || TryStorageQueryNvmeIdentifyNamespace(ioControl, handle, allowDeviceQuery, NvmeNamespaceIDZero, out identifyNamespaceData);
 
-                var smartOk = TryStorageQueryNvmeSmartLog(ioControl, handle, allowDeviceQuery, out var smartLogData);
+                var smartOk = TryStorageQueryNvmeSmartLog(device, ioControl, handle, allowDeviceQuery, out var smartLogData);
 
                 if (identifyControllerOk)
                 {
@@ -193,7 +194,7 @@ namespace BlackSharp.Hardware.Storage.Probes
 
             using (handle)
             {
-                if (!TryStorageQueryNvmeSmartLog(ioControl, handle, AllowsDeviceProtocolQuery(device, ioControl), out var smartLogData))
+                if (!TryStorageQueryNvmeSmartLog(device, ioControl, handle, AllowsDeviceProtocolQuery(device, ioControl), out var smartLogData))
                 {
                     return false;
                 }
@@ -292,19 +293,37 @@ namespace BlackSharp.Hardware.Storage.Probes
         }
 
         /// <summary>
-        /// Queries the SMART log with the supported namespace IDs.
+        /// Queries the SMART log with the supported request selectors.
         /// </summary>
+        /// <param name="device">The disk being queried.</param>
         /// <param name="ioControl">The I/O control used by the operation.</param>
         /// <param name="handle">The native handle used by the operation.</param>
         /// <param name="allowDeviceQuery">Whether to include the device protocol property.</param>
         /// <param name="smartLogData">When this method returns, contains the SMART log data result.</param>
         /// <returns><see langword="true"/> when the operation succeeds; otherwise, <see langword="false"/>.</returns>
-        private static bool TryStorageQueryNvmeSmartLog(IStorageIoControl ioControl, SafeFileHandle handle, bool allowDeviceQuery, out byte[] smartLogData)
+        private static bool TryStorageQueryNvmeSmartLog(StorageDevice device, IStorageIoControl ioControl, SafeFileHandle handle, bool allowDeviceQuery, out byte[] smartLogData)
         {
+            StorageProbeIoScope deferredError = null;
+
+            if (allowDeviceQuery
+             && ioControl is not LinuxStorageIoControl
+             && device.ProbeStrategy == ProbeStrategy.PciNvmeProbe
+             && !UsbStorageDeviceIdentifier.IsUsbDevice(device))
+            {
+                deferredError = StorageProbeIoScope.DeferError(ioControl, WindowsStorageIoControl.ErrorIoDevice);
+            }
+
             // Some Micron controllers accept the SMART query with namespace 0.
-            return TryStorageQueryNvmeData(ioControl, handle, allowDeviceQuery, NvmeDataTypeLogPage, NvmeLogPageSmartHealthInformation, NvmeNamespaceIDAll , out smartLogData)
-                || TryStorageQueryNvmeData(ioControl, handle, allowDeviceQuery, NvmeDataTypeLogPage, NvmeLogPageSmartHealthInformation, NvmeNamespaceIDOne , out smartLogData)
-                || TryStorageQueryNvmeData(ioControl, handle, allowDeviceQuery, NvmeDataTypeLogPage, NvmeLogPageSmartHealthInformation, NvmeNamespaceIDZero, out smartLogData);
+            var ok = TryStorageQueryNvmeData(ioControl, handle, allowDeviceQuery, NvmeDataTypeLogPage, NvmeLogPageSmartHealthInformation, NvmeNamespaceIDAll , out smartLogData)
+                  || TryStorageQueryNvmeData(ioControl, handle, allowDeviceQuery, NvmeDataTypeLogPage, NvmeLogPageSmartHealthInformation, NvmeNamespaceIDOne , out smartLogData)
+                  || TryStorageQueryNvmeData(ioControl, handle, allowDeviceQuery, NvmeDataTypeLogPage, NvmeLogPageSmartHealthInformation, NvmeNamespaceIDZero, out smartLogData);
+
+            if (ok)
+            {
+                deferredError?.ResolveDeferredError();
+            }
+
+            return ok;
         }
 
         /// <summary>
