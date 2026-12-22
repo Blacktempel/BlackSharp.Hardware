@@ -303,15 +303,14 @@ namespace BlackSharp.Hardware.Storage.Probes
         /// <returns><see langword="true"/> when the operation succeeds; otherwise, <see langword="false"/>.</returns>
         private static bool TryStorageQueryNvmeSmartLog(StorageDevice device, IStorageIoControl ioControl, SafeFileHandle handle, bool allowDeviceQuery, out byte[] smartLogData)
         {
-            StorageProbeIoScope deferredError = null;
+            var canDeferError = allowDeviceQuery
+                             && ioControl is not LinuxStorageIoControl
+                             && device.ProbeStrategy == ProbeStrategy.PciNvmeProbe
+                             && !UsbStorageDeviceIdentifier.IsUsbDevice(device);
 
-            if (allowDeviceQuery
-             && ioControl is not LinuxStorageIoControl
-             && device.ProbeStrategy == ProbeStrategy.PciNvmeProbe
-             && !UsbStorageDeviceIdentifier.IsUsbDevice(device))
-            {
-                deferredError = StorageProbeIoScope.DeferError(ioControl, WindowsStorageIoControl.ErrorIoDevice);
-            }
+            using var deferredError = canDeferError
+                ? StorageProbeIoScope.DeferError(ioControl, WindowsStorageIoControl.ErrorIoDevice)
+                : null;
 
             // Some Micron controllers accept the SMART query with namespace 0.
             var ok = TryStorageQueryNvmeData(ioControl, handle, allowDeviceQuery, NvmeDataTypeLogPage, NvmeLogPageSmartHealthInformation, NvmeNamespaceIDAll , out smartLogData)
