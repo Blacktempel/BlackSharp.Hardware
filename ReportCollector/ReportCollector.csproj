@@ -43,8 +43,8 @@
     <PackageReference Include="Avalonia.Desktop" Version="12.2.2" />
     <PackageReference Include="Avalonia.Native" Version="12.2.2" ExcludeAssets="all" />
     <PackageReference Include="Avalonia.Win32" Version="12.2.2" Condition="'$(_ReportCollectorPlatform)' == 'Windows'" />
-    <PackageReference Include="Avalonia.Win32" Version="$(AvaloniaVersion)" ExcludeAssets="all" Condition="'$(_ReportCollectorPlatform)' == 'Linux'" />
-    <PackageReference Include="Avalonia.X11" Version="$(AvaloniaVersion)" Condition="'$(_ReportCollectorPlatform)' == 'Linux'" />
+    <PackageReference Include="Avalonia.Win32" Version="12.2.2" ExcludeAssets="all" Condition="'$(_ReportCollectorPlatform)' == 'Linux'" />
+    <PackageReference Include="Avalonia.X11" Version="12.2.2" Condition="'$(_ReportCollectorPlatform)' == 'Linux'" />
     <PackageReference Include="Avalonia.X11" Version="12.2.2" ExcludeAssets="all" Condition="'$(_ReportCollectorPlatform)' == 'Windows'" />
     <PackageReference Include="Avalonia.FreeDesktop" Version="12.2.2" ExcludeAssets="all" Condition="'$(_ReportCollectorPlatform)' == 'Windows'" />
     <PackageReference Include="Avalonia.FreeDesktop.AtSpi" Version="12.2.2" ExcludeAssets="all" Condition="'$(_ReportCollectorPlatform)' == 'Windows'" />
