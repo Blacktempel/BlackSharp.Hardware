@@ -28,7 +28,8 @@ namespace BlackSharp.Hardware.Memory.Tests.Reading
                 Assert.IsTrue(Enum.IsDefined(typeof(ThermalSensorStatus), DDR5MemoryModuleReader.DecodeThermalSensorStatus(status)));
             }
 
-            var PMICLocation = new MemoryPMICLocation(1, 0x48, "PMIC", true, 1, 2, 3);
+            var PMICLocation = new MemoryPMICLocation(1, 0x48, "PMIC")
+                .WithValidatedProbeData(DDR5PMICType.PMIC5100, 0x12, 0x8A, 0x8C);
 
             foreach (var selector in new byte[] { 0, 2, 3, 5, 8, 9 })
             {
@@ -69,10 +70,11 @@ namespace BlackSharp.Hardware.Memory.Tests.Reading
             var allReader    = new DDR5MemoryModuleReader(access, new MemoryReaderOptions { PMICVoltageRefreshMode = MemoryPMICVoltageRefreshMode.AllChannels });
             var cyclicReader = new DDR5MemoryModuleReader(access, new MemoryReaderOptions { PMICVoltageRefreshMode = MemoryPMICVoltageRefreshMode.RoundRobin });
             var cache        = new PMICTelemetryCache();
-            var PMICLocation = new MemoryPMICLocation(1, 0x48, "PMIC", true, 1, 2, 3);
+            var PMICLocation = new MemoryPMICLocation(1, 0x48, "PMIC")
+                .WithValidatedProbeData(DDR5PMICType.PMIC5100, 0x12, 0x8A, 0x8C);
 
             // Act and assert
-            var allSelectors = allReader.GetVoltageSelectorsForCurrentCycle(cache);
+            var allSelectors = allReader.GetVoltageSelectorsForCurrentCycle(cache, DDR5PMICType.PMIC5100);
 
             CollectionAssert.AreEqual(new byte[] { 0, 2, 3, 5, 8, 9 }, allSelectors);
 
@@ -80,12 +82,12 @@ namespace BlackSharp.Hardware.Memory.Tests.Reading
 
             for (int index = 0; index < 7; ++index)
             {
-                Assert.AreEqual(1, cyclicReader.GetVoltageSelectorsForCurrentCycle(cache).Length);
+                Assert.AreEqual(1, cyclicReader.GetVoltageSelectorsForCurrentCycle(cache, DDR5PMICType.PMIC5100).Length);
             }
 
             cache.NextVoltageSelectorIndex = 100;
 
-            Assert.AreEqual((byte)0, cyclicReader.GetVoltageSelectorsForCurrentCycle(cache)[0]);
+            Assert.AreEqual((byte)0, cyclicReader.GetVoltageSelectorsForCurrentCycle(cache, DDR5PMICType.PMIC5100)[0]);
 
             foreach (var selector in new byte[] { 0, 2, 3, 5, 8, 9 })
             {
@@ -95,7 +97,7 @@ namespace BlackSharp.Hardware.Memory.Tests.Reading
             cyclicReader.UpdateCachedPMICVoltageTelemetry(PMICLocation, cache, 7, 10);
 
             var values = new List<MemoryPMICTelemetryData>();
-            cyclicReader.AppendCachedPMICVoltageTelemetry(cache, values);
+            cyclicReader.AppendCachedPMICVoltageTelemetry(cache, DDR5PMICType.PMIC5100, values);
 
             Assert.AreEqual(6, values.Count);
 

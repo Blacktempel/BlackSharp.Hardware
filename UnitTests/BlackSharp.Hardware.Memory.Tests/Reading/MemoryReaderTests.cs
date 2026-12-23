@@ -925,7 +925,7 @@ namespace BlackSharp.Hardware.Memory.Tests.Reading
         public void MemoryHardwareSensorsContainActivePMICTelemetry()
         {
             // Arrange
-            var SPD = CreateDDR5SPD("SENSOR-DDR5");
+            var SPD = CreateDDR5SPDWithPMIC("SENSOR-DDR5");
 
             var provider = new MemoryHardwareProvider(
                 new TestSMBusAccess(MemoryType.DDR5, SPD, true),
@@ -1025,13 +1025,283 @@ namespace BlackSharp.Hardware.Memory.Tests.Reading
         }
 
         /// <summary>
+        /// Verifies that DDR5 skips PMIC accesses when SPD does not declare a supported PMIC.
+        /// </summary>
+        /// <param name="SPDDeviceInfo">The SPD byte that encodes PMIC presence and type.</param>
+        /// <param name="vendorCode">The manufacturer code byte from the SPD descriptor.</param>
+        [TestMethod]
+        [DataRow((byte)0x02, (byte)0x8C, DisplayName = "PMIC not installed")]
+        [DataRow((byte)0x8F, (byte)0x8C, DisplayName = "Reserved PMIC type")]
+        [DataRow((byte)0x82, (byte)0x0C, DisplayName = "SPD vendor code with even parity")]
+        [DataRow((byte)0x82, (byte)0x80, DisplayName = "Reserved SPD vendor code")]
+        public void ReadModules_DDR5SkipsPMICWithUnusableSPDDescriptor(byte SPDDeviceInfo, byte vendorCode)
+        {
+            // Arrange
+            var SPD = CreateDDR5SPDWithPMIC("PMIC-DDR5");
+
+            SPD[0xC7] = vendorCode;
+            SPD[0xC8] = SPDDeviceInfo;
+            UpdateDDR5BaseCRC(SPD);
+
+            var access = new TestSMBusAccess(MemoryType.DDR5, SPD, true);
+
+            var reader = new MemoryReader(access, new MemoryReaderOptions
+            {
+                MaximumSlotCount        = 1,
+                PMICTelemetryAccessMode = MemoryPMICTelemetryAccessMode.ActiveTelemetry,
+            });
+
+            // Act
+            var module    = reader.ReadModules().Single();
+            var refreshed = reader.ReadVolatileData(module.Location, MemoryType.DDR5);
+
+            // Assert
+            Assert.IsEmpty(access.PMICProbeAddresses);
+            Assert.AreEqual(0, access.GetTotalPMICRegisterWriteCount());
+
+            Assert.IsEmpty(module.VolatileData.PMICTelemetry);
+            Assert.IsEmpty(refreshed.PMICTelemetry);
+        }
+
+        /// <summary>
+        /// Verifies that DDR5 probes the SMBus address of the PMIC position marked present in SPD.
+        /// </summary>
+        /// <param name="SPDOffset">The SPD offset of the PMIC descriptor.</param>
+        /// <param name="PMICAddress">The SMBus address of the PMIC position.</param>
+        [TestMethod]
+        [DataRow(0xC6, (ushort)0x48)]
+        [DataRow(0xCA, (ushort)0x40)]
+        [DataRow(0xCE, (ushort)0x60)]
+        public void ReadModules_DDR5ProbesOnlyThePMICPositionDeclaredPresent(int SPDOffset, ushort PMICAddress)
+        {
+            // Arrange
+            var SPD    = CreateDDR5SPDWithPMIC("PMIC-DDR5", SPDOffset);
+            var access = new TestSMBusAccess(MemoryType.DDR5, SPD, true, PMICAddress: PMICAddress);
+
+            var reader = new MemoryReader(access, new MemoryReaderOptions
+            {
+                MaximumSlotCount        = 1,
+                PMICTelemetryAccessMode = MemoryPMICTelemetryAccessMode.ReadOnlyConfiguredRegisters,
+            });
+
+            // Act
+            var module       = reader.ReadModules().Single();
+            var PMICLocation = module.Location.PMICLocations.Single();
+
+            // Assert
+            CollectionAssert.AreEqual(new ushort[] { PMICAddress }, access.PMICProbeAddresses);
+
+            Assert.AreEqual(PMICAddress, PMICLocation.Address);
+            Assert.IsTrue(PMICLocation.IsPresent);
+
+            Assert.IsNotEmpty(module.VolatileData.PMICTelemetry);
+            Assert.AreEqual(0, access.GetTotalPMICRegisterWriteCount());
+        }
+
+        /// <summary>
+        /// Verifies that DDR5 rejects PMIC telemetry when the live identity does not match the SPD descriptor.
+        /// </summary>
+        /// <param name="register">The PMIC identity register with an invalid value.</param>
+        /// <param name="value">The value that fails the live type or vendor check.</param>
+        [TestMethod]
+        [DataRow((ushort)0x3B, (byte)0x52, DisplayName = "Type does not match the PMIC5100 SPD descriptor")]
+        [DataRow((ushort)0x3C, (byte)0x0A, DisplayName = "Vendor continuation byte has even parity")]
+        [DataRow((ushort)0x3D, (byte)0x0C, DisplayName = "Vendor code byte has even parity")]
+        [DataRow((ushort)0x3D, (byte)0x8F, DisplayName = "Vendor code has odd parity but differs from SPD")]
+        public void ReadModules_DDR5RejectsInvalidPMICIdentity(ushort register, byte value)
+        {
+            // Arrange
+            var SPD    = CreateDDR5SPDWithPMIC("PMIC-DDR5");
+            var access = new TestSMBusAccess(MemoryType.DDR5, SPD, true);
+
+            var reader = new MemoryReader(access, new MemoryReaderOptions
+            {
+                MaximumSlotCount        = 1,
+                PMICTelemetryAccessMode = MemoryPMICTelemetryAccessMode.ActiveTelemetry,
+            });
+
+            access.SetPMICRegister(register, value);
+
+            // Act
+            var module    = reader.ReadModules().Single();
+            var refreshed = reader.ReadVolatileData(module.Location, MemoryType.DDR5);
+
+            // Assert
+            CollectionAssert.AreEqual(new ushort[] { 0x48 }, access.PMICProbeAddresses);
+
+            Assert.AreEqual(0, access.GetPMICRegisterReadCount(0x30));
+            Assert.AreEqual(0, access.GetPMICRegisterReadCount(0x31));
+            Assert.AreEqual(0, access.GetPMICRegisterReadCount(0x0C));
+            Assert.AreEqual(0, access.GetTotalPMICRegisterWriteCount());
+
+            Assert.IsEmpty(module.VolatileData.PMICTelemetry);
+            Assert.IsEmpty(refreshed.PMICTelemetry);
+        }
+
+        /// <summary>
+        /// Verifies that a caller-provided presence flag does not authorize PMIC telemetry accesses.
+        /// </summary>
+        [TestMethod]
+        public void ReadVolatileData_DDR5SkipsPMICLocationNotValidatedDuringDiscovery()
+        {
+            // Arrange
+            var SPD    = CreateDDR5SPDWithPMIC("PMIC-DDR5");
+            var access = new TestSMBusAccess(MemoryType.DDR5, SPD, true);
+
+            var PMICLocation = new MemoryPMICLocation(0, 0x48, "PMIC", true, 0x12, 0x8A, 0x8C);
+            var location     = new MemoryModuleLocation(0, 0, 0x50, null, null, new[] { PMICLocation });
+
+            var reader = new MemoryReader(access, new MemoryReaderOptions
+            {
+                PMICTelemetryAccessMode = MemoryPMICTelemetryAccessMode.ActiveTelemetry,
+            });
+
+            // Act
+            var data = reader.ReadVolatileData(location, MemoryType.DDR5);
+
+            // Assert
+            Assert.IsEmpty(data.PMICTelemetry);
+            Assert.IsEmpty(access.PMICProbeAddresses);
+
+            Assert.AreEqual(0, access.GetPMICRegisterReadCount(0x30));
+            Assert.AreEqual(0, access.GetTotalPMICRegisterWriteCount());
+        }
+
+        /// <summary>
+        /// Verifies that every standard PMIC type maps ADC selector 2 to its own rail.
+        /// Verifies that a matching PMIC identity also enables its total power reading.
+        /// </summary>
+        /// <param name="SPDDeviceInfo">The SPD byte declaring the installed PMIC type.</param>
+        /// <param name="revisionID">The matching live PMIC revision register value.</param>
+        /// <param name="voltageName">The expected voltage name for ADC selector 2.</param>
+        [TestMethod]
+        [DataRow((byte)0x80, (byte)0x11, "SWC Voltage"       , DisplayName = "PMIC5000")]
+        [DataRow((byte)0x81, (byte)0x12, "SWC Voltage"       , DisplayName = "PMIC5010")]
+        [DataRow((byte)0x82, (byte)0x12, "VDDQ (SWB) Voltage", DisplayName = "PMIC5100")]
+        [DataRow((byte)0x83, (byte)0x52, "SWC Voltage"       , DisplayName = "PMIC5020")]
+        [DataRow((byte)0x84, (byte)0x52, "VDDQ (SWB) Voltage", DisplayName = "PMIC5120")]
+        [DataRow((byte)0x85, (byte)0x11, "SWB Voltage"       , DisplayName = "PMIC5200")]
+        [DataRow((byte)0x86, (byte)0x92, "SWC Voltage"       , DisplayName = "PMIC5030")]
+        public void ReadModules_DDR5ReadsConfiguredRegistersForEveryStandardPMICType(
+            byte SPDDeviceInfo,
+            byte revisionID,
+            string voltageName)
+        {
+            // Arrange
+            var SPD = CreateDDR5SPDWithPMIC("PMIC-DDR5");
+
+            SPD[0xC8] = SPDDeviceInfo;
+            UpdateDDR5BaseCRC(SPD);
+
+            var access = new TestSMBusAccess(MemoryType.DDR5, SPD, true);
+
+            var reader = new MemoryReader(access, new MemoryReaderOptions
+            {
+                MaximumSlotCount        = 1,
+                PMICTelemetryAccessMode = MemoryPMICTelemetryAccessMode.ReadOnlyConfiguredRegisters,
+            });
+
+            access.SetPMICRegister(0x3B, revisionID);
+            access.SetPMICRegister(0x30, 0x90);
+
+            // Act
+            var module    = reader.ReadModules().Single();
+            var telemetry = module.VolatileData.PMICTelemetry;
+
+            // Assert
+            Assert.IsTrue(module.Location.PMICLocations.Single().IsPresent);
+            Assert.HasCount(2, telemetry);
+
+            AssertPMICTelemetry(telemetry, voltageName  , SensorType.Voltage, 1.2);
+            AssertPMICTelemetry(telemetry, "Total Power", SensorType.Power  , 4.5);
+
+            Assert.AreEqual(0, access.GetTotalPMICRegisterWriteCount());
+        }
+
+        /// <summary>
+        /// Verifies that a PMIC5100 does not expose a separate SWB voltage in parallel-phase mode.
+        /// </summary>
+        /// <param name="accessMode">The mode used to sample PMIC telemetry.</param>
+        [TestMethod]
+        [DataRow(MemoryPMICTelemetryAccessMode.ReadOnlyConfiguredRegisters)]
+        [DataRow(MemoryPMICTelemetryAccessMode.ActiveTelemetry)]
+        public void ReadModules_DDR5SkipsParallelPhasePMIC5100Voltage(MemoryPMICTelemetryAccessMode accessMode)
+        {
+            // Arrange
+            var SPD    = CreateDDR5SPDWithPMIC("PMIC-DDR5");
+            var access = new TestSMBusAccess(MemoryType.DDR5, SPD, true);
+
+            var reader = new MemoryReader(access, new MemoryReaderOptions
+            {
+                MaximumSlotCount                         = 1,
+                PMICADCSelectionDelayMilliseconds        = 0,
+                PMICTotalPowerSelectionDelayMilliseconds = 0,
+                PMICTelemetryAccessMode                  = accessMode,
+                PMICVoltageRefreshMode                   = MemoryPMICVoltageRefreshMode.AllChannels,
+            });
+
+            access.SetPMICRegister(0x30, 0x90);
+            access.SetPMICRegister(0x4F, 0x01);
+
+            // Act
+            var telemetry = reader.ReadModules().Single().VolatileData.PMICTelemetry;
+
+            // Assert
+            Assert.IsFalse(telemetry.Any(data => data.SensorType == SensorType.Voltage && data.Selector == 2));
+
+            AssertPMICTelemetry(telemetry, "Total Power", SensorType.Power, 4.5);
+
+            if (accessMode == MemoryPMICTelemetryAccessMode.ActiveTelemetry)
+            {
+                Assert.HasCount(6, telemetry);
+            }
+            else
+            {
+                Assert.HasCount(1, telemetry);
+                Assert.AreEqual(0, access.GetPMICRegisterReadCount(0x31));
+            }
+        }
+
+        /// <summary>
+        /// Verifies that a PMIC5030 in an unsupported power format still exposes its configured voltage.
+        /// </summary>
+        [TestMethod]
+        public void ReadModules_DDR5SkipsPMIC5030PowerWhenEightBitFormatIsNotSelected()
+        {
+            // Arrange
+            var SPD = CreateDDR5SPDWithPMIC("PMIC-DDR5");
+
+            SPD[0xC8] = 0x86;
+            UpdateDDR5BaseCRC(SPD);
+
+            var access = new TestSMBusAccess(MemoryType.DDR5, SPD, true);
+
+            var reader = new MemoryReader(access, new MemoryReaderOptions
+            {
+                MaximumSlotCount        = 1,
+                PMICTelemetryAccessMode = MemoryPMICTelemetryAccessMode.ReadOnlyConfiguredRegisters,
+            });
+
+            access.SetPMICRegister(0x3B, 0x92);
+            access.SetPMICRegister(0x32, 0x01);
+
+            // Act
+            var telemetry = reader.ReadModules().Single().VolatileData.PMICTelemetry;
+
+            // Assert
+            Assert.AreEqual(SensorType.Voltage, telemetry.Single().SensorType);
+            Assert.AreEqual(0, access.GetPMICRegisterReadCount(0x0C));
+            Assert.AreEqual(0, access.GetTotalPMICRegisterWriteCount());
+        }
+
+        /// <summary>
         /// Verifies that DDR5 reader probes PMIC read only and never writes PMIC registers.
         /// </summary>
         [TestMethod]
         public void ReadModules_DDR5ReaderProbesPMICReadOnlyAndNeverWritesPMICRegisters()
         {
             // Arrange
-            var SPD    = CreateDDR5SPD("PMIC-DDR5");
+            var SPD    = CreateDDR5SPDWithPMIC("PMIC-DDR5");
             var access = new TestSMBusAccess(MemoryType.DDR5, SPD, true);
 
             var reader = new MemoryReader(access, new MemoryReaderOptions { MaximumSlotCount = 1, IOReadDelayMilliseconds = 0, PMICProbeRetries = 1, PMICTelemetryRetries = 1, PMICTelemetryAccessMode = MemoryPMICTelemetryAccessMode.ReadOnlyConfiguredRegisters, });
@@ -1079,7 +1349,7 @@ namespace BlackSharp.Hardware.Memory.Tests.Reading
         public void ReadModules_DDR5ReaderReadsAllActivePMICVoltageChannelsWhenConfigured()
         {
             // Arrange
-            var SPD    = CreateDDR5SPD("PMIC-ACTIVE");
+            var SPD    = CreateDDR5SPDWithPMIC("PMIC-ACTIVE");
             var access = new TestSMBusAccess(MemoryType.DDR5, SPD, true);
 
             access.SetPMICRegister(0x30, 0x05);
@@ -1106,7 +1376,7 @@ namespace BlackSharp.Hardware.Memory.Tests.Reading
             Assert.AreEqual(6   , access.GetPMICRegisterWriteCount(0x30));
             Assert.AreEqual(1   , access.GetPMICRegisterWriteCount(0x1B));
             Assert.AreEqual(1   , access.GetPMICRegisterWriteCount(0x1A));
-            Assert.AreEqual(0xC8, access.GetPMICRegisterValue(0x30)     );
+            Assert.AreEqual(0xCD, access.GetPMICRegisterValue(0x30)     );
             Assert.AreEqual(0x40, access.GetPMICRegisterValue(0x1B)     );
             Assert.AreEqual(0x02, access.GetPMICRegisterValue(0x1A)     );
         }
@@ -1118,7 +1388,7 @@ namespace BlackSharp.Hardware.Memory.Tests.Reading
         public void ReadModules_DDR5ReaderRefreshesActivePMICVoltagesRoundRobinByDefault()
         {
             // Arrange
-            var SPD    = CreateDDR5SPD("PMIC-RR");
+            var SPD    = CreateDDR5SPDWithPMIC("PMIC-RR");
             var access = new TestSMBusAccess(MemoryType.DDR5, SPD, true);
 
             var reader = new MemoryReader(access, new MemoryReaderOptions { MaximumSlotCount = 1, IOReadDelayMilliseconds = 0, PMICProbeRetries = 1, PMICTelemetryRetries = 1, PMICADCSelectionDelayMilliseconds = 0, PMICTotalPowerSelectionDelayMilliseconds = 0, });
@@ -1466,6 +1736,27 @@ namespace BlackSharp.Hardware.Memory.Tests.Reading
             var partNumberBytes = Encoding.ASCII.GetBytes(partNumber);
 
             Array.Copy(partNumberBytes, 0, SPD, 521, partNumberBytes.Length);
+
+            UpdateDDR5BaseCRC(SPD);
+
+            return SPD;
+        }
+
+        /// <summary>
+        /// Creates a DDR5 SPD image with one PMIC5100 descriptor.
+        /// </summary>
+        /// <param name="partNumber">The module part number stored in the SPD.</param>
+        /// <param name="PMICOffset">The first byte of the PMIC descriptor.</param>
+        /// <returns>The SPD image with a valid base CRC.</returns>
+        private static byte[] CreateDDR5SPDWithPMIC(string partNumber, int PMICOffset = 0xC6)
+        {
+            var SPD = CreateDDR5SPD(partNumber);
+
+            // The installed PMIC5100 has vendor bytes 8A/8C and the SPD revision 1.3.
+            SPD[PMICOffset    ] = 0x8A;
+            SPD[PMICOffset + 1] = 0x8C;
+            SPD[PMICOffset + 2] = 0x82;
+            SPD[PMICOffset + 3] = 0x13;
 
             UpdateDDR5BaseCRC(SPD);
 
@@ -2206,13 +2497,15 @@ namespace BlackSharp.Hardware.Memory.Tests.Reading
             /// <param name="controllerType">The controller type used by the operation.</param>
             /// <param name="isIOEnabled">The is I/O enabled used by the operation.</param>
             /// <param name="maximumReadableSPDBytes">The maximum readable SPD bytes used by the operation.</param>
+            /// <param name="PMICAddress">The SMBus address of the simulated PMIC.</param>
             public TestSMBusAccess(
                 MemoryType memoryType,
                 byte[] SPD,
                 bool enablePMIC = false,
                 MemorySMBusControllerType controllerType = MemorySMBusControllerType.IntelI801,
                 bool isIOEnabled = true,
-                int maximumReadableSPDBytes = int.MaxValue)
+                int maximumReadableSPDBytes = int.MaxValue,
+                ushort PMICAddress = 0x48)
             {
                 _memoryType              = memoryType;
                 _SPD                     = SPD;
@@ -2220,17 +2513,19 @@ namespace BlackSharp.Hardware.Memory.Tests.Reading
                 _controllerType          = controllerType;
                 _isIOEnabled             = isIOEnabled;
                 _maximumReadableSPDBytes = maximumReadableSPDBytes;
+                _PMICAddress             = PMICAddress;
 
                 if (enablePMIC)
                 {
-                    _PMICRegisters[0x3B] = 0x01;
-                    _PMICRegisters[0x3C] = 0x34;
-                    _PMICRegisters[0x3D] = 0x12;
+                    _PMICRegisters[0x3B] = 0x12;
+                    _PMICRegisters[0x3C] = 0x8A;
+                    _PMICRegisters[0x3D] = 0x8C;
                     _PMICRegisters[0x30] = 0x80;
                     _PMICRegisters[0x31] = 80;
                     _PMICRegisters[0x1B] = 0x40;
                     _PMICRegisters[0x1A] = 0x02;
                     _PMICRegisters[0x32] = 0x00;
+                    _PMICRegisters[0x4F] = 0x00;
                     _PMICRegisters[0x0C] = 0x24;
                 }
             }
@@ -2270,6 +2565,11 @@ namespace BlackSharp.Hardware.Memory.Tests.Reading
             private readonly int                      _maximumReadableSPDBytes;
 
             /// <summary>
+            /// Stores the SMBus address of the simulated PMIC.
+            /// </summary>
+            private readonly ushort                   _PMICAddress;
+
+            /// <summary>
             /// Stores the known SPD hub register read counts entries used by this component.
             /// </summary>
             private readonly Dictionary<ushort, int>  _SPDHubRegisterReadCounts = new();
@@ -2297,6 +2597,11 @@ namespace BlackSharp.Hardware.Memory.Tests.Reading
             /// Gets or sets the maximum SPD read end.
             /// </summary>
             public int MaximumSPDReadEnd { get; private set; }
+
+            /// <summary>
+            /// Gets the SMBus addresses probed through the PMIC identification register.
+            /// </summary>
+            public List<ushort> PMICProbeAddresses { get; } = new();
 
             #endregion
 
@@ -2340,9 +2645,19 @@ namespace BlackSharp.Hardware.Memory.Tests.Reading
                 data  = Array.Empty<byte>();
                 error = MemoryAccessError.None;
 
-                if (controllerIndex != 0 || address != 0x50)
+                if (controllerIndex != 0)
                 {
-                    if (_enablePMIC && address == 0x48 && accessKind == MemorySMBusAccessKind.Default)
+                    return false;
+                }
+
+                if (address != 0x50)
+                {
+                    if (accessKind == MemorySMBusAccessKind.Default && command == 0x3B && address is 0x48 or 0x40 or 0x60)
+                    {
+                        PMICProbeAddresses.Add(address);
+                    }
+
+                    if (_enablePMIC && address == _PMICAddress && accessKind == MemorySMBusAccessKind.Default)
                     {
                         return TryReadPMICRegister(command, length, out data);
                     }
@@ -2383,7 +2698,7 @@ namespace BlackSharp.Hardware.Memory.Tests.Reading
 
                 if (!_enablePMIC
                  || controllerIndex != 0
-                 || address != 0x48
+                 || address != _PMICAddress
                  || data == null
                  || data.Length != sizeof(byte)
                  || accessKind != MemorySMBusAccessKind.Default
@@ -2392,12 +2707,12 @@ namespace BlackSharp.Hardware.Memory.Tests.Reading
                     return false;
                 }
 
+                Increment(_PMICRegisterWriteCounts, command);
+
                 if (command != 0x30 && command != 0x1B && command != 0x1A)
                 {
                     return false;
                 }
-
-                Increment(_PMICRegisterWriteCounts, command);
 
                 _PMICRegisters[command] = data[0];
 

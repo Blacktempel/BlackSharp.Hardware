@@ -1,5 +1,7 @@
 ﻿// SPDX-License-Identifier: MPL-2.0
 
+using BlackSharp.Hardware.Memory.Enums;
+
 namespace BlackSharp.Hardware.Memory.Models
 {
     /// <summary>
@@ -76,6 +78,11 @@ namespace BlackSharp.Hardware.Memory.Models
         /// </summary>
         public byte? VendorID1 { get; }
 
+        /// <summary>
+        /// Gets the SPD-declared PMIC type after the device passes identity validation.
+        /// </summary>
+        internal DDR5PMICType? ValidatedType { get; private set; }
+
         #endregion
 
         #region Public
@@ -90,6 +97,26 @@ namespace BlackSharp.Hardware.Memory.Models
         public MemoryPMICLocation WithProbeData(byte revisionID, byte? vendorID0, byte? vendorID1)
         {
             return new MemoryPMICLocation(Index, Address, DeviceType, true, revisionID, vendorID0, vendorID1);
+        }
+
+        #endregion
+
+        #region Internal
+
+        /// <summary>
+        /// Creates a present location for a PMIC with a validated identity.
+        /// </summary>
+        /// <param name="type">The confirmed device type.</param>
+        /// <param name="revisionID">The live revision and capability byte.</param>
+        /// <param name="vendorID0">The live JEP106 continuation byte.</param>
+        /// <param name="vendorID1">The live JEP106 manufacturer code.</param>
+        /// <returns>The location with its detected type and identity registers.</returns>
+        internal MemoryPMICLocation WithValidatedProbeData(DDR5PMICType type, byte revisionID, byte vendorID0, byte vendorID1)
+        {
+            return new MemoryPMICLocation(Index, Address, type.ToString(), true, revisionID, vendorID0, vendorID1)
+            {
+                ValidatedType = type,
+            };
         }
 
         #endregion

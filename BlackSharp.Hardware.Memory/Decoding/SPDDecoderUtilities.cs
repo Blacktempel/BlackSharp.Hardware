@@ -16,6 +16,19 @@ namespace BlackSharp.Hardware.Memory.Decoding
         #region Public
 
         /// <summary>
+        /// Validates a JEP106 continuation byte and manufacturer code.
+        /// </summary>
+        /// <param name="continuation">The continuation count with its parity bit.</param>
+        /// <param name="manufacturer">The manufacturer code with its parity bit.</param>
+        /// <returns><see langword="true"/> when both bytes have odd parity and the code is not reserved.</returns>
+        public static bool IsValidJEP106ManufacturerID(byte continuation, byte manufacturer)
+        {
+            return HasOddParity(continuation)
+                && HasOddParity(manufacturer)
+                && (manufacturer & 0x7F) is not (0 or 0x7F);
+        }
+
+        /// <summary>
         /// Processes decode manufacturer ID for the SPD decoder component.
         /// </summary>
         /// <param name="data">The raw data to process.</param>
@@ -217,6 +230,20 @@ namespace BlackSharp.Hardware.Memory.Decoding
         #endregion
 
         #region Private
+
+        /// <summary>
+        /// Checks the JEP106 odd-parity bit against the remaining bits.
+        /// </summary>
+        /// <param name="value">The manufacturer ID byte.</param>
+        /// <returns><see langword="true"/> when an odd number of bits is set.</returns>
+        private static bool HasOddParity(int value)
+        {
+            value ^= value >> 4;
+            value ^= value >> 2;
+            value ^= value >> 1;
+
+            return (value & 1) != 0;
+        }
 
         /// <summary>
         /// Normalizes bcd.

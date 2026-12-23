@@ -33,6 +33,31 @@ namespace BlackSharp.Hardware.Memory.Decoding
         public const int SPDLength        = MinimumSPDLength;
 
         /// <summary>
+        /// Specifies the first PMIC descriptor offset in the SPD module information.
+        /// </summary>
+        private const int PMICDescriptorOffset = 0xC6;
+
+        /// <summary>
+        /// Specifies the number of bytes in each PMIC descriptor.
+        /// </summary>
+        private const int PMICDescriptorLength = 4;
+
+        /// <summary>
+        /// Specifies the number of PMIC positions described in DDR5 SPD.
+        /// </summary>
+        private const int PMICPositionCount = 3;
+
+        /// <summary>
+        /// Identifies the installation bit in the SPD PMIC device type byte.
+        /// </summary>
+        private const byte PMICInstalledMask = 0x80;
+
+        /// <summary>
+        /// Selects the PMIC type code in the SPD PMIC device type byte.
+        /// </summary>
+        private const byte PMICTypeMask = 0x0F;
+
+        /// <summary>
         /// Stores the known fields entries used by this component.
         /// </summary>
         private static readonly SPDFieldDefinition[] s_fields =
@@ -233,6 +258,58 @@ namespace BlackSharp.Hardware.Memory.Decoding
         #endregion
 
         #region Internal
+
+        /// <summary>
+        /// Reads an installed PMIC descriptor from DDR5 SPD.
+        /// </summary>
+        /// <param name="SPD">The SPD image.</param>
+        /// <param name="index">The zero-based PMIC position.</param>
+        /// <param name="type">The declared PMIC type.</param>
+        /// <param name="vendorID0">The JEP106 continuation byte recorded in SPD.</param>
+        /// <param name="vendorID1">The JEP106 manufacturer code recorded in SPD.</param>
+        /// <returns><see langword="true"/> when the position declares a supported PMIC with a valid manufacturer ID.</returns>
+        internal static bool TryReadPMICDescriptor(
+            byte[] SPD,
+            int index,
+            out DDR5PMICType type,
+            out byte vendorID0,
+            out byte vendorID1)
+        {
+            type = default;
+
+            vendorID0 = 0;
+            vendorID1 = 0;
+
+            if (index is < 0 or >= PMICPositionCount)
+            {
+                return false;
+            }
+
+            var offset = PMICDescriptorOffset + index * PMICDescriptorLength;
+
+            if (!ByteArrayExtensions.HasRange(SPD, offset, PMICDescriptorLength))
+            {
+                return false;
+            }
+
+            // One installation bit per position. Type zero is a valid PMIC5000 code.
+            byte deviceType = SPD[offset + 2];
+            var declaredType = (DDR5PMICType)(deviceType & PMICTypeMask);
+
+            if ((deviceType & PMICInstalledMask) == 0
+             || declaredType > DDR5PMICType.PMIC5030
+             || !SPDDecoderUtilities.IsValidJEP106ManufacturerID(SPD[offset], SPD[offset + 1]))
+            {
+                return false;
+            }
+
+            type = declaredType;
+
+            vendorID0 = SPD[offset];
+            vendorID1 = SPD[offset + 1];
+
+            return true;
+        }
 
         /// <summary>
         /// Processes decode capacity GB for the DDR5 SPD decoder component.

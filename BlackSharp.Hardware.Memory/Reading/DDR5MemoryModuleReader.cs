@@ -89,6 +89,11 @@ namespace BlackSharp.Hardware.Memory.Reading
         private const ushort PMICADCReadRegister                          = 0x31;
 
         /// <summary>
+        /// Identifies the PMIC5030 register that selects the power measurement resolution.
+        /// </summary>
+        private const ushort PMIC5030ADCAccuracyRegister                  = 0x32;
+
+        /// <summary>
         /// Identifies the hardware register used for PMIC revision ID register.
         /// </summary>
         private const ushort PMICRevisionIDRegister                       = 0x3B;
@@ -104,6 +109,11 @@ namespace BlackSharp.Hardware.Memory.Reading
         private const ushort PMICVendorID1Register                        = 0x3D;
 
         /// <summary>
+        /// Identifies the register that configures parallel regulator phases.
+        /// </summary>
+        private const ushort PMICPhaseConfigurationRegister               = 0x4F;
+
+        /// <summary>
         /// Defines the bit mask used to extract PMICADC enable mask.
         /// </summary>
         private const byte   PMICADCEnableMask                            = 0x80;
@@ -114,6 +124,11 @@ namespace BlackSharp.Hardware.Memory.Reading
         private const byte   PMICADCSelectorMask                          = 0x78;
 
         /// <summary>
+        /// Selects the PMIC5030 power measurement resolution bits.
+        /// </summary>
+        private const byte   PMIC5030ADCAccuracyMask                      = 0x03;
+
+        /// <summary>
         /// Defines the bit mask used to extract PMIC power meter select mask.
         /// </summary>
         private const byte   PMICPowerMeterSelectMask                     = 0x40;
@@ -122,19 +137,6 @@ namespace BlackSharp.Hardware.Memory.Reading
         /// Defines the bit mask used to extract PMIC total power select mask.
         /// </summary>
         private const byte   PMICTotalPowerSelectMask                     = 0x02;
-
-        /// <summary>
-        /// Stores the known voltage ADC selectors entries used by this component.
-        /// </summary>
-        private static readonly byte[] s_voltageADCSelectors =
-        {
-            0x00,
-            0x02,
-            0x03,
-            0x05,
-            0x08,
-            0x09,
-        };
 
         /// <summary>
         /// Stores the access state associated with this instance.
@@ -237,13 +239,12 @@ namespace BlackSharp.Hardware.Memory.Reading
 
             var probedLocation = location.WithThermalSensorProbe(thermalSensorProbe);
 
-            // PMIC probing is optional because vendor PMIC registers are less standardized and may require writes
-            // to select ADC channels. The access mode makes that policy explicit.
+            // The validated SPD image identifies which PMIC addresses may be probed.
             if (_options.PMICTelemetryAccessMode != MemoryPMICTelemetryAccessMode.Disabled)
             {
                 probedLocation = _performanceMeasurements.MeasureOptional(
                     measurementPrefix + " " + nameof(ProbePMICs),
-                    () => probedLocation.WithPMICProbe(ProbePMICs(probedLocation)));
+                    () => probedLocation.WithPMICProbe(ProbePMICs(probedLocation, SPD)));
             }
 
             var volatileData = _options.ReadVolatileData
@@ -382,7 +383,7 @@ namespace BlackSharp.Hardware.Memory.Reading
             {
                 if (!_PMICTelemetryCaches.TryGetValue(key, out var cache))
                 {
-                    // Cache identity includes controller, slot and PMIC address so identical DIMMs cannot share data.
+                    // The cache separates module positions and PMIC identities.
                     cache = new PMICTelemetryCache();
 
                     _PMICTelemetryCaches.Add(key, cache);
@@ -393,16 +394,18 @@ namespace BlackSharp.Hardware.Memory.Reading
         }
 
         /// <summary>
-        /// Retrieves voltage selectors for current cycle.
+        /// Selects the voltage channels to poll during the current cycle.
         /// </summary>
         /// <param name="cache">The cache used by the operation.</param>
-        /// <returns>The requested voltage selectors for current cycle entries.</returns>
-        internal byte[] GetVoltageSelectorsForCurrentCycle(PMICTelemetryCache cache)
+        /// <param name="type">The validated PMIC type.</param>
+        /// <returns>All selectors or the next round-robin selector.</returns>
+        internal byte[] GetVoltageSelectorsForCurrentCycle(PMICTelemetryCache cache, DDR5PMICType type)
         {
-            if (_options.PMICVoltageRefreshMode == MemoryPMICVoltageRefreshMode.AllChannels)
+            var selectors = DDR5PMICProfile.GetVoltageSelectors(type);
+
+            if (selectors.IsEmpty || _options.PMICVoltageRefreshMode == MemoryPMICVoltageRefreshMode.AllChannels)
             {
-                // Return a copy so callers cannot mutate the static selector order.
-                return s_voltageADCSelectors.ToArray();
+                return selectors.ToArray();
             }
 
             // Advance round-robin state atomically. Concurrent refreshes must not repeatedly select the same rail.
@@ -410,16 +413,16 @@ namespace BlackSharp.Hardware.Memory.Reading
             {
                 var selectorIndex = cache.NextVoltageSelectorIndex;
 
-                if (selectorIndex < 0 || selectorIndex >= s_voltageADCSelectors.Length)
+                if (selectorIndex < 0 || selectorIndex >= selectors.Length)
                 {
                     selectorIndex = 0;
                 }
 
-                byte selector = s_voltageADCSelectors[selectorIndex];
+                byte selector = selectors[selectorIndex];
 
                 cache.NextVoltageSelectorIndex = selectorIndex + 1;
 
-                if (cache.NextVoltageSelectorIndex >= s_voltageADCSelectors.Length)
+                if (cache.NextVoltageSelectorIndex >= selectors.Length)
                 {
                     cache.NextVoltageSelectorIndex = 0;
                 }
@@ -460,16 +463,20 @@ namespace BlackSharp.Hardware.Memory.Reading
         }
 
         /// <summary>
-        /// Processes append cached PMIC voltage telemetry for the DDR5 memory module component.
+        /// Appends cached voltages in the PMIC profile's selector order.
         /// </summary>
         /// <param name="cache">The cache used by the operation.</param>
-        /// <param name="result">The result produced by the operation.</param>
-        internal void AppendCachedPMICVoltageTelemetry(PMICTelemetryCache cache, List<MemoryPMICTelemetryData> result)
+        /// <param name="type">The validated PMIC type.</param>
+        /// <param name="result">The list receiving the cached measurements.</param>
+        internal void AppendCachedPMICVoltageTelemetry(
+            PMICTelemetryCache cache,
+            DDR5PMICType type,
+            List<MemoryPMICTelemetryData> result)
         {
             lock (_PMICTelemetryCacheLock)
             {
-                // Emit in hardware selector order rather than dictionary insertion order for stable sensor layout.
-                foreach (var selector in s_voltageADCSelectors)
+                // Emit cached values in selector order to keep the sensor layout stable.
+                foreach (var selector in DDR5PMICProfile.GetVoltageSelectors(type))
                 {
                     if (cache.VoltageTelemetry.TryGetValue(selector, out var data))
                     {
@@ -541,52 +548,16 @@ namespace BlackSharp.Hardware.Memory.Reading
             byte rawValue,
             out MemoryPMICTelemetryData data)
         {
-            LocalizedSensorName name;
-            double              scale;
-
-            // The PMIC telemetry selector determines both the rail label and the register's volts-per-bit scale.
-            switch (selector)
+            if (PMICLocation.ValidatedType is not { } type
+             || !DDR5PMICProfile.TryGetVoltageChannel(type, selector, out var railName, out var scale))
             {
-                case 0x00:
-                {
-                    name  = CreatePMICVoltageName("VDD (SWA)");
-                    scale = 0.015;
-                } break;
-                case 0x02:
-                {
-                    name  = CreatePMICVoltageName("VDDQ (SWB)");
-                    scale = 0.015;
-                } break;
-                case 0x03:
-                {
-                    name  = CreatePMICVoltageName("VPP (SWC)");
-                    scale = 0.015;
-                } break;
-                case 0x05:
-                {
-                    name  = CreatePMICVoltageName("VIN");
-                    scale = 0.070;
-                } break;
-                case 0x08:
-                {
-                    name  = CreatePMICVoltageName("1.8V VOUT");
-                    scale = 0.015;
-                } break;
-                case 0x09:
-                {
-                    name  = CreatePMICVoltageName("1.0V VOUT");
-                    scale = 0.015;
-                } break;
-                default:
-                {
-                    data = null;
+                data = null;
 
-                    return false;
-                }
+                return false;
             }
 
             data = new MemoryPMICTelemetryData(
-                CreatePMICTelemetryName(PMICLocation, name),
+                CreatePMICTelemetryName(PMICLocation, CreatePMICVoltageName(railName)),
                 SensorType.Voltage,
                 rawValue * scale,
                 HardwareUnits.Volts,
@@ -631,7 +602,10 @@ namespace BlackSharp.Hardware.Memory.Reading
                 location.SMBusControllerIndex.ToString(CultureInfo.InvariantCulture),
                 location.SlotIndex.ToString(CultureInfo.InvariantCulture),
                 location.SPDAddress.ToString("X2", CultureInfo.InvariantCulture),
-                PMICLocation.Address.ToString("X2", CultureInfo.InvariantCulture));
+                PMICLocation.Address.ToString("X2", CultureInfo.InvariantCulture),
+                PMICLocation.ValidatedType?.ToString(),
+                PMICLocation.VendorID0?.ToString("X2", CultureInfo.InvariantCulture),
+                PMICLocation.VendorID1?.ToString("X2", CultureInfo.InvariantCulture));
         }
 
         /// <summary>
@@ -684,11 +658,12 @@ namespace BlackSharp.Hardware.Memory.Reading
         #region Private
 
         /// <summary>
-        /// Probes PMI cs.
+        /// Validates the identity of each supported PMIC declared in SPD.
         /// </summary>
-        /// <param name="location">The location used by the operation.</param>
-        /// <returns>The probe PMI cs entries.</returns>
-        private IReadOnlyList<MemoryPMICLocation> ProbePMICs(MemoryModuleLocation location)
+        /// <param name="location">The module and its candidate PMIC addresses.</param>
+        /// <param name="SPD">The module's CRC-checked SPD image.</param>
+        /// <returns>The PMIC locations with matching identities.</returns>
+        private IReadOnlyList<MemoryPMICLocation> ProbePMICs(MemoryModuleLocation location, byte[] SPD)
         {
             var result = new List<MemoryPMICLocation>();
 
@@ -697,49 +672,54 @@ namespace BlackSharp.Hardware.Memory.Reading
                 return result;
             }
 
-            // Revision ID is the presence check; vendor bytes are optional enrichment because some PMICs protect
-            // those registers while still exposing telemetry.
+            // Check each candidate against its own SPD descriptor.
             foreach (var PMICLocation in location.PMICLocations)
             {
-                if (!TryReadPMICByte(
-                    location,
-                    PMICLocation.Address,
-                    PMICRevisionIDRegister,
-                    _options.PMICProbeRetries,
-                    out var revisionID))
+                if (!DDR5SPDDecoder.TryReadPMICDescriptor(
+                        SPD,
+                        PMICLocation.Index,
+                        out var type,
+                        out var expectedVendorID0,
+                        out var expectedVendorID1)
+                 || !TryReadPMICIdentity(location, PMICLocation.Address, type, out var revisionID, out var vendorID0, out var vendorID1)
+                 || vendorID0 != expectedVendorID0
+                 || vendorID1 != expectedVendorID1)
                 {
                     continue;
                 }
 
-                byte? vendorID0 = null;
-
-                // Read the two JEDEC vendor bytes independently so one unavailable byte does not hide a present PMIC.
-                if (TryReadPMICByte(
-                    location,
-                    PMICLocation.Address,
-                    PMICVendorID0Register,
-                    _options.PMICProbeRetries,
-                    out var vendorID0Value))
-                {
-                    vendorID0 = vendorID0Value;
-                }
-
-                byte? vendorID1 = null;
-
-                if (TryReadPMICByte(
-                    location,
-                    PMICLocation.Address,
-                    PMICVendorID1Register,
-                    _options.PMICProbeRetries,
-                    out var vendorID1Value))
-                {
-                    vendorID1 = vendorID1Value;
-                }
-
-                result.Add(PMICLocation.WithProbeData(revisionID, vendorID0, vendorID1));
+                result.Add(PMICLocation.WithValidatedProbeData(type, revisionID, vendorID0, vendorID1));
             }
 
             return result;
+        }
+
+        /// <summary>
+        /// Reads the PMIC revision and manufacturer bytes.
+        /// </summary>
+        /// <param name="location">The module's SMBus location.</param>
+        /// <param name="address">The PMIC SMBus address.</param>
+        /// <param name="type">The PMIC type declared in SPD.</param>
+        /// <param name="revisionID">The revision and capability byte.</param>
+        /// <param name="vendorID0">The JEP106 continuation byte.</param>
+        /// <param name="vendorID1">The JEP106 manufacturer code.</param>
+        /// <returns><see langword="true"/> when the capability matches and both manufacturer bytes are readable.</returns>
+        private bool TryReadPMICIdentity(
+            MemoryModuleLocation location,
+            ushort address,
+            DDR5PMICType type,
+            out byte revisionID,
+            out byte vendorID0,
+            out byte vendorID1)
+        {
+            vendorID0 = 0;
+            vendorID1 = 0;
+
+            // The revision fields use a different encoding from the SPD revision. Check only the capability bits.
+            return TryReadPMICByte(location, address, PMICRevisionIDRegister, _options.PMICProbeRetries, out revisionID)
+                && DDR5PMICProfile.MatchesCapability(type, revisionID)
+                && TryReadPMICByte(location, address, PMICVendorID0Register, _options.PMICProbeRetries, out vendorID0)
+                && TryReadPMICByte(location, address, PMICVendorID1Register, _options.PMICProbeRetries, out vendorID1);
         }
 
         /// <summary>
@@ -757,10 +737,11 @@ namespace BlackSharp.Hardware.Memory.Reading
                 return result;
             }
 
-            // Refresh telemetry for every present PMIC and merge its cached selector values into the result.
+            // Refresh identified PMICs.
+            // Unprobed candidates must never reach the telemetry registers.
             foreach (var PMICLocation in location.PMICLocations)
             {
-                if (!PMICLocation.IsPresent)
+                if (PMICLocation.ValidatedType is not { } type)
                 {
                     continue;
                 }
@@ -769,11 +750,11 @@ namespace BlackSharp.Hardware.Memory.Reading
                 // refresh touches only one ADC selector.
                 var cache = GetPMICTelemetryCache(location, PMICLocation);
 
-                ReadPMICVoltageTelemetry(location, PMICLocation, cache);
+                ReadPMICVoltageTelemetry(location, PMICLocation, type, cache);
 
-                AppendCachedPMICVoltageTelemetry(cache, result);
+                AppendCachedPMICVoltageTelemetry(cache, type, result);
 
-                ReadPMICTotalPowerTelemetry(location, PMICLocation, cache);
+                ReadPMICTotalPowerTelemetry(location, PMICLocation, type, cache);
 
                 AppendCachedPMICTotalPowerTelemetry(cache, result);
             }
@@ -786,16 +767,18 @@ namespace BlackSharp.Hardware.Memory.Reading
         /// </summary>
         /// <param name="location">The location used by the operation.</param>
         /// <param name="PMICLocation">The PMIC location used by the operation.</param>
+        /// <param name="type">The validated PMIC type.</param>
         /// <param name="cache">The cache used by the operation.</param>
         private void ReadPMICVoltageTelemetry(
             MemoryModuleLocation location,
             MemoryPMICLocation PMICLocation,
+            DDR5PMICType type,
             PMICTelemetryCache cache)
         {
             if (_options.PMICTelemetryAccessMode == MemoryPMICTelemetryAccessMode.ActiveTelemetry
              && _access is IMemorySMBusWriteAccess writeAccess)
             {
-                ReadActivePMICVoltageTelemetry(location, PMICLocation, writeAccess, cache);
+                ReadActivePMICVoltageTelemetry(location, PMICLocation, type, writeAccess, cache);
 
                 return;
             }
@@ -813,8 +796,20 @@ namespace BlackSharp.Hardware.Memory.Reading
                 return;
             }
 
-            // Bits 5:3 select the ADC source; lower configuration bits must not leak into the cache key.
+            // Bits 6:3 select the ADC source.
             var selector = (byte)((ADCConfiguration & PMICADCSelectorMask) >> 3);
+
+            if (DDR5PMICProfile.GetVoltageSelectors(type).IndexOf(selector) < 0)
+            {
+                return;
+            }
+
+            if (!IsPMICVoltageChannelAvailable(location, PMICLocation.Address, type, selector))
+            {
+                UpdateCachedPMICVoltageTelemetry(PMICLocation, cache, selector, 0);
+
+                return;
+            }
 
             if (!TryReadPMICByte(
                     location,
@@ -834,19 +829,40 @@ namespace BlackSharp.Hardware.Memory.Reading
         /// </summary>
         /// <param name="location">The location used by the operation.</param>
         /// <param name="PMICLocation">The PMIC location used by the operation.</param>
+        /// <param name="type">The validated PMIC type.</param>
         /// <param name="writeAccess">The write access used by the operation.</param>
         /// <param name="cache">The cache used by the operation.</param>
         private void ReadActivePMICVoltageTelemetry(
             MemoryModuleLocation location,
             MemoryPMICLocation PMICLocation,
+            DDR5PMICType type,
             IMemorySMBusWriteAccess writeAccess,
             PMICTelemetryCache cache)
         {
-            // Active mode explicitly selects rails. Depending on refresh policy this is either a full sweep or one
-            // round-robin selector, which limits SMBus traffic during normal monitoring.
-            foreach (var selector in GetVoltageSelectorsForCurrentCycle(cache))
+            if (!TryReadPMICByte(
+                location,
+                PMICLocation.Address,
+                PMICADCConfigurationRegister,
+                _options.PMICTelemetryRetries,
+                out var currentADCConfiguration))
             {
-                var ADCConfiguration = CreatePMICADCConfiguration(selector);
+                return;
+            }
+
+            // Preserve the update-rate bits and any register addressing mode when selecting ADC inputs.
+            var preservedBits = currentADCConfiguration & ~(PMICADCEnableMask | PMICADCSelectorMask);
+
+            // Select and sample either the next voltage channel or the full profile.
+            foreach (var selector in GetVoltageSelectorsForCurrentCycle(cache, type))
+            {
+                if (!IsPMICVoltageChannelAvailable(location, PMICLocation.Address, type, selector))
+                {
+                    UpdateCachedPMICVoltageTelemetry(PMICLocation, cache, selector, 0);
+
+                    continue;
+                }
+
+                var ADCConfiguration = (byte)(preservedBits | CreatePMICADCConfiguration(selector));
 
                 if (!TryWritePMICByte(
                     writeAccess,
@@ -879,16 +895,55 @@ namespace BlackSharp.Hardware.Memory.Reading
         }
 
         /// <summary>
-        /// Reads PMIC total power telemetry from the underlying device or platform.
+        /// Checks whether the PMIC phase configuration enables a separate reading for the selected rail.
         /// </summary>
-        /// <param name="location">The location used by the operation.</param>
-        /// <param name="PMICLocation">The PMIC location used by the operation.</param>
-        /// <param name="cache">The cache used by the operation.</param>
+        /// <param name="location">The module's SMBus location.</param>
+        /// <param name="address">The PMIC SMBus address.</param>
+        /// <param name="type">The validated PMIC type.</param>
+        /// <param name="selector">The voltage ADC selector.</param>
+        /// <returns><see langword="true"/> when the selector has no phase restriction or its phase can be read separately.</returns>
+        private bool IsPMICVoltageChannelAvailable(
+            MemoryModuleLocation location,
+            ushort address,
+            DDR5PMICType type,
+            byte selector)
+        {
+            var mask = DDR5PMICProfile.GetVoltagePhaseMask(type, selector);
+
+            // Paralleled phases can make a selector undefined. Read the configuration only for affected rails.
+            return mask == 0
+                || (TryReadPMICByte(location, address, PMICPhaseConfigurationRegister, _options.PMICTelemetryRetries, out var configuration)
+                 && (configuration & mask) == 0);
+        }
+
+        /// <summary>
+        /// Reads aggregate PMIC output power in the standard byte format.
+        /// </summary>
+        /// <param name="location">The module's SMBus location.</param>
+        /// <param name="PMICLocation">The PMIC location.</param>
+        /// <param name="type">The validated PMIC type.</param>
+        /// <param name="cache">The measurement cache for the identified PMIC.</param>
         private void ReadPMICTotalPowerTelemetry(
             MemoryModuleLocation location,
             MemoryPMICLocation PMICLocation,
+            DDR5PMICType type,
             PMICTelemetryCache cache)
         {
+            // PMIC5030 can place total power in the extended register space.
+            if (type == DDR5PMICType.PMIC5030
+             && (!TryReadPMICByte(
+                    location,
+                    PMICLocation.Address,
+                    PMIC5030ADCAccuracyRegister,
+                    _options.PMICTelemetryRetries,
+                    out var ADCAccuracy)
+              || (ADCAccuracy & PMIC5030ADCAccuracyMask) != 0))
+            {
+                UpdateCachedPMICTotalPowerTelemetry(PMICLocation, cache, 0);
+
+                return;
+            }
+
             if (_options.PMICTelemetryAccessMode == MemoryPMICTelemetryAccessMode.ActiveTelemetry
              && _access is IMemorySMBusWriteAccess writeAccess)
             {

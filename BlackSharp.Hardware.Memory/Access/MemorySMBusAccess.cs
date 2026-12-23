@@ -696,9 +696,7 @@ namespace BlackSharp.Hardware.Memory.Access
         {
             if (!TryReadSMBusByte(controllerIndex, address, DDR4ModuleManufacturerContinuationOffset, out byte continuation, out _)
              || !TryReadSMBusByte(controllerIndex, address, DDR4ModuleManufacturerIDOffset, out byte manufacturer, out _)
-             || !HasOddParity(continuation)
-             || !HasOddParity(manufacturer)
-             || (manufacturer & 0x7F) is 0 or 0x7F)
+             || !SPDDecoderUtilities.IsValidJEP106ManufacturerID(continuation, manufacturer))
             {
                 return false;
             }
@@ -718,20 +716,6 @@ namespace BlackSharp.Hardware.Memory.Access
             }
 
             return hasPartNumber;
-        }
-
-        /// <summary>
-        /// Checks the JEP106 odd-parity bit against the remaining bits.
-        /// </summary>
-        /// <param name="value">The manufacturer code byte.</param>
-        /// <returns><see langword="true"/> when an odd number of bits is set.</returns>
-        private static bool HasOddParity(int value)
-        {
-            value ^= value >> 4;
-            value ^= value >> 2;
-            value ^= value >> 1;
-
-            return (value & 1) != 0;
         }
 
         /// <summary>
