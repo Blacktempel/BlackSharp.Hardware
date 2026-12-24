@@ -4,6 +4,7 @@ using BlackSharp.Core.Interop.Windows.Enums;
 using BlackSharp.Hardware.Storage.Devices;
 using BlackSharp.Hardware.Storage.Pnp;
 using BlackSharp.Hardware.Storage.StorageSpaces;
+using BlackSharp.Hardware.Storage.Utilities;
 using Microsoft.Win32.SafeHandles;
 using System.ComponentModel;
 using System.Text;
@@ -180,6 +181,12 @@ namespace BlackSharp.Hardware.Storage.Core
                 diskInterfaces = volumeCatalog.EnumerateDiskInterfaces();
             }
             catch (Win32Exception)
+            {
+                return result;
+            }
+
+            // Volume GUIDs can refer to any disk in the current inventory.
+            if (diskInterfaces.Any(StorageDeviceFilter.IsExcluded))
             {
                 return result;
             }

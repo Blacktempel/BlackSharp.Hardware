@@ -45,7 +45,7 @@ namespace BlackSharp.Hardware.Storage.Core
                 throw new ArgumentNullException(nameof(device));
             }
 
-            if (StorageProbeIoScope.ShouldStop(ioControl))
+            if (StorageDeviceFilter.IsExcluded(device) || StorageProbeIoScope.ShouldStop(ioControl))
             {
                 return;
             }

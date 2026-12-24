@@ -80,7 +80,7 @@ namespace BlackSharp.Hardware.Storage.Core
         [ExcludeFromCodeCoverage]
         internal List<StorageDevice> GetDisks(bool excludeUsbDevices)
         {
-            return GetDisks(excludeUsbDevices, () => PnpDiskEnumerator.EnumerateDiskInterfaces(excludeUsbDevices));
+            return GetDisks(excludeUsbDevices, PnpDiskEnumerator.EnumerateCandidates);
         }
 
         /// <summary>
@@ -101,6 +101,8 @@ namespace BlackSharp.Hardware.Storage.Core
             // relationship needed by every later transport-specific probe.
             var diskNodes = enumerateDiskInterfaces();
 
+            bool hasExcludedModel = false;
+
 #if DEBUG
             sw.Stop();
 
@@ -108,13 +110,22 @@ namespace BlackSharp.Hardware.Storage.Core
                 $"{nameof(PnpDiskEnumerator.EnumerateDiskInterfaces)} completed in {sw.ElapsedMilliseconds} ms.");
 #endif
 
-            // Build, classify and route every enumerated disk node before topology reconciliation.
+            // Exclude blocked models and classify the remaining disk interfaces.
             foreach (var node in diskNodes)
             {
-                // Build and classify the inexpensive PnP identity before opening the device.
+                if (StorageDeviceFilter.IsExcluded(node))
+                {
+                    hasExcludedModel = true;
+                    continue;
+                }
+
+                if (excludeUsbDevices && UsbStorageDeviceIdentifier.IsUsbDevice(node))
+                {
+                    continue;
+                }
+
                 var device = CreateDevice(node);
 
-                // Topology evidence excludes USB bridges before even their standard descriptor is opened.
                 if (excludeUsbDevices && UsbStorageDeviceIdentifier.IsUsbDevice(device))
                 {
                     continue;
@@ -151,8 +162,8 @@ namespace BlackSharp.Hardware.Storage.Core
 
                 // Keep the PnP virtual disk alongside physical members. It supplies standard
                 // disk geometry and partitions but receives no physical SMART/protocol probes.
-                // The fallback opens unclassified PhysicalDrive paths and could otherwise touch an excluded USB disk.
-                if (!excludeUsbDevices)
+                // The fallback opens PhysicalDrive paths with unknown identities.
+                if (!excludeUsbDevices && !hasExcludedModel)
                 {
                     MicrosoftStorageSpacesEnumerator.Enumerate(result, _ioControl, out var detectedMSStorageSpaces);
 

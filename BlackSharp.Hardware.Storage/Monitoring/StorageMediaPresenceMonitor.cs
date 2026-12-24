@@ -60,7 +60,7 @@ namespace BlackSharp.Hardware.Storage.Monitoring
         /// </returns>
         public static bool IsMediaWatchCandidate(StorageDevice device)
         {
-            if (device == null)
+            if (device == null || StorageDeviceFilter.IsExcluded(device))
             {
                 return false;
             }

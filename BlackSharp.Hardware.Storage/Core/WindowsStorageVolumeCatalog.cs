@@ -14,7 +14,7 @@ namespace BlackSharp.Hardware.Storage.Core
         #region Public
 
         /// <inheritdoc/>
-        public IReadOnlyList<PnpDiskNode> EnumerateDiskInterfaces() => PnpDiskEnumerator.EnumerateDiskInterfaces(false);
+        public IReadOnlyList<PnpDiskNode> EnumerateDiskInterfaces() => PnpDiskEnumerator.EnumerateCandidates();
 
         /// <inheritdoc/>
         public IntPtr FindFirstVolume(StringBuilder name) => Kernel32.FindFirstVolume(name, name.Capacity);

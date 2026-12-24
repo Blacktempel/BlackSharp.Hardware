@@ -3,6 +3,8 @@
 using BlackSharp.Core.Interop.Windows.Native;
 using BlackSharp.Hardware.Storage.Core;
 using BlackSharp.Hardware.Storage.Interop;
+using BlackSharp.Hardware.Storage.Utilities;
+using System.ComponentModel;
 
 namespace BlackSharp.Hardware.Storage.Partitions
 {
@@ -25,13 +27,21 @@ namespace BlackSharp.Hardware.Storage.Partitions
 
             if (volumeCatalog != null || ioControl is WindowsStorageIoControl)
             {
-                _deviceNames = new WindowsVolumeDeviceNameReader(volumeCatalog ?? new WindowsStorageVolumeCatalog());
+                volumeCatalog ??= new WindowsStorageVolumeCatalog();
+
+                _deviceNames    = new WindowsVolumeDeviceNameReader(volumeCatalog);
+                _canReadVolumes = new Lazy<bool>(() => CanReadVolumes(volumeCatalog));
             }
         }
 
         #endregion
 
         #region Fields
+
+        /// <summary>
+        /// Stores the result of the PnP inventory check for this volume scan.
+        /// </summary>
+        private readonly Lazy<bool> _canReadVolumes;
 
         /// <summary>
         /// Reads the volume extent table when it is not already cached.
@@ -63,6 +73,7 @@ namespace BlackSharp.Hardware.Storage.Partitions
             freeBytes = 0;
 
             return _ioControl is WindowsStorageIoControl
+                && _canReadVolumes.Value
                 && Kernel32.GetDiskFreeSpaceEx(volumePath, out freeBytes, out _, out _);
         }
 
@@ -96,6 +107,23 @@ namespace BlackSharp.Hardware.Storage.Partitions
         #region Private
 
         /// <summary>
+        /// Checks the current disk inventory for models that prohibit volume queries.
+        /// </summary>
+        /// <param name="catalog">The source of the disk interface metadata.</param>
+        /// <returns>Whether enumeration succeeded and every disk permits volume queries.</returns>
+        private static bool CanReadVolumes(IWindowsStorageVolumeCatalog catalog)
+        {
+            try
+            {
+                return !catalog.EnumerateDiskInterfaces().Any(StorageDeviceFilter.IsExcluded);
+            }
+            catch (Win32Exception)
+            {
+                return false;
+            }
+        }
+
+        /// <summary>
         /// Reads a volume's complete extent table.
         /// </summary>
         /// <param name="driveLetter">The volume's drive letter.</param>
@@ -104,8 +132,9 @@ namespace BlackSharp.Hardware.Storage.Partitions
         {
             string dosDeviceName = $"{driveLetter}:";
 
+            // Skip excluded models so the extent reader never opens them.
             // Skip optical volumes at the symbolic link so the extent reader never opens them.
-            if (WindowsVolumeDeviceNameReader.IsOptical(_deviceNames?.Read(dosDeviceName)))
+            if (_canReadVolumes?.Value == false || WindowsVolumeDeviceNameReader.IsOptical(_deviceNames?.Read(dosDeviceName)))
             {
                 return new VolumeExtentLookupResult(false, null, false, false);
             }

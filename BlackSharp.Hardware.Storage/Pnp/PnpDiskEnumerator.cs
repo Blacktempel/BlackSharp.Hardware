@@ -47,7 +47,13 @@ namespace BlackSharp.Hardware.Storage.Pnp
         /// <exception cref="Win32Exception">Thrown when the operation cannot be completed.</exception>
         public static List<PnpDiskNode> EnumerateDiskInterfaces()
         {
-            return EnumerateDiskInterfaces(Storage.ExcludeUsbDevices);
+            bool excludeUsbDevices = Storage.ExcludeUsbDevices;
+            var nodes = EnumerateCandidates();
+
+            nodes.RemoveAll(node => StorageDeviceFilter.IsExcluded(node)
+                                 || (excludeUsbDevices && UsbStorageDeviceIdentifier.IsUsbDevice(node)));
+
+            return nodes;
         }
 
         #endregion
@@ -55,21 +61,16 @@ namespace BlackSharp.Hardware.Storage.Pnp
         #region Internal
 
         /// <summary>
-        /// Enumerates disk topology using the USB-exclusion value captured for one scan.
+        /// Reads the disk interface metadata for the current topology.
         /// </summary>
-        /// <param name="excludeUsbDevices">Whether USB-backed disk interfaces should be omitted.</param>
-        /// <returns>The disk interfaces permitted by the captured setting.</returns>
+        /// <returns>The disk interfaces reported by the operating system.</returns>
         /// <exception cref="Win32Exception">Thrown when Windows interface enumeration fails.</exception>
-        internal static List<PnpDiskNode> EnumerateDiskInterfaces(bool excludeUsbDevices)
+        internal static List<PnpDiskNode> EnumerateCandidates()
         {
             // Keep platform enumeration separate because Linux sysfs and Windows SetupAPI expose different topology primitives.
             if (OS.IsLinux())
             {
-                var nodes = LinuxSysfsDiskEnumerator.EnumerateDiskInterfaces();
-
-                return excludeUsbDevices
-                     ? nodes.Where(node => !UsbStorageDeviceIdentifier.IsUsbDevice(node)).ToList()
-                     : nodes;
+                return LinuxSysfsDiskEnumerator.EnumerateDiskInterfaces();
             }
 
             if (!OS.IsWindows())
@@ -123,10 +124,7 @@ namespace BlackSharp.Hardware.Storage.Pnp
 
                     var node = ReadInterface(infoSet, ref interfaceData);
 
-                    if (!excludeUsbDevices || !UsbStorageDeviceIdentifier.IsUsbDevice(node))
-                    {
-                        result.Add(node);
-                    }
+                    result.Add(node);
 
                     ++index;
                 }

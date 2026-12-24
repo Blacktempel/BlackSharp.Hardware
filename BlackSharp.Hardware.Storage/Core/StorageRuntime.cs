@@ -479,7 +479,7 @@ namespace BlackSharp.Hardware.Storage.Core
 
             var excludeUsbDevices = ExcludeUsbDevices;
 
-            if (excludeUsbDevices && UsbStorageDeviceIdentifier.IsUsbDevice(device))
+            if (StorageDeviceFilter.IsExcluded(device) || (excludeUsbDevices && UsbStorageDeviceIdentifier.IsUsbDevice(device)))
             {
                 return false;
             }
@@ -525,7 +525,7 @@ namespace BlackSharp.Hardware.Storage.Core
 
             var excludeUsbDevices = ExcludeUsbDevices;
 
-            if (excludeUsbDevices && UsbStorageDeviceIdentifier.IsUsbDevice(device))
+            if (StorageDeviceFilter.IsExcluded(device) || (excludeUsbDevices && UsbStorageDeviceIdentifier.IsUsbDevice(device)))
             {
                 return false;
             }
@@ -628,7 +628,7 @@ namespace BlackSharp.Hardware.Storage.Core
                 throw new ArgumentNullException(nameof(device));
             }
 
-            if (!ExcludeUsbDevices || !UsbStorageDeviceIdentifier.IsUsbDevice(device))
+            if (!StorageDeviceFilter.IsExcluded(device) && (!ExcludeUsbDevices || !UsbStorageDeviceIdentifier.IsUsbDevice(device)))
             {
                 _platform.WakeUp(device);
             }
@@ -667,9 +667,8 @@ namespace BlackSharp.Hardware.Storage.Core
                 ? system.EnumerateRawDisks(excludeUsbDevices, driver)
                 : _platform.EnumerateRawDisks(excludeUsbDevices)) ?? new List<StorageDevice>();
 
-            return excludeUsbDevices
-                 ? disks.Where(disk => !UsbStorageDeviceIdentifier.IsUsbDevice(disk)).ToList()
-                 : disks;
+            return disks.Where(disk => !StorageDeviceFilter.IsExcluded(disk)
+                                    && (!excludeUsbDevices || !UsbStorageDeviceIdentifier.IsUsbDevice(disk))).ToList();
         }
 
         /// <summary>

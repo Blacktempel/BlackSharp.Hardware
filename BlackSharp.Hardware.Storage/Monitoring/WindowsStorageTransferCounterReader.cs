@@ -5,6 +5,7 @@ using BlackSharp.Hardware.Storage.Constants;
 using BlackSharp.Hardware.Storage.Core;
 using BlackSharp.Hardware.Storage.Devices;
 using BlackSharp.Hardware.Storage.Interop;
+using BlackSharp.Hardware.Storage.Utilities;
 using System.Globalization;
 using System.Runtime.InteropServices;
 
@@ -64,6 +65,11 @@ namespace BlackSharp.Hardware.Storage.Monitoring
         public bool TryRead(StorageDevice device, out StorageTransferCounters counters)
         {
             counters = default;
+
+            if (StorageDeviceFilter.IsExcluded(device))
+            {
+                return false;
+            }
 
             var path = device?.DevicePath;
 
