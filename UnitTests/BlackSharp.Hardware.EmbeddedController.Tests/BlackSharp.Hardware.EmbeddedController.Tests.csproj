@@ -17,7 +17,7 @@
   <ItemGroup>
     <ProjectReference Include="..\..\BlackSharp.Hardware.EmbeddedController\BlackSharp.Hardware.EmbeddedController.csproj" />
     <ProjectReference Include="..\..\BlackSharp.Hardware.SuperIO\BlackSharp.Hardware.SuperIO.csproj" />
-    <PackageReference Include="BlackSharp.Driver" Version="1.0.0" Condition="'$(BlackSharpUseLocalProjects)' != 'true' Or !Exists('..\..\..\BlackSharp.Driver\BlackSharp.Driver\BlackSharp.Driver.csproj')" />
+    <PackageReference Include="BlackSharp.Driver" Version="1.0.1" Condition="'$(BlackSharpUseLocalProjects)' != 'true' Or !Exists('..\..\..\BlackSharp.Driver\BlackSharp.Driver\BlackSharp.Driver.csproj')" />
     <ProjectReference Include="..\..\..\BlackSharp.Driver\BlackSharp.Driver\BlackSharp.Driver.csproj" Condition="'$(BlackSharpUseLocalProjects)' == 'true' And Exists('..\..\..\BlackSharp.Driver\BlackSharp.Driver\BlackSharp.Driver.csproj')" />
   </ItemGroup>
 
