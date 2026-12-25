@@ -124,7 +124,8 @@ namespace BlackSharp.Hardware.Storage.Probes
             {
                 // The Windows parent devnode and its hardware ID must identify the same endpoint.
                 if ((!string.Equals(controller.Service, ControllerServiceNames.StorNvme, StringComparison.OrdinalIgnoreCase)
-                  && !string.Equals(controller.Service, ControllerServiceNames.SecNvme , StringComparison.OrdinalIgnoreCase))
+                  && !string.Equals(controller.Service, ControllerServiceNames.SecNvme , StringComparison.OrdinalIgnoreCase)
+                  && !string.Equals(controller.Service, ControllerServiceNames.Solidnvm, StringComparison.OrdinalIgnoreCase))
                  || !VendorIDParser.TryParse(parent, out var parentVendor, out var parentDevice, out _, out _)
                  || parentVendor != observed || parentDevice != observedDevice)
                 {

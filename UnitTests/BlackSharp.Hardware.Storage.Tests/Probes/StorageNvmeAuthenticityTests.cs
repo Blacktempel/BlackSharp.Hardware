@@ -111,6 +111,25 @@ namespace BlackSharp.Hardware.Storage.Tests.Probes
         }
 
         /// <summary>
+        /// Verifies that the Solidigm native driver is treated as a direct NVMe endpoint, like StorNVMe.
+        /// </summary>
+        [TestMethod]
+        public void SolidigmNativeDriverYieldsControllerFinding()
+        {
+            // Arrange
+            var device = CreateDevice("Samsung SSD 980 PRO 2TB", "5B2QGXA7", 0x1E4B);
+            device.Controller.Service = ControllerServiceNames.Solidnvm;
+
+            // Act
+            var result = StorageNvmeAuthenticityProbe.Evaluate(device);
+
+            // Assert
+            Assert.IsNotNull(result);
+            Assert.IsTrue(result.HasControllerMismatch);
+            Assert.AreEqual((ushort)0x1E4B, result.ControllerVendorID);
+        }
+
+        /// <summary>
         /// Verifies that unsupported OEM models and unknown or virtual PCI vendors do not produce an alert.
         /// </summary>
         /// <param name="model">The controller-reported model.</param>

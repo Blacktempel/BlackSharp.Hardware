@@ -40,6 +40,11 @@ namespace BlackSharp.Hardware.Storage.Constants
         public const string SecNvme = "secnvme";
 
         /// <summary>
+        /// Defines the Solidigm native NVMe driver service used by this component.
+        /// </summary>
+        public const string Solidnvm = "solidnvm";
+
+        /// <summary>
         /// Defines the fixed ia stor A value used by this component.
         /// </summary>
         public const string IaStorA = "iaStorA";
