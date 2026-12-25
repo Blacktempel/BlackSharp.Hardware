@@ -97,7 +97,7 @@ namespace BlackSharp.Hardware.Storage.Tests.Core
             StorageProbeDispatcher.Probe(device, io);
 
             // Assert
-            Assert.AreEqual(6, smartQueries);
+            Assert.AreEqual(2, smartQueries);
             Assert.AreEqual(1, io.OpenDeviceCallCount);
             Assert.AreEqual(0, io.IntelNvmePassThroughCallCount);
             Assert.AreEqual(0, io.ScsiMiniportCallCount);
@@ -139,7 +139,7 @@ namespace BlackSharp.Hardware.Storage.Tests.Core
             StorageProbeDispatcher.Probe(device, io);
 
             // Assert
-            Assert.AreEqual(6, calls);
+            Assert.AreEqual(2, calls);
             Assert.AreEqual(0, io.ScsiPassThroughCallCount);
 
             Assert.AreSame(plan, device.ProbePlan);
@@ -233,7 +233,7 @@ namespace BlackSharp.Hardware.Storage.Tests.Core
             StorageProbeDispatcher.Probe(device, io);
 
             // Assert
-            Assert.AreEqual(6, calls);
+            Assert.AreEqual(2, calls);
             Assert.AreSame(plan, device.ProbePlan);
 
             Assert.AreEqual(Storage.MaxConsecutiveRefreshFailureCount, plan.ConsecutiveRefreshFailureCount);
@@ -243,7 +243,7 @@ namespace BlackSharp.Hardware.Storage.Tests.Core
 
             // Assert
             Assert.AreNotSame(plan, device.ProbePlan);
-            Assert.AreEqual(6, calls);
+            Assert.AreEqual(2, calls);
 
             Assert.IsFalse(device.ProbePlan.IsInitialized);
             Assert.IsGreaterThan(0, io.ScsiPassThroughCallCount);

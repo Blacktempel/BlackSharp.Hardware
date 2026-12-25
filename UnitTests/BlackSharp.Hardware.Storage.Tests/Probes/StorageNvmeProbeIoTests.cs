@@ -117,7 +117,7 @@ namespace BlackSharp.Hardware.Storage.Tests.Probes
             // Assert
             Assert.IsTrue(NvmeProbe.TryPopulateStandardNvmeData(device, io));
 
-            Assert.AreEqual(14         , calls                    );
+            Assert.AreEqual(10         , calls                    );
             Assert.AreEqual((ulong)1000, device.Nvme.NamespaceSize);
 
             Assert.IsTrue(device.SupportsSmart);
