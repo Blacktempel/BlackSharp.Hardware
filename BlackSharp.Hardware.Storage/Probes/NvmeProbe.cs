@@ -312,10 +312,16 @@ namespace BlackSharp.Hardware.Storage.Probes
                 ? StorageProbeIoScope.DeferError(ioControl, WindowsStorageIoControl.ErrorIoDevice)
                 : null;
 
-            // Some Micron controllers accept the SMART query with namespace 0.
-            var ok = TryStorageQueryNvmeData(ioControl, handle, allowDeviceQuery, NvmeDataTypeLogPage, NvmeLogPageSmartHealthInformation, NvmeNamespaceIDAll , out smartLogData)
-                  || TryStorageQueryNvmeData(ioControl, handle, allowDeviceQuery, NvmeDataTypeLogPage, NvmeLogPageSmartHealthInformation, NvmeNamespaceIDOne , out smartLogData)
-                  || TryStorageQueryNvmeData(ioControl, handle, allowDeviceQuery, NvmeDataTypeLogPage, NvmeLogPageSmartHealthInformation, NvmeNamespaceIDZero, out smartLogData);
+            // Windows passes ProtocolDataRequestSubValue as the log page offset for a Get Log Page
+            // query, not as a namespace ID: it is the low 32 bits of the offset. The SMART/health
+            // log starts at offset 0, and the offset has to be DWORD-aligned, so 0xFFFFFFFF and 1
+            // are rejected and the driver reports a controller error for each one (solidnvm Event
+            // ID 11, #2). Linux uses the sub-value as a namespace ID, so it keeps the fallback.
+            var ok = ioControl is LinuxStorageIoControl
+                ? TryStorageQueryNvmeData(ioControl, handle, allowDeviceQuery, NvmeDataTypeLogPage, NvmeLogPageSmartHealthInformation, NvmeNamespaceIDAll , out smartLogData)
+               || TryStorageQueryNvmeData(ioControl, handle, allowDeviceQuery, NvmeDataTypeLogPage, NvmeLogPageSmartHealthInformation, NvmeNamespaceIDOne , out smartLogData)
+               || TryStorageQueryNvmeData(ioControl, handle, allowDeviceQuery, NvmeDataTypeLogPage, NvmeLogPageSmartHealthInformation, NvmeNamespaceIDZero, out smartLogData)
+                : TryStorageQueryNvmeData(ioControl, handle, allowDeviceQuery, NvmeDataTypeLogPage, NvmeLogPageSmartHealthInformation, NvmeNamespaceIDZero, out smartLogData);
 
             if (ok)
             {
