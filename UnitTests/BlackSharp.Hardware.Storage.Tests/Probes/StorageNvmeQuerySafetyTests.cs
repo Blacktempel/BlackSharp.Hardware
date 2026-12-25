@@ -66,6 +66,8 @@ namespace BlackSharp.Hardware.Storage.Tests.Probes
         [DataRow(StorageControllerFamily.IntelVroc, ""              , false)]
         [DataRow(StorageControllerFamily.Unknown  , "  IASTORvd21  ", false)]
         [DataRow(StorageControllerFamily.Unknown  , "iaVROC"        , false)]
+        [DataRow(StorageControllerFamily.Unknown  , "iaStorAVC"     , false)]
+        [DataRow(StorageControllerFamily.Unknown  , "iaStorAV"      , false)]
         [DataRow(StorageControllerFamily.StorNvme , "stornvme"      , true )]
         [DataRow(StorageControllerFamily.Unknown  , "mtinvme"       , true )]
         [DataRow(StorageControllerFamily.UaspStor , "UASPStor"      , true )]
