@@ -293,7 +293,12 @@ namespace BlackSharp.Hardware.Storage.Core
         {
             var service = StringUtilities.TrimNullPadding(controllerService);
 
+            // The Intel VMD service is "iaStorAVC": the "V" sits between "iaStor" and "A", so a plain
+            // "iaStor" prefix misses it. A controller reported with an unknown family then falls back
+            // to the device protocol property query (PropertyID 50), which corrupts the pool on the
+            // Intel RST VMD driver (bugcheck 0x139, INVALID_BALANCED_TREE).
             return service.StartsWith(ControllerServiceNames.IaStorPrefix, StringComparison.OrdinalIgnoreCase)
+                || service.StartsWith(ControllerServiceNames.IaStorAV, StringComparison.OrdinalIgnoreCase)
                 || service.Equals(ControllerServiceNames.IaVroc, StringComparison.OrdinalIgnoreCase);
         }
 
