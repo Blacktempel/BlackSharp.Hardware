@@ -457,6 +457,36 @@ namespace BlackSharp.Hardware.Storage.Tests.Core
         }
 
         /// <summary>
+        /// Verifies NVMe controller classification and probe selection for the Solidigm service.
+        /// </summary>
+        /// <param name="busType">The bus type reported by the storage descriptor.</param>
+        [TestMethod]
+        [DataRow(StorageBusType.Unknown)]
+        [DataRow(StorageBusType.Scsi)]
+        [DataRow(StorageBusType.Nvme)]
+        public void SolidigmServiceSelectsThePciNvmeProbe(StorageBusType busType)
+        {
+            // Arrange
+            var node = new PnpDiskNode
+            {
+                ParentClass   = ControllerClassNames.ScsiAdapter,
+                ParentService = "solidnvm"
+            };
+
+            // Act
+            var device = StorageDetectionEngine.CreateDevice(node);
+            device.BusType = busType;
+
+            StorageDetectionEngine.SelectProbeStrategy(device);
+
+            // Assert
+            Assert.AreEqual(StorageControllerFamily.StorNvme, device.Controller.Family);
+            Assert.AreEqual(ControllerKindNames.NvmePci     , device.Controller.Kind  );
+            Assert.AreEqual(StorageTransportKind.Nvme       , device.TransportKind    );
+            Assert.AreEqual(ProbeStrategy.PciNvmeProbe      , device.ProbeStrategy    );
+        }
+
+        /// <summary>
         /// Verifies that detection maps PnP node classifies controllers and applies filters.
         /// </summary>
         [TestMethod]

@@ -19,7 +19,8 @@ namespace BlackSharp.Hardware.Storage.Constants
             ControllerServiceNames.Nvme2K,
             ControllerServiceNames.IaNvme,
             ControllerServiceNames.MtInvme,
-            ControllerServiceNames.SecNvme
+            ControllerServiceNames.SecNvme,
+            ControllerServiceNames.Solidnvm
         };
 
         /// <summary>
