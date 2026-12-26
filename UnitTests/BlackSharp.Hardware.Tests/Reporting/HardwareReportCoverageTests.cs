@@ -371,6 +371,113 @@ namespace BlackSharp.Hardware.Tests.Reporting
         }
 
         /// <summary>
+        /// Verifies that a category filter preserves selected descendants.
+        /// The report counts only the devices it displays.
+        /// </summary>
+        [TestMethod]
+        public void Build_PromotesSelectedDescendantsAndCountsVisibleDevices()
+        {
+            // Arrange
+            var sensor = new ReportSensor("sensor/0", "Selected temperature", SensorType.Temperature, 42, "°C");
+
+            var child  = new ReportHardware("gpu/child", "Selected child" , HardwareType.GPU    , null, null, new[] { sensor }, null, null            , "Selected details");
+            var bridge = new ReportHardware("storage/0", "Excluded bridge", HardwareType.Storage, null, null, new[] { sensor }, null, new[] { child  }, "Excluded details");
+            var device = new ReportHardware("gpu/0"    , "Selected device", HardwareType.GPU    , null, null, null            , null, new[] { bridge }, null);
+            var root   = new ReportHardware("cpu/0"    , "Excluded root"  , HardwareType.CPU    , null, null, null            , null, new[] { device }, null);
+
+            var options = new HardwareReportOptions { HardwareTypes = new[] { HardwareType.GPU } };
+
+            // Act
+            var report = HardwareReportBuilder.Build(
+                null, new[] { root }, null, null, null, null, null, null, options);
+
+            // Assert
+            StringAssert.Contains(report, "HardwareCount: 2");
+            StringAssert.Contains(report, "SensorCount: 1");
+            StringAssert.Contains(report, "SubHardwareCount: 1");
+            StringAssert.Contains(report, "TreeDepth: 0");
+            StringAssert.Contains(report, "TreeDepth: 1");
+            StringAssert.Contains(report, "ParentHardwareID: gpu/0");
+            StringAssert.Contains(report, "Selected details");
+
+            Assert.IsFalse(report.Contains("Excluded"));
+            Assert.IsFalse(report.Contains("cpu/0"));
+            Assert.IsFalse(report.Contains("storage/0"));
+        }
+
+        /// <summary>
+        /// Verifies that partial reports omit unrelated provider details.
+        /// </summary>
+        [TestMethod]
+        public void Build_FiltersProviderDiagnosticsAndFirmware()
+        {
+            // Arrange
+            var providers = new[]
+            {
+                new HardwareProviderDiagnostic("Graphics" , false, new[] { HardwareType.GPU }),
+                new HardwareProviderDiagnostic("Processor", false, new[] { HardwareType.CPU }),
+                new HardwareProviderDiagnostic("Combined" , false, new[] { HardwareType.GPU, HardwareType.CPU }),
+                new HardwareProviderDiagnostic("Custom"   , false),
+            };
+
+            var options = new HardwareReportOptions
+            {
+                HardwareTypes     = new[] { HardwareType.GPU },
+                IncludeSMBIOSData = true,
+            };
+
+            // Act
+            var report = HardwareReportBuilder.Build(
+                null, null, null, null, null, providers, null, null, options, new SMBIOSReportSection(SMBIOSData.Empty));
+
+            // Assert
+            StringAssert.Contains(report, "- Provider: Graphics");
+
+            Assert.IsFalse(report.Contains("- Provider: Processor"));
+            Assert.IsFalse(report.Contains("- Provider: Combined"));
+            Assert.IsFalse(report.Contains("- Provider: Custom"));
+            Assert.IsFalse(report.Contains("TableLength:"));
+            Assert.IsFalse(report.Contains("HardwareMonitorDiagnostics"));
+        }
+
+        /// <summary>
+        /// Verifies that an empty selection excludes every device.
+        /// </summary>
+        [TestMethod]
+        public void Build_EmptySelectionExcludesHardware()
+        {
+            // Arrange
+            var device  = new ReportHardware("gpu/0", "Graphics", HardwareType.GPU, null, null, null, null, null, null);
+            var options = new HardwareReportOptions { HardwareTypes = Array.Empty<HardwareType>() };
+
+            // Act
+            var report = HardwareReportBuilder.Build(
+                null, new[] { device }, null, null, null, null, null, null, options);
+
+            // Assert
+            StringAssert.Contains(report, "HardwareCount: 0");
+            Assert.IsFalse(report.Contains("Hardware: Graphics"));
+        }
+
+        /// <summary>
+        /// Verifies that a report retains its original category selection.
+        /// </summary>
+        [TestMethod]
+        public void Clone_CopiesCategorySelection()
+        {
+            // Arrange
+            var options = new HardwareReportOptions { HardwareTypes = new[] { HardwareType.GPU } };
+
+            // Act
+            var copy = options.Clone();
+
+            options.HardwareTypes[0] = HardwareType.CPU;
+
+            // Assert
+            Assert.AreEqual(HardwareType.GPU, copy.HardwareTypes[0]);
+        }
+
+        /// <summary>
         /// Checks indentation of multiline errors, skip reasons and collection-error entries.
         /// </summary>
         [TestMethod]

@@ -2,6 +2,7 @@
 
 using BlackSharp.Core.Extensions;
 using BlackSharp.Hardware.Abstractions;
+using BlackSharp.Hardware.Abstractions.Enums;
 using BlackSharp.Hardware.Abstractions.Interfaces;
 
 namespace BlackSharp.Hardware.Internal
@@ -18,19 +19,26 @@ namespace BlackSharp.Hardware.Internal
         /// </summary>
         /// <param name="name">The human-readable name associated with the target object.</param>
         /// <param name="requiresDriver">The requires driver used by the operation.</param>
+        /// <param name="hardwareTypes">The categories covered by the provider.</param>
         /// <exception cref="ArgumentException">Thrown when <paramref name="name"/> is invalid.</exception>
-        public HardwareProviderDiagnostic(string name, bool requiresDriver)
+        public HardwareProviderDiagnostic(string name, bool requiresDriver, IReadOnlyList<HardwareType> hardwareTypes = null)
         {
             Name = string.IsNullOrWhiteSpace(name)
                 ? throw new ArgumentException("The provider name must not be empty.", nameof(name))
                 : name;
 
+            HardwareTypes  = hardwareTypes ?? Array.Empty<HardwareType>();
             RequiresDriver = requiresDriver;
         }
 
         #endregion
 
         #region Properties
+
+        /// <summary>
+        /// Gets the categories covered by the provider.
+        /// </summary>
+        public IReadOnlyList<HardwareType> HardwareTypes { get; }
 
         /// <summary>
         /// Gets or sets the discovery count.

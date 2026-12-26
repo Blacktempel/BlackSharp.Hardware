@@ -1,6 +1,7 @@
 ﻿// SPDX-License-Identifier: MPL-2.0
 
 using BlackSharp.Driver.Configuration;
+using BlackSharp.Hardware.Abstractions.Enums;
 using BlackSharp.Hardware.Abstractions.Interfaces;
 using BlackSharp.Hardware.Abstractions.Models;
 using BlackSharp.Hardware.ACPI.Provider;
@@ -138,7 +139,8 @@ namespace BlackSharp.Hardware
                     HardwareMonitorProviderNames.ACPI,
                     typeof(ACPIHardwareProvider),
                     () => new ACPIHardwareProvider(options),
-                    driver => new ACPIHardwareProvider(driver, options)));
+                    driver => new ACPIHardwareProvider(driver, options),
+                    HardwareType.ACPI));
 
             return this;
         }
@@ -172,7 +174,8 @@ namespace BlackSharp.Hardware
                 HardwareMonitorProviderRegistration.Create(
                     HardwareMonitorProviderNames.AuxiliaryControllers,
                     typeof(Nuc126HardwareProvider),
-                    () => new Nuc126HardwareProvider(options)));
+                    () => new Nuc126HardwareProvider(options),
+                    HardwareType.AuxiliaryController));
 
             return this;
         }
@@ -206,7 +209,8 @@ namespace BlackSharp.Hardware
                 HardwareMonitorProviderRegistration.Create(
                     HardwareMonitorProviderNames.Battery,
                     typeof(BatteryHardwareProvider),
-                    () => new BatteryHardwareProvider(options)));
+                    () => new BatteryHardwareProvider(options),
+                    HardwareType.Battery));
 
             return this;
         }
@@ -236,7 +240,8 @@ namespace BlackSharp.Hardware
                     HardwareMonitorProviderNames.Chipset,
                     typeof(ChipsetHardwareProvider),
                     () => new ChipsetHardwareProvider(options),
-                    driver => new ChipsetHardwareProvider(driver, options)));
+                    driver => new ChipsetHardwareProvider(driver, options),
+                    HardwareType.Chipset));
 
             return this;
         }
@@ -265,7 +270,8 @@ namespace BlackSharp.Hardware
                 HardwareMonitorProviderRegistration.Create(
                     HardwareMonitorProviderNames.Cooler,
                     typeof(CoolerHardwareProvider),
-                    () => new CoolerHardwareProvider(options)));
+                    () => new CoolerHardwareProvider(options),
+                    HardwareType.Cooling));
 
             return this;
         }
@@ -299,7 +305,8 @@ namespace BlackSharp.Hardware
                 HardwareMonitorProviderRegistration.CreateDriverBacked(
                     HardwareMonitorProviderNames.CPU,
                     typeof(CPUHardwareProvider),
-                    driver => new CPUHardwareProvider(driver, options)));
+                    driver => new CPUHardwareProvider(driver, options),
+                    HardwareType.CPU));
 
             return this;
         }
@@ -354,7 +361,8 @@ namespace BlackSharp.Hardware
                     HardwareMonitorProviderNames.EmbeddedController,
                     typeof(EmbeddedControllerHardwareProvider),
                     () => new EmbeddedControllerHardwareProvider(options),
-                    driver => new EmbeddedControllerHardwareProvider(driver, options)));
+                    driver => new EmbeddedControllerHardwareProvider(driver, options),
+                    HardwareType.EmbeddedController));
 
             return this;
         }
@@ -383,7 +391,8 @@ namespace BlackSharp.Hardware
                 HardwareMonitorProviderRegistration.Create(
                     HardwareMonitorProviderNames.Display,
                     typeof(DisplayHardwareProvider),
-                    () => new DisplayHardwareProvider(options)));
+                    () => new DisplayHardwareProvider(options),
+                    HardwareType.Display));
 
             return this;
         }
@@ -418,7 +427,8 @@ namespace BlackSharp.Hardware
                     HardwareMonitorProviderNames.GPU,
                     typeof(GPUHardwareProvider),
                     () => new GPUHardwareProvider(options),
-                    driver => new GPUHardwareProvider(driver, options)));
+                    driver => new GPUHardwareProvider(driver, options),
+                    HardwareType.GPU));
 
             return this;
         }
@@ -453,7 +463,8 @@ namespace BlackSharp.Hardware
                     HardwareMonitorProviderNames.Mainboard,
                     typeof(MainboardHardwareProvider),
                     () => new MainboardHardwareProvider(options),
-                    driver => new MainboardHardwareProvider(driver, options)));
+                    driver => new MainboardHardwareProvider(driver, options),
+                    HardwareType.EmbeddedController, HardwareType.SuperIO, HardwareType.Other));
 
             return this;
         }
@@ -508,7 +519,8 @@ namespace BlackSharp.Hardware
                     HardwareMonitorProviderRegistration.Create(
                         HardwareMonitorProviderNames.SystemMemory,
                         typeof(SystemMemoryHardwareProvider),
-                        () => new SystemMemoryHardwareProvider(CloneSensorLifecycleOptions(options.SensorLifecycleOptions))));
+                        () => new SystemMemoryHardwareProvider(CloneSensorLifecycleOptions(options.SensorLifecycleOptions)),
+                        HardwareType.Memory));
             }
 
             if (options.IncludeMemoryModules)
@@ -517,13 +529,15 @@ namespace BlackSharp.Hardware
                     HardwareMonitorProviderRegistration.CreateDriverBacked(
                         HardwareMonitorProviderNames.Memory,
                         typeof(MemoryHardwareProvider),
-                        driver => new MemoryHardwareProvider(driver, options)));
+                        driver => new MemoryHardwareProvider(driver, options),
+                        HardwareType.Memory));
 
                 _registrations.Add(
                     HardwareMonitorProviderRegistration.CreateDriverBacked(
                         HardwareMonitorProviderNames.MemoryBmcSpd,
                         typeof(H13SRABmcSpdProvider),
-                        driver => new H13SRABmcSpdProvider(driver, options)));
+                        driver => new H13SRABmcSpdProvider(driver, options),
+                        HardwareType.Memory));
             }
 
             if (options.IncludeMemoryControllerHardware)
@@ -534,7 +548,8 @@ namespace BlackSharp.Hardware
                         typeof(MemoryControllerHardwareProvider),
                         driver => new MemoryControllerHardwareProvider(
                             driver,
-                            CloneSensorLifecycleOptions(options.SensorLifecycleOptions))));
+                            CloneSensorLifecycleOptions(options.SensorLifecycleOptions)),
+                        HardwareType.Memory));
             }
 
             return this;
@@ -569,7 +584,8 @@ namespace BlackSharp.Hardware
                 HardwareMonitorProviderRegistration.Create(
                     HardwareMonitorProviderNames.Network,
                     typeof(NetworkHardwareProvider),
-                    () => new NetworkHardwareProvider(options)));
+                    () => new NetworkHardwareProvider(options),
+                    HardwareType.Network));
 
             if (PlatformOperatingSystem.IsWindows())
             {
@@ -577,7 +593,8 @@ namespace BlackSharp.Hardware
                     HardwareMonitorProviderRegistration.CreateDriverBacked(
                         HardwareMonitorProviderNames.NetworkThermal,
                         typeof(AquantiaThermalHardwareProvider),
-                        driver => new AquantiaThermalHardwareProvider(driver)));
+                        driver => new AquantiaThermalHardwareProvider(driver),
+                        HardwareType.Network));
             }
 
             return this;
@@ -607,7 +624,8 @@ namespace BlackSharp.Hardware
                 HardwareMonitorProviderRegistration.Create(
                     HardwareMonitorProviderNames.PowerMonitor,
                     typeof(PowerMonitorHardwareProvider),
-                    () => new PowerMonitorHardwareProvider(options)));
+                    () => new PowerMonitorHardwareProvider(options),
+                    HardwareType.PowerMonitor));
 
             return this;
         }
@@ -636,7 +654,8 @@ namespace BlackSharp.Hardware
                 HardwareMonitorProviderRegistration.Create(
                     HardwareMonitorProviderNames.PSU,
                     typeof(PSUHardwareProvider),
-                    () => new PSUHardwareProvider(options)));
+                    () => new PSUHardwareProvider(options),
+                    HardwareType.PSU));
 
             return this;
         }
@@ -665,7 +684,8 @@ namespace BlackSharp.Hardware
                 HardwareMonitorProviderRegistration.Create(
                     HardwareMonitorProviderNames.SMBIOS,
                     typeof(SMBIOSHardwareProvider),
-                    () => new SMBIOSHardwareProvider(options)));
+                    () => new SMBIOSHardwareProvider(options),
+                    HardwareType.Firmware));
 
             return this;
         }
@@ -700,7 +720,8 @@ namespace BlackSharp.Hardware
                     HardwareMonitorProviderNames.Storage,
                     typeof(StorageHardwareProvider),
                     () => new StorageHardwareProvider(options),
-                    driver => new StorageHardwareProvider(driver, options)));
+                    driver => new StorageHardwareProvider(driver, options),
+                    HardwareType.Storage));
 
             return this;
         }
@@ -807,7 +828,8 @@ namespace BlackSharp.Hardware
                     HardwareMonitorProviderNames.SuperIO,
                     typeof(SuperIOHardwareProvider),
                     () => new SuperIOHardwareProvider(options),
-                    driver => new SuperIOHardwareProvider(driver, options)));
+                    driver => new SuperIOHardwareProvider(driver, options),
+                    HardwareType.SuperIO));
 
             return this;
         }
@@ -836,7 +858,8 @@ namespace BlackSharp.Hardware
                 HardwareMonitorProviderRegistration.Create(
                     HardwareMonitorProviderNames.UPS,
                     typeof(UPSHardwareProvider),
-                    () => new UPSHardwareProvider(options)));
+                    () => new UPSHardwareProvider(options),
+                    HardwareType.UPS));
 
             return this;
         }

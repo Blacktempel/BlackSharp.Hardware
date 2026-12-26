@@ -943,7 +943,8 @@ namespace BlackSharp.Hardware
                     _timingDiagnostics,
                     _lastDriverOpenDurationMilliseconds,
                     options,
-                    options.IncludeSMBIOSData ? CollectSMBIOSReportSection() : null);
+                    options.IncludeSMBIOSData
+                        && options.Includes(HardwareType.Firmware) ? CollectSMBIOSReportSection() : null);
             }
             finally
             {
@@ -1266,7 +1267,7 @@ namespace BlackSharp.Hardware
                 {
                     var registration = _registrations[i];
 
-                    var diagnostic = new HardwareProviderDiagnostic(registration.Name, registration.RequiresDriver);
+                    var diagnostic = new HardwareProviderDiagnostic(registration.Name, registration.RequiresDriver, registration.HardwareTypes);
 
                     diagnostics[i] = diagnostic;
 

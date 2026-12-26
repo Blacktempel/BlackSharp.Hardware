@@ -84,28 +84,35 @@ namespace BlackSharp.Hardware.Reporting
             HardwareReportOptions options,
             SMBIOSReportSection smbiosSection = null)
         {
-            // Filter SMBIOS hardware once and use the same view for counts and detail output. Otherwise the report
-            // header could advertise items that were intentionally omitted below.
-            var hardwareItems = hardware ?? Array.Empty<IHardware>();
-            var reportHardwareItems = smbiosSection != null
-                ? hardwareItems
-                : hardwareItems
-                    .Where(item => !IsSMBIOSHardware(item))
-                    .ToArray();
+            bool includeSMBIOS = smbiosSection != null && options.Includes(HardwareType.Firmware);
+            bool includeAll    = options.HardwareTypes == null
+                              || Enum.GetValues(typeof(HardwareType)).Cast<HardwareType>().All(options.Includes);
+
+            // Use the same selection for every count and detail section.
+            var reportHardwareItems = new List<ReportNode>();
+
+            CollectHardware(hardware ?? Array.Empty<IHardware>(), options, includeSMBIOS, null, reportHardwareItems);
 
             var builder = new StringBuilder();
 
-            // Emit summary counts before platform diagnostics so truncated reports still describe their hardware
-            // scope and can be compared quickly.
+            // Report the selected totals before the diagnostics.
             builder.AppendLine(CreateExecutableHeader());
             builder.AppendLine("BlackSharp Hardware Report");
             builder.AppendLine("GeneratedUtc: "     + DateTimeOffset.UtcNow.ToString("O", CultureInfo.InvariantCulture));
             AppendTextProperty(builder, 0, "DriverError", driverError);
-            builder.AppendLine("HardwareCount: "    + CountHardware   (reportHardwareItems).ToString(CultureInfo.InvariantCulture));
-            builder.AppendLine("SensorCount: "      + CountSensors    (reportHardwareItems).ToString(CultureInfo.InvariantCulture));
-            builder.AppendLine("ControlCount: "     + CountControls   (reportHardwareItems).ToString(CultureInfo.InvariantCulture));
-            builder.AppendLine("InformationCount: " + CountInformation(reportHardwareItems).ToString(CultureInfo.InvariantCulture));
-            builder.AppendLine("StateCount: "       + CountState      (reportHardwareItems).ToString(CultureInfo.InvariantCulture));
+
+            int sensorCount      = reportHardwareItems.Sum(node => node.Hardware.Sensors?.Count  ?? 0);
+            int controlCount     = reportHardwareItems.Sum(node => node.Hardware.Controls?.Count ?? 0);
+            int informationCount = reportHardwareItems.Sum(node => CountInformationItems(node.Hardware.Information ?? Array.Empty<IHardwareInformation>()));
+            int stateCount       = reportHardwareItems.Sum(node => node.Hardware is IHardwareStateProvider provider
+                ? CountStateItems(provider.State ?? Array.Empty<IHardwareState>())
+                : 0);
+
+            builder.AppendLine("HardwareCount: "    + reportHardwareItems.Count.ToString(CultureInfo.InvariantCulture));
+            builder.AppendLine("SensorCount: "      + sensorCount              .ToString(CultureInfo.InvariantCulture));
+            builder.AppendLine("ControlCount: "     + controlCount             .ToString(CultureInfo.InvariantCulture));
+            builder.AppendLine("InformationCount: " + informationCount         .ToString(CultureInfo.InvariantCulture));
+            builder.AppendLine("StateCount: "       + stateCount               .ToString(CultureInfo.InvariantCulture));
             builder.AppendLine();
 
             AppendExecutionContext(builder, options);
@@ -119,19 +126,28 @@ namespace BlackSharp.Hardware.Reporting
                 driver,
                 driverOpenDiagnostic,
                 lastDriverOpenDurationMilliseconds,
-                options.IncludeSMBusDiagnostics);
+                options.IncludeSMBusDiagnostics && (options.Includes(HardwareType.Memory) || options.Includes(HardwareType.SuperIO)));
 
             builder.AppendLine();
 
-            AppendHardwareMonitorDiagnostics(builder, monitorTimingDiagnostics);
-
-            builder.AppendLine();
-
-            AppendProviderDiagnostics(builder, providerDiagnostics);
-
-            if (smbiosSection != null)
+            if (includeAll)
             {
-                // Raw SMBIOS is a machine-level diagnostic section and is independent of the hardware tree nodes.
+                AppendHardwareMonitorDiagnostics(builder, monitorTimingDiagnostics);
+
+                builder.AppendLine();
+            }
+
+            // A shared provider can disclose details about every category it serves.
+            var reportProviderDiagnostics = includeAll
+                ? providerDiagnostics
+                : providerDiagnostics?.Where(diagnostic => diagnostic != null
+                                                        && diagnostic.HardwareTypes.Count > 0
+                                                        && diagnostic.HardwareTypes.All(options.Includes)).ToArray();
+
+            AppendProviderDiagnostics(builder, reportProviderDiagnostics);
+
+            if (includeSMBIOS)
+            {
                 builder.AppendLine();
 
                 smbiosSection.AppendTo(builder);
@@ -141,22 +157,21 @@ namespace BlackSharp.Hardware.Reporting
 
             if (reportHardwareItems.Count == 0)
             {
-                builder.AppendLine("No hardware discovered.");
+                builder.AppendLine(includeAll ? "No hardware discovered." : "No hardware in the selected categories.");
 
-                return FormatReportText(builder, options);
+                return options.MaskIdentities(builder.ToString());
             }
 
             int  hardwareIndex       = 0;
             bool smbiosHeaderWritten = false;
 
-            // A single running index and SMBIOS-section flag are shared through recursion to keep separators correct
-            // across root and child hardware nodes.
+            // Write the selected devices in discovery order.
             foreach (var item in reportHardwareItems)
             {
-                AppendHardware(builder, item, 0, string.Empty, ref hardwareIndex, ref smbiosHeaderWritten);
+                AppendHardware(builder, item, ref hardwareIndex, ref smbiosHeaderWritten);
             }
 
-            return FormatReportText(builder, options);
+            return options.MaskIdentities(builder.ToString());
         }
 
         #endregion
@@ -288,35 +303,25 @@ namespace BlackSharp.Hardware.Reporting
         }
 
         /// <summary>
-        /// Processes append hardware for the hardware report builder component.
+        /// Writes a selected device and its diagnostic data.
         /// </summary>
-        /// <param name="builder">The builder used by the operation.</param>
-        /// <param name="hardware">The hardware used by the operation.</param>
-        /// <param name="depth">The depth used by the operation.</param>
-        /// <param name="parentHardwareID">The parent hardware identifier.</param>
-        /// <param name="hardwareIndex">The hardware index used by the operation.</param>
-        /// <param name="smbiosHeaderWritten">The SMBIOS header written used by the operation.</param>
-        internal static void AppendHardware(
+        /// <param name="builder">The report buffer.</param>
+        /// <param name="node">The selected device.</param>
+        /// <param name="hardwareIndex">The number of devices already written.</param>
+        /// <param name="smbiosHeaderWritten">Indicates whether the SMBIOS header has been written.</param>
+        private static void AppendHardware(
             StringBuilder builder,
-            IHardware hardware,
-            int depth,
-            string parentHardwareID,
+            ReportNode node,
             ref int hardwareIndex,
             ref bool smbiosHeaderWritten)
         {
-            if (hardware == null)
-            {
-                return;
-            }
-
+            var hardware    = node.Hardware;
             var sensors     = hardware.Sensors     ?? Array.Empty<ISensor>();
             var information = hardware.Information ?? Array.Empty<IHardwareInformation>();
             var state       = hardware is IHardwareStateProvider stateProvider ? stateProvider.State ?? Array.Empty<IHardwareState>() : Array.Empty<IHardwareState>();
             var controls    = hardware.Controls    ?? Array.Empty<IControl>();
-            var subHardware = hardware.SubHardware ?? Array.Empty<IHardware>();
 
-            // SMBIOS-derived nodes form a dedicated report section. All other nodes retain ordinary separators even
-            // when SMBIOS nodes appear midway through a recursively flattened tree.
+            // Write the dedicated SMBIOS header once.
             if (IsSMBIOSHardware(hardware) && !smbiosHeaderWritten)
             {
                 if (hardwareIndex > 0)
@@ -343,11 +348,11 @@ namespace BlackSharp.Hardware.Reporting
             StringBuilderUtilities.AppendLine(builder, 1, nameof(hardware.ID          ) + ": " + FormatText(hardware.ID  )                );
             StringBuilderUtilities.AppendLine(builder, 1, nameof(hardware.Name        ) + ": " + FormatText(hardware.Name)                );
             StringBuilderUtilities.AppendLine(builder, 1, nameof(hardware.HardwareType) + ": " + FormatHardwareType(hardware.HardwareType));
-            StringBuilderUtilities.AppendLine(builder, 1, "TreeDepth: " + depth.ToString(CultureInfo.InvariantCulture)                    );
+            StringBuilderUtilities.AppendLine(builder, 1, "TreeDepth: " + node.Depth.ToString(CultureInfo.InvariantCulture)               );
 
-            if (!string.IsNullOrWhiteSpace(parentHardwareID))
+            if (!string.IsNullOrWhiteSpace(node.ParentHardwareID))
             {
-                StringBuilderUtilities.AppendLine(builder, 1, "ParentHardwareID: " + parentHardwareID);
+                StringBuilderUtilities.AppendLine(builder, 1, "ParentHardwareID: " + node.ParentHardwareID);
             }
 
             StringBuilderUtilities.AppendLine(builder, 1, nameof(hardware.Manufacturer) + ": " + FormatText(hardware.Manufacturer       ));
@@ -357,7 +362,7 @@ namespace BlackSharp.Hardware.Reporting
             StringBuilderUtilities.AppendLine(builder, 1, "StateCount: "       + state      .Count.ToString(CultureInfo.InvariantCulture));
             StringBuilderUtilities.AppendLine(builder, 1, "SensorCount: "      + sensors    .Count.ToString(CultureInfo.InvariantCulture));
             StringBuilderUtilities.AppendLine(builder, 1, "ControlCount: "     + controls   .Count.ToString(CultureInfo.InvariantCulture));
-            StringBuilderUtilities.AppendLine(builder, 1, "SubHardwareCount: " + subHardware.Count.ToString(CultureInfo.InvariantCulture));
+            StringBuilderUtilities.AppendLine(builder, 1, "SubHardwareCount: " + node.ChildCount  .ToString(CultureInfo.InvariantCulture));
 
             if (information.Count > 0)
             {
@@ -406,16 +411,6 @@ namespace BlackSharp.Hardware.Reporting
                 // Append implementation-specific diagnostics after common fields so parsers can always consume the
                 // stable report prefix first.
                 AppendHardwareSpecificReport(builder, reportProvider, 1);
-            }
-
-            var hardwareID = string.IsNullOrWhiteSpace(hardware.ID)
-                ? hardware.Name
-                : hardware.ID;
-
-            // Flatten children depth-first while carrying parent identity explicitly for reconstructing the tree.
-            foreach (var child in subHardware)
-            {
-                AppendHardware(builder, child, depth + 1, hardwareID, ref hardwareIndex, ref smbiosHeaderWritten);
             }
         }
 
@@ -1046,77 +1041,6 @@ namespace BlackSharp.Hardware.Reporting
         }
 
         /// <summary>
-        /// Processes count controls for the hardware report builder component.
-        /// </summary>
-        /// <param name="hardware">The hardware used by the operation.</param>
-        /// <returns>The value produced by count controls.</returns>
-        internal static int CountControls(IEnumerable<IHardware> hardware)
-        {
-            return CountHardwareContent(hardware, item => item.Controls?.Count ?? 0);
-        }
-
-        /// <summary>
-        /// Processes count hardware for the hardware report builder component.
-        /// </summary>
-        /// <param name="hardware">The hardware used by the operation.</param>
-        /// <returns>The value produced by count hardware.</returns>
-        internal static int CountHardware(IEnumerable<IHardware> hardware)
-        {
-            return CountHardwareContent(hardware, item => 1);
-        }
-
-        /// <summary>
-        /// Processes count hardware content for the hardware report builder component.
-        /// </summary>
-        /// <param name="hardware">The hardware used by the operation.</param>
-        /// <param name="countItem">The count item used by the operation.</param>
-        /// <returns>The value produced by count hardware content.</returns>
-        internal static int CountHardwareContent(IEnumerable<IHardware> hardware, Func<IHardware, int> countItem)
-        {
-            int count = 0;
-
-            // Count information entries across every hardware item and its nested children.
-            foreach (var item in hardware)
-            {
-                if (item == null)
-                {
-                    continue;
-                }
-
-                count += countItem(item);
-
-                count += CountHardwareContent(item.SubHardware ?? Array.Empty<IHardware>(), countItem);
-            }
-
-            return count;
-        }
-
-        /// <summary>
-        /// Processes count information for the hardware report builder component.
-        /// </summary>
-        /// <param name="hardware">The hardware used by the operation.</param>
-        /// <returns>The value produced by count information.</returns>
-        internal static int CountInformation(IEnumerable<IHardware> hardware)
-        {
-            int count = 0;
-
-            // Count information entries across every hardware item and its nested children.
-            foreach (var item in hardware)
-            {
-                if (item == null)
-                {
-                    continue;
-                }
-
-                // Information entries have their own child hierarchy in addition to hardware subtrees.
-                count += CountInformationItems(item.Information ?? Array.Empty<IHardwareInformation>());
-                count += CountInformation     (item.SubHardware ?? Array.Empty<IHardware>());
-            }
-
-            return count;
-        }
-
-        /// <summary>
         /// Processes count information items for the hardware report builder component.
         /// </summary>
         /// <param name="information">The information used by the operation.</param>
@@ -1124,34 +1048,6 @@ namespace BlackSharp.Hardware.Reporting
         internal static int CountInformationItems(IEnumerable<IHardwareInformation> information)
         {
             return CountTreeItems(information, item => item.Children ?? Array.Empty<IHardwareInformation>());
-        }
-
-        /// <summary>
-        /// Processes count state for the hardware report builder component.
-        /// </summary>
-        /// <param name="hardware">The hardware used by the operation.</param>
-        /// <returns>The value produced by count state.</returns>
-        internal static int CountState(IEnumerable<IHardware> hardware)
-        {
-            int count = 0;
-
-            // Count state entries across every hardware item and its nested children.
-            foreach (var item in hardware)
-            {
-                if (item == null)
-                {
-                    continue;
-                }
-
-                if (item is IHardwareStateProvider stateProvider)
-                {
-                    count += CountStateItems(stateProvider.State ?? Array.Empty<IHardwareState>());
-                }
-
-                count += CountState(item.SubHardware ?? Array.Empty<IHardware>());
-            }
-
-            return count;
         }
 
         /// <summary>
@@ -1178,7 +1074,7 @@ namespace BlackSharp.Hardware.Reporting
         {
             int count = 0;
 
-            // Use the supplied child selector for both information and state trees without assuming a concrete type.
+            // Count each entry before visiting its children.
             foreach (var item in items)
             {
                 if (item == null)
@@ -1192,16 +1088,6 @@ namespace BlackSharp.Hardware.Reporting
             }
 
             return count;
-        }
-
-        /// <summary>
-        /// Processes count sensors for the hardware report builder component.
-        /// </summary>
-        /// <param name="hardware">The hardware used by the operation.</param>
-        /// <returns>The value produced by count sensors.</returns>
-        internal static int CountSensors(IEnumerable<IHardware> hardware)
-        {
-            return CountHardwareContent(hardware, item => item.Sensors?.Count ?? 0);
         }
 
         /// <summary>
@@ -1686,25 +1572,96 @@ namespace BlackSharp.Hardware.Reporting
         #region Private
 
         /// <summary>
-        /// Formats the report buffer with the configured execution identities.
+        /// Collects selected devices in depth-first order.
+        /// A selected child inherits the nearest selected ancestor.
         /// </summary>
-        /// <param name="builder">The populated report buffer.</param>
-        /// <param name="options">The execution identities to include.</param>
-        /// <returns>The formatted hardware report.</returns>
-        private static string FormatReportText(StringBuilder builder, HardwareReportOptions options)
+        /// <param name="hardware">The devices at the current level.</param>
+        /// <param name="options">The selected categories.</param>
+        /// <param name="includeSMBIOS">Indicates whether SMBIOS data is available for this report.</param>
+        /// <param name="parent">The nearest selected ancestor.</param>
+        /// <param name="nodes">The selected devices in report order.</param>
+        private static void CollectHardware(
+            IReadOnlyList<IHardware> hardware,
+            HardwareReportOptions options,
+            bool includeSMBIOS,
+            ReportNode parent,
+            List<ReportNode> nodes)
         {
-            var text = builder.ToString();
-
-            if (options.IncludeComputerName && options.IncludeUserName)
+            // Visit children even if the category of their parent is excluded.
+            foreach (var item in hardware)
             {
-                return text;
+                if (item == null || (!includeSMBIOS && IsSMBIOSHardware(item)))
+                {
+                    continue;
+                }
+
+                var owner = parent;
+
+                if (options.Includes(item.HardwareType))
+                {
+                    owner = new ReportNode(item, parent);
+
+                    nodes.Add(owner);
+
+                    if (parent != null)
+                    {
+                        ++parent.ChildCount;
+                    }
+                }
+
+                if (item.SubHardware != null)
+                {
+                    CollectHardware(item.SubHardware, options, includeSMBIOS, owner, nodes);
+                }
+            }
+        }
+
+        #endregion
+
+        #region Nested Types
+
+        /// <summary>
+        /// Describes a device's position in the selected report tree.
+        /// </summary>
+        private sealed class ReportNode
+        {
+            /// <summary>
+            /// Initializes the device with its nearest selected parent.
+            /// </summary>
+            /// <param name="hardware">The selected device.</param>
+            /// <param name="parent">The selected parent or null for a root.</param>
+            public ReportNode(IHardware hardware, ReportNode parent)
+            {
+                Hardware = hardware;
+
+                if (parent != null)
+                {
+                    Depth            = parent.Depth + 1;
+                    ParentHardwareID = string.IsNullOrWhiteSpace(parent.Hardware.ID)
+                        ? parent.Hardware.Name
+                        : parent.Hardware.ID;
+                }
             }
 
-            return HardwareReportPrivacy.MaskIdentities(
-                text,
-                options.IncludeComputerName ? null : Environment.MachineName,
-                options.IncludeUserName     ? null : Environment.UserName,
-                options.IncludeUserName     ? null : Environment.GetFolderPath(Environment.SpecialFolder.UserProfile));
+            /// <summary>
+            /// Gets the selected device.
+            /// </summary>
+            public IHardware Hardware { get; }
+
+            /// <summary>
+            /// Gets the depth in the selected tree.
+            /// </summary>
+            public int Depth { get; }
+
+            /// <summary>
+            /// Gets the identifier of the nearest selected parent.
+            /// </summary>
+            public string ParentHardwareID { get; }
+
+            /// <summary>
+            /// Gets or sets the number of direct children in the selected tree.
+            /// </summary>
+            public int ChildCount { get; set; }
         }
 
         #endregion
