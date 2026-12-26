@@ -13,8 +13,11 @@ using BlackSharp.Hardware.Cooler.Provider;
 using BlackSharp.Hardware.CPU.Provider;
 using BlackSharp.Hardware.Display.Provider;
 using BlackSharp.Hardware.EmbeddedController.Provider;
+using BlackSharp.Hardware.Enums;
 using BlackSharp.Hardware.GPU.Provider;
+using BlackSharp.Hardware.Interfaces;
 using BlackSharp.Hardware.Internal;
+using BlackSharp.Hardware.Internal.Factories;
 using BlackSharp.Hardware.Memory.Provider;
 using BlackSharp.Hardware.Network.Provider;
 using BlackSharp.Hardware.PowerMonitor.Provider;
@@ -135,11 +138,10 @@ namespace BlackSharp.Hardware
             configure?.Invoke(options);
 
             _registrations.Add(
-                HardwareMonitorProviderRegistration.CreateDriverOptional(
+                HardwareMonitorProviderRegistration.Create(
                     HardwareMonitorProviderNames.ACPI,
-                    typeof(ACPIHardwareProvider),
-                    () => new ACPIHardwareProvider(options),
-                    driver => new ACPIHardwareProvider(driver, options),
+                    ProviderDriverMode.Optional,
+                    new ACPIHardwareProviderFactory(options),
                     HardwareType.ACPI));
 
             return this;
@@ -173,8 +175,8 @@ namespace BlackSharp.Hardware
             _registrations.Add(
                 HardwareMonitorProviderRegistration.Create(
                     HardwareMonitorProviderNames.AuxiliaryControllers,
-                    typeof(Nuc126HardwareProvider),
-                    () => new Nuc126HardwareProvider(options),
+                    ProviderDriverMode.None,
+                    new Nuc126HardwareProviderFactory(options),
                     HardwareType.AuxiliaryController));
 
             return this;
@@ -208,8 +210,8 @@ namespace BlackSharp.Hardware
             _registrations.Add(
                 HardwareMonitorProviderRegistration.Create(
                     HardwareMonitorProviderNames.Battery,
-                    typeof(BatteryHardwareProvider),
-                    () => new BatteryHardwareProvider(options),
+                    ProviderDriverMode.None,
+                    new BatteryHardwareProviderFactory(options),
                     HardwareType.Battery));
 
             return this;
@@ -236,11 +238,10 @@ namespace BlackSharp.Hardware
             configure?.Invoke(options);
 
             _registrations.Add(
-                HardwareMonitorProviderRegistration.CreateDriverOptional(
+                HardwareMonitorProviderRegistration.Create(
                     HardwareMonitorProviderNames.Chipset,
-                    typeof(ChipsetHardwareProvider),
-                    () => new ChipsetHardwareProvider(options),
-                    driver => new ChipsetHardwareProvider(driver, options),
+                    ProviderDriverMode.Optional,
+                    new ChipsetHardwareProviderFactory(options),
                     HardwareType.Chipset));
 
             return this;
@@ -269,8 +270,8 @@ namespace BlackSharp.Hardware
             _registrations.Add(
                 HardwareMonitorProviderRegistration.Create(
                     HardwareMonitorProviderNames.Cooler,
-                    typeof(CoolerHardwareProvider),
-                    () => new CoolerHardwareProvider(options),
+                    ProviderDriverMode.None,
+                    new CoolerHardwareProviderFactory(options),
                     HardwareType.Cooling));
 
             return this;
@@ -302,10 +303,10 @@ namespace BlackSharp.Hardware
             configure?.Invoke(options);
 
             _registrations.Add(
-                HardwareMonitorProviderRegistration.CreateDriverBacked(
+                HardwareMonitorProviderRegistration.Create(
                     HardwareMonitorProviderNames.CPU,
-                    typeof(CPUHardwareProvider),
-                    driver => new CPUHardwareProvider(driver, options),
+                    ProviderDriverMode.Required,
+                    new CPUHardwareProviderFactory(options),
                     HardwareType.CPU));
 
             return this;
@@ -357,11 +358,10 @@ namespace BlackSharp.Hardware
             configure?.Invoke(options);
 
             _registrations.Add(
-                HardwareMonitorProviderRegistration.CreateDriverOptional(
+                HardwareMonitorProviderRegistration.Create(
                     HardwareMonitorProviderNames.EmbeddedController,
-                    typeof(EmbeddedControllerHardwareProvider),
-                    () => new EmbeddedControllerHardwareProvider(options),
-                    driver => new EmbeddedControllerHardwareProvider(driver, options),
+                    ProviderDriverMode.Optional,
+                    new EmbeddedControllerHardwareProviderFactory(options),
                     HardwareType.EmbeddedController));
 
             return this;
@@ -390,8 +390,8 @@ namespace BlackSharp.Hardware
             _registrations.Add(
                 HardwareMonitorProviderRegistration.Create(
                     HardwareMonitorProviderNames.Display,
-                    typeof(DisplayHardwareProvider),
-                    () => new DisplayHardwareProvider(options),
+                    ProviderDriverMode.None,
+                    new DisplayHardwareProviderFactory(options),
                     HardwareType.Display));
 
             return this;
@@ -423,11 +423,10 @@ namespace BlackSharp.Hardware
             configure?.Invoke(options);
 
             _registrations.Add(
-                HardwareMonitorProviderRegistration.CreateDriverOptional(
+                HardwareMonitorProviderRegistration.Create(
                     HardwareMonitorProviderNames.GPU,
-                    typeof(GPUHardwareProvider),
-                    () => new GPUHardwareProvider(options),
-                    driver => new GPUHardwareProvider(driver, options),
+                    ProviderDriverMode.Optional,
+                    new GPUHardwareProviderFactory(options),
                     HardwareType.GPU));
 
             return this;
@@ -459,11 +458,10 @@ namespace BlackSharp.Hardware
             configure?.Invoke(options);
 
             _registrations.Add(
-                HardwareMonitorProviderRegistration.CreateDriverOptional(
+                HardwareMonitorProviderRegistration.Create(
                     HardwareMonitorProviderNames.Mainboard,
-                    typeof(MainboardHardwareProvider),
-                    () => new MainboardHardwareProvider(options),
-                    driver => new MainboardHardwareProvider(driver, options),
+                    ProviderDriverMode.Optional,
+                    new MainboardHardwareProviderFactory(options),
                     HardwareType.EmbeddedController, HardwareType.SuperIO, HardwareType.Other));
 
             return this;
@@ -479,16 +477,23 @@ namespace BlackSharp.Hardware
         }
 
         /// <summary>
-        /// Processes with provider for the hardware monitor builder component.
+        /// Registers a factory for a custom hardware provider.
         /// </summary>
-        /// <typeparam name="TProvider">The concrete provider type that owns initialization diagnostics.</typeparam>
-        /// <param name="name">The human-readable name associated with the target object.</param>
-        /// <param name="providerFactory">The provider factory used by the operation.</param>
-        /// <returns>The value produced by with provider.</returns>
-        public HardwareMonitorBuilder WithProvider<TProvider>(string name, Func<TProvider> providerFactory)
+        /// <typeparam name="TProvider">The concrete provider type used for diagnostics.</typeparam>
+        /// <param name="name">The provider name used in diagnostics.</param>
+        /// <param name="providerFactory">The factory invoked during monitor initialization.</param>
+        /// <param name="driverMode">The provider's driver dependency. The default is independent of the driver.</param>
+        /// <returns>This builder.</returns>
+        /// <exception cref="ArgumentException">The name is blank or the provider type is not concrete.</exception>
+        /// <exception cref="ArgumentNullException">The factory is null.</exception>
+        /// <exception cref="ArgumentOutOfRangeException">The driver mode is unknown.</exception>
+        public HardwareMonitorBuilder WithProvider<TProvider>(
+            string name,
+            IHardwareProviderFactory<TProvider> providerFactory,
+            ProviderDriverMode driverMode = ProviderDriverMode.None)
             where TProvider : class, IHardwareProvider
         {
-            _registrations.Add(HardwareMonitorProviderRegistration.Create(name, typeof(TProvider), providerFactory));
+            _registrations.Add(HardwareMonitorProviderRegistration.Create(name, driverMode, providerFactory));
 
             return this;
         }
@@ -518,37 +523,35 @@ namespace BlackSharp.Hardware
                 _registrations.Add(
                     HardwareMonitorProviderRegistration.Create(
                         HardwareMonitorProviderNames.SystemMemory,
-                        typeof(SystemMemoryHardwareProvider),
-                        () => new SystemMemoryHardwareProvider(CloneSensorLifecycleOptions(options.SensorLifecycleOptions)),
+                        ProviderDriverMode.None,
+                        new SystemMemoryHardwareProviderFactory(options),
                         HardwareType.Memory));
             }
 
             if (options.IncludeMemoryModules)
             {
                 _registrations.Add(
-                    HardwareMonitorProviderRegistration.CreateDriverBacked(
+                    HardwareMonitorProviderRegistration.Create(
                         HardwareMonitorProviderNames.Memory,
-                        typeof(MemoryHardwareProvider),
-                        driver => new MemoryHardwareProvider(driver, options),
+                        ProviderDriverMode.Required,
+                        new MemoryHardwareProviderFactory(options),
                         HardwareType.Memory));
 
                 _registrations.Add(
-                    HardwareMonitorProviderRegistration.CreateDriverBacked(
+                    HardwareMonitorProviderRegistration.Create(
                         HardwareMonitorProviderNames.MemoryBmcSpd,
-                        typeof(H13SRABmcSpdProvider),
-                        driver => new H13SRABmcSpdProvider(driver, options),
+                        ProviderDriverMode.Required,
+                        new H13SRABmcSpdProviderFactory(options),
                         HardwareType.Memory));
             }
 
             if (options.IncludeMemoryControllerHardware)
             {
                 _registrations.Add(
-                    HardwareMonitorProviderRegistration.CreateDriverBacked(
+                    HardwareMonitorProviderRegistration.Create(
                         HardwareMonitorProviderNames.MemoryController,
-                        typeof(MemoryControllerHardwareProvider),
-                        driver => new MemoryControllerHardwareProvider(
-                            driver,
-                            CloneSensorLifecycleOptions(options.SensorLifecycleOptions)),
+                        ProviderDriverMode.Required,
+                        new MemoryControllerHardwareProviderFactory(options),
                         HardwareType.Memory));
             }
 
@@ -583,17 +586,17 @@ namespace BlackSharp.Hardware
             _registrations.Add(
                 HardwareMonitorProviderRegistration.Create(
                     HardwareMonitorProviderNames.Network,
-                    typeof(NetworkHardwareProvider),
-                    () => new NetworkHardwareProvider(options),
+                    ProviderDriverMode.None,
+                    new NetworkHardwareProviderFactory(options),
                     HardwareType.Network));
 
             if (PlatformOperatingSystem.IsWindows())
             {
                 _registrations.Add(
-                    HardwareMonitorProviderRegistration.CreateDriverBacked(
+                    HardwareMonitorProviderRegistration.Create(
                         HardwareMonitorProviderNames.NetworkThermal,
-                        typeof(AquantiaThermalHardwareProvider),
-                        driver => new AquantiaThermalHardwareProvider(driver),
+                        ProviderDriverMode.Required,
+                        new AquantiaThermalHardwareProviderFactory(),
                         HardwareType.Network));
             }
 
@@ -623,8 +626,8 @@ namespace BlackSharp.Hardware
             _registrations.Add(
                 HardwareMonitorProviderRegistration.Create(
                     HardwareMonitorProviderNames.PowerMonitor,
-                    typeof(PowerMonitorHardwareProvider),
-                    () => new PowerMonitorHardwareProvider(options),
+                    ProviderDriverMode.None,
+                    new PowerMonitorHardwareProviderFactory(options),
                     HardwareType.PowerMonitor));
 
             return this;
@@ -653,8 +656,8 @@ namespace BlackSharp.Hardware
             _registrations.Add(
                 HardwareMonitorProviderRegistration.Create(
                     HardwareMonitorProviderNames.PSU,
-                    typeof(PSUHardwareProvider),
-                    () => new PSUHardwareProvider(options),
+                    ProviderDriverMode.None,
+                    new PSUHardwareProviderFactory(options),
                     HardwareType.PSU));
 
             return this;
@@ -683,8 +686,8 @@ namespace BlackSharp.Hardware
             _registrations.Add(
                 HardwareMonitorProviderRegistration.Create(
                     HardwareMonitorProviderNames.SMBIOS,
-                    typeof(SMBIOSHardwareProvider),
-                    () => new SMBIOSHardwareProvider(options),
+                    ProviderDriverMode.None,
+                    new SMBIOSHardwareProviderFactory(options),
                     HardwareType.Firmware));
 
             return this;
@@ -716,11 +719,10 @@ namespace BlackSharp.Hardware
             configure?.Invoke(options);
 
             _registrations.Add(
-                HardwareMonitorProviderRegistration.CreateDriverOptional(
+                HardwareMonitorProviderRegistration.Create(
                     HardwareMonitorProviderNames.Storage,
-                    typeof(StorageHardwareProvider),
-                    () => new StorageHardwareProvider(options),
-                    driver => new StorageHardwareProvider(driver, options),
+                    ProviderDriverMode.Optional,
+                    new StorageHardwareProviderFactory(options),
                     HardwareType.Storage));
 
             return this;
@@ -824,11 +826,10 @@ namespace BlackSharp.Hardware
             configure?.Invoke(options);
 
             _registrations.Add(
-                HardwareMonitorProviderRegistration.CreateDriverOptional(
+                HardwareMonitorProviderRegistration.Create(
                     HardwareMonitorProviderNames.SuperIO,
-                    typeof(SuperIOHardwareProvider),
-                    () => new SuperIOHardwareProvider(options),
-                    driver => new SuperIOHardwareProvider(driver, options),
+                    ProviderDriverMode.Optional,
+                    new SuperIOHardwareProviderFactory(options),
                     HardwareType.SuperIO));
 
             return this;
@@ -857,8 +858,8 @@ namespace BlackSharp.Hardware
             _registrations.Add(
                 HardwareMonitorProviderRegistration.Create(
                     HardwareMonitorProviderNames.UPS,
-                    typeof(UPSHardwareProvider),
-                    () => new UPSHardwareProvider(options),
+                    ProviderDriverMode.None,
+                    new UPSHardwareProviderFactory(options),
                     HardwareType.UPS));
 
             return this;

@@ -14,6 +14,7 @@ using BlackSharp.Hardware.Abstractions.Interfaces;
 using BlackSharp.Hardware.Abstractions.Logging;
 using BlackSharp.Hardware.Abstractions.Monitoring;
 using BlackSharp.Hardware.Diagnostics;
+using BlackSharp.Hardware.Enums;
 using BlackSharp.Hardware.Internal;
 using BlackSharp.Hardware.Models;
 using BlackSharp.Hardware.Reporting;
@@ -1245,10 +1246,7 @@ namespace BlackSharp.Hardware
 
             try
             {
-                // Open the privileged driver once before constructing any provider whose factory may require it.
-                var needsDriver = _registrations.Any(registration =>
-                    registration.RequiresDriver
-                 || registration.DriverProviderFactory != null);
+                var needsDriver = _registrations.Any(registration => registration.DriverMode != ProviderDriverMode.None);
 
                 if (needsDriver)
                 {

@@ -7,6 +7,7 @@ using BlackSharp.Driver.Interop.Enums;
 using BlackSharp.Driver.Interop.Structures;
 using BlackSharp.Hardware.Abstractions.Enums;
 using BlackSharp.Hardware.Abstractions.Interfaces;
+using BlackSharp.Hardware.Interfaces;
 using BlackSharp.Hardware.Provider;
 using BlackSharp.Hardware.SuperIO.Identity;
 using System.Runtime.InteropServices;
@@ -35,7 +36,7 @@ namespace BlackSharp.Hardware.Tests.Provider
             using var backend = new LegionBackend();
             using var device  = new DriverDevice(backend);
 
-            var provider = new MainboardHardwareProvider(device, new MainboardHardwareProviderOptions
+            var factory = new MainboardProviderFactory(device, new MainboardHardwareProviderOptions
             {
                 IncludeEmbeddedController = includeEmbeddedController,
                 IncludeSuperIO            = false,
@@ -46,7 +47,7 @@ namespace BlackSharp.Hardware.Tests.Provider
 
             // Act
             using var monitor = HardwareMonitor.Create()
-                .WithProvider("Mainboard", () => provider)
+                .WithProvider("Mainboard", factory)
                 .WithRediscoveryInterval(TimeSpan.Zero)
                 .Open();
 
@@ -74,7 +75,7 @@ namespace BlackSharp.Hardware.Tests.Provider
             using var backend = new LegionBackend();
             using var device  = new DriverDevice(backend);
 
-            var provider = new MainboardHardwareProvider(device, new MainboardHardwareProviderOptions
+            var factory = new MainboardProviderFactory(device, new MainboardHardwareProviderOptions
             {
                 IncludeEmbeddedController = true,
                 IncludeSuperIO            = false,
@@ -85,7 +86,7 @@ namespace BlackSharp.Hardware.Tests.Provider
             });
 
             using var monitor = HardwareMonitor.Create()
-                .WithProvider("Mainboard", () => provider)
+                .WithProvider("Mainboard", factory)
                 .WithRediscoveryInterval(TimeSpan.Zero)
                 .Open();
 
@@ -120,7 +121,7 @@ namespace BlackSharp.Hardware.Tests.Provider
             using var backend = new LegionBackend { FailWrites = false };
             using var device  = new DriverDevice(backend);
 
-            var provider = new MainboardHardwareProvider(device, new MainboardHardwareProviderOptions
+            var factory = new MainboardProviderFactory(device, new MainboardHardwareProviderOptions
             {
                 IncludeEmbeddedController = true,
                 IncludeSuperIO            = false,
@@ -131,7 +132,7 @@ namespace BlackSharp.Hardware.Tests.Provider
             });
 
             using var monitor = HardwareMonitor.Create()
-                .WithProvider("Mainboard", () => provider)
+                .WithProvider("Mainboard", factory)
                 .WithRediscoveryInterval(TimeSpan.Zero)
                 .Open();
 
@@ -159,7 +160,56 @@ namespace BlackSharp.Hardware.Tests.Provider
         #region Nested Types
 
         /// <summary>
-        /// Returns Legion telemetry and optionally simulates a failed target write requiring restoration.
+        /// Creates mainboard providers with the simulated device.
+        /// </summary>
+        private sealed class MainboardProviderFactory : IHardwareProviderFactory<MainboardHardwareProvider>
+        {
+            #region Constructor
+
+            /// <summary>
+            /// Stores the simulated device and its discovery options.
+            /// </summary>
+            /// <param name="device">The device backed by the test backend.</param>
+            /// <param name="options">The mainboard discovery options.</param>
+            public MainboardProviderFactory(DriverDevice device, MainboardHardwareProviderOptions options)
+            {
+                _device  = device;
+                _options = options;
+            }
+
+            #endregion
+
+            #region Fields
+
+            /// <summary>
+            /// The simulated device supplied by the test.
+            /// </summary>
+            private readonly DriverDevice                     _device;
+
+            /// <summary>
+            /// The mainboard discovery options.
+            /// </summary>
+            private readonly MainboardHardwareProviderOptions _options;
+
+            #endregion
+
+            #region Public
+
+            /// <summary>
+            /// Creates a mainboard provider using the simulated device.
+            /// </summary>
+            /// <param name="driver">The unused monitor driver.</param>
+            /// <returns>The configured mainboard provider.</returns>
+            public MainboardHardwareProvider CreateProvider(DriverDevice driver)
+            {
+                return new MainboardHardwareProvider(_device, _options);
+            }
+
+            #endregion
+        }
+
+        /// <summary>
+        /// Simulates a native transport for the Lenovo Legion embedded controller.
         /// </summary>
         private sealed class LegionBackend : NativeHardwareBackend
         {

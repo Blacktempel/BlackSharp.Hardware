@@ -1,0 +1,35 @@
+﻿// SPDX-License-Identifier: MPL-2.0
+
+using BlackSharp.Driver.Devices;
+using BlackSharp.Hardware.Interfaces;
+using BlackSharp.Hardware.Network.Provider;
+
+namespace BlackSharp.Hardware.Internal.Factories
+{
+    /// <summary>
+    /// Creates instances of <see cref="NetworkHardwareProvider"/>.
+    /// </summary>
+    /// <param name="options">The configured provider options.</param>
+    internal sealed class NetworkHardwareProviderFactory(NetworkHardwareProviderOptions options)
+        : IHardwareProviderFactory<NetworkHardwareProvider>
+    {
+        #region Fields
+
+        /// <summary>
+        /// The options shared by the builder and this factory.
+        /// </summary>
+        private readonly NetworkHardwareProviderOptions _options = options;
+
+        #endregion
+
+        #region Public
+
+        /// <inheritdoc/>
+        public NetworkHardwareProvider CreateProvider(DriverDevice driver)
+        {
+            return new NetworkHardwareProvider(_options);
+        }
+
+        #endregion
+    }
+}

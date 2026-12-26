@@ -1259,7 +1259,7 @@ namespace BlackSharp.Hardware.Tests.Reporting
         /// <summary>
         /// Reports backend availability. Rejects native control requests.
         /// </summary>
-        sealed class FailingNativeHardwareBackend : NativeHardwareBackend
+        internal sealed class FailingNativeHardwareBackend : NativeHardwareBackend
         {
             #region Properties
 

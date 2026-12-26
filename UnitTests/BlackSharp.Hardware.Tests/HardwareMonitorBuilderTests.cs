@@ -1,14 +1,18 @@
 ﻿// SPDX-License-Identifier: MPL-2.0
 
 using BlackSharp.Core.Logging;
+using BlackSharp.Driver.Devices;
 using BlackSharp.Hardware.Abstractions.Enums;
 using BlackSharp.Hardware.Abstractions.Interfaces;
 using BlackSharp.Hardware.Abstractions.Logging;
 using BlackSharp.Hardware.Chipset.Provider;
+using BlackSharp.Hardware.Enums;
+using BlackSharp.Hardware.Interfaces;
 using BlackSharp.Hardware.Internal;
 using BlackSharp.Hardware.Memory.Provider;
 using BlackSharp.Hardware.Reporting;
 using BlackSharp.Hardware.SMBIOS.Provider;
+using BlackSharp.Hardware.Tests.Reporting;
 
 namespace BlackSharp.Hardware.Tests
 {
@@ -32,7 +36,7 @@ namespace BlackSharp.Hardware.Tests
 
             // Act
             using (var monitor = new HardwareMonitorBuilder()
-                .WithProvider("Empty", () => new EmptyProvider())
+                .WithProvider("Empty", new EmptyProviderFactory())
                 .WithRediscoveryInterval(TimeSpan.Zero)
                 .Open())
             {
@@ -107,7 +111,7 @@ namespace BlackSharp.Hardware.Tests
 
                 // Act
                 using (var monitor = new HardwareMonitorBuilder()
-                    .WithProvider("Empty", () => new EmptyProvider())
+                    .WithProvider("Empty", new EmptyProviderFactory())
                     .WithRediscoveryInterval(TimeSpan.Zero)
                     .Open())
                 {
@@ -119,7 +123,7 @@ namespace BlackSharp.Hardware.Tests
                 var previousLength = new FileInfo(logFilePath).Length;
 
                 using (var filteredMonitor = new HardwareMonitorBuilder()
-                    .WithProvider("Empty", () => new EmptyProvider())
+                    .WithProvider("Empty", new EmptyProviderFactory())
                     .WithRediscoveryInterval(TimeSpan.Zero)
                     .Open())
                 {
@@ -157,8 +161,8 @@ namespace BlackSharp.Hardware.Tests
 
                 // Act
                 using var monitor = new HardwareMonitorBuilder()
-                    .WithProvider<EmptyProvider>("UnrelatedName", () => throw new InvalidOperationException("Factory failed."))
-                    .WithProvider("Healthy", () => new EmptyProvider())
+                    .WithProvider<EmptyProvider>("UnrelatedName", new FailingProviderFactory())
+                    .WithProvider("Healthy", new EmptyProviderFactory())
                     .WithRediscoveryInterval(TimeSpan.Zero)
                     .Open();
 
@@ -226,7 +230,7 @@ namespace BlackSharp.Hardware.Tests
             Assert.AreSame(builder, builder.WithRediscoveryInterval(TimeSpan.FromSeconds(1)));
             Assert.AreSame(builder, builder.WithDriverOptions(_ => { }));
             Assert.AreSame(builder, builder.WithSensorLifecycle(_ => { }));
-            Assert.AreSame(builder, builder.WithProvider("Empty", () => new EmptyProvider()));
+            Assert.AreSame(builder, builder.WithProvider("Empty", new EmptyProviderFactory()));
 
             Assert.ThrowsExactly<ArgumentNullException>(() => builder.WithDriverOptions(null));
             Assert.ThrowsExactly<ArgumentNullException>(() => builder.WithSensorLifecycle(null));
@@ -241,12 +245,12 @@ namespace BlackSharp.Hardware.Tests
         {
             // Arrange
             using var first = await new HardwareMonitorBuilder()
-                .WithProvider("Empty", () => new EmptyProvider())
+                .WithProvider("Empty", new EmptyProviderFactory())
                 .OpenAsync();
 
             // Act
             using var second = await new HardwareMonitorBuilder()
-                .WithProvider("Empty", () => new EmptyProvider())
+                .WithProvider("Empty", new EmptyProviderFactory())
                 .OpenAsync(CancellationToken.None);
 
             // Assert
@@ -264,7 +268,7 @@ namespace BlackSharp.Hardware.Tests
             var reportOptions = new HardwareReportOptions { IncludeSMBIOSData = false };
 
             var monitor = new HardwareMonitorBuilder()
-                .WithProvider("Empty", () => new EmptyProvider())
+                .WithProvider("Empty", new EmptyProviderFactory())
                 .WithRediscoveryInterval(TimeSpan.Zero)
                 .Open();
 
@@ -339,34 +343,67 @@ namespace BlackSharp.Hardware.Tests
         [TestMethod]
         public void ProviderRegistrationsValidateFactoriesAndSelectTheAvailablePath()
         {
-            // Act and assert
-            Assert.ThrowsExactly<ArgumentNullException>(() => HardwareMonitorProviderRegistration.Create("Provider", typeof(EmptyProvider), null));
-            Assert.ThrowsExactly<ArgumentNullException>(() => HardwareMonitorProviderRegistration.Create("Provider", null, () => new EmptyProvider()));
-            Assert.ThrowsExactly<ArgumentException    >(() => HardwareMonitorProviderRegistration.Create("Provider", typeof(IHardwareProvider), () => new EmptyProvider()));
-            Assert.ThrowsExactly<ArgumentNullException>(() => HardwareMonitorProviderRegistration.CreateDriverBacked("Provider", typeof(EmptyProvider), null));
-            Assert.ThrowsExactly<ArgumentNullException>(() => HardwareMonitorProviderRegistration.CreateDriverOptional("Provider", typeof(EmptyProvider), null, _ => new EmptyProvider()));
-            Assert.ThrowsExactly<ArgumentNullException>(() => HardwareMonitorProviderRegistration.CreateDriverOptional("Provider", typeof(EmptyProvider), () => new EmptyProvider(), null));
+            // Arrange
+            var factory = new EmptyProviderFactory();
 
-            var ordinary = HardwareMonitorProviderRegistration.Create("Ordinary", typeof(EmptyProvider), () => new EmptyProvider());
-            var required = HardwareMonitorProviderRegistration.CreateDriverBacked("Required", typeof(EmptyProvider), _ => new EmptyProvider());
-            var optional = HardwareMonitorProviderRegistration.CreateDriverOptional(
-                "Optional",
-                typeof(EmptyProvider),
-                () => new EmptyProvider(),
-                _ => new PeriodicProvider(Array.Empty<IHardware>()));
+            // Act
+            var ordinary = HardwareMonitorProviderRegistration.Create("Ordinary", ProviderDriverMode.None    , factory);
+            var required = HardwareMonitorProviderRegistration.Create("Required", ProviderDriverMode.Required, factory);
+            var optional = HardwareMonitorProviderRegistration.Create("Optional", ProviderDriverMode.Optional, factory);
 
-            Assert.IsInstanceOfType<EmptyProvider>(ordinary.CreateProvider(null));
-            Assert.IsInstanceOfType<EmptyProvider>(required.CreateProvider(null));
-            Assert.IsInstanceOfType<EmptyProvider>(optional.CreateProvider(null));
+            var first    = ordinary.CreateProvider(null);
+            var second   = ordinary.CreateProvider(null);
+            var fallback = optional.CreateProvider(null);
+
+            // Assert
+            Assert.IsInstanceOfType<EmptyProvider>(first);
+            Assert.AreNotSame(first, second);
+            Assert.IsInstanceOfType<EmptyProvider>(fallback);
 
             Assert.IsFalse(ordinary.RequiresDriver);
-
             Assert.IsTrue(required.RequiresDriver);
-
             Assert.IsFalse(optional.RequiresDriver);
+
+            Assert.ThrowsExactly<ArgumentNullException>(() => required.CreateProvider(null));
 
             Assert.AreEqual(typeof(EmptyProvider).Assembly.GetName().Name, ordinary.AssemblyName);
             Assert.AreEqual(typeof(EmptyProvider), ordinary.ProviderType);
+
+            Assert.ThrowsExactly<ArgumentNullException      >(() => HardwareMonitorProviderRegistration.Create<EmptyProvider>("Provider", ProviderDriverMode.None, null));
+            Assert.ThrowsExactly<ArgumentException          >(() => HardwareMonitorProviderRegistration.Create<IHardwareProvider>("Provider", ProviderDriverMode.None, factory));
+            Assert.ThrowsExactly<ArgumentException          >(() => HardwareMonitorProviderRegistration.Create(" ", ProviderDriverMode.None, factory));
+            Assert.ThrowsExactly<ArgumentOutOfRangeException>(() => HardwareMonitorProviderRegistration.Create("Provider", (ProviderDriverMode)99, factory));
+        }
+
+        /// <summary>
+        /// Verifies that only driver-aware factories receive the available device.
+        /// </summary>
+        [TestMethod]
+        public void ProviderRegistrationPassesDriverOnlyToDriverAwareFactories()
+        {
+            // Arrange
+            using var backend = new HardwareReportCoverageTests.FailingNativeHardwareBackend();
+            using var device  = new DriverDevice(backend);
+
+            var factory  = new EmptyProviderFactory();
+            var ordinary = HardwareMonitorProviderRegistration.Create("Ordinary", ProviderDriverMode.None    , factory);
+            var optional = HardwareMonitorProviderRegistration.Create("Optional", ProviderDriverMode.Optional, factory);
+            var required = HardwareMonitorProviderRegistration.Create("Required", ProviderDriverMode.Required, factory);
+
+            // Act
+            var independent = ordinary.CreateProvider(device);
+            var fallback    = optional.CreateProvider(null);
+            var enhanced    = optional.CreateProvider(device);
+            var dependent   = required.CreateProvider(device);
+
+            // Assert
+            Assert.IsNull(((EmptyProvider)independent).Driver);
+            Assert.IsNull(((EmptyProvider)fallback).Driver);
+
+            Assert.AreSame(device, ((EmptyProvider)enhanced).Driver);
+            Assert.AreSame(device, ((EmptyProvider)dependent).Driver);
+
+            Assert.AreEqual(0, backend.ControlCallCount);
         }
 
         /// <summary>
@@ -382,7 +419,7 @@ namespace BlackSharp.Hardware.Tests
             var provider   = new PeriodicProvider(new IHardware[] { null, missingID, first, duplicate });
 
             using var monitor = new HardwareMonitorBuilder()
-                .WithProvider("Periodic", () => provider)
+                .WithProvider("Periodic", provider)
                 .WithRediscoveryInterval(TimeSpan.Zero)
                 .Open();
 
@@ -405,10 +442,51 @@ namespace BlackSharp.Hardware.Tests
         #region Nested Types
 
         /// <summary>
+        /// Creates a fresh empty provider for each initialization.
+        /// </summary>
+        private sealed class EmptyProviderFactory : IHardwareProviderFactory<EmptyProvider>
+        {
+            #region Public
+
+            /// <inheritdoc/>
+            public EmptyProvider CreateProvider(DriverDevice driver)
+            {
+                return new EmptyProvider { Driver = driver };
+            }
+
+            #endregion
+        }
+
+        /// <summary>
+        /// Simulates an error during provider construction.
+        /// </summary>
+        private sealed class FailingProviderFactory : IHardwareProviderFactory<EmptyProvider>
+        {
+            #region Public
+
+            /// <inheritdoc/>
+            public EmptyProvider CreateProvider(DriverDevice driver)
+            {
+                throw new InvalidOperationException("Factory failed.");
+            }
+
+            #endregion
+        }
+
+        /// <summary>
         /// Provides an empty provider for builder orchestration tests.
         /// </summary>
         sealed class EmptyProvider : IHardwareProvider
         {
+            #region Properties
+
+            /// <summary>
+            /// Gets or sets the driver passed to the factory.
+            /// </summary>
+            public DriverDevice Driver { get; set; }
+
+            #endregion
+
             #region Public
 
             public IReadOnlyList<IHardware> DiscoverHardware()
@@ -494,7 +572,8 @@ namespace BlackSharp.Hardware.Tests
         /// <summary>
         /// Provides distinct initial and periodic discovery entry points.
         /// </summary>
-        sealed class PeriodicProvider : IHardwareProvider, IPeriodicHardwareRediscoveryProvider
+        sealed class PeriodicProvider : IHardwareProvider, IPeriodicHardwareRediscoveryProvider,
+            IHardwareProviderFactory<PeriodicProvider>
         {
             #region Constructor
 
@@ -520,6 +599,12 @@ namespace BlackSharp.Hardware.Tests
             #endregion
 
             #region Public
+
+            /// <inheritdoc/>
+            public PeriodicProvider CreateProvider(DriverDevice driver)
+            {
+                return this;
+            }
 
             public IReadOnlyList<IHardware> DiscoverHardware()
             {

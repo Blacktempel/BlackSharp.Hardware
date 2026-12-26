@@ -1,12 +1,14 @@
 ﻿// SPDX-License-Identifier: MPL-2.0
 
 using BlackSharp.Core.Logging;
+using BlackSharp.Driver.Devices;
 using BlackSharp.Hardware.Abstractions;
 using BlackSharp.Hardware.Abstractions.Enums;
 using BlackSharp.Hardware.Abstractions.Events;
 using BlackSharp.Hardware.Abstractions.Interfaces;
 using BlackSharp.Hardware.Abstractions.Logging;
 using BlackSharp.Hardware.Abstractions.Monitoring;
+using BlackSharp.Hardware.Interfaces;
 using BlackSharp.Hardware.Reporting;
 
 namespace BlackSharp.Hardware.Tests
@@ -96,7 +98,7 @@ namespace BlackSharp.Hardware.Tests
         {
             // Arrange
             using HardwareMonitor monitor = HardwareMonitor.Create()
-                .WithProvider("Example", () => new TestHardwareProvider(new TestHardware("Example device")))
+                .WithProvider("Example", new TestHardwareProvider(new TestHardware("Example device")))
                 .Open();
 
             // Act
@@ -159,8 +161,8 @@ namespace BlackSharp.Hardware.Tests
                 HardwareAssemblyLogging.SetLogLevel(LogLevel.Trace);
 
                 using var monitor = HardwareMonitor.Create()
-                    .WithProvider("Individual", () => new TestHardwareProvider(primary))
-                    .WithProvider("Batch", () => new BatchRefreshHardwareProvider(batch))
+                    .WithProvider("Individual", new TestHardwareProvider(primary))
+                    .WithProvider("Batch", new BatchRefreshHardwareProvider(batch))
                     .Open();
 
                 // Act
@@ -204,7 +206,7 @@ namespace BlackSharp.Hardware.Tests
             var refreshedHardware = new TestHardware("Refreshed");
 
             using HardwareMonitor monitor = HardwareMonitor.Create()
-                .WithProvider("Test", () => new TestHardwareProvider(failedHardware, refreshedHardware))
+                .WithProvider("Test", new TestHardwareProvider(failedHardware, refreshedHardware))
                 .Open();
 
             // Act
@@ -227,7 +229,7 @@ namespace BlackSharp.Hardware.Tests
 
             using HardwareMonitor monitor = HardwareMonitor.Create()
                 .WithRediscoveryInterval(TimeSpan.Zero)
-                .WithProvider("Test", () => provider)
+                .WithProvider("Test", provider)
                 .Open();
 
             provider.SetHardware();
@@ -263,7 +265,7 @@ namespace BlackSharp.Hardware.Tests
             var hardware = new TestHardware("Refreshed");
 
             using HardwareMonitor monitor = HardwareMonitor.Create()
-                .WithProvider("Test", () => new TestHardwareProvider(hardware))
+                .WithProvider("Test", new TestHardwareProvider(hardware))
                 .Open();
 
             // Act
@@ -292,7 +294,7 @@ namespace BlackSharp.Hardware.Tests
             var expectedLimit = Math.Min(2, Environment.ProcessorCount);
 
             using HardwareMonitor monitor = HardwareMonitor.Create()
-                .WithProvider("Test", () => new TestHardwareProvider(firstHardware, secondHardware))
+                .WithProvider("Test", new TestHardwareProvider(firstHardware, secondHardware))
                 .Open();
 
             // Act
@@ -319,7 +321,7 @@ namespace BlackSharp.Hardware.Tests
                 () => events.Add("fan-controls"));
 
             using HardwareMonitor monitor = HardwareMonitor.Create()
-                .WithProvider("Test", () => new TestHardwareProvider(hardware))
+                .WithProvider("Test", new TestHardwareProvider(hardware))
                 .Open();
 
             // Act
@@ -343,7 +345,7 @@ namespace BlackSharp.Hardware.Tests
             var provider       = new BatchRefreshHardwareProvider(firstHardware, secondHardware);
 
             using HardwareMonitor monitor = HardwareMonitor.Create()
-                .WithProvider("Batch", () => provider)
+                .WithProvider("Batch", provider)
                 .Open();
 
             // Act
@@ -376,7 +378,7 @@ namespace BlackSharp.Hardware.Tests
             };
 
             using HardwareMonitor monitor = HardwareMonitor.Create()
-                .WithProvider("Batch", () => provider)
+                .WithProvider("Batch", provider)
                 .Open();
 
             // Act
@@ -401,8 +403,8 @@ namespace BlackSharp.Hardware.Tests
 
             // Act
             using HardwareMonitor monitor = HardwareMonitor.Create()
-                .WithProvider("Failed", () => new TestHardwareProvider(() => throw new InvalidOperationException()))
-                .WithProvider("Discovered", () => new TestHardwareProvider(discoveredHardware))
+                .WithProvider("Failed", new TestHardwareProvider(() => throw new InvalidOperationException()))
+                .WithProvider("Discovered", new TestHardwareProvider(discoveredHardware))
                 .Open();
 
             // Assert
@@ -422,8 +424,8 @@ namespace BlackSharp.Hardware.Tests
 
             // Act
             using HardwareMonitor monitor = HardwareMonitor.Create()
-                .WithProvider<TestHardwareProvider>("Failed", () => throw new DllNotFoundException("Provider dependency is unavailable."))
-                .WithProvider("Discovered", () => new TestHardwareProvider(discoveredHardware))
+                .WithProvider("Failed", new FailingProviderFactory())
+                .WithProvider("Discovered", new TestHardwareProvider(discoveredHardware))
                 .Open();
 
             // Assert
@@ -452,8 +454,8 @@ namespace BlackSharp.Hardware.Tests
 
             // Act
             using HardwareMonitor monitor = HardwareMonitor.Create()
-                .WithProvider("Faulty diagnostics", () => new FaultyDiagnosticHardwareProvider(faultyProviderHardware))
-                .WithProvider("Healthy", () => new TestHardwareProvider(healthyProviderHardware))
+                .WithProvider("Faulty diagnostics", new FaultyDiagnosticHardwareProvider(faultyProviderHardware))
+                .WithProvider("Healthy", new TestHardwareProvider(healthyProviderHardware))
                 .Open();
 
             // Assert
@@ -477,8 +479,8 @@ namespace BlackSharp.Hardware.Tests
 
             // Act
             using HardwareMonitor monitor = HardwareMonitor.Create()
-                .WithProvider("First" , () => firstProvider)
-                .WithProvider("Second", () => secondProvider)
+                .WithProvider("First" , firstProvider)
+                .WithProvider("Second", secondProvider)
                 .Open();
 
             // Assert
@@ -504,8 +506,8 @@ namespace BlackSharp.Hardware.Tests
 
             // Act
             using HardwareMonitor monitor = HardwareMonitor.Create()
-                .WithProvider("First" , () => new TestHardwareProvider(firstHardware))
-                .WithProvider("Second", () => new TestHardwareProvider(secondHardware))
+                .WithProvider("First" , new TestHardwareProvider(firstHardware))
+                .WithProvider("Second", new TestHardwareProvider(secondHardware))
                 .Open();
 
             // Assert
@@ -527,7 +529,7 @@ namespace BlackSharp.Hardware.Tests
 
             // Act
             using HardwareMonitor monitor = HardwareMonitor.Create()
-                .WithProvider("Test", () => new TestHardwareProvider(secondHardware, firstHardware))
+                .WithProvider("Test", new TestHardwareProvider(secondHardware, firstHardware))
                 .Open();
 
             // Assert
@@ -556,7 +558,7 @@ namespace BlackSharp.Hardware.Tests
             var provider       = new ChangeableHardwareProvider(firstHardware);
 
             using HardwareMonitor monitor = HardwareMonitor.Create()
-                .WithProvider("Test", () => provider)
+                .WithProvider("Test", provider)
                 .Open();
 
             var changes = new List<HardwareChangedEventArgs<IHardware>>();
@@ -634,7 +636,7 @@ namespace BlackSharp.Hardware.Tests
             var provider       = new ChangeableHardwareProvider(firstHardware);
 
             using HardwareMonitor monitor = HardwareMonitor.Create()
-                .WithProvider("Test", () => provider)
+                .WithProvider("Test", provider)
                 .Open();
 
             HardwareChangedEventArgs<IHardware> detectedChange = null;
@@ -669,7 +671,7 @@ namespace BlackSharp.Hardware.Tests
 
             using HardwareMonitor monitor = HardwareMonitor.Create()
                 .WithRediscoveryInterval(TimeSpan.FromMilliseconds(100))
-                .WithProvider("Test", () => provider)
+                .WithProvider("Test", provider)
                 .Open();
 
             var changeDetected = new TaskCompletionSource<HardwareChangedEventArgs<IHardware>>(
@@ -707,7 +709,7 @@ namespace BlackSharp.Hardware.Tests
 
             using HardwareMonitor monitor = HardwareMonitor.Create()
                 .WithRediscoveryInterval(TimeSpan.Zero)
-                .WithProvider("Test", () => provider)
+                .WithProvider("Test", provider)
                 .Open();
 
             var changeDetected = new TaskCompletionSource<bool>(TaskCreationOptions.RunContinuationsAsynchronously);
@@ -744,8 +746,8 @@ namespace BlackSharp.Hardware.Tests
 
             using HardwareMonitor monitor = HardwareMonitor.Create()
                 .WithRediscoveryInterval(TimeSpan.FromMilliseconds(100))
-                .WithProvider("Static", () => provider)
-                .WithProvider("Periodic", () => periodic)
+                .WithProvider("Static", provider)
+                .WithProvider("Periodic", periodic)
                 .Open();
 
             monitor.HardwareChanged += (_, e) =>
@@ -779,8 +781,8 @@ namespace BlackSharp.Hardware.Tests
             using var monitor = HardwareMonitor.Create()
                 .WithRediscoveryInterval(TimeSpan.FromHours(1))
                 .WithProviderRediscoveryInterval("fast", TimeSpan.FromMilliseconds(100))
-                .WithProvider("Fast", () => fast)
-                .WithProvider("Slow", () => slow)
+                .WithProvider("Fast", fast)
+                .WithProvider("Slow", slow)
                 .Open();
 
             // Act
@@ -810,7 +812,7 @@ namespace BlackSharp.Hardware.Tests
 
             using var monitor = HardwareMonitor.Create()
                 .WithProviderRediscoveryInterval("EventDriven", TimeSpan.Zero)
-                .WithProvider("EventDriven", () => provider)
+                .WithProvider("EventDriven", provider)
                 .Open();
 
             // Act
@@ -844,7 +846,7 @@ namespace BlackSharp.Hardware.Tests
 
             using var monitor = HardwareMonitor.Create()
                 .WithRediscoveryInterval(TimeSpan.FromMilliseconds(100))
-                .WithProvider("Periodic", () => provider)
+                .WithProvider("Periodic", provider)
                 .Open();
 
             Task<int> refreshTask = null;
@@ -902,7 +904,7 @@ namespace BlackSharp.Hardware.Tests
             var provider       = new ChangeableHardwareProvider(firstHardware);
 
             using HardwareMonitor monitor = HardwareMonitor.Create()
-                .WithProvider("Test", () => provider)
+                .WithProvider("Test", provider)
                 .Open();
 
             var reenteredMonitor = new TaskCompletionSource<bool>(TaskCreationOptions.RunContinuationsAsynchronously);
@@ -950,7 +952,7 @@ namespace BlackSharp.Hardware.Tests
             var provider       = new ChangeableHardwareProvider(firstHardware);
 
             using HardwareMonitor monitor = HardwareMonitor.Create()
-                .WithProvider("Test", () => provider)
+                .WithProvider("Test", provider)
                 .Open();
 
             bool wasDisposedDuringEvent = true;
@@ -982,7 +984,7 @@ namespace BlackSharp.Hardware.Tests
         {
             // Arrange
             using HardwareMonitor monitor = HardwareMonitor.Create()
-                .WithProvider("Measured", () => new TestHardwareProvider(new TestHardware("Measured")))
+                .WithProvider("Measured", new TestHardwareProvider(new TestHardware("Measured")))
                 .Open();
 
             // Act
@@ -1011,7 +1013,7 @@ namespace BlackSharp.Hardware.Tests
             var hardware = new TestHardware("FanControl", controls: new[] { control });
 
             using HardwareMonitor monitor = HardwareMonitor.Create()
-                .WithProvider("Test", () => new TestHardwareProvider(hardware))
+                .WithProvider("Test", new TestHardwareProvider(hardware))
                 .Open();
 
             // Act
@@ -1039,7 +1041,7 @@ namespace BlackSharp.Hardware.Tests
             var hardware = new TestHardware("FanControl", controls: new[] { control });
 
             using HardwareMonitor monitor = HardwareMonitor.Create()
-                .WithProvider("Test", () => new TestHardwareProvider(hardware))
+                .WithProvider("Test", new TestHardwareProvider(hardware))
                 .Open();
 
             // Act
@@ -1064,7 +1066,7 @@ namespace BlackSharp.Hardware.Tests
             var hardware = new TestHardware("FanControl", controls: new[] { control });
 
             using HardwareMonitor monitor = HardwareMonitor.Create()
-                .WithProvider("Test", () => new TestHardwareProvider(hardware))
+                .WithProvider("Test", new TestHardwareProvider(hardware))
                 .Open();
 
             // Act
@@ -1089,8 +1091,8 @@ namespace BlackSharp.Hardware.Tests
             var storage = new TestHardware("Storage", hardwareType: HardwareType.Storage);
 
             using HardwareMonitor monitor = HardwareMonitor.Create()
-                .WithProvider("CPU"    , () => new TestHardwareProvider(cpu))
-                .WithProvider("Storage", () => new TestHardwareProvider(storage))
+                .WithProvider("CPU"    , new TestHardwareProvider(cpu))
+                .WithProvider("Storage", new TestHardwareProvider(storage))
                 .Open();
 
             // Act
@@ -1123,8 +1125,8 @@ namespace BlackSharp.Hardware.Tests
             var batch   = new BatchRefreshHardwareProvider(cpu, gpu);
 
             using HardwareMonitor monitor = HardwareMonitor.Create()
-                .WithProvider("Batch"  , () => batch)
-                .WithProvider("Storage", () => new TestHardwareProvider(storage))
+                .WithProvider("Batch"  , batch)
+                .WithProvider("Storage", new TestHardwareProvider(storage))
                 .Open();
 
             var before = monitor.GetHardwareRefreshSnapshot().ToDictionary(entry => entry.Hardware.ID);
@@ -1164,7 +1166,7 @@ namespace BlackSharp.Hardware.Tests
 
             using HardwareMonitor monitor = HardwareMonitor.Create()
                 .WithRediscoveryInterval(TimeSpan.Zero)
-                .WithProvider("Test", () => provider)
+                .WithProvider("Test", provider)
                 .Open();
 
             var before      = monitor.GetHardwareRefreshSnapshot().ToDictionary(entry => entry.Hardware.ID);
@@ -1198,7 +1200,7 @@ namespace BlackSharp.Hardware.Tests
         {
             // Arrange
             using HardwareMonitor monitor = HardwareMonitor.Create()
-                .WithProvider("Test", () => new TestHardwareProvider(new TestHardware("Test")))
+                .WithProvider("Test", new TestHardwareProvider(new TestHardware("Test")))
                 .Open();
 
             // Act and assert
@@ -1211,6 +1213,22 @@ namespace BlackSharp.Hardware.Tests
         #endregion
 
         #region Nested Types
+
+        /// <summary>
+        /// Simulates an unavailable dependency during provider creation.
+        /// </summary>
+        private sealed class FailingProviderFactory : IHardwareProviderFactory<TestHardwareProvider>
+        {
+            #region Public
+
+            /// <inheritdoc/>
+            public TestHardwareProvider CreateProvider(DriverDevice driver)
+            {
+                throw new DllNotFoundException("Provider dependency is unavailable.");
+            }
+
+            #endregion
+        }
 
         /// <summary>
         /// Provides a fixed sensor reading for refresh-diagnostics tests.
@@ -1508,7 +1526,8 @@ namespace BlackSharp.Hardware.Tests
         /// </summary>
         sealed class TestHardwareProvider :
             HardwarePerformanceDiagnosticProviderBase,
-            IHardwareProvider
+            IHardwareProvider,
+            IHardwareProviderFactory<TestHardwareProvider>
         {
             #region Constructor
 
@@ -1564,6 +1583,16 @@ namespace BlackSharp.Hardware.Tests
 
             #region Public
 
+            /// <summary>
+            /// Returns the provider configured by the test.
+            /// </summary>
+            /// <param name="driver">The unused driver.</param>
+            /// <returns>The configured provider.</returns>
+            public TestHardwareProvider CreateProvider(DriverDevice driver)
+            {
+                return this;
+            }
+
             /// <inheritdoc/>
             public IReadOnlyList<IHardware> DiscoverHardware()
             {
@@ -1587,7 +1616,8 @@ namespace BlackSharp.Hardware.Tests
         sealed class BatchRefreshHardwareProvider :
             HardwarePerformanceDiagnosticProviderBase,
             IHardwareProvider,
-            IHardwareBatchRefreshProvider
+            IHardwareBatchRefreshProvider,
+            IHardwareProviderFactory<BatchRefreshHardwareProvider>
         {
             #region Constructor
 
@@ -1643,6 +1673,16 @@ namespace BlackSharp.Hardware.Tests
 
             #region Public
 
+            /// <summary>
+            /// Returns the provider configured by the test.
+            /// </summary>
+            /// <param name="driver">The unused driver.</param>
+            /// <returns>The configured provider.</returns>
+            public BatchRefreshHardwareProvider CreateProvider(DriverDevice driver)
+            {
+                return this;
+            }
+
             /// <inheritdoc/>
             public IReadOnlyList<IHardware> DiscoverHardware()
             {
@@ -1671,7 +1711,8 @@ namespace BlackSharp.Hardware.Tests
         /// Signals the start of rediscovery. Waits for the release signal and returns fixed hardware.
         /// </summary>
         sealed class BlockingPeriodicHardwareProvider :
-            IPeriodicHardwareRediscoveryProvider
+            IPeriodicHardwareRediscoveryProvider,
+            IHardwareProviderFactory<BlockingPeriodicHardwareProvider>
         {
             #region Constructor
 
@@ -1725,6 +1766,16 @@ namespace BlackSharp.Hardware.Tests
 
             #region Public
 
+            /// <summary>
+            /// Returns the provider configured by the test.
+            /// </summary>
+            /// <param name="driver">The unused driver.</param>
+            /// <returns>The configured provider.</returns>
+            public BlockingPeriodicHardwareProvider CreateProvider(DriverDevice driver)
+            {
+                return this;
+            }
+
             /// <inheritdoc/>
             public IReadOnlyList<IHardware> DiscoverHardware()
             {
@@ -1750,7 +1801,8 @@ namespace BlackSharp.Hardware.Tests
         /// </summary>
         sealed class FaultyDiagnosticHardwareProvider :
             IHardwareProvider,
-            IHardwarePerformanceDiagnosticProvider
+            IHardwarePerformanceDiagnosticProvider,
+            IHardwareProviderFactory<FaultyDiagnosticHardwareProvider>
         {
             #region Constructor
 
@@ -1776,6 +1828,16 @@ namespace BlackSharp.Hardware.Tests
 
             #region Public
 
+            /// <summary>
+            /// Returns the provider configured by the test.
+            /// </summary>
+            /// <param name="driver">The unused driver.</param>
+            /// <returns>The configured provider.</returns>
+            public FaultyDiagnosticHardwareProvider CreateProvider(DriverDevice driver)
+            {
+                return this;
+            }
+
             /// <inheritdoc/>
             public IReadOnlyList<IHardware> DiscoverHardware()
             {
@@ -1798,7 +1860,8 @@ namespace BlackSharp.Hardware.Tests
             HardwarePerformanceDiagnosticProviderBase,
             IHardwareProvider,
             IHardwareRediscoveryNotifier,
-            IPeriodicHardwareRediscoveryProvider
+            IPeriodicHardwareRediscoveryProvider,
+            IHardwareProviderFactory<ChangeableHardwareProvider>
         {
             #region Constructor
 
@@ -1852,6 +1915,16 @@ namespace BlackSharp.Hardware.Tests
             #endregion
 
             #region Public
+
+            /// <summary>
+            /// Returns the provider configured by the test.
+            /// </summary>
+            /// <param name="driver">The unused driver.</param>
+            /// <returns>The configured provider.</returns>
+            public ChangeableHardwareProvider CreateProvider(DriverDevice driver)
+            {
+                return this;
+            }
 
             /// <inheritdoc/>
             public IReadOnlyList<IHardware> DiscoverHardware()
