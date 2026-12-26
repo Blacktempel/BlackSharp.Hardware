@@ -97,7 +97,7 @@
     <value>機殼控制代碼</value>
   </data>
   <data name="FieldComponentHandle" xml:space="preserve">
-    <value>組件句柄</value>
+    <value>元件控制代碼</value>
   </data>
   <data name="FieldConfiguredMemorySpeed" xml:space="preserve">
     <value>配置的記憶體速度</value>
@@ -115,7 +115,7 @@
     <value>包含的元素記錄長度</value>
   </data>
   <data name="FieldCoolingDeviceHandle" xml:space="preserve">
-    <value>冷卻裝置手柄</value>
+    <value>散熱裝置控制代碼</value>
   </data>
   <data name="FieldCoolingUnitGroup" xml:space="preserve">
     <value>冷卻裝置組</value>
@@ -313,7 +313,7 @@
     <value>組名稱</value>
   </data>
   <data name="FieldHandle" xml:space="preserve">
-    <value>句柄</value>
+    <value>控制代碼</value>
   </data>
   <data name="FieldHardwareSecuritySettings" xml:space="preserve">
     <value>硬體安全性設定</value>
@@ -334,10 +334,10 @@
     <value>影像尺寸</value>
   </data>
   <data name="FieldInputCurrentProbeHandle" xml:space="preserve">
-    <value>輸入電流探測器控制代碼</value>
+    <value>輸入電流探針控制代碼</value>
   </data>
   <data name="FieldInputVoltageProbeHandle" xml:space="preserve">
-    <value>輸入電壓探測器控制代碼</value>
+    <value>輸入電壓探針控制代碼</value>
   </data>
   <data name="FieldInstallableLanguages" xml:space="preserve">
     <value>可安裝語言</value>
@@ -370,13 +370,13 @@
     <value>中斷號</value>
   </data>
   <data name="FieldL1CacheHandle" xml:space="preserve">
-    <value>L1 快取句柄</value>
+    <value>L1 快取控制代碼</value>
   </data>
   <data name="FieldL2CacheHandle" xml:space="preserve">
-    <value>L2 快取句柄</value>
+    <value>L2 快取控制代碼</value>
   </data>
   <data name="FieldL3CacheHandle" xml:space="preserve">
-    <value>L3 快取句柄</value>
+    <value>L3 快取控制代碼</value>
   </data>
   <data name="FieldLength" xml:space="preserve">
     <value>長度</value>
@@ -430,7 +430,7 @@
     <value>主要規格版本</value>
   </data>
   <data name="FieldManagementDeviceHandle" xml:space="preserve">
-    <value>管理設備句柄</value>
+    <value>管理裝置控制代碼</value>
   </data>
   <data name="FieldManufactureDate" xml:space="preserve">
     <value>製造商日期</value>
@@ -475,22 +475,22 @@
     <value>記憶體陣列錯誤位址</value>
   </data>
   <data name="FieldMemoryArrayHandle" xml:space="preserve">
-    <value>記憶體陣列句柄</value>
+    <value>記憶體陣列控制代碼</value>
   </data>
   <data name="FieldMemoryArrayMappedAddressHandle" xml:space="preserve">
-    <value>記憶體陣列映射位址句柄</value>
+    <value>記憶體陣列對應位址控制代碼</value>
   </data>
   <data name="FieldMemoryDeviceCount" xml:space="preserve">
     <value>記憶體設備計數</value>
   </data>
   <data name="FieldMemoryDeviceHandle" xml:space="preserve">
-    <value>記憶體設備句柄</value>
+    <value>記憶體裝置控制代碼</value>
   </data>
   <data name="FieldMemoryErrorCorrection" xml:space="preserve">
     <value>記憶體糾錯</value>
   </data>
   <data name="FieldMemoryErrorInformationHandle" xml:space="preserve">
-    <value>記憶體錯誤訊息句柄</value>
+    <value>記憶體錯誤資訊控制代碼</value>
   </data>
   <data name="FieldMemoryModuleVoltage" xml:space="preserve">
     <value>記憶體模組電壓</value>
@@ -559,7 +559,7 @@
     <value>關聯組件數</value>
   </data>
   <data name="FieldNumberOfContainedObjectHandles" xml:space="preserve">
-    <value>包含物件句柄數</value>
+    <value>所含物件的控制代碼數量</value>
   </data>
   <data name="FieldNumberOfMemoryDevices" xml:space="preserve">
     <value>記憶體大小設備</value>
@@ -580,7 +580,7 @@
     <value>OEM 特定</value>
   </data>
   <data name="FieldParentHandle" xml:space="preserve">
-    <value>父句柄</value>
+    <value>上層物件控制代碼</value>
   </data>
   <data name="FieldPartNumber" xml:space="preserve">
     <value>部件編號</value>
@@ -595,7 +595,7 @@
     <value>對等分組計數</value>
   </data>
   <data name="FieldPhysicalMemoryArrayHandle" xml:space="preserve">
-    <value>實體記憶體陣列句柄</value>
+    <value>實體記憶體陣列控制代碼</value>
   </data>
   <data name="FieldPlatformFirmwareMajorRelease" xml:space="preserve">
     <value>平台韌體主版本號發布版本</value>
@@ -667,7 +667,7 @@
     <value>參考標識</value>
   </data>
   <data name="FieldReferencedHandle" xml:space="preserve">
-    <value>參考句柄</value>
+    <value>參照的控制代碼</value>
   </data>
   <data name="FieldReleaseDate" xml:space="preserve">
     <value>發布日期</value>
@@ -778,7 +778,7 @@
     <value>系統快取類型</value>
   </data>
   <data name="FieldTemperatureProbeHandle" xml:space="preserve">
-    <value>溫度探頭手柄</value>
+    <value>溫度探針控制代碼</value>
   </data>
   <data name="FieldThermalState" xml:space="preserve">
     <value>熱狀態</value>
@@ -793,7 +793,7 @@
     <value>線程已啟用</value>
   </data>
   <data name="FieldThresholdHandle" xml:space="preserve">
-    <value>閾值句柄</value>
+    <value>閾值控制代碼</value>
   </data>
   <data name="FieldTimeout" xml:space="preserve">
     <value>超時</value>

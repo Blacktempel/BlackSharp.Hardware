@@ -94,7 +94,7 @@
     <value>Характеристики</value>
   </data>
   <data name="FieldChassisHandle" xml:space="preserve">
-    <value>Ручка шасси</value>
+    <value>Дескриптор корпуса</value>
   </data>
   <data name="FieldComponentHandle" xml:space="preserve">
     <value>Дескриптор компонента</value>
@@ -115,7 +115,7 @@
     <value>Длина записи содержащегося элемента</value>
   </data>
   <data name="FieldCoolingDeviceHandle" xml:space="preserve">
-    <value>Ручка охлаждающего устройства</value>
+    <value>Дескриптор устройства охлаждения</value>
   </data>
   <data name="FieldCoolingUnitGroup" xml:space="preserve">
     <value>Группа охлаждающих устройств</value>
@@ -313,7 +313,7 @@
     <value>Имя группы</value>
   </data>
   <data name="FieldHandle" xml:space="preserve">
-    <value>Ручка</value>
+    <value>Дескриптор</value>
   </data>
   <data name="FieldHardwareSecuritySettings" xml:space="preserve">
     <value>Настройки безопасности оборудования</value>
@@ -334,10 +334,10 @@
     <value>Размер изображения</value>
   </data>
   <data name="FieldInputCurrentProbeHandle" xml:space="preserve">
-    <value>Ручка датчика входного тока</value>
+    <value>Дескриптор датчика входного тока</value>
   </data>
   <data name="FieldInputVoltageProbeHandle" xml:space="preserve">
-    <value>Ручка датчика входного напряжения</value>
+    <value>Дескриптор датчика входного напряжения</value>
   </data>
   <data name="FieldInstallableLanguages" xml:space="preserve">
     <value>Устанавливаемые языки</value>
@@ -430,7 +430,7 @@
     <value>Версия основной спецификации</value>
   </data>
   <data name="FieldManagementDeviceHandle" xml:space="preserve">
-    <value>Ручка устройства управления</value>
+    <value>Дескриптор устройства управления</value>
   </data>
   <data name="FieldManufactureDate" xml:space="preserve">
     <value>Дата изготовления</value>
@@ -478,19 +478,19 @@
     <value>Дескриптор массива памяти</value>
   </data>
   <data name="FieldMemoryArrayMappedAddressHandle" xml:space="preserve">
-    <value>Дескриптор сопоставленного адреса массива памяти</value>
+    <value>Дескриптор отображённого адреса массива памяти</value>
   </data>
   <data name="FieldMemoryDeviceCount" xml:space="preserve">
     <value>Количество устройств памяти</value>
   </data>
   <data name="FieldMemoryDeviceHandle" xml:space="preserve">
-    <value>Ручка устройства памяти</value>
+    <value>Дескриптор устройства памяти</value>
   </data>
   <data name="FieldMemoryErrorCorrection" xml:space="preserve">
     <value>Исправление ошибок памяти</value>
   </data>
   <data name="FieldMemoryErrorInformationHandle" xml:space="preserve">
-    <value>Обработчик информации об ошибке памяти</value>
+    <value>Дескриптор записи об ошибке памяти</value>
   </data>
   <data name="FieldMemoryModuleVoltage" xml:space="preserve">
     <value>Напряжение модуля памяти</value>
@@ -559,7 +559,7 @@
     <value>Количество связанных компонентов</value>
   </data>
   <data name="FieldNumberOfContainedObjectHandles" xml:space="preserve">
-    <value>Количество дескрипторов содержащихся объектов</value>
+    <value>Число дескрипторов вложенных объектов</value>
   </data>
   <data name="FieldNumberOfMemoryDevices" xml:space="preserve">
     <value>Количество устройств памяти</value>
@@ -580,7 +580,7 @@
     <value>OEM-специфичный</value>
   </data>
   <data name="FieldParentHandle" xml:space="preserve">
-    <value>Родительский дескриптор</value>
+    <value>Дескриптор родительского объекта</value>
   </data>
   <data name="FieldPartNumber" xml:space="preserve">
     <value>Номер детали</value>
@@ -667,7 +667,7 @@
     <value>Справочное обозначение</value>
   </data>
   <data name="FieldReferencedHandle" xml:space="preserve">
-    <value>Ссылочный дескриптор</value>
+    <value>Дескриптор объекта, на который ссылаются</value>
   </data>
   <data name="FieldReleaseDate" xml:space="preserve">
     <value>Дата выпуска</value>
@@ -778,7 +778,7 @@
     <value>Тип системного кэша</value>
   </data>
   <data name="FieldTemperatureProbeHandle" xml:space="preserve">
-    <value>Ручка датчика температуры</value>
+    <value>Дескриптор датчика температуры</value>
   </data>
   <data name="FieldThermalState" xml:space="preserve">
     <value>Тепловое состояние</value>
@@ -793,7 +793,7 @@
     <value>Поток включен</value>
   </data>
   <data name="FieldThresholdHandle" xml:space="preserve">
-    <value>Ручка порога</value>
+    <value>Дескриптор пороговых значений</value>
   </data>
   <data name="FieldTimeout" xml:space="preserve">
     <value>Тайм-аут</value>

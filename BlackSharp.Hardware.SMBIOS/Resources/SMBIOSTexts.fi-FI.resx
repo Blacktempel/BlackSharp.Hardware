@@ -97,7 +97,7 @@
     <value>Kotelon SMBIOS-viite</value>
   </data>
   <data name="FieldComponentHandle" xml:space="preserve">
-    <value>Komponenttikahva</value>
+    <value>Komponentin tunniste</value>
   </data>
   <data name="FieldConfiguredMemorySpeed" xml:space="preserve">
     <value>Muistin nopeus määritetty</value>
@@ -115,7 +115,7 @@
     <value>Sisältyvien elementtien ennätyspituus</value>
   </data>
   <data name="FieldCoolingDeviceHandle" xml:space="preserve">
-    <value>Jäähdytyslaitteen kahva</value>
+    <value>Jäähdytyslaitteen tunniste</value>
   </data>
   <data name="FieldCoolingUnitGroup" xml:space="preserve">
     <value>Jäähdytysyksikköryhmä</value>
@@ -313,7 +313,7 @@
     <value>Ryhmän nimi</value>
   </data>
   <data name="FieldHandle" xml:space="preserve">
-    <value>Kahva</value>
+    <value>Tunniste</value>
   </data>
   <data name="FieldHardwareSecuritySettings" xml:space="preserve">
     <value>Laitteiston suojausasetukset</value>
@@ -334,10 +334,10 @@
     <value>Kuvan koko</value>
   </data>
   <data name="FieldInputCurrentProbeHandle" xml:space="preserve">
-    <value>Tulovirran anturin kahva</value>
+    <value>Tulovirran anturin tunniste</value>
   </data>
   <data name="FieldInputVoltageProbeHandle" xml:space="preserve">
-    <value>Tulojännitemittapään kahva</value>
+    <value>Tulojännitteen anturin tunniste</value>
   </data>
   <data name="FieldInstallableLanguages" xml:space="preserve">
     <value>Asennettavat kielet</value>
@@ -370,13 +370,13 @@
     <value>Keskeytysnumero</value>
   </data>
   <data name="FieldL1CacheHandle" xml:space="preserve">
-    <value>L1-välimuistin kahva</value>
+    <value>L1-välimuistin tunniste</value>
   </data>
   <data name="FieldL2CacheHandle" xml:space="preserve">
-    <value>L2-välimuistin kahva</value>
+    <value>L2-välimuistin tunniste</value>
   </data>
   <data name="FieldL3CacheHandle" xml:space="preserve">
-    <value>L3-välimuistin kahva</value>
+    <value>L3-välimuistin tunniste</value>
   </data>
   <data name="FieldLength" xml:space="preserve">
     <value>Pituus</value>
@@ -430,7 +430,7 @@
     <value>Tärkeä spesifikaatioversio</value>
   </data>
   <data name="FieldManagementDeviceHandle" xml:space="preserve">
-    <value>Hallintalaitteen kahva</value>
+    <value>Hallintalaitteen tunniste</value>
   </data>
   <data name="FieldManufactureDate" xml:space="preserve">
     <value>Valmistuspäivämäärä</value>
@@ -475,22 +475,22 @@
     <value>Muistiryhmän virheosoite</value>
   </data>
   <data name="FieldMemoryArrayHandle" xml:space="preserve">
-    <value>Muistiryhmän kahva</value>
+    <value>Muistiryhmän tunniste</value>
   </data>
   <data name="FieldMemoryArrayMappedAddressHandle" xml:space="preserve">
-    <value>Muistitaulukon osoitekahva</value>
+    <value>Muistiryhmän osoitekartoituksen tunniste</value>
   </data>
   <data name="FieldMemoryDeviceCount" xml:space="preserve">
     <value>Muistilaitteiden määrä</value>
   </data>
   <data name="FieldMemoryDeviceHandle" xml:space="preserve">
-    <value>Muistilaitteen kahva</value>
+    <value>Muistilaitteen tunniste</value>
   </data>
   <data name="FieldMemoryErrorCorrection" xml:space="preserve">
     <value>Muistivirheiden korjaus</value>
   </data>
   <data name="FieldMemoryErrorInformationHandle" xml:space="preserve">
-    <value>Muistivirhetietojen kahva</value>
+    <value>Muistivirhetietueen tunniste</value>
   </data>
   <data name="FieldMemoryModuleVoltage" xml:space="preserve">
     <value>Muistimoduulin jännite</value>
@@ -559,7 +559,7 @@
     <value>Liittyvien komponenttien lukumäärä</value>
   </data>
   <data name="FieldNumberOfContainedObjectHandles" xml:space="preserve">
-    <value>Sisältyvien objektien kahvojen määrä</value>
+    <value>Sisältyvien objektien tunnisteiden määrä</value>
   </data>
   <data name="FieldNumberOfMemoryDevices" xml:space="preserve">
     <value>Muistilaitteiden määrä</value>
@@ -580,7 +580,7 @@
     <value>OEM-kohtainen</value>
   </data>
   <data name="FieldParentHandle" xml:space="preserve">
-    <value>Vanhemman kahva</value>
+    <value>Ylätason objektin tunniste</value>
   </data>
   <data name="FieldPartNumber" xml:space="preserve">
     <value>Osanumero</value>
@@ -595,7 +595,7 @@
     <value>Vertaisryhmittelyjen määrä</value>
   </data>
   <data name="FieldPhysicalMemoryArrayHandle" xml:space="preserve">
-    <value>Fyysisen muistijärjestelmän kahva</value>
+    <value>Fyysisen muistiryhmän tunniste</value>
   </data>
   <data name="FieldPlatformFirmwareMajorRelease" xml:space="preserve">
     <value>Alustan laiteohjelmiston pääjulkaisu</value>
@@ -667,7 +667,7 @@
     <value>Viitenimitys</value>
   </data>
   <data name="FieldReferencedHandle" xml:space="preserve">
-    <value>Viitattu kahva</value>
+    <value>Viitatun objektin tunniste</value>
   </data>
   <data name="FieldReleaseDate" xml:space="preserve">
     <value>Julkaisupäivä</value>
@@ -778,7 +778,7 @@
     <value>Järjestelmän välimuistin tyyppi</value>
   </data>
   <data name="FieldTemperatureProbeHandle" xml:space="preserve">
-    <value>Lämpötila-anturin kahva</value>
+    <value>Lämpötila-anturin tunniste</value>
   </data>
   <data name="FieldThermalState" xml:space="preserve">
     <value>Lämpötila</value>
@@ -793,7 +793,7 @@
     <value>Säie käytössä</value>
   </data>
   <data name="FieldThresholdHandle" xml:space="preserve">
-    <value>Kynnyskahva</value>
+    <value>Kynnysarvojen tunniste</value>
   </data>
   <data name="FieldTimeout" xml:space="preserve">
     <value>Aikakatkaisu</value>

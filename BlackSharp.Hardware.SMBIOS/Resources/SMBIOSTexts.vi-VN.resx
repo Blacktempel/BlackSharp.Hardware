@@ -94,10 +94,10 @@
     <value>Đặc điểm</value>
   </data>
   <data name="FieldChassisHandle" xml:space="preserve">
-    <value>Tay cầm khung gầm</value>
+    <value>ID khung máy</value>
   </data>
   <data name="FieldComponentHandle" xml:space="preserve">
-    <value>Xử lý thành phần</value>
+    <value>ID thành phần</value>
   </data>
   <data name="FieldConfiguredMemorySpeed" xml:space="preserve">
     <value>Tốc độ bộ nhớ được cấu hình</value>
@@ -115,7 +115,7 @@
     <value>Độ dài bản ghi phần tử được chứa</value>
   </data>
   <data name="FieldCoolingDeviceHandle" xml:space="preserve">
-    <value>Tay cầm thiết bị làm mát</value>
+    <value>ID thiết bị làm mát</value>
   </data>
   <data name="FieldCoolingUnitGroup" xml:space="preserve">
     <value>Nhóm đơn vị làm mát</value>
@@ -313,7 +313,7 @@
     <value>Tên nhóm</value>
   </data>
   <data name="FieldHandle" xml:space="preserve">
-    <value>Xử lý</value>
+    <value>ID cấu trúc</value>
   </data>
   <data name="FieldHardwareSecuritySettings" xml:space="preserve">
     <value>Cài đặt bảo mật phần cứng</value>
@@ -334,10 +334,10 @@
     <value>Kích thước hình ảnh</value>
   </data>
   <data name="FieldInputCurrentProbeHandle" xml:space="preserve">
-    <value>Đầu vào tay cầm đầu dò hiện tại</value>
+    <value>ID đầu dò dòng điện đầu vào</value>
   </data>
   <data name="FieldInputVoltageProbeHandle" xml:space="preserve">
-    <value>Tay cầm đầu dò điện áp đầu vào</value>
+    <value>ID đầu dò điện áp đầu vào</value>
   </data>
   <data name="FieldInstallableLanguages" xml:space="preserve">
     <value>Ngôn ngữ có thể cài đặt</value>
@@ -370,13 +370,13 @@
     <value>Số ngắt</value>
   </data>
   <data name="FieldL1CacheHandle" xml:space="preserve">
-    <value>Xử lý bộ đệm L1</value>
+    <value>ID bộ nhớ đệm L1</value>
   </data>
   <data name="FieldL2CacheHandle" xml:space="preserve">
-    <value>Xử lý bộ đệm L2</value>
+    <value>ID bộ nhớ đệm L2</value>
   </data>
   <data name="FieldL3CacheHandle" xml:space="preserve">
-    <value>Xử lý bộ đệm L3</value>
+    <value>ID bộ nhớ đệm L3</value>
   </data>
   <data name="FieldLength" xml:space="preserve">
     <value>Chiều dài</value>
@@ -430,7 +430,7 @@
     <value>Phiên bản đặc điểm kỹ thuật chính</value>
   </data>
   <data name="FieldManagementDeviceHandle" xml:space="preserve">
-    <value>Xử lý thiết bị quản lý</value>
+    <value>ID thiết bị quản lý</value>
   </data>
   <data name="FieldManufactureDate" xml:space="preserve">
     <value>Ngày sản xuất</value>
@@ -475,22 +475,22 @@
     <value>Địa chỉ lỗi mảng bộ nhớ</value>
   </data>
   <data name="FieldMemoryArrayHandle" xml:space="preserve">
-    <value>Xử lý mảng bộ nhớ</value>
+    <value>ID mảng bộ nhớ</value>
   </data>
   <data name="FieldMemoryArrayMappedAddressHandle" xml:space="preserve">
-    <value>Xử lý địa chỉ được ánh xạ mảng bộ nhớ</value>
+    <value>ID ánh xạ địa chỉ của mảng bộ nhớ</value>
   </data>
   <data name="FieldMemoryDeviceCount" xml:space="preserve">
     <value>Số lượng thiết bị bộ nhớ</value>
   </data>
   <data name="FieldMemoryDeviceHandle" xml:space="preserve">
-    <value>Xử lý thiết bị bộ nhớ</value>
+    <value>ID thiết bị bộ nhớ</value>
   </data>
   <data name="FieldMemoryErrorCorrection" xml:space="preserve">
     <value>Sửa lỗi bộ nhớ</value>
   </data>
   <data name="FieldMemoryErrorInformationHandle" xml:space="preserve">
-    <value>Xử lý thông tin lỗi bộ nhớ</value>
+    <value>ID thông tin lỗi bộ nhớ</value>
   </data>
   <data name="FieldMemoryModuleVoltage" xml:space="preserve">
     <value>Điện áp mô-đun bộ nhớ</value>
@@ -559,7 +559,7 @@
     <value>Số lượng thành phần liên kết</value>
   </data>
   <data name="FieldNumberOfContainedObjectHandles" xml:space="preserve">
-    <value>Số lượng xử lý đối tượng được chứa</value>
+    <value>Số lượng ID của các đối tượng bên trong</value>
   </data>
   <data name="FieldNumberOfMemoryDevices" xml:space="preserve">
     <value>Số lượng thiết bị bộ nhớ</value>
@@ -580,7 +580,7 @@
     <value>OEM cụ thể</value>
   </data>
   <data name="FieldParentHandle" xml:space="preserve">
-    <value>Xử lý phụ huynh</value>
+    <value>ID cấu trúc cha</value>
   </data>
   <data name="FieldPartNumber" xml:space="preserve">
     <value>Mã sản phẩm</value>
@@ -595,7 +595,7 @@
     <value>Số lượng nhóm ngang hàng</value>
   </data>
   <data name="FieldPhysicalMemoryArrayHandle" xml:space="preserve">
-    <value>Xử lý mảng bộ nhớ vật lý</value>
+    <value>ID mảng bộ nhớ vật lý</value>
   </data>
   <data name="FieldPlatformFirmwareMajorRelease" xml:space="preserve">
     <value>Bản phát hành chính của phần sụn nền tảng</value>
@@ -667,7 +667,7 @@
     <value>Chỉ định tham chiếu</value>
   </data>
   <data name="FieldReferencedHandle" xml:space="preserve">
-    <value>Xử lý được tham chiếu</value>
+    <value>ID cấu trúc được tham chiếu</value>
   </data>
   <data name="FieldReleaseDate" xml:space="preserve">
     <value>Ngày phát hành</value>
@@ -778,7 +778,7 @@
     <value>Loại bộ đệm hệ thống</value>
   </data>
   <data name="FieldTemperatureProbeHandle" xml:space="preserve">
-    <value>Tay cầm đầu dò nhiệt độ</value>
+    <value>ID đầu dò nhiệt độ</value>
   </data>
   <data name="FieldThermalState" xml:space="preserve">
     <value>Trạng thái nhiệt</value>
@@ -793,7 +793,7 @@
     <value>Đã bật chủ đề</value>
   </data>
   <data name="FieldThresholdHandle" xml:space="preserve">
-    <value>Xử lý ngưỡng</value>
+    <value>ID ngưỡng</value>
   </data>
   <data name="FieldTimeout" xml:space="preserve">
     <value>Hết giờ</value>

@@ -304,7 +304,7 @@
     <value>領域</value>
   </data>
   <data name="Handle" xml:space="preserve">
-    <value>句柄</value>
+    <value>控制代碼</value>
   </data>
   <data name="Length" xml:space="preserve">
     <value>長度</value>

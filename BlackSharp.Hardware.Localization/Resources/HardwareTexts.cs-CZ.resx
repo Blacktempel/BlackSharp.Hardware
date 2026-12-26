@@ -304,7 +304,7 @@
     <value>Pole</value>
   </data>
   <data name="Handle" xml:space="preserve">
-    <value>Rukojeť</value>
+    <value>Identifikátor</value>
   </data>
   <data name="Length" xml:space="preserve">
     <value>Délka</value>

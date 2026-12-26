@@ -94,10 +94,10 @@
     <value>Caractéristiques</value>
   </data>
   <data name="FieldChassisHandle" xml:space="preserve">
-    <value>Poignée de châssis</value>
+    <value>Identifiant du châssis</value>
   </data>
   <data name="FieldComponentHandle" xml:space="preserve">
-    <value>Poignée de composant</value>
+    <value>Identifiant du composant</value>
   </data>
   <data name="FieldConfiguredMemorySpeed" xml:space="preserve">
     <value>Vitesse de mémoire configurée</value>
@@ -115,7 +115,7 @@
     <value>Longueur d'enregistrement de l'élément contenu</value>
   </data>
   <data name="FieldCoolingDeviceHandle" xml:space="preserve">
-    <value>Poignée du dispositif de refroidissement</value>
+    <value>Identifiant du dispositif de refroidissement</value>
   </data>
   <data name="FieldCoolingUnitGroup" xml:space="preserve">
     <value>Groupe d'unités de refroidissement</value>
@@ -313,7 +313,7 @@
     <value>Nom du groupe</value>
   </data>
   <data name="FieldHandle" xml:space="preserve">
-    <value>Poignée</value>
+    <value>Identifiant</value>
   </data>
   <data name="FieldHardwareSecuritySettings" xml:space="preserve">
     <value>Paramètres de sécurité matérielle</value>
@@ -334,10 +334,10 @@
     <value>Taille de l'image</value>
   </data>
   <data name="FieldInputCurrentProbeHandle" xml:space="preserve">
-    <value>Poignée de sonde de courant d'entrée</value>
+    <value>Identifiant du capteur de courant d'entrée</value>
   </data>
   <data name="FieldInputVoltageProbeHandle" xml:space="preserve">
-    <value>Poignée de la sonde de tension d'entrée</value>
+    <value>Identifiant du capteur de tension d'entrée</value>
   </data>
   <data name="FieldInstallableLanguages" xml:space="preserve">
     <value>Langues installables</value>
@@ -370,13 +370,13 @@
     <value>Numéro d'interruption</value>
   </data>
   <data name="FieldL1CacheHandle" xml:space="preserve">
-    <value>Poignée de cache L1</value>
+    <value>Identifiant du cache L1</value>
   </data>
   <data name="FieldL2CacheHandle" xml:space="preserve">
-    <value>Poignée de cache L2</value>
+    <value>Identifiant du cache L2</value>
   </data>
   <data name="FieldL3CacheHandle" xml:space="preserve">
-    <value>Poignée de cache L3</value>
+    <value>Identifiant du cache L3</value>
   </data>
   <data name="FieldLength" xml:space="preserve">
     <value>Longueur</value>
@@ -430,7 +430,7 @@
     <value>Version de spécification majeure</value>
   </data>
   <data name="FieldManagementDeviceHandle" xml:space="preserve">
-    <value>Poignée du périphérique de gestion</value>
+    <value>Identifiant du périphérique de gestion</value>
   </data>
   <data name="FieldManufactureDate" xml:space="preserve">
     <value>Date de fabrication</value>
@@ -475,22 +475,22 @@
     <value>Adresse d'erreur de la matrice de mémoire</value>
   </data>
   <data name="FieldMemoryArrayHandle" xml:space="preserve">
-    <value>Poignée de matrice de mémoire</value>
+    <value>Identifiant de la matrice mémoire</value>
   </data>
   <data name="FieldMemoryArrayMappedAddressHandle" xml:space="preserve">
-    <value>Poignée d’adresse mappée sur la matrice de mémoire</value>
+    <value>Identifiant du mappage d'adresses de la matrice mémoire</value>
   </data>
   <data name="FieldMemoryDeviceCount" xml:space="preserve">
     <value>Nombre de périphériques de mémoire</value>
   </data>
   <data name="FieldMemoryDeviceHandle" xml:space="preserve">
-    <value>Poignée du périphérique de mémoire</value>
+    <value>Identifiant du périphérique mémoire</value>
   </data>
   <data name="FieldMemoryErrorCorrection" xml:space="preserve">
     <value>Correction des erreurs de mémoire</value>
   </data>
   <data name="FieldMemoryErrorInformationHandle" xml:space="preserve">
-    <value>Poignée d’informations sur les erreurs de mémoire</value>
+    <value>Identifiant de l'enregistrement d'erreur mémoire</value>
   </data>
   <data name="FieldMemoryModuleVoltage" xml:space="preserve">
     <value>Tension du module de mémoire</value>
@@ -559,7 +559,7 @@
     <value>Nombre de composants associés</value>
   </data>
   <data name="FieldNumberOfContainedObjectHandles" xml:space="preserve">
-    <value>Nombre de handles d'objets contenus</value>
+    <value>Nombre d'identifiants des objets contenus</value>
   </data>
   <data name="FieldNumberOfMemoryDevices" xml:space="preserve">
     <value>Nombre de périphériques de mémoire</value>
@@ -580,7 +580,7 @@
     <value>Spécifique aux OEM</value>
   </data>
   <data name="FieldParentHandle" xml:space="preserve">
-    <value>Poignée parentale</value>
+    <value>Identifiant de l'objet parent</value>
   </data>
   <data name="FieldPartNumber" xml:space="preserve">
     <value>Numéro de pièce</value>
@@ -595,7 +595,7 @@
     <value>Nombre de groupes de pairs</value>
   </data>
   <data name="FieldPhysicalMemoryArrayHandle" xml:space="preserve">
-    <value>Poignée de matrice de mémoire physique</value>
+    <value>Identifiant de la matrice de mémoire physique</value>
   </data>
   <data name="FieldPlatformFirmwareMajorRelease" xml:space="preserve">
     <value>Version majeure du micrologiciel de la plate-forme</value>
@@ -667,7 +667,7 @@
     <value>Désignation de référence</value>
   </data>
   <data name="FieldReferencedHandle" xml:space="preserve">
-    <value>Poignée référencée</value>
+    <value>Identifiant de l'objet référencé</value>
   </data>
   <data name="FieldReleaseDate" xml:space="preserve">
     <value>Date de sortie</value>
@@ -778,7 +778,7 @@
     <value>Type de cache système</value>
   </data>
   <data name="FieldTemperatureProbeHandle" xml:space="preserve">
-    <value>Poignée de sonde de température</value>
+    <value>Identifiant du capteur de température</value>
   </data>
   <data name="FieldThermalState" xml:space="preserve">
     <value>État thermique</value>
@@ -793,7 +793,7 @@
     <value>Sujet activé</value>
   </data>
   <data name="FieldThresholdHandle" xml:space="preserve">
-    <value>Poignée de seuil</value>
+    <value>Identifiant des seuils</value>
   </data>
   <data name="FieldTimeout" xml:space="preserve">
     <value>Délai d'attente</value>

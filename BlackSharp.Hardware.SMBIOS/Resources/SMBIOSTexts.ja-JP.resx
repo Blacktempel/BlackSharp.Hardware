@@ -478,7 +478,7 @@
     <value>メモリアレイハンドル</value>
   </data>
   <data name="FieldMemoryArrayMappedAddressHandle" xml:space="preserve">
-    <value>メモリアレイのマップされたアドレスハンドル</value>
+    <value>メモリアレイのマッピングアドレスハンドル</value>
   </data>
   <data name="FieldMemoryDeviceCount" xml:space="preserve">
     <value>メモリデバイス数</value>
@@ -559,7 +559,7 @@
     <value>関連するコンポーネントの数</value>
   </data>
   <data name="FieldNumberOfContainedObjectHandles" xml:space="preserve">
-    <value>含まれるオブジェクト ハンドルの数</value>
+    <value>格納オブジェクトのハンドル数</value>
   </data>
   <data name="FieldNumberOfMemoryDevices" xml:space="preserve">
     <value>メモリデバイスの数</value>
@@ -595,7 +595,7 @@
     <value>ピアグループ化数</value>
   </data>
   <data name="FieldPhysicalMemoryArrayHandle" xml:space="preserve">
-    <value>物理メモリ配列ハンドル</value>
+    <value>物理メモリアレイハンドル</value>
   </data>
   <data name="FieldPlatformFirmwareMajorRelease" xml:space="preserve">
     <value>プラットフォームファームウェアのメジャーリリース</value>
@@ -667,7 +667,7 @@
     <value>参照番号</value>
   </data>
   <data name="FieldReferencedHandle" xml:space="preserve">
-    <value>参照されるハンドル</value>
+    <value>参照先ハンドル</value>
   </data>
   <data name="FieldReleaseDate" xml:space="preserve">
     <value>発売日</value>

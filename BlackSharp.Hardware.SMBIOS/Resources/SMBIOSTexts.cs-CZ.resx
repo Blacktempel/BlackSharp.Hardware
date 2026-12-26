@@ -97,7 +97,7 @@
     <value>Odkaz na záznam o skříni</value>
   </data>
   <data name="FieldComponentHandle" xml:space="preserve">
-    <value>Komponentní rukojeť</value>
+    <value>Identifikátor součásti</value>
   </data>
   <data name="FieldConfiguredMemorySpeed" xml:space="preserve">
     <value>Konfigurovaná rychlost paměti</value>
@@ -115,7 +115,7 @@
     <value>Délka záznamu obsaženého prvku</value>
   </data>
   <data name="FieldCoolingDeviceHandle" xml:space="preserve">
-    <value>Rukojeť chladicího zařízení</value>
+    <value>Identifikátor chladicího zařízení</value>
   </data>
   <data name="FieldCoolingUnitGroup" xml:space="preserve">
     <value>Skupina chladicích jednotek</value>
@@ -313,7 +313,7 @@
     <value>Název skupiny</value>
   </data>
   <data name="FieldHandle" xml:space="preserve">
-    <value>Rukojeť</value>
+    <value>Identifikátor</value>
   </data>
   <data name="FieldHardwareSecuritySettings" xml:space="preserve">
     <value>Nastavení zabezpečení hardwaru</value>
@@ -334,10 +334,10 @@
     <value>Velikost obrázku</value>
   </data>
   <data name="FieldInputCurrentProbeHandle" xml:space="preserve">
-    <value>Rukojeť sondy vstupního proudu</value>
+    <value>Identifikátor snímače vstupního proudu</value>
   </data>
   <data name="FieldInputVoltageProbeHandle" xml:space="preserve">
-    <value>Rukojeť sondy vstupního napětí</value>
+    <value>Identifikátor snímače vstupního napětí</value>
   </data>
   <data name="FieldInstallableLanguages" xml:space="preserve">
     <value>Instalovatelné jazyky</value>
@@ -370,13 +370,13 @@
     <value>Číslo přerušení</value>
   </data>
   <data name="FieldL1CacheHandle" xml:space="preserve">
-    <value>Rukojeť mezipaměti L1</value>
+    <value>Identifikátor mezipaměti L1</value>
   </data>
   <data name="FieldL2CacheHandle" xml:space="preserve">
-    <value>Rukojeť mezipaměti L2</value>
+    <value>Identifikátor mezipaměti L2</value>
   </data>
   <data name="FieldL3CacheHandle" xml:space="preserve">
-    <value>Rukojeť mezipaměti L3</value>
+    <value>Identifikátor mezipaměti L3</value>
   </data>
   <data name="FieldLength" xml:space="preserve">
     <value>Délka</value>
@@ -430,7 +430,7 @@
     <value>Verze hlavní specifikace</value>
   </data>
   <data name="FieldManagementDeviceHandle" xml:space="preserve">
-    <value>Rukojeť zařízení pro správu</value>
+    <value>Identifikátor zařízení pro správu</value>
   </data>
   <data name="FieldManufactureDate" xml:space="preserve">
     <value>Datum výroby</value>
@@ -475,22 +475,22 @@
     <value>Adresa chyby paměťového pole</value>
   </data>
   <data name="FieldMemoryArrayHandle" xml:space="preserve">
-    <value>Rukojeť paměťového pole</value>
+    <value>Identifikátor paměťového pole</value>
   </data>
   <data name="FieldMemoryArrayMappedAddressHandle" xml:space="preserve">
-    <value>Memory Array Maped Address Handle</value>
+    <value>Identifikátor mapované adresy paměťového pole</value>
   </data>
   <data name="FieldMemoryDeviceCount" xml:space="preserve">
     <value>Počet paměťových zařízení</value>
   </data>
   <data name="FieldMemoryDeviceHandle" xml:space="preserve">
-    <value>Rukojeť paměťového zařízení</value>
+    <value>Identifikátor paměťového zařízení</value>
   </data>
   <data name="FieldMemoryErrorCorrection" xml:space="preserve">
     <value>Oprava chyb paměti</value>
   </data>
   <data name="FieldMemoryErrorInformationHandle" xml:space="preserve">
-    <value>Popisovač informací o chybě paměti</value>
+    <value>Identifikátor záznamu o chybě paměti</value>
   </data>
   <data name="FieldMemoryModuleVoltage" xml:space="preserve">
     <value>Napětí paměťového modulu</value>
@@ -559,7 +559,7 @@
     <value>Počet přidružených komponent</value>
   </data>
   <data name="FieldNumberOfContainedObjectHandles" xml:space="preserve">
-    <value>Počet úchytů obsažených objektů</value>
+    <value>Počet identifikátorů obsažených objektů</value>
   </data>
   <data name="FieldNumberOfMemoryDevices" xml:space="preserve">
     <value>Počet paměťových zařízení</value>
@@ -580,7 +580,7 @@
     <value>Specifické pro OEM</value>
   </data>
   <data name="FieldParentHandle" xml:space="preserve">
-    <value>Rodičovská rukojeť</value>
+    <value>Identifikátor nadřazeného objektu</value>
   </data>
   <data name="FieldPartNumber" xml:space="preserve">
     <value>Číslo dílu</value>
@@ -595,7 +595,7 @@
     <value>Počet seskupení vrstevníků</value>
   </data>
   <data name="FieldPhysicalMemoryArrayHandle" xml:space="preserve">
-    <value>Rukojeť fyzické paměti</value>
+    <value>Identifikátor pole fyzické paměti</value>
   </data>
   <data name="FieldPlatformFirmwareMajorRelease" xml:space="preserve">
     <value>Hlavní vydání firmwaru platformy</value>
@@ -667,7 +667,7 @@
     <value>Referenční označení</value>
   </data>
   <data name="FieldReferencedHandle" xml:space="preserve">
-    <value>Referenční rukojeť</value>
+    <value>Identifikátor odkazovaného objektu</value>
   </data>
   <data name="FieldReleaseDate" xml:space="preserve">
     <value>Datum vydání</value>
@@ -778,7 +778,7 @@
     <value>Typ systémové mezipaměti</value>
   </data>
   <data name="FieldTemperatureProbeHandle" xml:space="preserve">
-    <value>Rukojeť teplotní sondy</value>
+    <value>Identifikátor snímače teploty</value>
   </data>
   <data name="FieldThermalState" xml:space="preserve">
     <value>Tepelný stav</value>
@@ -793,7 +793,7 @@
     <value>Vlákno povoleno</value>
   </data>
   <data name="FieldThresholdHandle" xml:space="preserve">
-    <value>Prahová rukojeť</value>
+    <value>Identifikátor prahových hodnot</value>
   </data>
   <data name="FieldTimeout" xml:space="preserve">
     <value>Časový limit</value>

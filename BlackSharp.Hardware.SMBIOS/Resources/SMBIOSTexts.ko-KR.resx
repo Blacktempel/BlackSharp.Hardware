@@ -115,7 +115,7 @@
     <value>포함된 요소 레코드 길이</value>
   </data>
   <data name="FieldCoolingDeviceHandle" xml:space="preserve">
-    <value>냉각 장치 손잡이</value>
+    <value>냉각 장치 핸들</value>
   </data>
   <data name="FieldCoolingUnitGroup" xml:space="preserve">
     <value>냉각 장치 그룹</value>
@@ -478,7 +478,7 @@
     <value>메모리 어레이 핸들</value>
   </data>
   <data name="FieldMemoryArrayMappedAddressHandle" xml:space="preserve">
-    <value>메모리 배열 매핑된 주소 핸들</value>
+    <value>메모리 어레이 매핑 주소 핸들</value>
   </data>
   <data name="FieldMemoryDeviceCount" xml:space="preserve">
     <value>메모리 장치 수</value>
@@ -559,7 +559,7 @@
     <value>관련 구성 요소 수</value>
   </data>
   <data name="FieldNumberOfContainedObjectHandles" xml:space="preserve">
-    <value>포함된 객체 핸들 수</value>
+    <value>포함된 객체의 핸들 수</value>
   </data>
   <data name="FieldNumberOfMemoryDevices" xml:space="preserve">
     <value>메모리 장치 수</value>
@@ -580,7 +580,7 @@
     <value>OEM별</value>
   </data>
   <data name="FieldParentHandle" xml:space="preserve">
-    <value>상위 핸들</value>
+    <value>상위 객체 핸들</value>
   </data>
   <data name="FieldPartNumber" xml:space="preserve">
     <value>부품 번호</value>
@@ -667,7 +667,7 @@
     <value>참조 지정</value>
   </data>
   <data name="FieldReferencedHandle" xml:space="preserve">
-    <value>참조된 핸들</value>
+    <value>참조 대상 핸들</value>
   </data>
   <data name="FieldReleaseDate" xml:space="preserve">
     <value>출시일</value>

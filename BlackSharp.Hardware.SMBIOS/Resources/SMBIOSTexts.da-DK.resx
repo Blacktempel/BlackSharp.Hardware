@@ -97,7 +97,7 @@
     <value>Reference til kabinettet</value>
   </data>
   <data name="FieldComponentHandle" xml:space="preserve">
-    <value>Komponenthåndtag</value>
+    <value>ID for komponent</value>
   </data>
   <data name="FieldConfiguredMemorySpeed" xml:space="preserve">
     <value>Konfigureret hukommelseshastighed</value>
@@ -115,7 +115,7 @@
     <value>Indeholdt Element Record Længde</value>
   </data>
   <data name="FieldCoolingDeviceHandle" xml:space="preserve">
-    <value>Køleenhedshåndtag</value>
+    <value>ID for køleenhed</value>
   </data>
   <data name="FieldCoolingUnitGroup" xml:space="preserve">
     <value>Køleenhedsgruppe</value>
@@ -313,7 +313,7 @@
     <value>Gruppenavn</value>
   </data>
   <data name="FieldHandle" xml:space="preserve">
-    <value>Håndtag</value>
+    <value>ID</value>
   </data>
   <data name="FieldHardwareSecuritySettings" xml:space="preserve">
     <value>Hardwaresikkerhedsindstillinger</value>
@@ -334,10 +334,10 @@
     <value>Billedstørrelse</value>
   </data>
   <data name="FieldInputCurrentProbeHandle" xml:space="preserve">
-    <value>Indgangsstrømprobehåndtag</value>
+    <value>ID for indgangsstrømsensor</value>
   </data>
   <data name="FieldInputVoltageProbeHandle" xml:space="preserve">
-    <value>Indgangsspændingssondehåndtag</value>
+    <value>ID for indgangsspændingssensor</value>
   </data>
   <data name="FieldInstallableLanguages" xml:space="preserve">
     <value>Installerbare sprog</value>
@@ -370,13 +370,13 @@
     <value>Afbrydelsesnummer</value>
   </data>
   <data name="FieldL1CacheHandle" xml:space="preserve">
-    <value>L1 Cache-håndtag</value>
+    <value>ID for L1-cache</value>
   </data>
   <data name="FieldL2CacheHandle" xml:space="preserve">
-    <value>L2 Cache-håndtag</value>
+    <value>ID for L2-cache</value>
   </data>
   <data name="FieldL3CacheHandle" xml:space="preserve">
-    <value>L3 Cache-håndtag</value>
+    <value>ID for L3-cache</value>
   </data>
   <data name="FieldLength" xml:space="preserve">
     <value>Længde</value>
@@ -430,7 +430,7 @@
     <value>Større specifikationsversion</value>
   </data>
   <data name="FieldManagementDeviceHandle" xml:space="preserve">
-    <value>Håndtag til administrationsenhed</value>
+    <value>ID for administrationsenhed</value>
   </data>
   <data name="FieldManufactureDate" xml:space="preserve">
     <value>Fremstillingsdato</value>
@@ -475,22 +475,22 @@
     <value>Fejladresse i hukommelsesarrayet</value>
   </data>
   <data name="FieldMemoryArrayHandle" xml:space="preserve">
-    <value>Memory Array Håndtag</value>
+    <value>ID for hukommelsesgruppe</value>
   </data>
   <data name="FieldMemoryArrayMappedAddressHandle" xml:space="preserve">
-    <value>Memory Array Mapped Address Håndtag</value>
+    <value>ID for hukommelsesgruppens adressetilknytning</value>
   </data>
   <data name="FieldMemoryDeviceCount" xml:space="preserve">
     <value>Antal hukommelsesenheder</value>
   </data>
   <data name="FieldMemoryDeviceHandle" xml:space="preserve">
-    <value>Hukommelsesenhedshåndtag</value>
+    <value>ID for hukommelsesenhed</value>
   </data>
   <data name="FieldMemoryErrorCorrection" xml:space="preserve">
     <value>Hukommelsesfejlkorrektion</value>
   </data>
   <data name="FieldMemoryErrorInformationHandle" xml:space="preserve">
-    <value>Hukommelsesfejlinformationshåndtag</value>
+    <value>ID for posten med hukommelsesfejl</value>
   </data>
   <data name="FieldMemoryModuleVoltage" xml:space="preserve">
     <value>Hukommelsesmodul spænding</value>
@@ -559,7 +559,7 @@
     <value>Antal tilknyttede komponenter</value>
   </data>
   <data name="FieldNumberOfContainedObjectHandles" xml:space="preserve">
-    <value>Antal indeholdte objekthåndtag</value>
+    <value>Antal ID'er for indeholdte objekter</value>
   </data>
   <data name="FieldNumberOfMemoryDevices" xml:space="preserve">
     <value>Antal hukommelsesenheder</value>
@@ -580,7 +580,7 @@
     <value>OEM-specifikke</value>
   </data>
   <data name="FieldParentHandle" xml:space="preserve">
-    <value>Forældrehåndtag</value>
+    <value>ID for overordnet objekt</value>
   </data>
   <data name="FieldPartNumber" xml:space="preserve">
     <value>Varenummer</value>
@@ -595,7 +595,7 @@
     <value>Peer Grouping Count</value>
   </data>
   <data name="FieldPhysicalMemoryArrayHandle" xml:space="preserve">
-    <value>Håndtag til fysisk hukommelsesarray</value>
+    <value>ID for fysisk hukommelsesgruppe</value>
   </data>
   <data name="FieldPlatformFirmwareMajorRelease" xml:space="preserve">
     <value>Stor udgivelse af platformsfirmware</value>
@@ -667,7 +667,7 @@
     <value>Referencebetegnelse</value>
   </data>
   <data name="FieldReferencedHandle" xml:space="preserve">
-    <value>Referencehåndtag</value>
+    <value>ID for det refererede objekt</value>
   </data>
   <data name="FieldReleaseDate" xml:space="preserve">
     <value>Udgivelsesdato</value>
@@ -778,7 +778,7 @@
     <value>System Cache Type</value>
   </data>
   <data name="FieldTemperatureProbeHandle" xml:space="preserve">
-    <value>Temperatursondehåndtag</value>
+    <value>ID for temperatursensor</value>
   </data>
   <data name="FieldThermalState" xml:space="preserve">
     <value>Termisk tilstand</value>
@@ -793,7 +793,7 @@
     <value>Tråd aktiveret</value>
   </data>
   <data name="FieldThresholdHandle" xml:space="preserve">
-    <value>Tærskelhåndtag</value>
+    <value>ID for tærskelværdier</value>
   </data>
   <data name="FieldTimeout" xml:space="preserve">
     <value>Timeout</value>

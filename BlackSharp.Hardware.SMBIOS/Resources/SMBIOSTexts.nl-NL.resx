@@ -97,7 +97,7 @@
     <value>SMBIOS-verwijzing naar de behuizing</value>
   </data>
   <data name="FieldComponentHandle" xml:space="preserve">
-    <value>Componenthandgreep</value>
+    <value>ID van het onderdeel</value>
   </data>
   <data name="FieldConfiguredMemorySpeed" xml:space="preserve">
     <value>Geconfigureerde geheugensnelheid</value>
@@ -115,7 +115,7 @@
     <value>Recordlengte van opgenomen elementen</value>
   </data>
   <data name="FieldCoolingDeviceHandle" xml:space="preserve">
-    <value>Handvat van koelapparaat</value>
+    <value>ID van het koelapparaat</value>
   </data>
   <data name="FieldCoolingUnitGroup" xml:space="preserve">
     <value>Groep koeleenheden</value>
@@ -313,7 +313,7 @@
     <value>Groepsnaam</value>
   </data>
   <data name="FieldHandle" xml:space="preserve">
-    <value>Handvat</value>
+    <value>ID</value>
   </data>
   <data name="FieldHardwareSecuritySettings" xml:space="preserve">
     <value>Hardware-beveiligingsinstellingen</value>
@@ -334,10 +334,10 @@
     <value>Afbeeldingsgrootte</value>
   </data>
   <data name="FieldInputCurrentProbeHandle" xml:space="preserve">
-    <value>Ingangsstroomsondehandvat</value>
+    <value>ID van de ingangsstroomsensor</value>
   </data>
   <data name="FieldInputVoltageProbeHandle" xml:space="preserve">
-    <value>Ingangsspanningssondehandvat</value>
+    <value>ID van de ingangsspanningssensor</value>
   </data>
   <data name="FieldInstallableLanguages" xml:space="preserve">
     <value>Installeerbare talen</value>
@@ -370,13 +370,13 @@
     <value>Onderbreek nummer</value>
   </data>
   <data name="FieldL1CacheHandle" xml:space="preserve">
-    <value>L1-cachehandvat</value>
+    <value>ID van de L1-cache</value>
   </data>
   <data name="FieldL2CacheHandle" xml:space="preserve">
-    <value>L2-cachehandvat</value>
+    <value>ID van de L2-cache</value>
   </data>
   <data name="FieldL3CacheHandle" xml:space="preserve">
-    <value>L3-cachehandgreep</value>
+    <value>ID van de L3-cache</value>
   </data>
   <data name="FieldLength" xml:space="preserve">
     <value>Lengte</value>
@@ -430,7 +430,7 @@
     <value>Belangrijkste specificatieversie</value>
   </data>
   <data name="FieldManagementDeviceHandle" xml:space="preserve">
-    <value>Beheerapparaathandgreep</value>
+    <value>ID van het beheerapparaat</value>
   </data>
   <data name="FieldManufactureDate" xml:space="preserve">
     <value>Fabricagedatum</value>
@@ -475,22 +475,22 @@
     <value>Foutadres geheugenarray</value>
   </data>
   <data name="FieldMemoryArrayHandle" xml:space="preserve">
-    <value>Geheugenarrayhandvat</value>
+    <value>ID van de geheugenarray</value>
   </data>
   <data name="FieldMemoryArrayMappedAddressHandle" xml:space="preserve">
-    <value>Geheugenarray toegewezen adreshandvat</value>
+    <value>ID van de adrestoewijzing van de geheugenarray</value>
   </data>
   <data name="FieldMemoryDeviceCount" xml:space="preserve">
     <value>Aantal geheugenapparaten</value>
   </data>
   <data name="FieldMemoryDeviceHandle" xml:space="preserve">
-    <value>Handvat voor geheugenapparaat</value>
+    <value>ID van het geheugenapparaat</value>
   </data>
   <data name="FieldMemoryErrorCorrection" xml:space="preserve">
     <value>Correctie van geheugenfouten</value>
   </data>
   <data name="FieldMemoryErrorInformationHandle" xml:space="preserve">
-    <value>Informatie over geheugenfout</value>
+    <value>ID van de geheugenfoutregistratie</value>
   </data>
   <data name="FieldMemoryModuleVoltage" xml:space="preserve">
     <value>Spanning geheugenmodule</value>
@@ -559,7 +559,7 @@
     <value>Aantal bijbehorende componenten</value>
   </data>
   <data name="FieldNumberOfContainedObjectHandles" xml:space="preserve">
-    <value>Aantal ingesloten objecthandvatten</value>
+    <value>Aantal ID's van ingesloten objecten</value>
   </data>
   <data name="FieldNumberOfMemoryDevices" xml:space="preserve">
     <value>Aantal geheugenapparaten</value>
@@ -580,7 +580,7 @@
     <value>OEM-specifiek</value>
   </data>
   <data name="FieldParentHandle" xml:space="preserve">
-    <value>Oudergreep</value>
+    <value>ID van het bovenliggende object</value>
   </data>
   <data name="FieldPartNumber" xml:space="preserve">
     <value>Onderdeelnummer</value>
@@ -595,7 +595,7 @@
     <value>Aantal peergroeperingen</value>
   </data>
   <data name="FieldPhysicalMemoryArrayHandle" xml:space="preserve">
-    <value>Fysieke geheugenarrayhandgreep</value>
+    <value>ID van de fysieke geheugenarray</value>
   </data>
   <data name="FieldPlatformFirmwareMajorRelease" xml:space="preserve">
     <value>Grote release platformfirmware</value>
@@ -667,7 +667,7 @@
     <value>Referentieaanduiding</value>
   </data>
   <data name="FieldReferencedHandle" xml:space="preserve">
-    <value>Verwezen handvat</value>
+    <value>ID van het object waarnaar wordt verwezen</value>
   </data>
   <data name="FieldReleaseDate" xml:space="preserve">
     <value>Releasedatum</value>
@@ -778,7 +778,7 @@
     <value>Systeemcachetype</value>
   </data>
   <data name="FieldTemperatureProbeHandle" xml:space="preserve">
-    <value>Handvat van temperatuursonde</value>
+    <value>ID van de temperatuursensor</value>
   </data>
   <data name="FieldThermalState" xml:space="preserve">
     <value>Thermische staat</value>
@@ -793,7 +793,7 @@
     <value>Onderwerp ingeschakeld</value>
   </data>
   <data name="FieldThresholdHandle" xml:space="preserve">
-    <value>Drempelgreep</value>
+    <value>ID van de drempelwaarden</value>
   </data>
   <data name="FieldTimeout" xml:space="preserve">
     <value>Time-out</value>

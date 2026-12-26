@@ -94,10 +94,10 @@
     <value>Karakteristik</value>
   </data>
   <data name="FieldChassisHandle" xml:space="preserve">
-    <value>Pegangan Sasis</value>
+    <value>ID Sasis</value>
   </data>
   <data name="FieldComponentHandle" xml:space="preserve">
-    <value>Pegangan Komponen</value>
+    <value>ID Komponen</value>
   </data>
   <data name="FieldConfiguredMemorySpeed" xml:space="preserve">
     <value>Kecepatan Memori yang Dikonfigurasi</value>
@@ -115,7 +115,7 @@
     <value>Panjang Catatan Elemen Terisi</value>
   </data>
   <data name="FieldCoolingDeviceHandle" xml:space="preserve">
-    <value>Pegangan Perangkat Pendingin</value>
+    <value>ID Perangkat Pendingin</value>
   </data>
   <data name="FieldCoolingUnitGroup" xml:space="preserve">
     <value>Grup Unit Pendingin</value>
@@ -313,7 +313,7 @@
     <value>Nama Grup</value>
   </data>
   <data name="FieldHandle" xml:space="preserve">
-    <value>Tangani</value>
+    <value>ID Struktur</value>
   </data>
   <data name="FieldHardwareSecuritySettings" xml:space="preserve">
     <value>Pengaturan Keamanan Perangkat Keras</value>
@@ -334,10 +334,10 @@
     <value>Ukuran Gambar</value>
   </data>
   <data name="FieldInputCurrentProbeHandle" xml:space="preserve">
-    <value>Masukkan Pegangan Probe Saat Ini</value>
+    <value>ID Sensor Arus Masukan</value>
   </data>
   <data name="FieldInputVoltageProbeHandle" xml:space="preserve">
-    <value>Gagang Probe Tegangan Masukan</value>
+    <value>ID Sensor Tegangan Masukan</value>
   </data>
   <data name="FieldInstallableLanguages" xml:space="preserve">
     <value>Bahasa yang Dapat Diinstal</value>
@@ -370,13 +370,13 @@
     <value>Nomor Interupsi</value>
   </data>
   <data name="FieldL1CacheHandle" xml:space="preserve">
-    <value>Pegangan Cache L1</value>
+    <value>ID Cache L1</value>
   </data>
   <data name="FieldL2CacheHandle" xml:space="preserve">
-    <value>L2 Pegangan Cache</value>
+    <value>ID Cache L2</value>
   </data>
   <data name="FieldL3CacheHandle" xml:space="preserve">
-    <value>Pegangan Cache L3</value>
+    <value>ID Cache L3</value>
   </data>
   <data name="FieldLength" xml:space="preserve">
     <value>Panjangnya</value>
@@ -430,7 +430,7 @@
     <value>Versi Spesifikasi Utama</value>
   </data>
   <data name="FieldManagementDeviceHandle" xml:space="preserve">
-    <value>Pegangan Perangkat Manajemen</value>
+    <value>ID Perangkat Manajemen</value>
   </data>
   <data name="FieldManufactureDate" xml:space="preserve">
     <value>Tanggal Pembuatan</value>
@@ -475,22 +475,22 @@
     <value>Alamat Kesalahan Array Memori</value>
   </data>
   <data name="FieldMemoryArrayHandle" xml:space="preserve">
-    <value>Pegangan Array Memori</value>
+    <value>ID Array Memori</value>
   </data>
   <data name="FieldMemoryArrayMappedAddressHandle" xml:space="preserve">
-    <value>Pegangan Alamat yang Dipetakan Array Memori</value>
+    <value>ID Pemetaan Alamat Array Memori</value>
   </data>
   <data name="FieldMemoryDeviceCount" xml:space="preserve">
     <value>Jumlah Perangkat Memori</value>
   </data>
   <data name="FieldMemoryDeviceHandle" xml:space="preserve">
-    <value>Pegangan Perangkat Memori</value>
+    <value>ID Perangkat Memori</value>
   </data>
   <data name="FieldMemoryErrorCorrection" xml:space="preserve">
     <value>Koreksi Kesalahan Memori</value>
   </data>
   <data name="FieldMemoryErrorInformationHandle" xml:space="preserve">
-    <value>Penanganan Informasi Kesalahan Memori</value>
+    <value>ID Informasi Kesalahan Memori</value>
   </data>
   <data name="FieldMemoryModuleVoltage" xml:space="preserve">
     <value>Tegangan Modul Memori</value>
@@ -559,7 +559,7 @@
     <value>Jumlah Komponen Terkait</value>
   </data>
   <data name="FieldNumberOfContainedObjectHandles" xml:space="preserve">
-    <value>Jumlah Pegangan Objek yang Terkandung</value>
+    <value>Jumlah ID Objek yang Tercakup</value>
   </data>
   <data name="FieldNumberOfMemoryDevices" xml:space="preserve">
     <value>Jumlah Perangkat Memori</value>
@@ -580,7 +580,7 @@
     <value>Khusus OEM</value>
   </data>
   <data name="FieldParentHandle" xml:space="preserve">
-    <value>Pegangan Orang Tua</value>
+    <value>ID Struktur Induk</value>
   </data>
   <data name="FieldPartNumber" xml:space="preserve">
     <value>Nomor Bagian</value>
@@ -595,7 +595,7 @@
     <value>Jumlah Pengelompokan Sejawat</value>
   </data>
   <data name="FieldPhysicalMemoryArrayHandle" xml:space="preserve">
-    <value>Pegangan Array Memori Fisik</value>
+    <value>ID Array Memori Fisik</value>
   </data>
   <data name="FieldPlatformFirmwareMajorRelease" xml:space="preserve">
     <value>Rilis Utama Firmware Platform</value>
@@ -667,7 +667,7 @@
     <value>Penunjukan Referensi</value>
   </data>
   <data name="FieldReferencedHandle" xml:space="preserve">
-    <value>Pegangan yang Direferensikan</value>
+    <value>ID Struktur yang Dirujuk</value>
   </data>
   <data name="FieldReleaseDate" xml:space="preserve">
     <value>Tanggal Rilis</value>
@@ -778,7 +778,7 @@
     <value>Jenis Cache Sistem</value>
   </data>
   <data name="FieldTemperatureProbeHandle" xml:space="preserve">
-    <value>Pegangan Pemeriksaan Suhu</value>
+    <value>ID Sensor Suhu</value>
   </data>
   <data name="FieldThermalState" xml:space="preserve">
     <value>Keadaan Termal</value>
@@ -793,7 +793,7 @@
     <value>Utas Diaktifkan</value>
   </data>
   <data name="FieldThresholdHandle" xml:space="preserve">
-    <value>Pegangan Ambang Batas</value>
+    <value>ID Ambang Batas</value>
   </data>
   <data name="FieldTimeout" xml:space="preserve">
     <value>Batas waktu</value>

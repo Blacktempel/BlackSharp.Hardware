@@ -94,10 +94,10 @@
     <value>Caratteristiche</value>
   </data>
   <data name="FieldChassisHandle" xml:space="preserve">
-    <value>Maniglia del telaio</value>
+    <value>Identificatore del telaio</value>
   </data>
   <data name="FieldComponentHandle" xml:space="preserve">
-    <value>Maniglia del componente</value>
+    <value>Identificatore del componente</value>
   </data>
   <data name="FieldConfiguredMemorySpeed" xml:space="preserve">
     <value>Velocità di memoria configurata</value>
@@ -115,7 +115,7 @@
     <value>Lunghezza del record dell'elemento contenuto</value>
   </data>
   <data name="FieldCoolingDeviceHandle" xml:space="preserve">
-    <value>Maniglia del dispositivo di raffreddamento</value>
+    <value>Identificatore del dispositivo di raffreddamento</value>
   </data>
   <data name="FieldCoolingUnitGroup" xml:space="preserve">
     <value>Gruppo unità di raffreddamento</value>
@@ -313,7 +313,7 @@
     <value>Nome del gruppo</value>
   </data>
   <data name="FieldHandle" xml:space="preserve">
-    <value>Maniglia</value>
+    <value>Identificatore</value>
   </data>
   <data name="FieldHardwareSecuritySettings" xml:space="preserve">
     <value>Impostazioni di sicurezza hardware</value>
@@ -334,10 +334,10 @@
     <value>Dimensione dell'immagine</value>
   </data>
   <data name="FieldInputCurrentProbeHandle" xml:space="preserve">
-    <value>Maniglia della sonda di corrente in ingresso</value>
+    <value>Identificatore del sensore di corrente in ingresso</value>
   </data>
   <data name="FieldInputVoltageProbeHandle" xml:space="preserve">
-    <value>Maniglia della sonda di tensione in ingresso</value>
+    <value>Identificatore del sensore di tensione in ingresso</value>
   </data>
   <data name="FieldInstallableLanguages" xml:space="preserve">
     <value>Lingue installabili</value>
@@ -370,13 +370,13 @@
     <value>Numero di interruzione</value>
   </data>
   <data name="FieldL1CacheHandle" xml:space="preserve">
-    <value>Maniglia della cache L1</value>
+    <value>Identificatore della cache L1</value>
   </data>
   <data name="FieldL2CacheHandle" xml:space="preserve">
-    <value>Maniglia della cache L2</value>
+    <value>Identificatore della cache L2</value>
   </data>
   <data name="FieldL3CacheHandle" xml:space="preserve">
-    <value>Maniglia della cache L3</value>
+    <value>Identificatore della cache L3</value>
   </data>
   <data name="FieldLength" xml:space="preserve">
     <value>Lunghezza</value>
@@ -430,7 +430,7 @@
     <value>Versione delle specifiche principali</value>
   </data>
   <data name="FieldManagementDeviceHandle" xml:space="preserve">
-    <value>Maniglia del dispositivo di gestione</value>
+    <value>Identificatore del dispositivo di gestione</value>
   </data>
   <data name="FieldManufactureDate" xml:space="preserve">
     <value>Data di produzione</value>
@@ -475,22 +475,22 @@
     <value>Indirizzo dell'errore dell'array di memoria</value>
   </data>
   <data name="FieldMemoryArrayHandle" xml:space="preserve">
-    <value>Maniglia dell'array di memoria</value>
+    <value>Identificatore dell'array di memoria</value>
   </data>
   <data name="FieldMemoryArrayMappedAddressHandle" xml:space="preserve">
-    <value>Handle dell'indirizzo mappato dell'array di memoria</value>
+    <value>Identificatore della mappatura degli indirizzi dell'array di memoria</value>
   </data>
   <data name="FieldMemoryDeviceCount" xml:space="preserve">
     <value>Conteggio dispositivi di memoria</value>
   </data>
   <data name="FieldMemoryDeviceHandle" xml:space="preserve">
-    <value>Maniglia del dispositivo di memoria</value>
+    <value>Identificatore del dispositivo di memoria</value>
   </data>
   <data name="FieldMemoryErrorCorrection" xml:space="preserve">
     <value>Correzione degli errori di memoria</value>
   </data>
   <data name="FieldMemoryErrorInformationHandle" xml:space="preserve">
-    <value>Gestione delle informazioni sugli errori di memoria</value>
+    <value>Identificatore del record di errore della memoria</value>
   </data>
   <data name="FieldMemoryModuleVoltage" xml:space="preserve">
     <value>Voltaggio del modulo di memoria</value>
@@ -559,7 +559,7 @@
     <value>Numero di componenti associati</value>
   </data>
   <data name="FieldNumberOfContainedObjectHandles" xml:space="preserve">
-    <value>Numero di maniglie di oggetti contenuti</value>
+    <value>Numero di identificatori degli oggetti contenuti</value>
   </data>
   <data name="FieldNumberOfMemoryDevices" xml:space="preserve">
     <value>Numero di dispositivi di memoria</value>
@@ -580,7 +580,7 @@
     <value>Specifico per OEM</value>
   </data>
   <data name="FieldParentHandle" xml:space="preserve">
-    <value>Maniglia genitore</value>
+    <value>Identificatore dell'oggetto padre</value>
   </data>
   <data name="FieldPartNumber" xml:space="preserve">
     <value>Numero di parte</value>
@@ -595,7 +595,7 @@
     <value>Conteggio raggruppamenti peer</value>
   </data>
   <data name="FieldPhysicalMemoryArrayHandle" xml:space="preserve">
-    <value>Handle dell'array di memoria fisica</value>
+    <value>Identificatore dell'array di memoria fisica</value>
   </data>
   <data name="FieldPlatformFirmwareMajorRelease" xml:space="preserve">
     <value>Versione principale del firmware della piattaforma</value>
@@ -667,7 +667,7 @@
     <value>Designazione di riferimento</value>
   </data>
   <data name="FieldReferencedHandle" xml:space="preserve">
-    <value>Maniglia di riferimento</value>
+    <value>Identificatore dell'oggetto referenziato</value>
   </data>
   <data name="FieldReleaseDate" xml:space="preserve">
     <value>Data di rilascio</value>
@@ -778,7 +778,7 @@
     <value>Tipo di cache di sistema</value>
   </data>
   <data name="FieldTemperatureProbeHandle" xml:space="preserve">
-    <value>Maniglia della sonda di temperatura</value>
+    <value>Identificatore del sensore di temperatura</value>
   </data>
   <data name="FieldThermalState" xml:space="preserve">
     <value>Stato termico</value>
@@ -793,7 +793,7 @@
     <value>Discussione abilitata</value>
   </data>
   <data name="FieldThresholdHandle" xml:space="preserve">
-    <value>Maniglia della soglia</value>
+    <value>Identificatore dei valori di soglia</value>
   </data>
   <data name="FieldTimeout" xml:space="preserve">
     <value>Timeout</value>

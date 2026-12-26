@@ -304,7 +304,7 @@
     <value>Velden</value>
   </data>
   <data name="Handle" xml:space="preserve">
-    <value>Handvat</value>
+    <value>ID</value>
   </data>
   <data name="Length" xml:space="preserve">
     <value>Lengte</value>

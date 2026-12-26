@@ -97,7 +97,7 @@
     <value>Referens till chassit</value>
   </data>
   <data name="FieldComponentHandle" xml:space="preserve">
-    <value>Komponenthandtag</value>
+    <value>ID för komponent</value>
   </data>
   <data name="FieldConfiguredMemorySpeed" xml:space="preserve">
     <value>Konfigurerad minneshastighet</value>
@@ -115,7 +115,7 @@
     <value>Innehållet element Record Längd</value>
   </data>
   <data name="FieldCoolingDeviceHandle" xml:space="preserve">
-    <value>Kylenhetshandtag</value>
+    <value>ID för kylenhet</value>
   </data>
   <data name="FieldCoolingUnitGroup" xml:space="preserve">
     <value>Kylaggregatgrupp</value>
@@ -313,7 +313,7 @@
     <value>Gruppnamn</value>
   </data>
   <data name="FieldHandle" xml:space="preserve">
-    <value>Handtag</value>
+    <value>ID</value>
   </data>
   <data name="FieldHardwareSecuritySettings" xml:space="preserve">
     <value>Säkerhetsinställningar för maskinvara</value>
@@ -334,10 +334,10 @@
     <value>Bildstorlek</value>
   </data>
   <data name="FieldInputCurrentProbeHandle" xml:space="preserve">
-    <value>Ingångsströmsondshandtag</value>
+    <value>ID för ingångsströmsensor</value>
   </data>
   <data name="FieldInputVoltageProbeHandle" xml:space="preserve">
-    <value>Handtag för ingångsspänningssond</value>
+    <value>ID för ingångsspänningssensor</value>
   </data>
   <data name="FieldInstallableLanguages" xml:space="preserve">
     <value>Installerbara språk</value>
@@ -370,13 +370,13 @@
     <value>Avbrottsnummer</value>
   </data>
   <data name="FieldL1CacheHandle" xml:space="preserve">
-    <value>L1 Cache-handtag</value>
+    <value>ID för L1-cache</value>
   </data>
   <data name="FieldL2CacheHandle" xml:space="preserve">
-    <value>L2 Cache-handtag</value>
+    <value>ID för L2-cache</value>
   </data>
   <data name="FieldL3CacheHandle" xml:space="preserve">
-    <value>L3 Cache-handtag</value>
+    <value>ID för L3-cache</value>
   </data>
   <data name="FieldLength" xml:space="preserve">
     <value>Längd</value>
@@ -430,7 +430,7 @@
     <value>Huvudspecifikationsversion</value>
   </data>
   <data name="FieldManagementDeviceHandle" xml:space="preserve">
-    <value>Hanteringsenhetshandtag</value>
+    <value>ID för hanteringsenhet</value>
   </data>
   <data name="FieldManufactureDate" xml:space="preserve">
     <value>Tillverkningsdatum</value>
@@ -475,22 +475,22 @@
     <value>Minnesarrayfeladress</value>
   </data>
   <data name="FieldMemoryArrayHandle" xml:space="preserve">
-    <value>Memory Array Handtag</value>
+    <value>ID för minnesgrupp</value>
   </data>
   <data name="FieldMemoryArrayMappedAddressHandle" xml:space="preserve">
-    <value>Memory Array Mapped Address Handle</value>
+    <value>ID för minnesgruppens adressmappning</value>
   </data>
   <data name="FieldMemoryDeviceCount" xml:space="preserve">
     <value>Antal minnesenheter</value>
   </data>
   <data name="FieldMemoryDeviceHandle" xml:space="preserve">
-    <value>Handtag för minnesenhet</value>
+    <value>ID för minnesenhet</value>
   </data>
   <data name="FieldMemoryErrorCorrection" xml:space="preserve">
     <value>Minnesfelkorrigering</value>
   </data>
   <data name="FieldMemoryErrorInformationHandle" xml:space="preserve">
-    <value>Informationshandtag för minnesfel</value>
+    <value>ID för posten med minnesfel</value>
   </data>
   <data name="FieldMemoryModuleVoltage" xml:space="preserve">
     <value>Minnesmodulspänning</value>
@@ -559,7 +559,7 @@
     <value>Antal associerade komponenter</value>
   </data>
   <data name="FieldNumberOfContainedObjectHandles" xml:space="preserve">
-    <value>Antal inneslutna objekthandtag</value>
+    <value>Antal ID:n för ingående objekt</value>
   </data>
   <data name="FieldNumberOfMemoryDevices" xml:space="preserve">
     <value>Antal minnesenheter</value>
@@ -580,7 +580,7 @@
     <value>OEM-specifik</value>
   </data>
   <data name="FieldParentHandle" xml:space="preserve">
-    <value>Föräldrahandtag</value>
+    <value>ID för överordnat objekt</value>
   </data>
   <data name="FieldPartNumber" xml:space="preserve">
     <value>Artikelnummer</value>
@@ -595,7 +595,7 @@
     <value>Antal kamratgrupperingar</value>
   </data>
   <data name="FieldPhysicalMemoryArrayHandle" xml:space="preserve">
-    <value>Handtag för fysiskt minnesarray</value>
+    <value>ID för fysisk minnesgrupp</value>
   </data>
   <data name="FieldPlatformFirmwareMajorRelease" xml:space="preserve">
     <value>Stor version av plattformens firmware</value>
@@ -667,7 +667,7 @@
     <value>Referensbeteckning</value>
   </data>
   <data name="FieldReferencedHandle" xml:space="preserve">
-    <value>Refererat handtag</value>
+    <value>ID för det refererade objektet</value>
   </data>
   <data name="FieldReleaseDate" xml:space="preserve">
     <value>Releasedatum</value>
@@ -778,7 +778,7 @@
     <value>Systemcachetyp</value>
   </data>
   <data name="FieldTemperatureProbeHandle" xml:space="preserve">
-    <value>Temperatursondshandtag</value>
+    <value>ID för temperatursensor</value>
   </data>
   <data name="FieldThermalState" xml:space="preserve">
     <value>Termiskt tillstånd</value>
@@ -793,7 +793,7 @@
     <value>Tråd aktiverad</value>
   </data>
   <data name="FieldThresholdHandle" xml:space="preserve">
-    <value>Tröskelhandtag</value>
+    <value>ID för tröskelvärden</value>
   </data>
   <data name="FieldTimeout" xml:space="preserve">
     <value>Timeout</value>

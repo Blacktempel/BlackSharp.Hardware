@@ -94,10 +94,10 @@
     <value>ลักษณะ</value>
   </data>
   <data name="FieldChassisHandle" xml:space="preserve">
-    <value>ที่จับแชสซี</value>
+    <value>รหัสแชสซี</value>
   </data>
   <data name="FieldComponentHandle" xml:space="preserve">
-    <value>ที่จับส่วนประกอบ</value>
+    <value>รหัสส่วนประกอบ</value>
   </data>
   <data name="FieldConfiguredMemorySpeed" xml:space="preserve">
     <value>ความเร็วหน่วยความจำที่กำหนดค่าไว้</value>
@@ -115,7 +115,7 @@
     <value>ความยาวบันทึกองค์ประกอบที่มีอยู่</value>
   </data>
   <data name="FieldCoolingDeviceHandle" xml:space="preserve">
-    <value>ที่จับอุปกรณ์ทำความเย็น</value>
+    <value>รหัสอุปกรณ์ระบายความร้อน</value>
   </data>
   <data name="FieldCoolingUnitGroup" xml:space="preserve">
     <value>กลุ่มหน่วยทำความเย็น</value>
@@ -313,7 +313,7 @@
     <value>ชื่อกลุ่ม</value>
   </data>
   <data name="FieldHandle" xml:space="preserve">
-    <value>มือจับ</value>
+    <value>รหัสโครงสร้าง</value>
   </data>
   <data name="FieldHardwareSecuritySettings" xml:space="preserve">
     <value>การตั้งค่าความปลอดภัยของฮาร์ดแวร์</value>
@@ -334,10 +334,10 @@
     <value>ขนาดภาพ</value>
   </data>
   <data name="FieldInputCurrentProbeHandle" xml:space="preserve">
-    <value>อินพุตที่จับโพรบปัจจุบัน</value>
+    <value>รหัสเซ็นเซอร์วัดกระแสไฟฟ้าขาเข้า</value>
   </data>
   <data name="FieldInputVoltageProbeHandle" xml:space="preserve">
-    <value>ที่จับโพรบแรงดันไฟฟ้าขาเข้า</value>
+    <value>รหัสเซ็นเซอร์วัดแรงดันไฟฟ้าขาเข้า</value>
   </data>
   <data name="FieldInstallableLanguages" xml:space="preserve">
     <value>ภาษาที่สามารถติดตั้งได้</value>
@@ -370,13 +370,13 @@
     <value>หมายเลขขัดจังหวะ</value>
   </data>
   <data name="FieldL1CacheHandle" xml:space="preserve">
-    <value>ตัวจัดการแคช L1</value>
+    <value>รหัสแคช L1</value>
   </data>
   <data name="FieldL2CacheHandle" xml:space="preserve">
-    <value>ตัวจัดการแคช L2</value>
+    <value>รหัสแคช L2</value>
   </data>
   <data name="FieldL3CacheHandle" xml:space="preserve">
-    <value>ตัวจัดการแคช L3</value>
+    <value>รหัสแคช L3</value>
   </data>
   <data name="FieldLength" xml:space="preserve">
     <value>ความยาว</value>
@@ -430,7 +430,7 @@
     <value>เวอร์ชันข้อกำหนดหลัก</value>
   </data>
   <data name="FieldManagementDeviceHandle" xml:space="preserve">
-    <value>ที่จับอุปกรณ์การจัดการ</value>
+    <value>รหัสอุปกรณ์จัดการ</value>
   </data>
   <data name="FieldManufactureDate" xml:space="preserve">
     <value>วันที่ผลิต</value>
@@ -475,22 +475,22 @@
     <value>ที่อยู่ข้อผิดพลาดอาร์เรย์หน่วยความจำ</value>
   </data>
   <data name="FieldMemoryArrayHandle" xml:space="preserve">
-    <value>ที่จับอาร์เรย์หน่วยความจำ</value>
+    <value>รหัสอาร์เรย์หน่วยความจำ</value>
   </data>
   <data name="FieldMemoryArrayMappedAddressHandle" xml:space="preserve">
-    <value>ตัวจัดการที่อยู่แมปอาร์เรย์หน่วยความจำ</value>
+    <value>รหัสการแมปที่อยู่ของอาร์เรย์หน่วยความจำ</value>
   </data>
   <data name="FieldMemoryDeviceCount" xml:space="preserve">
     <value>จำนวนอุปกรณ์หน่วยความจำ</value>
   </data>
   <data name="FieldMemoryDeviceHandle" xml:space="preserve">
-    <value>ที่จับอุปกรณ์หน่วยความจำ</value>
+    <value>รหัสอุปกรณ์หน่วยความจำ</value>
   </data>
   <data name="FieldMemoryErrorCorrection" xml:space="preserve">
     <value>การแก้ไขข้อผิดพลาดของหน่วยความจำ</value>
   </data>
   <data name="FieldMemoryErrorInformationHandle" xml:space="preserve">
-    <value>การจัดการข้อมูลข้อผิดพลาดของหน่วยความจำ</value>
+    <value>รหัสข้อมูลข้อผิดพลาดของหน่วยความจำ</value>
   </data>
   <data name="FieldMemoryModuleVoltage" xml:space="preserve">
     <value>แรงดันไฟฟ้าของโมดูลหน่วยความจำ</value>
@@ -559,7 +559,7 @@
     <value>จำนวนส่วนประกอบที่เกี่ยวข้อง</value>
   </data>
   <data name="FieldNumberOfContainedObjectHandles" xml:space="preserve">
-    <value>จำนวนการจัดการวัตถุที่มีอยู่</value>
+    <value>จำนวนรหัสของวัตถุที่อยู่ภายใน</value>
   </data>
   <data name="FieldNumberOfMemoryDevices" xml:space="preserve">
     <value>จำนวนอุปกรณ์หน่วยความจำ</value>
@@ -580,7 +580,7 @@
     <value>เฉพาะ OEM</value>
   </data>
   <data name="FieldParentHandle" xml:space="preserve">
-    <value>จัดการผู้ปกครอง</value>
+    <value>รหัสโครงสร้างแม่</value>
   </data>
   <data name="FieldPartNumber" xml:space="preserve">
     <value>หมายเลขชิ้นส่วน</value>
@@ -595,7 +595,7 @@
     <value>จำนวนการจัดกลุ่มเพียร์</value>
   </data>
   <data name="FieldPhysicalMemoryArrayHandle" xml:space="preserve">
-    <value>ตัวจัดการอาร์เรย์หน่วยความจำกายภาพ</value>
+    <value>รหัสอาร์เรย์หน่วยความจำกายภาพ</value>
   </data>
   <data name="FieldPlatformFirmwareMajorRelease" xml:space="preserve">
     <value>แพลตฟอร์มเฟิร์มแวร์รุ่นใหญ่</value>
@@ -667,7 +667,7 @@
     <value>การกำหนดอ้างอิง</value>
   </data>
   <data name="FieldReferencedHandle" xml:space="preserve">
-    <value>หมายเลขอ้างอิงอ้างอิง</value>
+    <value>รหัสโครงสร้างที่อ้างถึง</value>
   </data>
   <data name="FieldReleaseDate" xml:space="preserve">
     <value>วันที่วางจำหน่าย</value>
@@ -778,7 +778,7 @@
     <value>ประเภทแคชของระบบ</value>
   </data>
   <data name="FieldTemperatureProbeHandle" xml:space="preserve">
-    <value>ด้ามจับวัดอุณหภูมิ</value>
+    <value>รหัสเซ็นเซอร์วัดอุณหภูมิ</value>
   </data>
   <data name="FieldThermalState" xml:space="preserve">
     <value>สถานะความร้อน</value>
@@ -793,7 +793,7 @@
     <value>เปิดใช้งานเธรดแล้ว</value>
   </data>
   <data name="FieldThresholdHandle" xml:space="preserve">
-    <value>เกณฑ์การจัดการ</value>
+    <value>รหัสค่าเกณฑ์</value>
   </data>
   <data name="FieldTimeout" xml:space="preserve">
     <value>หมดเวลา</value>

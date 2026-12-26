@@ -94,10 +94,10 @@
     <value>характеристики</value>
   </data>
   <data name="FieldChassisHandle" xml:space="preserve">
-    <value>Ручка шасі</value>
+    <value>Дескриптор корпусу</value>
   </data>
   <data name="FieldComponentHandle" xml:space="preserve">
-    <value>Ручка компонента</value>
+    <value>Дескриптор компонента</value>
   </data>
   <data name="FieldConfiguredMemorySpeed" xml:space="preserve">
     <value>Налаштована швидкість пам'яті</value>
@@ -115,7 +115,7 @@
     <value>Довжина запису вміщеного елемента</value>
   </data>
   <data name="FieldCoolingDeviceHandle" xml:space="preserve">
-    <value>Ручка охолоджуючого пристрою</value>
+    <value>Дескриптор пристрою охолодження</value>
   </data>
   <data name="FieldCoolingUnitGroup" xml:space="preserve">
     <value>Група блоків охолодження</value>
@@ -313,7 +313,7 @@
     <value>Назва групи</value>
   </data>
   <data name="FieldHandle" xml:space="preserve">
-    <value>Ручка</value>
+    <value>Дескриптор</value>
   </data>
   <data name="FieldHardwareSecuritySettings" xml:space="preserve">
     <value>Параметри безпеки обладнання</value>
@@ -337,7 +337,7 @@
     <value>Дескриптор датчика вхідного струму</value>
   </data>
   <data name="FieldInputVoltageProbeHandle" xml:space="preserve">
-    <value>Ручка датчика вхідної напруги</value>
+    <value>Дескриптор датчика вхідної напруги</value>
   </data>
   <data name="FieldInstallableLanguages" xml:space="preserve">
     <value>Встановлювані мови</value>
@@ -376,7 +376,7 @@
     <value>Дескриптор кешу L2</value>
   </data>
   <data name="FieldL3CacheHandle" xml:space="preserve">
-    <value>Описувач кешу L3</value>
+    <value>Дескриптор кешу L3</value>
   </data>
   <data name="FieldLength" xml:space="preserve">
     <value>Довжина</value>
@@ -430,7 +430,7 @@
     <value>Основна версія специфікації</value>
   </data>
   <data name="FieldManagementDeviceHandle" xml:space="preserve">
-    <value>Керівник пристрою керування</value>
+    <value>Дескриптор пристрою керування</value>
   </data>
   <data name="FieldManufactureDate" xml:space="preserve">
     <value>Дата виготовлення</value>
@@ -478,19 +478,19 @@
     <value>Дескриптор масиву пам'яті</value>
   </data>
   <data name="FieldMemoryArrayMappedAddressHandle" xml:space="preserve">
-    <value>Дескриптор відображеної адреси масиву пам’яті</value>
+    <value>Дескриптор відображеної адреси масиву пам'яті</value>
   </data>
   <data name="FieldMemoryDeviceCount" xml:space="preserve">
     <value>Кількість пристроїв пам'яті</value>
   </data>
   <data name="FieldMemoryDeviceHandle" xml:space="preserve">
-    <value>Ручка пристрою пам'яті</value>
+    <value>Дескриптор пристрою пам'яті</value>
   </data>
   <data name="FieldMemoryErrorCorrection" xml:space="preserve">
     <value>Виправлення помилок пам'яті</value>
   </data>
   <data name="FieldMemoryErrorInformationHandle" xml:space="preserve">
-    <value>Опис інформації про помилку пам'яті</value>
+    <value>Дескриптор запису про помилку пам'яті</value>
   </data>
   <data name="FieldMemoryModuleVoltage" xml:space="preserve">
     <value>Напруга модуля пам'яті</value>
@@ -559,7 +559,7 @@
     <value>Кількість пов'язаних компонентів</value>
   </data>
   <data name="FieldNumberOfContainedObjectHandles" xml:space="preserve">
-    <value>Кількість дескрипторів об’єктів, що містяться</value>
+    <value>Кількість дескрипторів вкладених об'єктів</value>
   </data>
   <data name="FieldNumberOfMemoryDevices" xml:space="preserve">
     <value>Кількість пристроїв пам'яті</value>
@@ -580,7 +580,7 @@
     <value>Специфічний OEM</value>
   </data>
   <data name="FieldParentHandle" xml:space="preserve">
-    <value>Батьківський маркер</value>
+    <value>Дескриптор батьківського об'єкта</value>
   </data>
   <data name="FieldPartNumber" xml:space="preserve">
     <value>Номер деталі</value>
@@ -667,7 +667,7 @@
     <value>Довідкове позначення</value>
   </data>
   <data name="FieldReferencedHandle" xml:space="preserve">
-    <value>Посилання на маркер</value>
+    <value>Дескриптор об'єкта, на який посилаються</value>
   </data>
   <data name="FieldReleaseDate" xml:space="preserve">
     <value>Дата випуску</value>
@@ -778,7 +778,7 @@
     <value>Тип системної кеш-пам’яті</value>
   </data>
   <data name="FieldTemperatureProbeHandle" xml:space="preserve">
-    <value>Ручка датчика температури</value>
+    <value>Дескриптор датчика температури</value>
   </data>
   <data name="FieldThermalState" xml:space="preserve">
     <value>Термічний стан</value>
@@ -793,7 +793,7 @@
     <value>Потік увімкнено</value>
   </data>
   <data name="FieldThresholdHandle" xml:space="preserve">
-    <value>Порогова ручка</value>
+    <value>Дескриптор порогових значень</value>
   </data>
   <data name="FieldTimeout" xml:space="preserve">
     <value>Час очікування</value>

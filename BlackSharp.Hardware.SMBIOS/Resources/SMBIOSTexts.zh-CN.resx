@@ -115,7 +115,7 @@
     <value>包含的元素记录长度</value>
   </data>
   <data name="FieldCoolingDeviceHandle" xml:space="preserve">
-    <value>冷却装置手柄</value>
+    <value>冷却装置句柄</value>
   </data>
   <data name="FieldCoolingUnitGroup" xml:space="preserve">
     <value>冷却装置组</value>
@@ -313,7 +313,7 @@
     <value>群组名称</value>
   </data>
   <data name="FieldHandle" xml:space="preserve">
-    <value>手柄</value>
+    <value>句柄</value>
   </data>
   <data name="FieldHardwareSecuritySettings" xml:space="preserve">
     <value>硬件安全设置</value>
@@ -334,10 +334,10 @@
     <value>图像尺寸</value>
   </data>
   <data name="FieldInputCurrentProbeHandle" xml:space="preserve">
-    <value>输入电流探头手柄</value>
+    <value>输入电流探头句柄</value>
   </data>
   <data name="FieldInputVoltageProbeHandle" xml:space="preserve">
-    <value>输入电压探头手柄</value>
+    <value>输入电压探头句柄</value>
   </data>
   <data name="FieldInstallableLanguages" xml:space="preserve">
     <value>可安装语言</value>
@@ -373,7 +373,7 @@
     <value>L1 缓存句柄</value>
   </data>
   <data name="FieldL2CacheHandle" xml:space="preserve">
-    <value>二级缓存句柄</value>
+    <value>L2 缓存句柄</value>
   </data>
   <data name="FieldL3CacheHandle" xml:space="preserve">
     <value>L3 缓存句柄</value>
@@ -484,7 +484,7 @@
     <value>存储设备数量</value>
   </data>
   <data name="FieldMemoryDeviceHandle" xml:space="preserve">
-    <value>存储设备句柄</value>
+    <value>内存设备句柄</value>
   </data>
   <data name="FieldMemoryErrorCorrection" xml:space="preserve">
     <value>内存纠错</value>
@@ -559,7 +559,7 @@
     <value>相关组件的数量</value>
   </data>
   <data name="FieldNumberOfContainedObjectHandles" xml:space="preserve">
-    <value>包含的对象句柄数</value>
+    <value>所含对象的句柄数量</value>
   </data>
   <data name="FieldNumberOfMemoryDevices" xml:space="preserve">
     <value>存储设备数量</value>
@@ -580,7 +580,7 @@
     <value>OEM 专用</value>
   </data>
   <data name="FieldParentHandle" xml:space="preserve">
-    <value>父句柄</value>
+    <value>父对象句柄</value>
   </data>
   <data name="FieldPartNumber" xml:space="preserve">
     <value>零件编号</value>
@@ -667,7 +667,7 @@
     <value>参考名称</value>
   </data>
   <data name="FieldReferencedHandle" xml:space="preserve">
-    <value>参考句柄</value>
+    <value>被引用的句柄</value>
   </data>
   <data name="FieldReleaseDate" xml:space="preserve">
     <value>发布日期</value>
@@ -778,7 +778,7 @@
     <value>系统缓存类型</value>
   </data>
   <data name="FieldTemperatureProbeHandle" xml:space="preserve">
-    <value>温度探头手柄</value>
+    <value>温度探头句柄</value>
   </data>
   <data name="FieldThermalState" xml:space="preserve">
     <value>热状态</value>
@@ -793,7 +793,7 @@
     <value>线程启用</value>
   </data>
   <data name="FieldThresholdHandle" xml:space="preserve">
-    <value>阈值手柄</value>
+    <value>阈值句柄</value>
   </data>
   <data name="FieldTimeout" xml:space="preserve">
     <value>超时</value>

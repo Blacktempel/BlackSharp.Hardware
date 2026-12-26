@@ -304,7 +304,7 @@
     <value>поля</value>
   </data>
   <data name="Handle" xml:space="preserve">
-    <value>Ручка</value>
+    <value>Дескриптор</value>
   </data>
   <data name="Length" xml:space="preserve">
     <value>Довжина</value>

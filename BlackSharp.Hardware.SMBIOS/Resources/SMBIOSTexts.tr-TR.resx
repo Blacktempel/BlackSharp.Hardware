@@ -94,10 +94,10 @@
     <value>Özellikler</value>
   </data>
   <data name="FieldChassisHandle" xml:space="preserve">
-    <value>Şasi Kolu</value>
+    <value>Kasa Tanıtıcısı</value>
   </data>
   <data name="FieldComponentHandle" xml:space="preserve">
-    <value>Bileşen Kolu</value>
+    <value>Bileşen Tanıtıcısı</value>
   </data>
   <data name="FieldConfiguredMemorySpeed" xml:space="preserve">
     <value>Yapılandırılmış Bellek Hızı</value>
@@ -115,7 +115,7 @@
     <value>İçerilen Eleman Kayıt Uzunluğu</value>
   </data>
   <data name="FieldCoolingDeviceHandle" xml:space="preserve">
-    <value>Soğutma Cihazı Kolu</value>
+    <value>Soğutma Aygıtı Tanıtıcısı</value>
   </data>
   <data name="FieldCoolingUnitGroup" xml:space="preserve">
     <value>Soğutma Ünitesi Grubu</value>
@@ -313,7 +313,7 @@
     <value>Grup Adı</value>
   </data>
   <data name="FieldHandle" xml:space="preserve">
-    <value>Kolu</value>
+    <value>Tanıtıcı</value>
   </data>
   <data name="FieldHardwareSecuritySettings" xml:space="preserve">
     <value>Donanım Güvenliği Ayarları</value>
@@ -334,10 +334,10 @@
     <value>Resim Boyutu</value>
   </data>
   <data name="FieldInputCurrentProbeHandle" xml:space="preserve">
-    <value>Giriş Akımı Probu Kolu</value>
+    <value>Giriş Akımı Sensörü Tanıtıcısı</value>
   </data>
   <data name="FieldInputVoltageProbeHandle" xml:space="preserve">
-    <value>Giriş Gerilimi Probu Kolu</value>
+    <value>Giriş Gerilimi Sensörü Tanıtıcısı</value>
   </data>
   <data name="FieldInstallableLanguages" xml:space="preserve">
     <value>Yüklenebilir Diller</value>
@@ -370,13 +370,13 @@
     <value>Kesinti Numarası</value>
   </data>
   <data name="FieldL1CacheHandle" xml:space="preserve">
-    <value>L1 Önbellek Tutamağı</value>
+    <value>L1 Önbellek Tanıtıcısı</value>
   </data>
   <data name="FieldL2CacheHandle" xml:space="preserve">
-    <value>L2 Önbellek Tutamağı</value>
+    <value>L2 Önbellek Tanıtıcısı</value>
   </data>
   <data name="FieldL3CacheHandle" xml:space="preserve">
-    <value>L3 Önbellek Tutamağı</value>
+    <value>L3 Önbellek Tanıtıcısı</value>
   </data>
   <data name="FieldLength" xml:space="preserve">
     <value>Uzunluk</value>
@@ -430,7 +430,7 @@
     <value>Ana Spesifikasyon Sürümü</value>
   </data>
   <data name="FieldManagementDeviceHandle" xml:space="preserve">
-    <value>Yönetim Cihazı Kolu</value>
+    <value>Yönetim Aygıtı Tanıtıcısı</value>
   </data>
   <data name="FieldManufactureDate" xml:space="preserve">
     <value>Üretim Tarihi</value>
@@ -475,22 +475,22 @@
     <value>Bellek Dizisi Hata Adresi</value>
   </data>
   <data name="FieldMemoryArrayHandle" xml:space="preserve">
-    <value>Bellek Dizisi Kolu</value>
+    <value>Bellek Dizisi Tanıtıcısı</value>
   </data>
   <data name="FieldMemoryArrayMappedAddressHandle" xml:space="preserve">
-    <value>Bellek Dizisi Eşlenmiş Adres Tutacağı</value>
+    <value>Bellek Dizisi Eşlenmiş Adres Tanıtıcısı</value>
   </data>
   <data name="FieldMemoryDeviceCount" xml:space="preserve">
     <value>Bellek Cihazı Sayısı</value>
   </data>
   <data name="FieldMemoryDeviceHandle" xml:space="preserve">
-    <value>Bellek Aygıtı Tutamağı</value>
+    <value>Bellek Aygıtı Tanıtıcısı</value>
   </data>
   <data name="FieldMemoryErrorCorrection" xml:space="preserve">
     <value>Bellek Hatası Düzeltme</value>
   </data>
   <data name="FieldMemoryErrorInformationHandle" xml:space="preserve">
-    <value>Bellek Hatası Bilgi Kolu</value>
+    <value>Bellek Hatası Bilgi Kaydı Tanıtıcısı</value>
   </data>
   <data name="FieldMemoryModuleVoltage" xml:space="preserve">
     <value>Bellek Modülü Gerilimi</value>
@@ -559,7 +559,7 @@
     <value>İlişkili Bileşen Sayısı</value>
   </data>
   <data name="FieldNumberOfContainedObjectHandles" xml:space="preserve">
-    <value>İçerilen Nesne Tutamaçlarının Sayısı</value>
+    <value>İçerilen Nesne Tanıtıcılarının Sayısı</value>
   </data>
   <data name="FieldNumberOfMemoryDevices" xml:space="preserve">
     <value>Bellek Cihazı Sayısı</value>
@@ -580,7 +580,7 @@
     <value>OEM'e özel</value>
   </data>
   <data name="FieldParentHandle" xml:space="preserve">
-    <value>Ebeveyn Tutamağı</value>
+    <value>Üst Nesne Tanıtıcısı</value>
   </data>
   <data name="FieldPartNumber" xml:space="preserve">
     <value>Parça Numarası</value>
@@ -595,7 +595,7 @@
     <value>Akran Gruplandırma Sayısı</value>
   </data>
   <data name="FieldPhysicalMemoryArrayHandle" xml:space="preserve">
-    <value>Fiziksel Bellek Dizisi Tutamağı</value>
+    <value>Fiziksel Bellek Dizisi Tanıtıcısı</value>
   </data>
   <data name="FieldPlatformFirmwareMajorRelease" xml:space="preserve">
     <value>Platform Firmware Ana Sürümü</value>
@@ -667,7 +667,7 @@
     <value>Referans Adı</value>
   </data>
   <data name="FieldReferencedHandle" xml:space="preserve">
-    <value>Başvurulan Tutamaç</value>
+    <value>Başvurulan Nesnenin Tanıtıcısı</value>
   </data>
   <data name="FieldReleaseDate" xml:space="preserve">
     <value>Çıkış Tarihi</value>
@@ -778,7 +778,7 @@
     <value>Sistem Önbellek Türü</value>
   </data>
   <data name="FieldTemperatureProbeHandle" xml:space="preserve">
-    <value>Sıcaklık Probu Kolu</value>
+    <value>Sıcaklık Sensörü Tanıtıcısı</value>
   </data>
   <data name="FieldThermalState" xml:space="preserve">
     <value>Termal Durum</value>
@@ -793,7 +793,7 @@
     <value>Konu Etkinleştirildi</value>
   </data>
   <data name="FieldThresholdHandle" xml:space="preserve">
-    <value>Eşik Tutacağı</value>
+    <value>Eşik Değerleri Tanıtıcısı</value>
   </data>
   <data name="FieldTimeout" xml:space="preserve">
     <value>Zaman aşımı</value>

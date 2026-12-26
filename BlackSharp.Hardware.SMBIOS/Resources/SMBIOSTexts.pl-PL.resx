@@ -97,7 +97,7 @@
     <value>Odwołanie do wpisu obudowy</value>
   </data>
   <data name="FieldComponentHandle" xml:space="preserve">
-    <value>Uchwyt komponentowy</value>
+    <value>Uchwyt komponentu</value>
   </data>
   <data name="FieldConfiguredMemorySpeed" xml:space="preserve">
     <value>Skonfigurowana prędkość pamięci</value>
@@ -334,10 +334,10 @@
     <value>Rozmiar obrazu</value>
   </data>
   <data name="FieldInputCurrentProbeHandle" xml:space="preserve">
-    <value>Uchwyt sondy prądu wejściowego</value>
+    <value>Uchwyt czujnika prądu wejściowego</value>
   </data>
   <data name="FieldInputVoltageProbeHandle" xml:space="preserve">
-    <value>Uchwyt sondy napięcia wejściowego</value>
+    <value>Uchwyt czujnika napięcia wejściowego</value>
   </data>
   <data name="FieldInstallableLanguages" xml:space="preserve">
     <value>Możliwość zainstalowania języków</value>
@@ -478,7 +478,7 @@
     <value>Uchwyt tablicy pamięci</value>
   </data>
   <data name="FieldMemoryArrayMappedAddressHandle" xml:space="preserve">
-    <value>Uchwyt adresu mapowany w tablicy pamięci</value>
+    <value>Uchwyt adresu mapowanego tablicy pamięci</value>
   </data>
   <data name="FieldMemoryDeviceCount" xml:space="preserve">
     <value>Liczba urządzeń pamięci</value>
@@ -490,7 +490,7 @@
     <value>Korekcja błędów pamięci</value>
   </data>
   <data name="FieldMemoryErrorInformationHandle" xml:space="preserve">
-    <value>Uchwyt informacji o błędzie pamięci</value>
+    <value>Uchwyt rekordu błędu pamięci</value>
   </data>
   <data name="FieldMemoryModuleVoltage" xml:space="preserve">
     <value>Napięcie modułu pamięci</value>
@@ -559,7 +559,7 @@
     <value>Liczba powiązanych komponentów</value>
   </data>
   <data name="FieldNumberOfContainedObjectHandles" xml:space="preserve">
-    <value>Liczba zawartych uchwytów obiektów</value>
+    <value>Liczba uchwytów zawartych obiektów</value>
   </data>
   <data name="FieldNumberOfMemoryDevices" xml:space="preserve">
     <value>Liczba urządzeń pamięci</value>
@@ -580,7 +580,7 @@
     <value>Specyficzne dla OEM</value>
   </data>
   <data name="FieldParentHandle" xml:space="preserve">
-    <value>Uchwyt rodzica</value>
+    <value>Uchwyt obiektu nadrzędnego</value>
   </data>
   <data name="FieldPartNumber" xml:space="preserve">
     <value>Numer części</value>
@@ -667,7 +667,7 @@
     <value>Oznaczenie referencyjne</value>
   </data>
   <data name="FieldReferencedHandle" xml:space="preserve">
-    <value>Odnośny uchwyt</value>
+    <value>Uchwyt wskazanego obiektu</value>
   </data>
   <data name="FieldReleaseDate" xml:space="preserve">
     <value>Data wydania</value>
@@ -778,7 +778,7 @@
     <value>Typ pamięci podręcznej systemu</value>
   </data>
   <data name="FieldTemperatureProbeHandle" xml:space="preserve">
-    <value>Uchwyt sondy temperatury</value>
+    <value>Uchwyt czujnika temperatury</value>
   </data>
   <data name="FieldThermalState" xml:space="preserve">
     <value>Stan termiczny</value>
@@ -793,7 +793,7 @@
     <value>Wątek włączony</value>
   </data>
   <data name="FieldThresholdHandle" xml:space="preserve">
-    <value>Uchwyt progowy</value>
+    <value>Uchwyt wartości progowych</value>
   </data>
   <data name="FieldTimeout" xml:space="preserve">
     <value>Limit czasu</value>
