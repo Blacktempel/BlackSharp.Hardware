@@ -213,7 +213,7 @@ namespace BlackSharp.Hardware.Storage.Tests.Probes
         }
 
         /// <summary>
-        /// Verifies that the original SMART query sequence reaches the last fallback after I/O device errors.
+        /// Verifies that a NVMe SMART operation reaches the last fallback after repeated I/O device errors.
         /// </summary>
         /// <param name="refreshOnly">Whether to run a SMART refresh or a full probe.</param>
         [TestMethod]
@@ -252,7 +252,7 @@ namespace BlackSharp.Hardware.Storage.Tests.Probes
 
                 Assert.AreEqual(4096u, BitConverter.ToUInt32(request, querySize + 5 * sizeof(uint)));
 
-                if (subValue != 0 || property != DeviceProtocolProperty)
+                if (subValue != 1 || property != DeviceProtocolProperty)
                 {
                     io.LastIoControlError = ErrorIoDevice;
 
@@ -289,7 +289,7 @@ namespace BlackSharp.Hardware.Storage.Tests.Probes
             ];
 
             CollectionAssert.AreEqual(expectedProperties, queriedProperties);
-            CollectionAssert.AreEqual(new[] { uint.MaxValue, uint.MaxValue, 1u, 1u, 0u, 0u }, queriedSubValues);
+            CollectionAssert.AreEqual(new[] { 0u, 0u, uint.MaxValue, uint.MaxValue, 1u, 1u }, queriedSubValues);
             CollectionAssert.AreEqual(log, device.Nvme.SmartLogData);
         }
 
